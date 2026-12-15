@@ -1,6 +1,6 @@
 # 00 — Concept Map and Pareto Regimes for Hermite-SVP on RISC-V
 
-> **Wiki Navigation:** **00 Concept Map (this page)** · [01 Fraction-Free GSO & Bit Bounds](./01-fraction-free-gso-and-tour-independent-bit-bounds.md) · [02 Euclidean & Bézout Insertion](./02-euclidean-and-bezout-unimodular-insertion.md) · [03 BKZ, SDBKZ & Slide Proofs](./03-terminating-bkz-sdbkz-and-slide-reduction-proofs.md) · [04 Exact Block-SVP & Minkowski](./04-exact-integer-block-svp-enumeration-and-minkowski-bounds.md) · [05 RV64IM Verification & Leads](./05-rv64im-verification-architecture-and-optimization-leads.md) · [Bibliography](./bibliography.json) · [Observed Frontier v3](./observed-frontier-v3.json)
+> **Wiki Navigation:** **00 Concept Map (this page)** · [01 Fraction-Free GSO & Bit Bounds](./01-fraction-free-gso-and-tour-independent-bit-bounds.md) · [02 Euclidean & Bézout Insertion](./02-euclidean-and-bezout-unimodular-insertion.md) · [03 BKZ, SDBKZ & Slide Proofs](./03-terminating-bkz-sdbkz-and-slide-reduction-proofs.md) · [04 Exact Block-SVP & Minkowski](./04-exact-integer-block-svp-enumeration-and-minkowski-bounds.md) · [05 RV64IM Verification & Leads](./05-rv64im-verification-architecture-and-optimization-leads.md) · [06 Submission Archaeology & Zero-Edit BKZ](./06-submission-archaeology-and-zero-edit-bkz-verification.md) · [Bibliography](./bibliography.json) · [Observed Frontier v3](./observed-frontier-v3.json)
 
 ## 1. Benchmark Contract (`eigenlabs/hermite-svp-pareto-v3`)
 
@@ -13,7 +13,7 @@ For every nonsingular integer matrix $B \in \mathbb{Z}^{k \times k}$ with $|B_{i
    Modeled instruction prices are 1 cycle (ordinary ALU, load/store, branch, `ECALL`), 2 cycles (RV64M multiply family), and 4 cycles (RV64M div/rem family). `ECALL` with `t0 = 2` (`RAND64`) draws an independent uniform 64-bit word via VCVio for 1 cycle and 0 tape space.
 2. **Quality guarantee ($\ge 99\%$ success probability):** With probability at least $99/100$, execution halts with exit code $0$ (`ECALL`, `t0 = 1`, `a0 = 0`) and writes a nonzero column-lattice vector $v = Bz$ ($z \in \mathbb{Z}^k \setminus \{0\}$) satisfying
    $$\|v\|_2 \le \gamma\,|\det B|^{1/k}, \qquad \gamma = \frac{a}{b} \in \mathbb{Q}_{>0}.$$
-3. **3D Pareto Dominance & Downward Prefix Restriction:** On track `dim-n`, submissions minimize the 3-tuple $(W, S, \gamma)$. Because every prefix certificate covers all $1 \le k \le p \le n$, `RiscvPrefixCertificate.of_le` restricts any accepted `dim-n` certificate down to any track `dim-m` ($m \le n$) with identical $(W, S, \gamma)$ (already exercised on `dim-60` from `dim-64`).
+3. **3D Pareto Dominance & Downward Prefix Restriction:** On track `dim-n`, submissions minimize the 3-tuple $(W, S, \gamma)$. Because every prefix certificate covers all $1 \le k \le p \le n$, `RiscvPrefixCertificate.of_le` restricts any accepted `dim-n` certificate down to any track `dim-m` ($m \le n$) with identical $(W, S, \gamma)$ (widely exercised across `dim-3..64`, `dim-100..127`, `dim-200..255`, `dim-511`, and `dim-800`).
 
 ## 2. Semantic Concept Map
 
@@ -33,26 +33,34 @@ flowchart TD
     R2 --> P4["04: Cleared-Denominator SE Enum<br/>& Mathlib GeometryOfNumbers Minkowski"]
     R3 --> P4
     P1 & P2 & P3 & P4 --> P5["05: 4-Layer CPS GuardedRuns + CapacityBudget<br/>& Optimization Leads (DeepLLL, L^2, Jebelean, RAND64)"]
+    P5 --> P6["06: Submission Archaeology, 11-Word delta=99/100 Patch,<br/>Zero-Edit Coroutine-Append & RealizesLive BKZ"]
 ```
 
 ## 3. Observed Yukon `v3` Pareto Frontier (`observed-frontier-v3.json`)
 
-Snapshot captured `2026-12-15T02:40:59Z` across all **33 active tracks** (`dim-2` through `dim-1024`), containing **35 accepted submissions** spanning **6 distinct RV64IM binaries** (`program_sha256`):
+Edition 2 snapshot captured `2026-12-15T07:47:56Z` across all **769 active tracks** (`dim-2` through `dim-1024`), containing **845 accepted submissions** from **3 solvers** (`Holindauer`: 843, `mmurrs`: 1, `phileigenlabs`: 1) spanning **20 distinct RV64IM binaries** (`program_sha256`): **8** sentinel/copy baselines (`32 B`–`92 B`, `771` submissions), **2** 2D Gauss binaries (`164 B`–`176 B`, `3` submissions), and **10** exact Bareiss LLL binaries (`13,972 B`–`14,248 B`, `71` submissions across $\delta = 3/4$ and native $\delta = 99/100$ through `dim-1024`). Representative live families:
 
-| Program Family (`program_sha256` prefix) | Bytes | Active Tracks Covered | Representative Track | Exact $W$ (cycles) | Exact $S$ (bits) | Exact $\gamma$ | Algorithm |
-|---|---:|---|---|---:|---:|---:|---|
-| `f839922cf9f0` | 176 | `dim-2` (1) | `dim-2` (`23958ca0`) | `1,683` | `3,968` | `43/40` (`1.075`) | Deterministic 2D Gauss reduction |
-| `5bb4db01f46c` | 40 | `dim-2..36` (10) | `dim-36` (`a0cbeec8`) | `220` | `87,744` | `201,326,586` | 1-limb first-column copy ($6k+4$) |
-| `bb70da863977` | 13,972 | `dim-60`, `dim-64` (2) | `dim-64` (`f908997e`) | `215,930,968,355,517` ($\approx 2^{47.6}$) | `44,120,224` ($\approx 5.26$ MiB) | `65,536` ($2^{16}$) | Exact integer Bareiss LLL ($\delta=3/4$) |
-| `45d0bf13539a` | 48 | `dim-72..160` (12) | `dim-160` (`780cd447`) | `1,284` | `1,661,440` | `9.11e17` | 1→2 limb sign-extending copy ($8k+4$) |
-| `03ad7d14449f` | 14,096 | `dim-128` (1) | `dim-128` (`4513c2fa`) | `14,098,232,919,935,093,276` ($\approx 2^{63.6}$) | `469,213,184` ($\approx 55.9$ MiB) | `4,294,967,296` ($2^{32}$) | Exact integer Bareiss LLL ($\delta=3/4$, `CapacityBudget`) |
-| `0aa4bea6cad7` | 92 | `dim-192..1024` (9) | `dim-1024` (`ca4510b9`) | `54,279` | `336,137,056` | `2.43e83` | Variable-limb sign-extending copy |
+| Program Family (`program_sha256` prefix) | Bytes | Subs / Tracks | Representative Track (ID) | Exact $W$ (cycles) | Exact $S$ (bits) | Exact $\gamma$ | Algorithm |
+|---|---:|---:|---|---:|---:|---:|---|
+| `c8504402b09a` / `8bc3119f4f49` | 32–36 | 33 / `dim-2..36` | `dim-36` (`753eecb9`) | `184` | `87,712` | `201,326,586` | Unrolled / 9-insn sentinel 1-limb copy ($5n+4$) |
+| `bbbb33e8535f` / `3a181d83bf73` | 44–52 | 19 / `dim-40..160` | `dim-160` (`f4d898f4`) | `1,124` | `1,661,408` | `9.11e17` | Adaptive & 11-insn sentinel sign-extending copy |
+| `ccc61f9f90eb` / `0aa4bea6cad7` | 88–92 | 615 / `dim-161..1024` | `dim-1024` (`ad26ab89`) | `44,041` | `336,137,024` | `2.43e83` | Triple-sentinel / variable-limb copy |
+| `5b9880f7fad1` | 164 | 1 / `dim-2` | `dim-2` (`8e7289f0`) | `557` | `3,872` | `87967528/81863009` | Sharp 41-insn 2D Gauss reduction |
+| `f839922cf9f0` | 176 | 2 / `dim-2` | `dim-2` (`a7ea8557`, `mmurrs`) | `1,683` | `3,968` | `537284965911771/5e14` | Tightened 2D Gauss (`1.074569931823542`) |
+| `bb70da863977` | 13,972 | 55 / `dim-3..64` | `dim-64` (`f908997e`) | `215,930,968,355,517` ($\approx 2^{47.6}$) | `44,120,224` | `65,536` ($2^{16}$) | Exact Bareiss LLL ($\delta=3/4$, `of_le` sweep incl. `phileigenlabs` `dim-36`) |
+| `6d017b9fb604` | 13,972 | 1 / `dim-64` | `dim-64` (`2070622e`) | `851,013,412,958,200,547` ($\approx 2^{59.6}$) | `44,120,224` | **`115`** | Native Bareiss LLL ($\delta=99/100$, 11-word patch) |
+| `38053fe35c4e` | 14,096 | 4 / `dim-100..128` | `dim-128` (`0af99502`) | `328,928,127,323,818,455,923` ($\approx 2^{68.1}$) | `469,213,184` | **`14,188`** | Native Bareiss LLL ($\delta=99/100$, `CapacityBudget`) |
+| `699bff9b652d` | 14,248 | 3 / `dim-200..256` | `dim-256` (`4ec6908c`) | `178,491,029,137,051,244,062,019` ($\approx 2^{77.2}$) | `5,861,520,192` | **`217,009,061`** | Native Bareiss LLL ($\delta=99/100$, `WideInput`/`WideOutput`) |
+| `fd90ce02bacf` | 14,248 | 2 / `dim-511..512` | `dim-512` (`53f68829`) | `126,985,138,470,697,067,965,779,971` ($\approx 2^{86.7}$) | `81,201,973,312` | **`50,774,751,242,147,852`** | Native Bareiss LLL ($\delta=99/100$, `WideInput`/`WideOutput`) |
+| `3216a6006d29` | 14,248 | 2 / `dim-800..1024` | `dim-1024` (`9ee452c1`) | `103,509,136,716,849,086,601,379,600,387` ($\approx 2^{96.4}$) | `1,199,986,755,648` | **`2.78e33`** | Native Bareiss LLL ($\delta=99/100$, `WideInput`/`WideOutput`) |
+
+*(Companion $\delta = 3/4$ binaries `03ad7d14449f`, `ffc4edef86c0`, `eda5e53cd8d0`, and `d1ee724751b8` also remain accepted on `dim-128/256/512/1024` at lower $W$ and $\gamma = 2^{32}, 2^{64}, 2^{128}, 2^{256}$; see [observed-frontier-v3.json](./observed-frontier-v3.json) for all 845 records.)*
 
 ### Key Structural Observations on the Live Frontier
 
-1. **Huge quality gap above `dim-2`:** Only `dim-2` (Gauss, $\gamma = 1.075$), `dim-60`/`dim-64` (LLL $\delta=3/4$, $\gamma = 2^{16}$), and `dim-128` (LLL $\delta=3/4$, $\gamma = 2^{32}$) currently have *any* lattice-reducing certificate! Tracks `dim-4..56`, `dim-68..120`, and `dim-136..1024` contain *only* first-column copy baselines (or are entirely empty).
-2. **Immediate Pareto openings via LLL $\delta = 99/100$:** The existing LLL certificates use $\delta = 3/4$ ($\alpha = 2$, root Hermite factor $2^{1/4} \approx 1.1892$). Moving to $\delta = 99/100$ ($\alpha = 50/37 \approx 1.3514$, root Hermite factor $(50/37)^{1/4} \approx 1.0782$) slashes $\gamma$ from $2^{16}$ to $\approx 115$ at `dim-64` and from $2^{32}$ to $\approx 14{,}142$ at `dim-128`.
-3. **$W \le 2^{140}$ unlocks certified blockwise reduction (BKZ / SDBKZ / Slide) and exact SVP:** Under the old `v2` ceiling ($2^{48}$), even `dim-64` integer LLL (`2.16e14` $\approx 2^{47.6}$) barely fit. The `v3` ceiling $2^{140}$ leaves $> 76$ bits of cycle headroom above `dim-128` LLL (`2^{63.6}`), comfortably admitting exact integer Schnorr–Euchner block-SVP enumeration up to $\beta \approx 24$ (with $\delta = 99/100$ pre-reduction; see [04 Exact Block-SVP & Minkowski](./04-exact-integer-block-svp-enumeration-and-minkowski-bounds.md)) and progressive BKZ / SDBKZ / Slide tours.
+1. **Exact Bareiss LLL ($\delta = 99/100$) now spans `dim-64` through `dim-1024`, but ZERO blockwise reducers exist yet:** Native $\delta = 99/100$ LLL cut the live frontier $\gamma$ to `115` (`dim-64`), `14,188` (`dim-128`), `2.17e8` (`dim-256`), `5.08e16` (`dim-512`), and `2.78e33` (`dim-1024`) via `Holindauer`'s 11-word zero-PC-shift Lovász patch + `WideInput`/`WideOutput` ([06](./06-submission-archaeology-and-zero-edit-bkz-verification.md)). Yet across all 769 active tracks, **zero** BKZ, SDBKZ, Slide Reduction, exact enumeration ($n \ge 3$), or sieving certificates have been accepted!
+2. **Massive unclaimed $\gamma$ & $S$ Pareto territory on intermediate tracks:** Tracks `dim-3..63` still hold only `of_le`-restricted `dim-64` LLL ($\delta = 3/4$, $\gamma = 2^{16}$, `S = 44.1 Mbits`) plus copy baselines, while `dim-65..99`, `dim-101..103`, `dim-105..126`, `dim-129..199`, `dim-201..254`, `dim-257..510`, `dim-513..799`, and `dim-801..1023` remain copy-only.
+3. **$W \le 2^{140}$ + native $\delta = 99/100$ pre-reduction unlocks certified `BKZ-20` & `BKZ-24` through `dim-128`:** Native $\delta = 99/100$ ($\alpha = 50/37$) collapses $\beta = 20$ enumeration by **52.6 bits** ($2^{117.1} \to 2^{64.5}$) and $\beta = 24$ by **77.0 bits** ($2^{163.6} \to 2^{86.6}$), putting pre-certified `BKZ-24` ($\gamma = 14.22$ at `dim-64`, $\gamma = 197.80$ at `dim-128`) comfortably inside $W \le 2^{140}$ ([04](./04-exact-integer-block-svp-enumeration-and-minkowski-bounds.md), [06](./06-submission-archaeology-and-zero-edit-bkz-verification.md)).
 
 ## 4. Theoretical Hermite Factor Regimes Across `dim-16..1024`
 
