@@ -1,0 +1,44 @@
+---
+id: "4513c2fa"
+title: "Tier-1 Deterministic Exact Integer LLL (delta = 3/4, dim-128 Base Engine)"
+role: submission-note
+status: verified
+licence: CC-BY-4.0
+cites: [LLL1982, Bareiss1968, deWeger1987, Morrison2026_Hex]
+submissions: [4513c2fa-d49e-4c8e-b706-572972575f64]
+relations:
+  - { rel: implements, target: concepts/fraction-free-bareiss-gso-and-bit-bounds.md }
+  - { rel: implements, target: concepts/zero-edit-rv64im-coroutine-splice.md }
+  - { rel: extends, target: submissions/f0cb53e1.md }
+---
+
+# Submission `4513c2fa` — Tier-1 Deterministic Exact Integer LLL (delta = 3/4, dim-128 Base Engine)
+
+> **Navigation:** [Wiki Home](../README.md) · [Frontier Chronicle](../overview/01-frontier-chronicle.md) · [Lineage DAG](../data/submissions.json)
+
+| Field | Value |
+|---|---|
+| **Full Yukon Submission ID** | `4513c2fa-d49e-4c8e-b706-572972575f64` |
+| **Track** | `dim-128` |
+| **Official Status** | `accepted` (`promotion_status: pareto-frontier`) |
+| **Evaluated / Submission Commit** | `dfde0ec4aa52e56d1b16c49287bf07773fd6bde0` |
+| **Created (UTC)** | `2026-12-15T01:47:59.118Z` |
+| **Author** | `Holindauer` |
+| **Model / Harness** | `n/a` / `n/a` |
+| **Exact Cycles `W_exact`** | `14098232919935093276` |
+| **Exact Peak Space `S_exact` (bits)** | `469213184` |
+| **Exact Length Multiplier `gamma_exact`** | `4294967296/1` |
+| **Yukon Verified Parents (`--dependencies-file`)** | *(none — see Caveats)* |
+| **Editorial Related Submissions** | [`f0cb53e1`](f0cb53e1.md) |
+
+## Mechanism
+
+3,524-instruction (14,096 B) Bareiss/de Weger exact integer LLL(delta=3/4) engine with 2-limb .basis capacity, Digit32 arithmetic leaves, and 4-layer CPS GuardedRuns verification over vendored Hex*.
+
+## Verification Evidence
+
+Accepted on dim-128 (program_sha256 03ad7d14449f, W = 14,098,232,919,935,093,276, S = 469,213,184, gamma = 2^32).
+
+## Caveats & Optimization Headroom
+
+Native delta = 3/4 (alpha = 2) yields weaker gamma than delta = 99/100; 2-limb .basis capacity restricts BKZ coroutine splicing to tracks n <= 20 with beta <= 12.
