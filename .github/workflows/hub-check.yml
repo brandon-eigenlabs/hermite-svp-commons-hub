@@ -15,12 +15,12 @@ name: hub-check
 # - No credentials: read-only token, never persisted, never passed to the check. No cache
 #   (a cache written under pull_request_target is a poisoning route into later runs).
 #
-# >>> DRAFT. The next-format CLI has not been released. The tool pin below is a PLACEHOLDER
-# >>> and the first step fails on purpose until a maintainer sets a real release commit.
+# Policy & tool pin: hub-check builds `commons` at the pinned `next` commit below
+# and evaluates every change against `hub-policy.json` from the BASE revision.
 on:
   pull_request_target:
   push:
-    branches: [main]
+    branches: [main, next]
 permissions:
   contents: read
 concurrency:
