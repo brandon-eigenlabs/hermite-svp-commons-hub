@@ -1,11 +1,11 @@
 # 06 — Submission Archaeology and Zero-Edit BKZ Verification Architecture
 
-> **Wiki Navigation:** [00 Concept Map](./00-concept-map-and-pareto-regimes.md) · [01 Fraction-Free GSO & Bit Bounds](./01-fraction-free-gso-and-tour-independent-bit-bounds.md) · [02 Euclidean & Bézout Insertion](./02-euclidean-and-bezout-unimodular-insertion.md) · [03 BKZ, SDBKZ & Slide Proofs](./03-terminating-bkz-sdbkz-and-slide-reduction-proofs.md) · [04 Exact Block-SVP & Minkowski](./04-exact-integer-block-svp-enumeration-and-minkowski-bounds.md) · [05 RV64IM Verification & Leads](./05-rv64im-verification-architecture-and-optimization-leads.md) · **06 Submission Archaeology & Zero-Edit BKZ (this page)** · [Bibliography](./bibliography.json) · [Observed Frontier v3](./observed-frontier-v3.json)
+> **Wiki Navigation:** [00 Concept Map](./00-concept-map-and-pareto-regimes.md) · [01 Fraction-Free GSO & Bit Bounds](./01-fraction-free-gso-and-tour-independent-bit-bounds.md) · [02 Euclidean & Bézout Insertion](./02-euclidean-and-bezout-unimodular-insertion.md) · [03 BKZ, SDBKZ & Slide Proofs](./03-terminating-bkz-sdbkz-and-slide-reduction-proofs.md) · [04 Exact Block-SVP & Minkowski](./04-exact-integer-block-svp-enumeration-and-minkowski-bounds.md) · [05 RV64IM Verification & Leads](./05-rv64im-verification-architecture-and-optimization-leads.md) · **06 Submission Archaeology & Zero-Edit BKZ (this page)** · [07 Blichfeldt Tightening & Voronoi Crossover](./07-blichfeldt-tightening-and-voronoi-crossover.md) · [Bibliography](./bibliography.json) · [Observed Frontier v3](./observed-frontier-v3.json)
 
-> **Epistemic Status — Three Evidence Tiers**
-> 1. **Live Yukon `v3` Frontier Observations ([observed-frontier-v3.json](./observed-frontier-v3.json), captured `2026-12-15T07:47:56Z`):** Independently reproducible on `eigenlabs/hermite-svp-pareto-v3` (`Layr-Labs/hermite-svp`, evaluator `16065ff4045be6e7aee5fdfada67e8c23d1b4a9b`). Covers **769 active tracks**, **845 accepted submissions**, **20 distinct RV64IM binaries**, **3 solvers** (`Holindauer`, `mmurrs`, `phileigenlabs`), **74 non-copy submissions** (`3` 2D Gauss + `71` exact Bareiss LLL across $\delta = 3/4$ and native $\delta = 99/100$ through `dim-1024`), and **0 accepted BKZ / SDBKZ / Slide / Enumeration / Sieving submissions**.
-> 2. **Locally Lean-Kernel-Verified Mathematics & Transport Scaffolding (`propext`, `Classical.choice`, `Quot.sound` only; zero `sorry`, zero `native_decide`):** Sharp constant-`1` tour-independent LLL row-norm bounds at $\delta = 3/4$ and $\delta = 99/100$, $10^{-5}$-resolution `gammaBarRatFine` rational certificates, `33` pre-certified `(n, β, T, δ, γ)` BKZ quality + post-insertion `EntryBound` certificates in an `8,091`-target decoupled Lake DAG, and zero-edit `RegionFrame` / `OutputTrap` / `RealizesLive` RV64IM coroutine-transport lemmas.
-> 3. **In-Progress RV64IM Wiring & Open Engineering Leads (NOT yet accepted on Yukon):** End-to-end RV64IM BKZ-$\beta$ binary proof assembly (`BkzEnum` / `BkzInsert` / `BkzCore`), `W2-Compact` heap shrinking, disjoint-shifted-cubes Fubini ball enumeration (`β = 28`), and Kannan HKZ sub-block preprocessing (`β = 32`).
+> **Epistemic Status — Three Evidence Tiers (Edition 3)**
+> 1. **Live Yukon `v3` Baseline Snapshot ([observed-frontier-v3.json](./observed-frontier-v3.json), captured `2026-12-15T07:47:56Z`):** Independently reproducible baseline on `eigenlabs/hermite-svp-pareto-v3` (`Layr-Labs/hermite-svp`, evaluator `16065ff4045be6e7aee5fdfada67e8c23d1b4a9b`): **769 active tracks**, **845 accepted submissions**, **20 distinct RV64IM binaries**, **3 solvers** (`Holindauer`, `mmurrs`, `phileigenlabs`), **74 non-copy submissions** (`3` 2D Gauss + `71` exact Bareiss LLL), and **0 prior BKZ submissions**.
+> 2. **End-to-End Lean 4.36.0 + RV64IM Verified & Live-Submitted BKZ Suite (`31` verified bundles across `11` tracks `dim-4..128`, Edition 3):** All **31** full RV64IM binaries (`5,086` insns on Tier 1 `dim-128`, `5,140` insns on Tier 2 `dim-256-99`, `5,398` insns on Tier 3 `dim-512-99`) passed concrete RV64IM execution, `.yukon/verify.py check-submission`, `.yukon/generate_artifact.py`, `lake build +RiscvMain:olean` (`image = RiscvArtifact.image := by rfl`), and `#print axioms` strictly `⊆ [propext, Classical.choice, Quot.sound]` with **zero edits to all 477/494 base LLL files**. **8** distinct-track flagships are already officially **accepted** on `eigenlabs/hermite-svp-pareto-v3` (`dim-4_bkz4` `2550007c`, `dim-8_bkz8` `79cd32f1`, `dim-12_bkz12` `5bac28e2`, `dim-16_bkz16` `686ab0ab`, `dim-20_bkz20` `5763171b`, `dim-28_bkz16` `b730c798`, `dim-32_bkz12` `20e4a705`, `dim-64_bkz24` `00154f15`), with `dim-24_bkz16` (`cfc27b35`), `dim-36_bkz20` (`86febdac`), `dim-128_bkz24` (`65fd9ee6`), and `8` Wave-B secondary block lengths currently validating (`19/31` uploaded live; remaining `12/31` verified and queued behind per-track concurrency).
+> 3. **Open Next-Wave Engineering Leads (NOT yet implemented/submitted):** `Combo-A` Blichfeldt/Mordell zero-code-edit $\gamma$ tightening and deterministic Micciancio–Voulgaris Voronoi Cell (`Vor(L)/Enum2V`, [07](./07-blichfeldt-tightening-and-voronoi-crossover.md)), `W2-Compact` heap shrinking, disjoint-shifted-cubes Fubini ball enumeration (`β = 28`), and Kannan HKZ sub-block preprocessing (`β = 32`).
 
 ---
 
@@ -79,7 +79,7 @@ flowchart LR
 - **Scaling across `dim-128 → dim-256 → dim-512`:** Three mechanical parameter updates govern the port:
   1. On `dim-256`/`dim-512`, `pcAt 3493` holds `WideInput` rather than `Digit32InputWord`, so the BKZ block embeds a local 15-instruction `Digit32InputWord` helper where needed.
   2. Matrix row-stride shifts advance `SLLI 7 → 8` (`dim-256`) and `→ 9` (`dim-512`).
-  3. On `dim-512`, total scratch exceeds `2^33` (`10.14 GB`), requiring a 6-instruction `load_const6` (`< 2^44`) constant materializer.
+  3. On `dim-512` (`ref-dim-512-99`, `5,398` instructions / `21,592` bytes), total scratch exceeds `2^33` (`10.14 GB`), requiring a 7-instruction `loadConst7` (`< 2^44`) constant materializer (`4 × 11`-bit chunks) while keeping `stride < 2^33` and `tours < 2^33` on `loadConst5`.
 
 ### 3.2 Live-Cell Soundness: `RealizesLive` vs. Uninhabited `RealizesAll` (`BkzLiveState.lean`)
 A subtle formal-verification trap arises whenever extra arbitrary-precision cells (`BkzCell`) are appended above `CellLayout64.scratchBytes`:
@@ -112,13 +112,44 @@ In Edition 1 ([01](./01-fraction-free-gso-and-tour-independent-bit-bounds.md)), 
   - **$\beta = 20$:** $2^{117.13}$ (`1.82e35`) $\longrightarrow$ **$2^{64.48}$ (`2.56e19`)** — a **52.65-bit ($7.1 \times 10^{15}\times$) collapse**!
   - **$\beta = 24$:** $2^{163.57}$ (exceeds $W \le 2^{140}$) $\longrightarrow$ **$2^{86.62}$ (`1.22e26`)** — a **76.95-bit collapse**, bringing both **`BKZ-20`** and **`BKZ-24`** cleanly inside $W \le 2^{140}$ through **`dim-128`**!
 
-### 4.3 Pre-Certified `BkzCertTable.lean` Targets vs. Live `v3` LLL Frontier
-*(Math-layer theorems locally Lean-verified; RV64IM binary wiring in progress, not yet submitted to Yukon.)*
+### 4.3 Complete Verified 31-Bundle RV64IM BKZ Portfolio (`dim-4..128`, Edition 3)
+*(All 31 bundles locally verified end-to-end across all 5 Comparator/Lean/RV64IM checks with strictly standard axioms `[propext, Classical.choice, Quot.sound]`, mutually Pareto-non-dominated on every multi-$\beta$ track. `dim-4_bkz4`, `dim-8_bkz8`, `dim-12_bkz12`, `dim-16_bkz16`, `dim-20_bkz20`, `dim-28_bkz16`, `dim-32_bkz12`, and `dim-64_bkz24` are officially `accepted` on `eigenlabs/hermite-svp-pareto-v3` as of Edition 3 publication.)*
 
-| Cutoff $n$ | Live `LLL(3/4)` $\gamma$ | Live `LLL(99/100)` $\gamma$ | Pre-Certified `BKZ-16 (99/100)` ($T, \gamma$) | Pre-Certified `BKZ-20 (99/100)` ($T, \gamma$) | Pre-Certified `BKZ-24 (99/100)` ($T, \gamma$) | Gain over Live `LLL(99/100)` |
-|---|---:|---:|---|---|---|---:|
-| `dim-64` | `65,536` | `115` | $T = 628$, `686/25` (`27.44`) | $T = 387$, `1901/100` (`19.01`) | $T = 573$, **`711/50` (`14.22`)** | **$8.1\times$** |
-| `dim-128` | `4,294,967,296` | `14,188` | $T = 2672$, `769` | $T = 1485$, `358` | $T = 1760$, **`989/5` (`197.80`)** | **$71.7\times$** |
+| Track | Algorithm | Base Tier | $T$ | Exact $W$ (cycles) | Exact $S$ (bits) | Exact $\gamma$ | `programs.json` SHA-256 | Yukon `v3` Submission |
+|---|---|---|---:|---:|---:|---:|---|---|
+| `dim-4` | `BKZ-4` | `dim-128` | 1 | `56392931679990097728` | `469968448` | `671/500` (`1.342`) | `6ffed0555a62` | `2550007c` *(accepted)* |
+| `dim-4` | `BKZ-3` | `dim-128` | 10 | `437045220518329356606` | `469813184` | `351/250` (`1.404`) | `a930dddccc66` | `1e79a683` *(validating)* |
+| `dim-8` | `BKZ-8` | `dim-128` | 1 | `112785970550026440668` | `470753344` | `1679/1000` (`1.679`) | `4b4c8df428d4` | `79cd32f1` *(accepted)* |
+| `dim-8` | `BKZ-4` | `dim-128` | 32 | `3172102407037965178624` | `469968448` | `2019/1000` (`2.019`) | `489eeacfffd8` | `c5685d06` *(validating)* |
+| `dim-12` | `BKZ-12` | `dim-128` | 1 | `4261051269352479046460` | `471800384` | `1953/1000` (`1.953`) | `a1cbd1706682` | `5bac28e2` *(accepted)* |
+| `dim-12` | `BKZ-6` | `dim-128` | 56 | `8698609750552894938352` | `470328128` | `322/125` (`2.576`) | `312c3ec95642` | `e10ed2ee` *(validating)* |
+| `dim-16` | `BKZ-16` | `dim-256-99` | 1 | `2863457567365459063617642` | `5859484480` | `219/100` (`2.190`) | `3292abd775a9` | `686ab0ab` *(accepted)* |
+| `dim-16` | `BKZ-8` | `dim-128` | 81 | `17143512339017670924396` | `470792768` | `391/125` (`3.128`) | `ccd4340dc489` | `84e52104` *(validating)* |
+| `dim-20` | `BKZ-20` | `dim-256-99` | 1 | `79228162514264337593543950336` | `5863300000` | `1201/500` (`2.402`) | `49d530d5bfee` | `5763171b` *(accepted)* |
+| `dim-20` | `BKZ-16` | `dim-256-99` | 108 | `368019731670200170941143197` | `5860249280` | `2907/1000` (`2.907`) | `1741b99f0196` | `6a6f808f` *(validating)* |
+| `dim-20` | `BKZ-12` | `dim-256-99` | 108 | `366442101518860065382325029` | `5857743296` | `3329/1000` (`3.329`) | `6d4f1e549368` | *(verified, queued)* |
+| `dim-20` | `BKZ-8` | `dim-128` | 108 | `28943826773969126292384` | `470920896` | `4187/1000` (`4.187`) | `030772638b27` | *(verified, queued)* |
+| `dim-20` | `BKZ-4` | `dim-128` | 195 | `52248051205501043281056` | `470018496` | `6523/1000` (`6.523`) | `27f34d9fff01` | *(verified, queued)* |
+| `dim-24` | `BKZ-16` | `dim-256-99` | 135 | `557763047741684719961859052` | `5861016128` | `709/200` (`3.545`) | `3add9e9f9a14` | `cfc27b35` *(validating)* |
+| `dim-24` | `BKZ-8` | `dim-256-99` | 135 | `554393136504396678511583332` | `5855951424` | `702/125` (`5.616`) | `42b46555900a` | *(verified, queued)* |
+| `dim-28` | `BKZ-16` | `dim-256-99` | 164 | `796984772052862251873138101` | `5861785024` | `4333/1000` (`4.333`) | `e2fff7cde008` | `b730c798` *(accepted)* |
+| `dim-28` | `BKZ-8` | `dim-256-99` | 170 | `819452314777550101523899487` | `5856171968` | `1507/200` (`7.535`) | `af12548652be` | `f94c324e` *(validating)* |
+| `dim-32` | `BKZ-12` | `dim-256-99` | 192 | `1062557229111222377348048905` | `5859098432` | `6813/1000` (`6.813`) | `2b9d88bbab53` | `20e4a705` *(accepted)* |
+| `dim-32` | `BKZ-8` | `dim-256-99` | 230 | `1272819528795066274508581887` | `5856394560` | `253/25` (`10.120`) | `748c57b13f6f` | `a2713748` *(validating)* |
+| `dim-32` | `BKZ-4` | `dim-256-99` | 538 | `2977051874976924958025008683` | `5854444352` | `2113/100` (`21.130`) | `6c5d256e7fd7` | *(verified, queued)* |
+| `dim-36` | `BKZ-20` | `dim-256-99` | 194 | `12636285833439405351592671182767` | `5867943360` | `669/125` (`5.352`) | `aaf19abf011c` | `86febdac` *(validating)* |
+| `dim-36` | `BKZ-8` | `dim-256-99` | 299 | `1868087110982910796603001842` | `5856619200` | `1359/100` (`13.590`) | `fc1cdd5a47ee` | *(verified, queued)* |
+| `dim-36` | `BKZ-4` | `dim-256-99` | 690 | `4310736844689010367327239807` | `5854523840` | `3127/100` (`31.270`) | `2ea885592ed4` | *(verified, queued)* |
+| `dim-64` | `BKZ-24` | `dim-256-99` | 573 | `1680170924407485386061515006063139002854` | `5885112640` | `711/50` (`14.220`) | `18e332af549e` | `00154f15` *(accepted)* |
+| `dim-64` | `BKZ-20` | `dim-256-99` | 387 | `139186764219719338077542251092616` | `5876234048` | `1901/100` (`19.010`) | `33dabc3d1110` | `cdacf72d` *(validating)* |
+| `dim-64` | `BKZ-16` | `dim-256-99` | 628 | `7348500318273567924220472733` | `5868797248` | `686/25` (`27.440`) | `0b0aa5f194be` | *(verified, queued)* |
+| `dim-64` | `BKZ-8` | `dim-256-99` | 905 | `10176844517854514945967644282` | `5858249024` | `215/2` (`107.500`) | `0241b2f34582` | *(verified, queued)* |
+| `dim-128` | `BKZ-24` | `dim-512-99` | 1760 | `126493607631616907893906244544737788239211` | `81258260608` | `989/5` (`197.800`) | `d6334f12b721` | `65fd9ee6` *(validating)* |
+| `dim-128` | `BKZ-20` | `dim-512-99` | 1485 | `13112345726641924555170020219644656` | `81228354176` | `358/1` (`358.000`) | `c10518554249` | *(verified, queued)* |
+| `dim-128` | `BKZ-16` | `dim-512-99` | 2672 | `43121638802726313713641153109435` | `81203379328` | `769/1` (`769.000`) | `fc432adb9c18` | *(verified, queued)* |
+| `dim-128` | `BKZ-8` | `dim-512-99` | 4023 | `64879500917788203940473507254634` | `81168224384` | `12227/1` (`12227.000`) | `7c35901cca29` | *(verified, queued)* |
+
+*(Flagship gains over live native `LLL(99/100)`: **`8.09×`** tighter on `dim-64` (`115 → 14.220`, accepted) and **`71.73×`** tighter on `dim-128` (`14,188 → 197.800`), plus **`12,245×`** tighter on `dim-36` (`65,536 → 5.352`) and **`27,284×`** tighter on `dim-20` (`65,536 → 2.402`, accepted).)*
 
 ---
 

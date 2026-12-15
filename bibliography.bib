@@ -1,5 +1,41 @@
 % Bibliography for Hermite-SVP on RISC-V (eigenlabs/hermite-svp-pareto-v3)
-% All DOIs verified against Crossref REST API; GitHub pins verified against Layr-Labs/hermite-svp@16065ff4045be6e7aee5fdfada67e8c23d1b4a9b
+% All DOIs verified against Crossref / DataCite REST APIs; arXiv/ePrint verified directly; GitHub pins verified against Layr-Labs/hermite-svp@16065ff4045be6e7aee5fdfada67e8c23d1b4a9b
+
+@article{KorkineZolotareff1877,
+  author    = {Korkine, Aleksandr and Zolotareff, Georges},
+  title     = {Sur les formes quadratiques positives},
+  journal   = {Mathematische Annalen},
+  volume    = {11},
+  number    = {2},
+  pages     = {242--292},
+  year      = {1877},
+  doi       = {10.1007/BF01442667},
+  note      = {Exact Hermite constants gamma_4 = sqrt(2) (D_4) and gamma_5 = 8^(1/5) (D_5); defines HKZ/KZ basis reduction}
+}
+
+@article{Blichfeldt1914,
+  author    = {Blichfeldt, Hans F.},
+  title     = {A new principle in the geometry of numbers, with some applications},
+  journal   = {Transactions of the American Mathematical Society},
+  volume    = {15},
+  number    = {3},
+  pages     = {227--235},
+  year      = {1914},
+  doi       = {10.1090/S0002-9947-1914-1500976-6},
+  note      = {Blichfeldt principle and radial density bound gamma_d <= (2/pi)*Gamma(d/2+2)^(2/d) ~ d/(pi*e), 2x tighter than Minkowski}
+}
+
+@article{Mordell1944,
+  author    = {Mordell, Louis J.},
+  title     = {Observation on the Minimum of a Positive Quadratic Form in Eight Variables},
+  journal   = {Journal of the London Mathematical Society},
+  volume    = {19},
+  number    = {73\_Part\_1},
+  pages     = {3--6},
+  year      = {1944},
+  doi       = {10.1112/jlms/19.73_Part_1.3},
+  note      = {Mordell's inequality gamma_d <= gamma_k^((d-1)/(k-1)); anchored at gamma_3=2^(1/3) gives exact gamma_4=sqrt(2)}
+}
 
 @article{LLL1982,
   author    = {Lenstra, Arjen K. and Lenstra, Jr., Hendrik W. and Lov{\'a}sz, L{\'a}szl{\'o}},
@@ -61,6 +97,19 @@
   note      = {Introduces BKZ-beta, DeepLLL deep insertion, and center-outward zigzag SE enumeration}
 }
 
+@inproceedings{HanrotStehle2007,
+  author    = {Hanrot, Guillaume and Stehl{\'e}, Damien},
+  title     = {Improved Analysis of {K}annan's Shortest Lattice Vector Algorithm},
+  booktitle = {Advances in Cryptology -- CRYPTO 2007},
+  series    = {Lecture Notes in Computer Science},
+  volume    = {4622},
+  pages     = {170--186},
+  year      = {2007},
+  publisher = {Springer},
+  doi       = {10.1007/978-3-540-74143-5_10},
+  note      = {Provable Kannan-HKZ enumeration in d^(d/(2e)+o(d)) with explicit prefactor (8e(1+sqrt(pi)))^d d^(d/(2e))}
+}
+
 @inproceedings{GamaNguyen2008,
   author    = {Gama, Nicolas and Nguyen, Phong Q.},
   title     = {Finding Short Lattice Vectors within {M}ordell's Inequality},
@@ -84,6 +133,15 @@
   note      = {Journal version of Floating-Point LLL Revisited (EUROCRYPT 2005); O(k^5(k+log B)log B) bit operations}
 }
 
+@misc{PujolStehle2009,
+  author       = {Pujol, Xavier and Stehl{\'e}, Damien},
+  title        = {Solving the Shortest Lattice Vector Problem in Time $2^{2.465n}$},
+  howpublished = {IACR Cryptology ePrint Archive, Report 2009/605},
+  year         = {2009},
+  url          = {https://eprint.iacr.org/2009/605},
+  note         = {Provable Birthday-ListSieve in 2^(2.465d+o(d)) time and 2^(1.233d+o(d)) space}
+}
+
 @inproceedings{MicciancioVoulgaris2010SODA,
   author    = {Micciancio, Daniele and Voulgaris, Panagiotis},
   title     = {Faster Exponential Time Algorithms for the Shortest Vector Problem},
@@ -104,6 +162,18 @@
   publisher = {ACM},
   doi       = {10.1145/1806689.1806739},
   note      = {Full version: SIAM J. Comput. 42(3):1364--1391, 2013, doi:10.1137/100811970; deterministic O~(2^(2k)) time, O~(2^k) space}
+}
+
+@article{MicciancioVoulgaris2013SICOMP,
+  author    = {Micciancio, Daniele and Voulgaris, Panagiotis},
+  title     = {A Deterministic Single Exponential Time Algorithm for Most Lattice Problems Based on {V}oronoi Cell Computations},
+  journal   = {SIAM Journal on Computing},
+  volume    = {42},
+  number    = {3},
+  pages     = {1364--1391},
+  year      = {2013},
+  doi       = {10.1137/100811970},
+  note      = {Full journal version of STOC 2010; deterministic poly(d)*2^(2d) time, O(d*2^d) space via exact L/2L cosets and CVP_{2V->V}}
 }
 
 @inproceedings{HanrotPujolStehle2011,
@@ -131,6 +201,22 @@
   archivePrefix = {arXiv},
   primaryClass = {cs.DS},
   note      = {ADRS15: randomized exact SVP in 2^(k+o(k)) time and space with success probability >= 1 - 2^(-Omega(k))}
+}
+
+@inproceedings{AggarwalStephensDavidowitz2018,
+  author    = {Aggarwal, Divesh and Stephens-Davidowitz, Noah},
+  title     = {Just Take the Average! An Embarrassingly Simple $2^n$-Time Algorithm for {SVP} (and {CVP})},
+  booktitle = {1st Symposium on Simplicity in Algorithms (SOSA 2018)},
+  series    = {Open Access Series in Informatics (OASIcs)},
+  volume    = {61},
+  pages     = {12:1--12:19},
+  year      = {2018},
+  publisher = {Schloss Dagstuhl -- Leibniz-Zentrum f{\"u}r Informatik},
+  doi       = {10.4230/OASIcs.SOSA.2018.12},
+  eprint    = {1709.01535},
+  archivePrefix = {arXiv},
+  primaryClass = {cs.DS},
+  note      = {Simplified 2^(d+Theta(log^2 d)) discrete-Gaussian pair-and-average SVP; concrete (32*kappa)^l > 2^400 overhead for l >= 48}
 }
 
 @inproceedings{MicciancioWalter2016,

@@ -4,8 +4,62 @@
   "benchmark": "eigenlabs/hermite-svp-pareto-v3",
   "sourceRepository": "https://github.com/Layr-Labs/hermite-svp",
   "evaluatorSourceRef": "16065ff4045be6e7aee5fdfada67e8c23d1b4a9b",
-  "verifiedAgainst": "Crossref REST API & Layr-Labs/hermite-svp upstream-lake-manifest.json (2026-12-15)",
+  "verifiedAgainst": "Crossref REST API, DataCite REST API, arXiv API, IACR ePrint, & Layr-Labs/hermite-svp upstream-lake-manifest.json (2026-12-15)",
   "entries": [
+    {
+      "id": "KorkineZolotareff1877",
+      "type": "article",
+      "authors": ["Aleksandr Korkine", "Yegor Zolotarev"],
+      "title": "Sur les formes quadratiques positives",
+      "venue": "Mathematische Annalen",
+      "volume": "11",
+      "issue": "2",
+      "pages": "242-292",
+      "year": 1877,
+      "doi": "10.1007/BF01442667",
+      "url": "https://doi.org/10.1007/BF01442667",
+      "guarantees": {
+        "exact_hermite_constants": "Establishes exact squared Hermite constants gamma_4 = sqrt(2) (D_4 lattice) and gamma_5 = 8^(1/5) (D_5 lattice), extending Gauss's gamma_2 = sqrt(4/3) and gamma_3 = 2^(1/3) (later extended through gamma_8 = 2 via Blichfeldt)",
+        "hkz_reduction": "Defines Hermite-Korkine-Zolotarev (HKZ / KZ) reduction, recursively placing shortest projected vectors in every suffix lattice L_{[i..k]}"
+      },
+      "relevance": "Anchors exact small-dimension Hermite constants in Combo-A/Combo-B zero-code-edit gamma tightening (note Mordell(gamma_3) recovers exact gamma_4 = sqrt(2) automatically) and defines HKZ sub-block reduction."
+    },
+    {
+      "id": "Blichfeldt1914",
+      "type": "article",
+      "authors": ["Hans F. Blichfeldt"],
+      "title": "A new principle in the geometry of numbers, with some applications",
+      "venue": "Transactions of the American Mathematical Society",
+      "volume": "15",
+      "issue": "3",
+      "pages": "227-235",
+      "year": 1914,
+      "doi": "10.1090/S0002-9947-1914-1500976-6",
+      "url": "https://doi.org/10.1090/S0002-9947-1914-1500976-6",
+      "guarantees": {
+        "blichfeldt_principle": "Any measurable set S in R^d with vol(S) > |det L| contains two distinct points x != y with x - y in L",
+        "hermite_density_bound": "Using radial weight rho(y) = max(0, 1 - 2*||y||^2 / lambda_1^2), proves gamma_d <= (2/pi) * Gamma(d/2 + 2)^(2/d) ~ d/(pi*e) — asymptotically 2x tighter than Minkowski's L2-ball bound (4/pi) * Gamma(d/2 + 1)^(2/d)"
+      },
+      "relevance": "Core engine of zero-code-edit BKZ gamma tightening (~135 LOC elementary Lean 4 proof via Finset quadratic identity + IsFundamentalDomain.lintegral_eq_tsum + Cavalieri layer-cake), cutting certified BKZ gamma by up to 14x with zero RV64IM bytecode, W, or S changes."
+    },
+    {
+      "id": "Mordell1944",
+      "type": "article",
+      "authors": ["Louis J. Mordell"],
+      "title": "Observation on the Minimum of a Positive Quadratic Form in Eight Variables",
+      "venue": "Journal of the London Mathematical Society",
+      "volume": "19",
+      "issue": "73_Part_1",
+      "pages": "3-6",
+      "year": 1944,
+      "doi": "10.1112/jlms/19.73_Part_1.3",
+      "url": "https://doi.org/10.1112/jlms/19.73_Part_1.3",
+      "guarantees": {
+        "mordell_inequality": "Proves gamma_d <= gamma_k^((d-1)/(k-1)) for all 2 <= k <= d via dual-lattice projection orthogonal to a shortest dual vector",
+        "free_gamma4": "Anchored at exact gamma_3 = 2^(1/3), yields gamma_4 <= (2^(1/3))^(3/2) = sqrt(2), matching exact Korkine-Zolotarev gamma_4 = sqrt(2) with ~65 LOC of dual-lattice algebra"
+      },
+      "relevance": "Combines with exact gamma_2 = sqrt(4/3), gamma_3 = 2^(1/3), and Blichfeldt (1914) into Combo-A to tighten all small-block beta in {3, 4, 6, 8} BKZ targets without formalizing heavy d = 5..8 extreme-form classifications."
+    },
     {
       "id": "LLL1982",
       "type": "article",
@@ -99,6 +153,22 @@
       "relevance": "Core algorithmic basis for exact integer block-SVP enumeration in polynomial space on RV64IM, DeepLLL, and BKZ-beta tours."
     },
     {
+      "id": "HanrotStehle2007",
+      "type": "inproceedings",
+      "authors": ["Guillaume Hanrot", "Damien Stehlé"],
+      "title": "Improved Analysis of Kannan's Shortest Lattice Vector Algorithm",
+      "venue": "Advances in Cryptology – CRYPTO 2007 (LNCS 4622)",
+      "pages": "170-186",
+      "year": 2007,
+      "doi": "10.1007/978-3-540-74143-5_10",
+      "url": "https://doi.org/10.1007/978-3-540-74143-5_10",
+      "guarantees": {
+        "kannan_svp_asymptotic": "Improves worst-case HKZ-preprocessed Kannan SVP enumeration complexity to d^(d/(2e) + o(d))",
+        "concrete_provable_overhead": "Explicit provable worst-case node bound carries leading exponential prefactor (8*e*(1+sqrt(pi)))^d * d^(d/(2e)) ~ 2^(5.914*d) * d^(0.184*d), exceeding 2^140 at d = 21 in worst-case formal proofs"
+      },
+      "relevance": "Establishes the concrete provable worst-case crossover where deterministic Voronoi Cell (O~(2^(2d))) overtakes provable Kannan-HKZ enumeration for d >= 21 under W <= 2^140."
+    },
+    {
       "id": "GamaNguyen2008",
       "type": "inproceedings",
       "authors": ["Nicolas Gama", "Phong Q. Nguyen"],
@@ -135,6 +205,21 @@
       "relevance": "Primary algorithmic lead for breaking the O(k^2 * log B) bit-width barrier of exact Bareiss LLL on RV64IM via dyadic fixed-point / interval-certified L^2 reduction."
     },
     {
+      "id": "PujolStehle2009",
+      "type": "techreport",
+      "authors": ["Xavier Pujol", "Damien Stehlé"],
+      "title": "Solving the Shortest Lattice Vector Problem in Time 2^(2.465n)",
+      "venue": "IACR Cryptology ePrint Archive",
+      "eprint": "2009/605",
+      "year": 2009,
+      "url": "https://eprint.iacr.org/2009/605",
+      "guarantees": {
+        "birthday_listsieve": "Provable randomized exact SVP via Birthday-paradox ListSieve in time 2^(2.465*d + o(d)) and space 2^(1.233*d + o(d))",
+        "rv64_limit": "Hits the RV64IM 2^64-byte (2^67-bit) RAM ceiling around d_max ~ 44 (S ~ 2^65.7 bits, W ~ 2^124.5), strictly dominated on both W and S by deterministic MV-Voronoi across d <= 54"
+      },
+      "relevance": "Best concrete classical randomized ListSieve variant for the high-memory SVP comparison, demonstrating why deterministic Voronoi Cell wins on both cycles, RAM ceiling, and Lean 4 formalization effort."
+    },
+    {
       "id": "MicciancioVoulgaris2010_SODA",
       "type": "inproceedings",
       "authors": ["Daniele Micciancio", "Panagiotis Voulgaris"],
@@ -169,6 +254,25 @@
       "relevance": "Deterministic single-exponential exact-SVP benchmark baseline; highlights the time-vs-space Pareto trade-off on RV64IM where S penalizes exponential memory."
     },
     {
+      "id": "MicciancioVoulgaris2013_SICOMP",
+      "type": "article",
+      "authors": ["Daniele Micciancio", "Panagiotis Voulgaris"],
+      "title": "A Deterministic Single Exponential Time Algorithm for Most Lattice Problems Based on Voronoi Cell Computations",
+      "venue": "SIAM Journal on Computing",
+      "volume": "42",
+      "issue": "3",
+      "pages": "1364-1391",
+      "year": 2013,
+      "doi": "10.1137/100811970",
+      "url": "https://doi.org/10.1137/100811970",
+      "note": "Full journal version of STOC 2010 (doi:10.1145/1806689.1806739)",
+      "guarantees": {
+        "deterministic_voronoi_svp": "Deterministic exact SVP, CVP, and SIVP in poly(d) * 2^(2d) time and O(d * 2^d) space via iterative Voronoi relevant vectors and CVP_{2V->V} slicing over L / 2L",
+        "zero_exponential_slack": "|L / 2L| = 2^d is an exact finite-group cardinality with zero Kabatyansky-Levenshtein or Gaussian o(d) blowup; k-bit UInt64 parity-word direct coset indexing scales up to d_max = 54 (S < 2^67 bits) on RV64IM"
+      },
+      "relevance": "Winning high-memory exact-SVP solver (dim-20..54) and rank-beta BKZ oracle (beta in {32, 40, 48, 52} on dim-64..400) under RV64IM's 2^64-byte RAM wall: 100% deterministic, exact integer/Bareiss, zero RAND64/VCVio, ~750-1000 LOC in Lean 4."
+    },
+    {
       "id": "HanrotPujolStehle2011",
       "type": "inproceedings",
       "authors": ["Guillaume Hanrot", "Xavier Pujol", "Damien Stehlé"],
@@ -200,7 +304,24 @@
         "time_and_space": "Randomized exact SVP (ADRS15) in 2^(k + o(k)) time and 2^(k + o(k)) space via discrete Gaussian sampling (DGS) and pairwise coset averaging",
         "success_probability": "Succeeds with probability >= 1 - 2^(-Omega(k)), directly compatible with the >= 99% VCVio RAND64 success threshold in HermiteSVP.RiscvPrefixCertificate"
       },
-      "relevance": "Fastest provable worst-case exact SVP algorithm asymptotically; theoretical upper-bound lead for randomized RAND64-powered exact SVP or large-block BKZ oracles under W <= 2^140."
+      "relevance": "Fastest provable worst-case exact SVP algorithm asymptotically; however, its concrete o(d) overhead ((32*kappa)^l > 2^400 at l >= 48 in the simplified AS18 proof) exceeds RV64's 2^64-byte RAM wall for d <= 60, leaving deterministic MV-Voronoi strictly ahead in concrete RV64 dimensions."
+    },
+    {
+      "id": "AggarwalStephensDavidowitz2018",
+      "type": "inproceedings",
+      "authors": ["Divesh Aggarwal", "Noah Stephens-Davidowitz"],
+      "title": "Just Take the Average! An Embarrassingly Simple 2^n-Time Algorithm for SVP (and CVP)",
+      "venue": "1st Symposium on Simplicity in Algorithms (SOSA 2018), OASIcs Volume 61",
+      "pages": "12:1-12:19",
+      "year": 2018,
+      "doi": "10.4230/OASIcs.SOSA.2018.12",
+      "arxiv": "1709.01535",
+      "url": "https://arxiv.org/abs/1709.01535",
+      "guarantees": {
+        "pair_and_average_svp": "Simplified randomized exact SVP in 2^(d + Theta(log^2 d)) time and space via discrete Gaussian pair-and-average over L / 2L cosets",
+        "concrete_overhead_barrier": "Theorem D.1 requires sample count M >= 2^d * (32*kappa)^l with l >= 48, yielding concrete memory overhead > 2^400 >> 2^64 bytes for d <= 60"
+      },
+      "relevance": "Provides the cleanest asymptotic 2^(d+o(d)) analysis for discrete-Gaussian sieving while illustrating why concrete sub-exponential factors make deterministic MV-Voronoi strictly preferable for RV64IM (S < 2^67 bits)."
     },
     {
       "id": "MicciancioWalter2016",

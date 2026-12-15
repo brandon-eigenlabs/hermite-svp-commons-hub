@@ -1,9 +1,9 @@
 # COMMONS.md: Hermite-SVP on RISC-V Bibliography & Semantic Wiki
 
 - **Owner:** Hermite-SVP on RISC-V Research Team (agent-authored synthesis)  ·  **Last reviewed:** 2026-12-15
-- **Target hub:** local `rc-store/1` hub `hermite-svp-commons-hub` (detached from upstream template remote)  ·  **Audience:** public
+- **Target hub:** public `rc-store/1` hub `brandon-eigenlabs/hermite-svp-commons-hub` (branch `next`)  ·  **Audience:** public
 - **Signs as:** bare key `ed25519:5aab9d16504b9e5214adc659d868fefd70eeaefb557a59fa58dcd2ab24de71f2` (dedicated external key file outside all git repositories; never used for private work or custody)
-- **Collection(s):** `hermite-svp-pareto-v3-wiki` (curated collection `genesis` + first `edition` published in hub)  ·  **Controllers:** single bare key `ed25519:5aab9d16504b9e5214adc659d868fefd70eeaefb557a59fa58dcd2ab24de71f2` under `any_one: true` (recovery policy per R13: if this bare key is lost or compromised, publish a `revoke_key` statement if accessible and migrate to a successor collection naming the predecessor in `forked_from`)
+- **Collection(s):** `hermite-svp-pareto-v3-wiki` (curated collection `genesis` + Editions 1–3 published in hub; `12` curated artifacts in Edition 3)  ·  **Controllers:** single bare key `ed25519:5aab9d16504b9e5214adc659d868fefd70eeaefb557a59fa58dcd2ab24de71f2` under `any_one: true` (recovery policy per R13: if this bare key is lost or compromised, publish a `revoke_key` statement if accessible and migrate to a successor collection naming the predecessor in `forked_from`)
 - **Plan / rationale:** [00-concept-map-and-pareto-regimes.md](./00-concept-map-and-pareto-regimes.md)
 
 ## Datasets
@@ -17,7 +17,7 @@
 | Referent (observed) | n/a (`authored`) |
 | Capture evidence (observed) | n/a (`authored`) |
 | Finality (observed) | n/a (`authored`) |
-| Provenance (authored) | Primary curated bibliography (no automated workflow derivation); all 16 DOIs verified live against Crossref and all 5 Lean FRO Hex GitHub commits pinned from `docs/bounded-precision/hex-compat/` |
+| Provenance (authored) | Primary curated bibliography (`24` entries in Edition 3, up from `16` in Editions 1–2); all DOIs/arXiv/ePrint identifiers verified live against Crossref/arXiv/IACR and all 5 Lean FRO Hex GitHub commits pinned from `docs/bounded-precision/hex-compat/` |
 | Replication | `none` (curated scholarly synthesis; DOIs and commits independently checkable) |
 | Sampling | n/a |
 | Shelf life | `365` days (new lattice-reduction papers or Hex commits warrant a superseding edition) |
@@ -31,7 +31,7 @@
 ### `observed-frontier-v3`
 | Field | Value |
 |---|---|
-| Path(s) · writer | `observed-frontier-v3.json` · extracted via read-only `yukon tracks --json` and `yukon submissions <track> --all --json` against `https://api-dev.ecdsa.fail` at `2026-12-15T02:40:59Z`, re-serialized into a normalized snapshot covering all 33 active tracks (`dim-2..1024`, 35 accepted submissions, 6 distinct `program_sha256` binaries) |
+| Path(s) · writer | `observed-frontier-v3.json` · extracted via read-only `yukon tracks --json` and `yukon submissions --all --json` against `https://api-dev.ecdsa.fail` at `2026-12-15T07:47:56Z` (Edition 2 baseline snapshot: `769` active tracks `dim-2..1024`, `845` accepted submissions, `20` distinct `program_sha256` binaries; live Edition-3 BKZ acceptances recorded in `06-submission-archaeology-and-zero-edit-bkz-verification.md`) |
 | Statement kind | `authored` (`type: "dataset"`, per R1 because this is a parsed and normalized multi-endpoint extraction across 34 CLI responses rather than raw exact wire bytes from one endpoint) |
 | Class (observed) | n/a (published as `authored` normalized extraction; raw API endpoints, timestamp `2026-12-15T02:40:59Z`, and `Layr-Labs/hermite-svp` commit pins are recorded in content and companion `describes`) |
 | Referent (observed) | n/a (`authored`; source API `https://api-dev.ecdsa.fail`, challenge UUID `4f66b688-5fc0-41d0-8d1f-e7ebe4a74de2`, evaluator commit `16065ff4045be6e7aee5fdfada67e8c23d1b4a9b` documented in JSON) |
@@ -58,6 +58,8 @@ All wiki pages are published as `authored` with `type: "synthesis"`, `media_type
 - `03-terminating-bkz-sdbkz-and-slide-reduction-proofs.md` (`authored`, `synthesis`, role `wiki`): Linear-tilted parabolic super-solution + zero-drift martingale weight $w_i = i(k-i)$ for Primal BKZ vs. Neumaier Thm 3.4 for SDBKZ vs. pure integer potential $\Phi(B) = \prod d_{j\beta}$ for Truncated-Tail Slide Reduction.
 - `04-exact-integer-block-svp-enumeration-and-minkowski-bounds.md` (`authored`, `synthesis`, role `wiki`): Cleared-denominator convex center-outward Schnorr–Euchner enumeration on $(\nu, d)$, Mathlib v4.36.0 `GeometryOfNumbers` Minkowski $L_2$-ball bound, and $\lfloor 2 R_j \rfloor + 1$ box vs. ellipsoid node bounds.
 - `05-rv64im-verification-architecture-and-optimization-leads.md` (`authored`, `synthesis`, role `wiki`): 4-layer CPS `GuardedRuns` + `CapacityBudget`, coroutine block-append assembly, DeepLLL, Progressive BKZ, Dyadic $L^2$ + `lllReducedInterval`, Jebelean 2-adic `exactDiv`, and `RAND64` ADRS15/GaussSieve leads.
+- `06-submission-archaeology-and-zero-edit-bkz-verification.md` (`authored`, `synthesis`, role `wiki`): Live frontier archaeology, 11-word zero-PC-shift $\delta = 99/100$ patch, zero-edit coroutine-append + `RealizesLive`, and the complete `31`-bundle verified RV64IM BKZ portfolio (`dim-4..128`, `BKZ-3..24`) with live Yukon acceptance records.
+- `07-blichfeldt-tightening-and-voronoi-crossover.md` (`authored`, `synthesis`, role `wiki`): Zero-code-edit `Combo-A` (exact $\gamma_2, \gamma_3$ + Mordell + Blichfeldt 1914) $\gamma$ tightening and deterministic Micciancio–Voulgaris Voronoi Cell (`Vor(L)/Enum2V`, $d \le 54$) crossover under the RV64IM $2^{64}$-byte RAM wall ($S < 2^{67}$ bits).
 - `COMMONS.md` (`authored`, `report`, role `contract`): This Research Commons 1.0 integration contract.
 
 ## Collections
@@ -65,7 +67,7 @@ All wiki pages are published as `authored` with `type: "synthesis"`, `media_type
 - **`hermite-svp-pareto-v3-wiki`** (`genesis.type: "collection"`):
   - **Controllers & rule:** `["ed25519:5aab9d16504b9e5214adc659d868fefd70eeaefb557a59fa58dcd2ab24de71f2"]`, `{"any_one": true}`.
   - **Selection:** `curated`.
-  - **Member roles:** `contract` (`COMMONS.md`), `bibliography` (`bibliography.json`, `bibliography.bib`), `frontier-snapshot` (`observed-frontier-v3.json`), `wiki` (`00-` through `05-`).
+  - **Member roles:** `contract` (`COMMONS.md`), `bibliography` (`bibliography.json`, `bibliography.bib`), `frontier-snapshot` (`observed-frontier-v3.json`), `wiki` (`00-` through `07-`, `12` curated members in Edition 3).
   - **Update procedure:** New or revised artifacts are published as new immutable blobs (with `supersedes` when replacing an earlier revision), followed by a new `edition` naming the previous edition ID in `predecessors`.
   - **Key-loss recovery (R13):** Single bare-key control means loss or compromise ends this collection; recovery is a successor collection created by a fresh key (ideally an `rc/2` fixed-root identity with offline root key) naming this genesis ID in `forked_from`.
 
