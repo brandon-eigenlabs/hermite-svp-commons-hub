@@ -1,0 +1,454 @@
+{
+  "schema": "hermite-svp-bibliography/1",
+  "title": "Lattice Basis Reduction, Blockwise SVP, and Verified Formalization Bibliography for Hermite-SVP on RISC-V",
+  "benchmark": "eigenlabs/hermite-svp-pareto-v3",
+  "sourceRepository": "https://github.com/Layr-Labs/hermite-svp",
+  "evaluatorSourceRef": "16065ff4045be6e7aee5fdfada67e8c23d1b4a9b",
+  "verifiedAgainst": "Crossref REST API, DataCite REST API, arXiv API, IACR ePrint, & Layr-Labs/hermite-svp upstream-lake-manifest.json (2026-12-15)",
+  "entries": [
+    {
+      "id": "KorkineZolotareff1877",
+      "type": "article",
+      "authors": ["Aleksandr Korkine", "Yegor Zolotarev"],
+      "title": "Sur les formes quadratiques positives",
+      "venue": "Mathematische Annalen",
+      "volume": "11",
+      "issue": "2",
+      "pages": "242-292",
+      "year": 1877,
+      "doi": "10.1007/BF01442667",
+      "url": "https://doi.org/10.1007/BF01442667",
+      "guarantees": {
+        "exact_hermite_constants": "Establishes exact squared Hermite constants gamma_4 = sqrt(2) (D_4 lattice) and gamma_5 = 8^(1/5) (D_5 lattice), extending Gauss's gamma_2 = sqrt(4/3) and gamma_3 = 2^(1/3) (later extended through gamma_8 = 2 via Blichfeldt)",
+        "hkz_reduction": "Defines Hermite-Korkine-Zolotarev (HKZ / KZ) reduction, recursively placing shortest projected vectors in every suffix lattice L_{[i..k]}"
+      },
+      "relevance": "Anchors exact small-dimension Hermite constants in Combo-A/Combo-B zero-code-edit gamma tightening (note Mordell(gamma_3) recovers exact gamma_4 = sqrt(2) automatically) and defines HKZ sub-block reduction."
+    },
+    {
+      "id": "Blichfeldt1914",
+      "type": "article",
+      "authors": ["Hans F. Blichfeldt"],
+      "title": "A new principle in the geometry of numbers, with some applications",
+      "venue": "Transactions of the American Mathematical Society",
+      "volume": "15",
+      "issue": "3",
+      "pages": "227-235",
+      "year": 1914,
+      "doi": "10.1090/S0002-9947-1914-1500976-6",
+      "url": "https://doi.org/10.1090/S0002-9947-1914-1500976-6",
+      "guarantees": {
+        "blichfeldt_principle": "Any measurable set S in R^d with vol(S) > |det L| contains two distinct points x != y with x - y in L",
+        "hermite_density_bound": "Using radial weight rho(y) = max(0, 1 - 2*||y||^2 / lambda_1^2), proves gamma_d <= (2/pi) * Gamma(d/2 + 2)^(2/d) ~ d/(pi*e) — asymptotically 2x tighter than Minkowski's L2-ball bound (4/pi) * Gamma(d/2 + 1)^(2/d)"
+      },
+      "relevance": "Core engine of zero-code-edit BKZ gamma tightening (~135 LOC elementary Lean 4 proof via Finset quadratic identity + IsFundamentalDomain.lintegral_eq_tsum + Cavalieri layer-cake), cutting certified BKZ gamma by up to 14x with zero RV64IM bytecode, W, or S changes."
+    },
+    {
+      "id": "Mordell1944",
+      "type": "article",
+      "authors": ["Louis J. Mordell"],
+      "title": "Observation on the Minimum of a Positive Quadratic Form in Eight Variables",
+      "venue": "Journal of the London Mathematical Society",
+      "volume": "19",
+      "issue": "73_Part_1",
+      "pages": "3-6",
+      "year": 1944,
+      "doi": "10.1112/jlms/19.73_Part_1.3",
+      "url": "https://doi.org/10.1112/jlms/19.73_Part_1.3",
+      "guarantees": {
+        "mordell_inequality": "Proves gamma_d <= gamma_k^((d-1)/(k-1)) for all 2 <= k <= d via dual-lattice projection orthogonal to a shortest dual vector",
+        "free_gamma4": "Anchored at exact gamma_3 = 2^(1/3), yields gamma_4 <= (2^(1/3))^(3/2) = sqrt(2), matching exact Korkine-Zolotarev gamma_4 = sqrt(2) with ~65 LOC of dual-lattice algebra"
+      },
+      "relevance": "Combines with exact gamma_2 = sqrt(4/3), gamma_3 = 2^(1/3), and Blichfeldt (1914) into Combo-A to tighten all small-block beta in {3, 4, 6, 8} BKZ targets without formalizing heavy d = 5..8 extreme-form classifications."
+    },
+    {
+      "id": "LLL1982",
+      "type": "article",
+      "authors": ["Arjen K. Lenstra", "Hendrik W. Lenstra Jr.", "László Lovász"],
+      "title": "Factoring polynomials with rational coefficients",
+      "venue": "Mathematische Annalen",
+      "volume": "261",
+      "issue": "4",
+      "pages": "515-534",
+      "year": 1982,
+      "doi": "10.1007/BF01457454",
+      "url": "https://doi.org/10.1007/BF01457454",
+      "guarantees": {
+        "hermite_factor": "||b_1||_2 <= alpha^((k-1)/4) * |det B|^(1/k) where alpha = (delta - 1/4)^(-1); for delta = 3/4, alpha = 2 giving gamma = 2^((k-1)/4)",
+        "svp_approximation": "||b_1||_2 <= alpha^((k-1)/2) * lambda_1(L)",
+        "termination": "At most O(k^2 * log_alpha(max_i ||b_i||_2)) Lovasz swaps via integral potential D = prod_{i=1}^{k-1} d_i"
+      },
+      "relevance": "Foundation of polynomial-time lattice basis reduction; directly instantiated at delta = 3/4 in accepted dim-60, dim-64 (gamma = 2^16), and dim-128 (gamma = 2^32) RV64IM certificates, and at delta = 99/100 in Layr-Labs/hermite-svp bounded-precision preprocessing."
+    },
+    {
+      "id": "Bareiss1968",
+      "type": "article",
+      "authors": ["Erwin H. Bareiss"],
+      "title": "Sylvester's Identity and Multistep Integer-Preserving Gaussian Elimination",
+      "venue": "Mathematics of Computation",
+      "volume": "22",
+      "issue": "103",
+      "pages": "565-578",
+      "year": 1968,
+      "doi": "10.1090/S0025-5718-1968-0226829-0",
+      "url": "https://doi.org/10.1090/S0025-5718-1968-0226829-0",
+      "guarantees": {
+        "exact_divisibility": "Schur-complement recurrence M^(k)_{i,j} = (M^(k-1)_{k,k} * M^(k-1)_{i,j} - M^(k-1)_{i,k} * M^(k-1)_{k,j}) / M^(k-2)_{k-1,k-1} yields exact integers by Sylvester's determinant identity",
+        "bit_growth": "Leading minors equal exact leading principal determinants d_k = det(G_{1..k}), avoiding exponential denominator blowup of naive rational Gaussian elimination"
+      },
+      "relevance": "Exact fraction-free Schur complement engine behind integer Gram-Schmidt orthogonalization (d, nu) in de Weger LLL, HexBareiss, and RV64IM big-integer LLL/BKZ."
+    },
+    {
+      "id": "deWeger1987",
+      "type": "article",
+      "authors": ["Benjamin M. M. de Weger"],
+      "title": "Solving exponential Diophantine equations using lattice basis reduction algorithms",
+      "venue": "Journal of Number Theory",
+      "volume": "26",
+      "issue": "3",
+      "pages": "325-367",
+      "year": 1987,
+      "doi": "10.1016/0022-314X(87)90088-6",
+      "url": "https://doi.org/10.1016/0022-314X(87)90088-6",
+      "guarantees": {
+        "fraction_free_gso": "Represents Gram-Schmidt data purely over Z via leading Gram determinants d_k = det(G_{1..k}) > 0 (d_0 = 1) and scaled numerators nu_{i,j} = d_j * mu_{i,j} in Z",
+        "exact_swap_recurrence": "Adjacent swap of rows k-1, k updates d_{k-1}' = (d_{k-2}*d_k + nu_{k,k-1}^2) / d_{k-1} and updates trailing rows via exact integer divisions by d_{k-1} and d_{k-1}'"
+      },
+      "relevance": "Exact integer LLL state representation (B, nu, d) used in Isabelle/HOL LLL_Basis_Reduction, Morrison's HexLLL, and the certified RV64IM dim-64 and dim-128 LLL implementations."
+    },
+    {
+      "id": "Jebelean1993",
+      "type": "article",
+      "authors": ["Tudor Jebelean"],
+      "title": "An Algorithm for Exact Division",
+      "venue": "Journal of Symbolic Computation",
+      "volume": "15",
+      "issue": "2",
+      "pages": "169-180",
+      "year": 1993,
+      "doi": "10.1006/jsco.1993.1012",
+      "url": "https://doi.org/10.1006/jsco.1993.1012",
+      "guarantees": {
+        "exact_division": "Given B | A with odd-part B_odd = B / 2^v, computes Q = A / B from least-significant limb upward via Newton-Hensel inverse (-B_odd)^(-1) mod 2^w without quotient-digit estimation or normalization",
+        "complexity": "Asymptotically half the single-word multiplications of Knuth Algorithm D and eliminates all branchy borrow-correction paths on RV64IM"
+      },
+      "relevance": "Key optimization lead for RV64IM Bareiss/de Weger exact divisions (d_{k-1}', nu updates), where divisibility is already a proved mathematical invariant and long-division dominates worst-case cycle budgets."
+    },
+    {
+      "id": "SchnorrEuchner1994",
+      "type": "article",
+      "authors": ["Claus-Peter Schnorr", "Martin Euchner"],
+      "title": "Lattice basis reduction: Improved practical algorithms and solving subset sum problems",
+      "venue": "Mathematical Programming",
+      "volume": "66",
+      "issue": "1-3",
+      "pages": "181-199",
+      "year": 1994,
+      "doi": "10.1007/BF01581144",
+      "url": "https://doi.org/10.1007/BF01581144",
+      "guarantees": {
+        "bkz_reduction": "Defines BKZ-beta reduction: every projected block L_{[i, min(i+beta-1, k)]} has first vector shortest in the block (up to 1-epsilon), achieving Hermite factor approaching gamma_beta^((k-1)/(2(beta-1)))",
+        "se_enumeration": "Center-outward zigzag depth-first search (0, +1, -1, +2, -2, ... around -c_j) enumerating all integer lattice vectors in an ellipsoid in polynomial space O(beta) and time beta^(beta/(2e)+o(beta))",
+        "deep_lll": "Deep insertion (DeepLLL) inserts b_k at earliest index i < k satisfying ||pi_i(b_k)||^2 < delta * ||b_i*||^2, strictly decreasing the LLL potential faster than adjacent swaps"
+      },
+      "relevance": "Core algorithmic basis for exact integer block-SVP enumeration in polynomial space on RV64IM, DeepLLL, and BKZ-beta tours."
+    },
+    {
+      "id": "HanrotStehle2007",
+      "type": "inproceedings",
+      "authors": ["Guillaume Hanrot", "Damien Stehlé"],
+      "title": "Improved Analysis of Kannan's Shortest Lattice Vector Algorithm",
+      "venue": "Advances in Cryptology – CRYPTO 2007 (LNCS 4622)",
+      "pages": "170-186",
+      "year": 2007,
+      "doi": "10.1007/978-3-540-74143-5_10",
+      "url": "https://doi.org/10.1007/978-3-540-74143-5_10",
+      "guarantees": {
+        "kannan_svp_asymptotic": "Improves worst-case HKZ-preprocessed Kannan SVP enumeration complexity to d^(d/(2e) + o(d))",
+        "concrete_provable_overhead": "Explicit provable worst-case node bound carries leading exponential prefactor (8*e*(1+sqrt(pi)))^d * d^(d/(2e)) ~ 2^(5.914*d) * d^(0.184*d), exceeding 2^140 at d = 21 in worst-case formal proofs"
+      },
+      "relevance": "Establishes the concrete provable worst-case crossover where deterministic Voronoi Cell (O~(2^(2d))) overtakes provable Kannan-HKZ enumeration for d >= 21 under W <= 2^140."
+    },
+    {
+      "id": "GamaNguyen2008",
+      "type": "inproceedings",
+      "authors": ["Nicolas Gama", "Phong Q. Nguyen"],
+      "title": "Finding Short Lattice Vectors within Mordell's Inequality",
+      "venue": "Proceedings of the 40th Annual ACM Symposium on Theory of Computing (STOC 2008)",
+      "pages": "207-216",
+      "year": 2008,
+      "doi": "10.1145/1374376.1374408",
+      "url": "https://doi.org/10.1145/1374376.1374408",
+      "guarantees": {
+        "hermite_factor": "For block size beta dividing k and any epsilon > 0, produces ||b_1||_2 <= ((1+epsilon)*gamma_beta)^((k-beta)/(2(beta-1))) * sqrt(gamma_beta) * (det L)^(1/k)",
+        "polynomial_oracle_calls": "Polynomial number of beta-SVP / beta-DSVP oracle calls proved via monotone decrease of the integral block-prefix potential Phi(B) = prod_{j=1}^{p-1} d_{j*beta}",
+        "dual_svp": "Dual block-SVP on blocks [j*beta+1 .. (j+1)*beta] reduces the dual norm ||b^*_{(j+1)*beta}||^(-1), coupling primal and dual stages across block boundaries"
+      },
+      "relevance": "Simplest provable worst-case termination potential for blockwise reduction (pure integral product Phi(B) = prod d_{j*beta}); generalized to non-dividing k via Truncated-Tail Slide Reduction."
+    },
+    {
+      "id": "NguyenStehle2009",
+      "type": "article",
+      "authors": ["Phong Q. Nguyen", "Damien Stehlé"],
+      "title": "An LLL Algorithm with Quadratic Complexity",
+      "venue": "SIAM Journal on Computing",
+      "volume": "39",
+      "issue": "3",
+      "pages": "874-903",
+      "year": 2009,
+      "doi": "10.1137/070705702",
+      "url": "https://doi.org/10.1137/070705702",
+      "note": "Extended journal version of 'Floating-Point LLL Revisited', EUROCRYPT 2005",
+      "guarantees": {
+        "quadratic_bit_complexity": "Provable floating-point/dyadic L^2 LLL algorithm running in O(k^5 * (k + log B) * log B) bit operations using precision O(k) bits for Gram-Schmidt coefficients",
+        "lazy_size_reduction": "Lazy size-reduction and interval-checked Lovasz test avoid recomputing exact full-precision GSO across every step"
+      },
+      "relevance": "Primary algorithmic lead for breaking the O(k^2 * log B) bit-width barrier of exact Bareiss LLL on RV64IM via dyadic fixed-point / interval-certified L^2 reduction."
+    },
+    {
+      "id": "PujolStehle2009",
+      "type": "techreport",
+      "authors": ["Xavier Pujol", "Damien Stehlé"],
+      "title": "Solving the Shortest Lattice Vector Problem in Time 2^(2.465n)",
+      "venue": "IACR Cryptology ePrint Archive",
+      "eprint": "2009/605",
+      "year": 2009,
+      "url": "https://eprint.iacr.org/2009/605",
+      "guarantees": {
+        "birthday_listsieve": "Provable randomized exact SVP via Birthday-paradox ListSieve in time 2^(2.465*d + o(d)) and space 2^(1.233*d + o(d))",
+        "rv64_limit": "Hits the RV64IM 2^64-byte (2^67-bit) RAM ceiling around d_max ~ 44 (S ~ 2^65.7 bits, W ~ 2^124.5), strictly dominated on both W and S by deterministic MV-Voronoi across d <= 54"
+      },
+      "relevance": "Best concrete classical randomized ListSieve variant for the high-memory SVP comparison, demonstrating why deterministic Voronoi Cell wins on both cycles, RAM ceiling, and Lean 4 formalization effort."
+    },
+    {
+      "id": "MicciancioVoulgaris2010_SODA",
+      "type": "inproceedings",
+      "authors": ["Daniele Micciancio", "Panagiotis Voulgaris"],
+      "title": "Faster Exponential Time Algorithms for the Shortest Vector Problem",
+      "venue": "Proceedings of the 21st Annual ACM-SIAM Symposium on Discrete Algorithms (SODA 2010)",
+      "pages": "1468-1480",
+      "year": 2010,
+      "doi": "10.1137/1.9781611973075.119",
+      "url": "https://doi.org/10.1137/1.9781611973075.119",
+      "guarantees": {
+        "listsieve_provable": "Provable randomized exact SVP (ListSieve) in time 2^(3.199*k + o(k)) and space 2^(1.325*k + o(k))",
+        "gausssieve_practical": "Introduces GaussSieve maintaining pairwise Gauss-reduced list of vectors; heuristic time ~2^(0.48*k) and space ~2^(0.18*k)"
+      },
+      "relevance": "Randomized sieving candidate using RV64IM RAND64 (ECALL t0=2) for high-quality SVP / block-SVP regimes where single-exponential time beats super-exponential enumeration."
+    },
+    {
+      "id": "MicciancioVoulgaris2010_STOC",
+      "type": "inproceedings",
+      "authors": ["Daniele Micciancio", "Panagiotis Voulgaris"],
+      "title": "A Deterministic Single Exponential Time Algorithm for Most Lattice Problems Based on Voronoi Cell Computations",
+      "venue": "Proceedings of the 42nd ACM Symposium on Theory of Computing (STOC 2010)",
+      "pages": "351-358",
+      "year": 2010,
+      "doi": "10.1145/1806689.1806739",
+      "journal_doi": "10.1137/100811970",
+      "journal_venue": "SIAM Journal on Computing, 42(3):1364-1391, 2013",
+      "url": "https://doi.org/10.1145/1806689.1806739",
+      "guarantees": {
+        "deterministic_single_exponential": "Deterministic exact SVP, CVP, and SIVP in time O~(2^(2k)) and space O~(2^k) via iterative Voronoi cell / relevant-vector slicing",
+        "exact_block_oracle": "Avoids super-exponential k^(k/(2e)) enumeration cost asymptotically at the expense of exponential 2^k memory"
+      },
+      "relevance": "Deterministic single-exponential exact-SVP benchmark baseline; highlights the time-vs-space Pareto trade-off on RV64IM where S penalizes exponential memory."
+    },
+    {
+      "id": "MicciancioVoulgaris2013_SICOMP",
+      "type": "article",
+      "authors": ["Daniele Micciancio", "Panagiotis Voulgaris"],
+      "title": "A Deterministic Single Exponential Time Algorithm for Most Lattice Problems Based on Voronoi Cell Computations",
+      "venue": "SIAM Journal on Computing",
+      "volume": "42",
+      "issue": "3",
+      "pages": "1364-1391",
+      "year": 2013,
+      "doi": "10.1137/100811970",
+      "url": "https://doi.org/10.1137/100811970",
+      "note": "Full journal version of STOC 2010 (doi:10.1145/1806689.1806739)",
+      "guarantees": {
+        "deterministic_voronoi_svp": "Deterministic exact SVP, CVP, and SIVP in poly(d) * 2^(2d) time and O(d * 2^d) space via iterative Voronoi relevant vectors and CVP_{2V->V} slicing over L / 2L",
+        "zero_exponential_slack": "|L / 2L| = 2^d is an exact finite-group cardinality with zero Kabatyansky-Levenshtein or Gaussian o(d) blowup; k-bit UInt64 parity-word direct coset indexing scales up to d_max = 54 (S < 2^67 bits) on RV64IM"
+      },
+      "relevance": "Winning high-memory exact-SVP solver (dim-20..54) and rank-beta BKZ oracle (beta in {32, 40, 48, 52} on dim-64..400) under RV64IM's 2^64-byte RAM wall: 100% deterministic, exact integer/Bareiss, zero RAND64/VCVio, ~750-1000 LOC in Lean 4."
+    },
+    {
+      "id": "HanrotPujolStehle2011",
+      "type": "inproceedings",
+      "authors": ["Guillaume Hanrot", "Xavier Pujol", "Damien Stehlé"],
+      "title": "Analyzing Blockwise Lattice Algorithms Using Dynamical Systems",
+      "venue": "Advances in Cryptology – CRYPTO 2011 (LNCS 6841)",
+      "pages": "447-464",
+      "year": 2011,
+      "doi": "10.1007/978-3-642-22792-9_25",
+      "eprint": "2011/198",
+      "url": "https://eprint.iacr.org/2011/198",
+      "guarantees": {
+        "terminating_bkz": "Terminating BKZ-beta after T = O((k^3 / beta^2) * (log k + log log max_i ||b_i||_2)) tours yields ||b_1||_2 <= 2 * gamma_beta^(k/(2(beta-1)) + 3/2) * (det L)^(1/k)",
+        "dynamical_system": "Models log ||b_i*|| evolution under a BKZ tour as a linear inequality x^(t+1) <= A * x^(t) + c driven by a stochastic/substochastic matrix A"
+      },
+      "relevance": "First polynomial tour bound for terminating primal BKZ; establishes fixed-tour BKZ certification without waiting for an unknown unreduced-block fixpoint."
+    },
+    {
+      "id": "AggarwalEtAl2015_STOC",
+      "type": "inproceedings",
+      "authors": ["Divesh Aggarwal", "Daniel Dadush", "Oded Regev", "Noah Stephens-Davidowitz"],
+      "title": "Solving the Shortest Vector Problem in 2^n Time Using Discrete Gaussian Sampling",
+      "venue": "Proceedings of the 47th Annual ACM Symposium on Theory of Computing (STOC 2015)",
+      "pages": "733-742",
+      "year": 2015,
+      "doi": "10.1145/2746539.2746606",
+      "arxiv": "1412.7994",
+      "url": "https://arxiv.org/abs/1412.7994",
+      "guarantees": {
+        "time_and_space": "Randomized exact SVP (ADRS15) in 2^(k + o(k)) time and 2^(k + o(k)) space via discrete Gaussian sampling (DGS) and pairwise coset averaging",
+        "success_probability": "Succeeds with probability >= 1 - 2^(-Omega(k)), directly compatible with the >= 99% VCVio RAND64 success threshold in HermiteSVP.RiscvPrefixCertificate"
+      },
+      "relevance": "Fastest provable worst-case exact SVP algorithm asymptotically; however, its concrete o(d) overhead ((32*kappa)^l > 2^400 at l >= 48 in the simplified AS18 proof) exceeds RV64's 2^64-byte RAM wall for d <= 60, leaving deterministic MV-Voronoi strictly ahead in concrete RV64 dimensions."
+    },
+    {
+      "id": "AggarwalStephensDavidowitz2018",
+      "type": "inproceedings",
+      "authors": ["Divesh Aggarwal", "Noah Stephens-Davidowitz"],
+      "title": "Just Take the Average! An Embarrassingly Simple 2^n-Time Algorithm for SVP (and CVP)",
+      "venue": "1st Symposium on Simplicity in Algorithms (SOSA 2018), OASIcs Volume 61",
+      "pages": "12:1-12:19",
+      "year": 2018,
+      "doi": "10.4230/OASIcs.SOSA.2018.12",
+      "arxiv": "1709.01535",
+      "url": "https://arxiv.org/abs/1709.01535",
+      "guarantees": {
+        "pair_and_average_svp": "Simplified randomized exact SVP in 2^(d + Theta(log^2 d)) time and space via discrete Gaussian pair-and-average over L / 2L cosets",
+        "concrete_overhead_barrier": "Theorem D.1 requires sample count M >= 2^d * (32*kappa)^l with l >= 48, yielding concrete memory overhead > 2^400 >> 2^64 bytes for d <= 60"
+      },
+      "relevance": "Provides the cleanest asymptotic 2^(d+o(d)) analysis for discrete-Gaussian sieving while illustrating why concrete sub-exponential factors make deterministic MV-Voronoi strictly preferable for RV64IM (S < 2^67 bits)."
+    },
+    {
+      "id": "MicciancioWalter2016",
+      "type": "inproceedings",
+      "authors": ["Daniele Micciancio", "Michael Walter"],
+      "title": "Practical, Predictable Lattice Basis Reduction",
+      "venue": "Advances in Cryptology – EUROCRYPT 2016, Part I (LNCS 9665)",
+      "pages": "820-849",
+      "year": 2016,
+      "doi": "10.1007/978-3-662-49890-3_31",
+      "eprint": "2015/1123",
+      "url": "https://eprint.iacr.org/2015/1123",
+      "guarantees": {
+        "self_dual_bkz": "Alternating forward primal beta-SVP tours and backward dual beta-DSVP tours (SDBKZ-beta) converges to Hermite factor gamma_beta^((k-1)/(2(beta-1))) * (1+epsilon) without requiring beta | k",
+        "tour_bound": "O((k^2 / beta^2) * log(k / epsilon)) tours from an LLL-reduced basis, saving a factor of k over Hanrot-Pujol-Stehle primal BKZ"
+      },
+      "relevance": "Predictable, non-divisibility-restricted blockwise reduction matching Mordell/Slide Hermite factors; pairs directly with Neumaier's Theorem 3.4 parabolic proof for Lean formalization."
+    },
+    {
+      "id": "Neumaier2017",
+      "type": "article",
+      "authors": ["Arnold Neumaier"],
+      "title": "Bounding basis reduction properties",
+      "venue": "Designs, Codes and Cryptography",
+      "volume": "84",
+      "issue": "1-2",
+      "pages": "237-259",
+      "year": 2017,
+      "doi": "10.1007/s10623-016-0273-9",
+      "url": "https://doi.org/10.1007/s10623-016-0273-9",
+      "guarantees": {
+        "parabolic_bit_defect": "Theorem 3.4 bounds SDBKZ and primal-dual reduction quality via elementary parabolic super-solutions and bit-defect potential contractions, avoiding spectral matrix analysis",
+        "explicit_constants": "Yields closed-form, finite-dimension Hermite factor and tour bounds directly expressible as elementary linear/quadratic inequalities over R or Q"
+      },
+      "relevance": "Gold-standard proof technique for formalizing terminating BKZ and SDBKZ in Lean 4: linear-tilted parabolic super-solutions and zero-drift martingale weights turn dynamical-system convergence into elementary algebraic induction."
+    },
+    {
+      "id": "DivasonEtAl2020",
+      "type": "article",
+      "authors": ["René Thiemann", "Ralph Bottesch", "Jose Divasón", "Max W. Haslbeck", "Sebastiaan J. C. Joosten", "Akihisa Yamada"],
+      "title": "Formalizing the LLL Basis Reduction Algorithm and the LLL Factorization Algorithm in Isabelle/HOL",
+      "venue": "Journal of Automated Reasoning",
+      "volume": "64",
+      "issue": "5",
+      "pages": "827-856",
+      "year": 2020,
+      "doi": "10.1007/s10817-020-09552-1",
+      "afp_entry": "LLL_Basis_Reduction (including LLL_Number_Bounds)",
+      "url": "https://www.isa-afp.org/entries/LLL_Basis_Reduction.html",
+      "guarantees": {
+        "verified_integer_lll": "Machine-checked Isabelle/HOL proof of de Weger's fraction-free integer LLL correctness, unimodular lattice preservation, and polynomial swap-count bound",
+        "number_bounds": "LLL_Number_Bounds proves exact static bounds d_j <= N^j and |nu_{i,j}| <= N^(j+1) (N = max_i ||b_i||_2^2) throughout all LLL iterations without re-initialization"
+      },
+      "relevance": "Blueprint for formalizing fraction-free integer GSO invariants and intermediate magnitude bounds; motivates the tour-independent clamping improvements needed when extending from LLL to multi-tour BKZ."
+    },
+    {
+      "id": "AggarwalEtAl2020",
+      "type": "inproceedings",
+      "authors": ["Divesh Aggarwal", "Jianwei Li", "Phong Q. Nguyen", "Noah Stephens-Davidowitz"],
+      "title": "Slide Reduction, Revisited — Filling the Gaps in SVP Approximation",
+      "venue": "Advances in Cryptology – CRYPTO 2020, Part II (LNCS 12171)",
+      "pages": "274-295",
+      "year": 2020,
+      "doi": "10.1007/978-3-030-56880-1_10",
+      "arxiv": "1908.03724",
+      "url": "https://arxiv.org/abs/1908.03724",
+      "guarantees": {
+        "generalized_slide": "Removes the beta | k divisibility constraint of Gama-Nguyen slide reduction using truncated-tail / generalized DSVP blocks",
+        "tight_svp_gap_filling": "Achieves provable worst-case SVP and Hermite-SVP approximation factors matching Mordell's trade-off continuously across all dimensions k and block sizes beta"
+      },
+      "relevance": "Directly enables Truncated-Tail Slide Reduction on arbitrary prefix dimensions 1 <= k <= n (where beta does not divide every covered k) while retaining an exact integral termination potential."
+    },
+    {
+      "id": "LiNguyen2024",
+      "type": "article",
+      "authors": ["Jianwei Li", "Phong Q. Nguyen"],
+      "title": "A Complete Analysis of the BKZ Lattice Reduction Algorithm",
+      "venue": "Journal of Cryptology",
+      "volume": "38",
+      "pages": "Article 1 (1-58)",
+      "year": 2025,
+      "published_online": "2024-12",
+      "doi": "10.1007/s00145-024-09527-0",
+      "hal": "hal-04728596",
+      "url": "https://hal.science/hal-04728596",
+      "guarantees": {
+        "complete_bkz_analysis": "Sharpens worst-case output quality and termination tour bounds for classical primal BKZ-beta across all (k, beta), closing gaps in Hanrot-Pujol-Stehle (2011) and analyzing head-and-tail projected blocks",
+        "finite_tour_bounds": "Establishes improved explicit bounds on root Hermite factor as a function of tour count T, block size beta, and dimension k"
+      },
+      "relevance": "Definitive modern reference for classical primal BKZ worst-case guarantees; informs exact tour budgets and gamma calibrations for certified primal BKZ on RV64IM."
+    },
+    {
+      "id": "Morrison2026_Hex",
+      "type": "software",
+      "authors": ["Kim Morrison", "Lean FRO contributors"],
+      "title": "HexLLL, HexGramSchmidt, HexBareiss, and hex-lll-theory: Verified Fraction-Free Lattice Basis Reduction in Lean 4",
+      "venue": "GitHub (leanprover / Lean FRO, Apache-2.0)",
+      "year": 2026,
+      "version": "v0.12.0",
+      "repositories": {
+        "hex-lll": {
+          "url": "https://github.com/leanprover/hex-lll",
+          "commit": "70f0eaecf3f70fc842d8ea0a82b29a10b3820aa0"
+        },
+        "hex-gram-schmidt": {
+          "url": "https://github.com/leanprover/hex-gram-schmidt",
+          "commit": "c1e79db744e3352b9bd55b4a77479cae2f0ac399"
+        },
+        "hex-bareiss": {
+          "url": "https://github.com/leanprover/hex-bareiss",
+          "commit": "92185d7aa38c681038abf00fdef743883b41dad7"
+        },
+        "hex-lll-theory": {
+          "url": "https://github.com/leanprover/hex-lll-theory",
+          "commit": "536b47408ad334646b9d3d0c0acf68be4f8c15d4"
+        },
+        "hex-gram-schmidt-theory": {
+          "url": "https://github.com/leanprover/hex-gram-schmidt-theory",
+          "commit": "6c0769069c0ef28ec06b7be4dd7a33652d9600f4"
+        }
+      },
+      "guarantees": {
+        "mathlib_free_core": "Implements exact Bareiss/de Weger integer LLL natively in Lean 4 without Mathlib in the computational core",
+        "verified_spec": "Proves isLLLReduced, lattice preservation (lllNative_memLattice_iff), and Gram-Schmidt determinant bridges in hex-lll-theory",
+        "yukon_deployment": "Directly vendored into accepted dim-64 (f908997e) and dim-128 (4513c2fa) RV64IM LLL certificates and bridged offline in Layr-Labs/hermite-svp docs/bounded-precision/SvpHexLLL.lean"
+      },
+      "relevance": "Existing Lean 4 foundation for certified fraction-free integer LLL on eigenlabs/hermite-svp-pareto-v3 and stepping stone to certified RV64IM BKZ / SDBKZ / Slide Reduction."
+    }
+  ]
+}
