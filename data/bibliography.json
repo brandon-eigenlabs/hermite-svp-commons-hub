@@ -1,7 +1,7 @@
 {
   "schema": "yukon-commons-bibliography/1",
   "challenge": "eigenlabs/hermite-svp-pareto-v3",
-  "as_of": "2026-12-15T16:52:00Z",
+  "as_of": "2026-12-15T23:11:11Z",
   "licence": "CC0-1.0",
   "rights_notice": "Original bibliographic metadata, theorem locators, and transfer-status annotations are dedicated under CC0-1.0. Cited papers, preprints, and upstream software remain under their respective authors' copyrights and licences and are never relicensed here.",
   "domains": [
@@ -88,15 +88,16 @@
         },
         {
           "location": "hermite_density_bound",
-          "claim": "Using radial weight rho(y) = max(0, 1 - 2*||y||^2 / lambda_1^2), proves gamma_d <= (2/pi) * Gamma(d/2 + 2)^(2/d) ~ d/(pi*e) — asymptotically 2x tighter than Minkowski's L2-ball bound (4/pi) * Gamma(d/2 + 1)^(2/d)"
+          "claim": "Using radial weight rho(y) = max(0, 1 - 2*||y||^2 / lambda_1^2), proves gamma_d <= (2/pi) * Gamma(d/2 + 2)^(2/d) ~ d/(pi*e) \u2014 asymptotically 2x tighter than Minkowski's L2-ball bound (4/pi) * Gamma(d/2 + 1)^(2/d)"
         }
       ],
-      "transfer_status": "positive-lead",
+      "transfer_status": "verified-in-submission",
       "concepts": [
+        "blichfeldt-density-gamma-tightening",
         "blichfeldt-mordell-gamma-tightening"
       ],
-      "relevance": "Core engine of zero-code-edit BKZ gamma tightening (~135 LOC elementary Lean 4 proof via Finset quadratic identity + IsFundamentalDomain.lintegral_eq_tsum + Cavalieri layer-cake), cutting certified BKZ gamma by up to 14x with zero RV64IM bytecode, W, or S changes.",
-      "limitations": "Requires formalizing the ~135-LOC radial density integral over a lattice fundamental domain in Mathlib v4.36.0; not yet merged into the currently accepted Minkowski-bound BKZ certificates.",
+      "relevance": "Formally verified in Lean 4.36.0 (Submission/BkzMath/Blichfeldt.lean, 2,154 lines, strictly [propext, Classical.choice, Quot.sound]) via ZSpan.setFinite_inter, IsAddFundamentalDomain.lintegral_eq_tsum, and Mathlib layer-cake integration. Drives 11 zero-code-edit flagship gamma tightenings across dim-4..128 (up to 3.78x on dim-128 BKZ-24: 197.8 -> 52.28 with byte-identical programs.json) and certifies 4 new high-dimension tracks dim-160, dim-192, dim-208, and dim-224 within W <= 2^140 (all 15 Wave-3 bundles locally verified & staged).",
+      "limitations": "All 15 Wave-3 Blichfeldt bundles passed local Lean 4.36.0 + RV64IM verification and are staged pending eigenlabs/hermite-svp-pareto-v3 unpause after upstream PR #357 (MAX_CYCLES = 2^256). Small dimensions 2 <= d <= 6 can be tightened slightly further by adding exact gamma_2, gamma_3 + Mordell's inequality (Combo-A).",
       "verified_at": "2026-12-15"
     },
     {
@@ -136,7 +137,7 @@
       "authors": [
         "Arjen K. Lenstra",
         "Hendrik W. Lenstra Jr.",
-        "László Lovász"
+        "L\u00e1szl\u00f3 Lov\u00e1sz"
       ],
       "year": 1982,
       "venue": "Mathematische Annalen",
@@ -306,10 +307,10 @@
       "title": "Improved Analysis of Kannan's Shortest Lattice Vector Algorithm",
       "authors": [
         "Guillaume Hanrot",
-        "Damien Stehlé"
+        "Damien Stehl\u00e9"
       ],
       "year": 2007,
-      "venue": "Advances in Cryptology – CRYPTO 2007 (LNCS 4622)",
+      "venue": "Advances in Cryptology \u2013 CRYPTO 2007 (LNCS 4622)",
       "domain": "svp-enumeration",
       "identifiers": {
         "doi": "10.1007/978-3-540-74143-5_10",
@@ -375,7 +376,7 @@
       "title": "An LLL Algorithm with Quadratic Complexity",
       "authors": [
         "Phong Q. Nguyen",
-        "Damien Stehlé"
+        "Damien Stehl\u00e9"
       ],
       "year": 2009,
       "venue": "SIAM Journal on Computing",
@@ -407,7 +408,7 @@
       "title": "Solving the Shortest Lattice Vector Problem in Time 2^(2.465n)",
       "authors": [
         "Xavier Pujol",
-        "Damien Stehlé"
+        "Damien Stehl\u00e9"
       ],
       "year": 2009,
       "venue": "IACR Cryptology ePrint Archive",
@@ -536,10 +537,10 @@
       "authors": [
         "Guillaume Hanrot",
         "Xavier Pujol",
-        "Damien Stehlé"
+        "Damien Stehl\u00e9"
       ],
       "year": 2011,
-      "venue": "Advances in Cryptology – CRYPTO 2011 (LNCS 6841)",
+      "venue": "Advances in Cryptology \u2013 CRYPTO 2011 (LNCS 6841)",
       "domain": "blockwise-reduction",
       "identifiers": {
         "doi": "10.1007/978-3-642-22792-9_25",
@@ -640,7 +641,7 @@
         "Michael Walter"
       ],
       "year": 2016,
-      "venue": "Advances in Cryptology – EUROCRYPT 2016, Part I (LNCS 9665)",
+      "venue": "Advances in Cryptology \u2013 EUROCRYPT 2016, Part I (LNCS 9665)",
       "domain": "blockwise-reduction",
       "identifiers": {
         "doi": "10.1007/978-3-662-49890-3_31",
@@ -701,9 +702,9 @@
       "id": "DivasonEtAl2020",
       "title": "Formalizing the LLL Basis Reduction Algorithm and the LLL Factorization Algorithm in Isabelle/HOL",
       "authors": [
-        "René Thiemann",
+        "Ren\u00e9 Thiemann",
         "Ralph Bottesch",
-        "Jose Divasón",
+        "Jose Divas\u00f3n",
         "Max W. Haslbeck",
         "Sebastiaan J. C. Joosten",
         "Akihisa Yamada"
@@ -735,7 +736,7 @@
     },
     {
       "id": "AggarwalEtAl2020",
-      "title": "Slide Reduction, Revisited — Filling the Gaps in SVP Approximation",
+      "title": "Slide Reduction, Revisited \u2014 Filling the Gaps in SVP Approximation",
       "authors": [
         "Divesh Aggarwal",
         "Jianwei Li",
@@ -743,7 +744,7 @@
         "Noah Stephens-Davidowitz"
       ],
       "year": 2020,
-      "venue": "Advances in Cryptology – CRYPTO 2020, Part II (LNCS 12171)",
+      "venue": "Advances in Cryptology \u2013 CRYPTO 2020, Part II (LNCS 12171)",
       "domain": "blockwise-reduction",
       "identifiers": {
         "doi": "10.1007/978-3-030-56880-1_10",

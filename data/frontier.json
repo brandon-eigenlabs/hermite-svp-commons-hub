@@ -6,7 +6,7 @@
   "evaluator_commit": "16065ff4045be6e7aee5fdfada67e8c23d1b4a9b",
   "toolchain": "leanprover/lean4:v4.36.0",
   "mode": "pareto",
-  "captured_at": "2026-12-15T16:52:00Z",
+  "captured_at": "2026-12-15T23:11:11Z",
   "licence": "CC0-1.0",
   "tracks": [
     {
@@ -7702,13 +7702,792 @@
   ],
   "program_families": [
     {
-      "program_sha256": "c8504402b09a7ebc833e804689ddce98ecd698a212bbd14e4e6b9275b8d833c1",
-      "family": "first-column-unrolled-dim2",
-      "description": "Unrolled 8-instruction first-column copy on dim-2 (32 bytes, W = 8, S = 2816)",
-      "program_bytes": 32,
-      "submission_count": 1,
+      "program_sha256": "0aa4bea6cad77ba652febcc6d1e4d4958a074f975a0d46e44408c815996d35fc",
+      "family": "first-column-varlimb",
+      "description": "Deterministic variable-limb sign-extending first-column baseline on dim-161..1024 (92 bytes)",
+      "program_bytes": 92,
+      "submission_count": 606,
       "tracks": [
-        "dim-2"
+        "dim-1000",
+        "dim-1001",
+        "dim-1002",
+        "dim-1003",
+        "dim-1004",
+        "dim-1005",
+        "dim-1006",
+        "dim-1007",
+        "dim-1008",
+        "dim-1009",
+        "dim-1010",
+        "dim-1011",
+        "dim-1012",
+        "dim-1013",
+        "dim-1014",
+        "dim-1015",
+        "dim-1016",
+        "dim-1017",
+        "dim-1018",
+        "dim-1019",
+        "dim-1020",
+        "dim-1021",
+        "dim-1022",
+        "dim-1023",
+        "dim-1024",
+        "dim-161",
+        "dim-162",
+        "dim-163",
+        "dim-164",
+        "dim-165",
+        "dim-166",
+        "dim-167",
+        "dim-168",
+        "dim-169",
+        "dim-170",
+        "dim-171",
+        "dim-172",
+        "dim-173",
+        "dim-174",
+        "dim-175",
+        "dim-176",
+        "dim-177",
+        "dim-178",
+        "dim-179",
+        "dim-180",
+        "dim-181",
+        "dim-182",
+        "dim-183",
+        "dim-184",
+        "dim-185",
+        "dim-186",
+        "dim-187",
+        "dim-188",
+        "dim-189",
+        "dim-190",
+        "dim-191",
+        "dim-192",
+        "dim-193",
+        "dim-194",
+        "dim-195",
+        "dim-196",
+        "dim-197",
+        "dim-198",
+        "dim-199",
+        "dim-201",
+        "dim-202",
+        "dim-203",
+        "dim-204",
+        "dim-205",
+        "dim-206",
+        "dim-207",
+        "dim-208",
+        "dim-209",
+        "dim-210",
+        "dim-211",
+        "dim-212",
+        "dim-213",
+        "dim-214",
+        "dim-215",
+        "dim-216",
+        "dim-217",
+        "dim-218",
+        "dim-219",
+        "dim-220",
+        "dim-221",
+        "dim-222",
+        "dim-223",
+        "dim-224",
+        "dim-225",
+        "dim-226",
+        "dim-227",
+        "dim-228",
+        "dim-229",
+        "dim-230",
+        "dim-231",
+        "dim-232",
+        "dim-233",
+        "dim-234",
+        "dim-235",
+        "dim-236",
+        "dim-237",
+        "dim-238",
+        "dim-239",
+        "dim-240",
+        "dim-241",
+        "dim-242",
+        "dim-243",
+        "dim-244",
+        "dim-245",
+        "dim-246",
+        "dim-247",
+        "dim-248",
+        "dim-249",
+        "dim-250",
+        "dim-251",
+        "dim-252",
+        "dim-253",
+        "dim-254",
+        "dim-256",
+        "dim-257",
+        "dim-258",
+        "dim-259",
+        "dim-260",
+        "dim-261",
+        "dim-262",
+        "dim-263",
+        "dim-264",
+        "dim-265",
+        "dim-266",
+        "dim-267",
+        "dim-268",
+        "dim-269",
+        "dim-270",
+        "dim-271",
+        "dim-272",
+        "dim-273",
+        "dim-274",
+        "dim-275",
+        "dim-276",
+        "dim-277",
+        "dim-278",
+        "dim-279",
+        "dim-280",
+        "dim-281",
+        "dim-282",
+        "dim-283",
+        "dim-284",
+        "dim-285",
+        "dim-286",
+        "dim-287",
+        "dim-288",
+        "dim-289",
+        "dim-290",
+        "dim-291",
+        "dim-292",
+        "dim-293",
+        "dim-294",
+        "dim-295",
+        "dim-296",
+        "dim-297",
+        "dim-298",
+        "dim-299",
+        "dim-300",
+        "dim-301",
+        "dim-302",
+        "dim-303",
+        "dim-304",
+        "dim-305",
+        "dim-306",
+        "dim-307",
+        "dim-308",
+        "dim-309",
+        "dim-310",
+        "dim-311",
+        "dim-312",
+        "dim-313",
+        "dim-314",
+        "dim-315",
+        "dim-316",
+        "dim-317",
+        "dim-318",
+        "dim-319",
+        "dim-320",
+        "dim-321",
+        "dim-322",
+        "dim-323",
+        "dim-324",
+        "dim-325",
+        "dim-326",
+        "dim-327",
+        "dim-328",
+        "dim-329",
+        "dim-330",
+        "dim-331",
+        "dim-332",
+        "dim-333",
+        "dim-334",
+        "dim-335",
+        "dim-336",
+        "dim-337",
+        "dim-338",
+        "dim-339",
+        "dim-340",
+        "dim-341",
+        "dim-342",
+        "dim-343",
+        "dim-344",
+        "dim-345",
+        "dim-346",
+        "dim-347",
+        "dim-348",
+        "dim-349",
+        "dim-350",
+        "dim-351",
+        "dim-352",
+        "dim-353",
+        "dim-354",
+        "dim-355",
+        "dim-356",
+        "dim-357",
+        "dim-358",
+        "dim-359",
+        "dim-360",
+        "dim-361",
+        "dim-362",
+        "dim-363",
+        "dim-364",
+        "dim-365",
+        "dim-366",
+        "dim-367",
+        "dim-368",
+        "dim-369",
+        "dim-370",
+        "dim-371",
+        "dim-372",
+        "dim-373",
+        "dim-374",
+        "dim-375",
+        "dim-376",
+        "dim-377",
+        "dim-378",
+        "dim-379",
+        "dim-380",
+        "dim-381",
+        "dim-382",
+        "dim-383",
+        "dim-384",
+        "dim-385",
+        "dim-386",
+        "dim-387",
+        "dim-388",
+        "dim-389",
+        "dim-390",
+        "dim-391",
+        "dim-392",
+        "dim-393",
+        "dim-394",
+        "dim-395",
+        "dim-396",
+        "dim-397",
+        "dim-398",
+        "dim-399",
+        "dim-400",
+        "dim-401",
+        "dim-402",
+        "dim-403",
+        "dim-404",
+        "dim-405",
+        "dim-406",
+        "dim-407",
+        "dim-408",
+        "dim-409",
+        "dim-410",
+        "dim-411",
+        "dim-412",
+        "dim-413",
+        "dim-414",
+        "dim-415",
+        "dim-416",
+        "dim-417",
+        "dim-418",
+        "dim-419",
+        "dim-420",
+        "dim-421",
+        "dim-422",
+        "dim-423",
+        "dim-424",
+        "dim-425",
+        "dim-426",
+        "dim-427",
+        "dim-428",
+        "dim-429",
+        "dim-430",
+        "dim-431",
+        "dim-432",
+        "dim-433",
+        "dim-434",
+        "dim-435",
+        "dim-436",
+        "dim-437",
+        "dim-438",
+        "dim-439",
+        "dim-440",
+        "dim-441",
+        "dim-442",
+        "dim-443",
+        "dim-444",
+        "dim-445",
+        "dim-446",
+        "dim-447",
+        "dim-448",
+        "dim-449",
+        "dim-450",
+        "dim-451",
+        "dim-452",
+        "dim-453",
+        "dim-454",
+        "dim-455",
+        "dim-456",
+        "dim-457",
+        "dim-458",
+        "dim-459",
+        "dim-460",
+        "dim-461",
+        "dim-462",
+        "dim-463",
+        "dim-464",
+        "dim-465",
+        "dim-466",
+        "dim-467",
+        "dim-468",
+        "dim-469",
+        "dim-470",
+        "dim-471",
+        "dim-472",
+        "dim-473",
+        "dim-474",
+        "dim-475",
+        "dim-476",
+        "dim-477",
+        "dim-478",
+        "dim-479",
+        "dim-480",
+        "dim-481",
+        "dim-482",
+        "dim-483",
+        "dim-484",
+        "dim-485",
+        "dim-486",
+        "dim-487",
+        "dim-488",
+        "dim-489",
+        "dim-490",
+        "dim-491",
+        "dim-492",
+        "dim-493",
+        "dim-494",
+        "dim-495",
+        "dim-496",
+        "dim-497",
+        "dim-498",
+        "dim-499",
+        "dim-500",
+        "dim-501",
+        "dim-502",
+        "dim-503",
+        "dim-504",
+        "dim-505",
+        "dim-506",
+        "dim-507",
+        "dim-508",
+        "dim-509",
+        "dim-510",
+        "dim-512",
+        "dim-513",
+        "dim-514",
+        "dim-515",
+        "dim-516",
+        "dim-517",
+        "dim-518",
+        "dim-519",
+        "dim-520",
+        "dim-521",
+        "dim-522",
+        "dim-523",
+        "dim-524",
+        "dim-525",
+        "dim-526",
+        "dim-527",
+        "dim-528",
+        "dim-529",
+        "dim-530",
+        "dim-531",
+        "dim-532",
+        "dim-533",
+        "dim-534",
+        "dim-535",
+        "dim-536",
+        "dim-537",
+        "dim-538",
+        "dim-539",
+        "dim-540",
+        "dim-541",
+        "dim-542",
+        "dim-543",
+        "dim-544",
+        "dim-545",
+        "dim-546",
+        "dim-547",
+        "dim-548",
+        "dim-549",
+        "dim-550",
+        "dim-551",
+        "dim-552",
+        "dim-553",
+        "dim-554",
+        "dim-555",
+        "dim-556",
+        "dim-557",
+        "dim-558",
+        "dim-559",
+        "dim-560",
+        "dim-561",
+        "dim-562",
+        "dim-563",
+        "dim-564",
+        "dim-565",
+        "dim-566",
+        "dim-567",
+        "dim-568",
+        "dim-569",
+        "dim-570",
+        "dim-571",
+        "dim-572",
+        "dim-573",
+        "dim-574",
+        "dim-575",
+        "dim-576",
+        "dim-577",
+        "dim-578",
+        "dim-579",
+        "dim-580",
+        "dim-581",
+        "dim-582",
+        "dim-583",
+        "dim-584",
+        "dim-585",
+        "dim-586",
+        "dim-587",
+        "dim-588",
+        "dim-589",
+        "dim-590",
+        "dim-591",
+        "dim-592",
+        "dim-593",
+        "dim-594",
+        "dim-595",
+        "dim-596",
+        "dim-597",
+        "dim-598",
+        "dim-599",
+        "dim-600",
+        "dim-601",
+        "dim-602",
+        "dim-603",
+        "dim-604",
+        "dim-605",
+        "dim-606",
+        "dim-607",
+        "dim-608",
+        "dim-609",
+        "dim-610",
+        "dim-640",
+        "dim-768",
+        "dim-820",
+        "dim-821",
+        "dim-822",
+        "dim-823",
+        "dim-824",
+        "dim-825",
+        "dim-826",
+        "dim-827",
+        "dim-828",
+        "dim-829",
+        "dim-830",
+        "dim-831",
+        "dim-832",
+        "dim-833",
+        "dim-834",
+        "dim-835",
+        "dim-836",
+        "dim-837",
+        "dim-838",
+        "dim-839",
+        "dim-840",
+        "dim-841",
+        "dim-842",
+        "dim-843",
+        "dim-844",
+        "dim-845",
+        "dim-846",
+        "dim-848",
+        "dim-849",
+        "dim-851",
+        "dim-852",
+        "dim-896",
+        "dim-900",
+        "dim-901",
+        "dim-902",
+        "dim-903",
+        "dim-904",
+        "dim-905",
+        "dim-906",
+        "dim-907",
+        "dim-908",
+        "dim-909",
+        "dim-910",
+        "dim-911",
+        "dim-912",
+        "dim-913",
+        "dim-914",
+        "dim-915",
+        "dim-916",
+        "dim-917",
+        "dim-918",
+        "dim-919",
+        "dim-920",
+        "dim-921",
+        "dim-922",
+        "dim-923",
+        "dim-924",
+        "dim-925",
+        "dim-926",
+        "dim-927",
+        "dim-928",
+        "dim-929",
+        "dim-930",
+        "dim-931",
+        "dim-932",
+        "dim-933",
+        "dim-934",
+        "dim-935",
+        "dim-936",
+        "dim-937",
+        "dim-938",
+        "dim-939",
+        "dim-940",
+        "dim-941",
+        "dim-942",
+        "dim-943",
+        "dim-944",
+        "dim-945",
+        "dim-946",
+        "dim-947",
+        "dim-948",
+        "dim-949",
+        "dim-950",
+        "dim-951",
+        "dim-952",
+        "dim-953",
+        "dim-954",
+        "dim-955",
+        "dim-956",
+        "dim-957",
+        "dim-958",
+        "dim-959",
+        "dim-960",
+        "dim-961",
+        "dim-962",
+        "dim-963",
+        "dim-964",
+        "dim-965",
+        "dim-966",
+        "dim-967",
+        "dim-968",
+        "dim-969",
+        "dim-970",
+        "dim-971",
+        "dim-972",
+        "dim-973",
+        "dim-974",
+        "dim-975",
+        "dim-976",
+        "dim-977",
+        "dim-978",
+        "dim-979",
+        "dim-980",
+        "dim-981",
+        "dim-982",
+        "dim-983",
+        "dim-984",
+        "dim-985",
+        "dim-986",
+        "dim-987",
+        "dim-988",
+        "dim-989",
+        "dim-990",
+        "dim-991",
+        "dim-992",
+        "dim-993",
+        "dim-994",
+        "dim-995",
+        "dim-996",
+        "dim-997",
+        "dim-998",
+        "dim-999"
+      ]
+    },
+    {
+      "program_sha256": "45d0bf13539a3ffec50850f6883d60bf9077c25b682ca8528b24966bdf05d36f",
+      "family": "first-column-1to2limb",
+      "description": "Deterministic 1-to-2 limb sign-extending first-column baseline on dim-65..160 (48 bytes, W = 8n + 4)",
+      "program_bytes": 48,
+      "submission_count": 95,
+      "tracks": [
+        "dim-101",
+        "dim-102",
+        "dim-103",
+        "dim-104",
+        "dim-105",
+        "dim-106",
+        "dim-107",
+        "dim-108",
+        "dim-109",
+        "dim-110",
+        "dim-111",
+        "dim-112",
+        "dim-113",
+        "dim-114",
+        "dim-115",
+        "dim-116",
+        "dim-117",
+        "dim-118",
+        "dim-119",
+        "dim-120",
+        "dim-121",
+        "dim-122",
+        "dim-123",
+        "dim-124",
+        "dim-125",
+        "dim-126",
+        "dim-128",
+        "dim-129",
+        "dim-130",
+        "dim-131",
+        "dim-132",
+        "dim-133",
+        "dim-134",
+        "dim-135",
+        "dim-136",
+        "dim-137",
+        "dim-138",
+        "dim-139",
+        "dim-140",
+        "dim-141",
+        "dim-142",
+        "dim-143",
+        "dim-144",
+        "dim-145",
+        "dim-146",
+        "dim-147",
+        "dim-148",
+        "dim-149",
+        "dim-150",
+        "dim-151",
+        "dim-152",
+        "dim-153",
+        "dim-154",
+        "dim-155",
+        "dim-156",
+        "dim-157",
+        "dim-158",
+        "dim-159",
+        "dim-160",
+        "dim-64",
+        "dim-65",
+        "dim-66",
+        "dim-67",
+        "dim-68",
+        "dim-69",
+        "dim-70",
+        "dim-71",
+        "dim-72",
+        "dim-73",
+        "dim-74",
+        "dim-75",
+        "dim-76",
+        "dim-77",
+        "dim-78",
+        "dim-79",
+        "dim-80",
+        "dim-81",
+        "dim-82",
+        "dim-83",
+        "dim-84",
+        "dim-85",
+        "dim-86",
+        "dim-87",
+        "dim-88",
+        "dim-89",
+        "dim-90",
+        "dim-91",
+        "dim-92",
+        "dim-93",
+        "dim-94",
+        "dim-95",
+        "dim-96",
+        "dim-97",
+        "dim-98",
+        "dim-99"
+      ]
+    },
+    {
+      "program_sha256": "bb70da863977c55e68266540ec381468e3ef958e0fee815c0b2b137e54522468",
+      "family": "integer-lll-delta34-dim64",
+      "description": "Deterministic exact integer Bareiss/de Weger LLL (delta = 3/4, gamma = 2^16 = 65536, 13972 bytes; restricted across dim-3..64 via of_le)",
+      "program_bytes": 13972,
+      "submission_count": 62,
+      "tracks": [
+        "dim-10",
+        "dim-11",
+        "dim-12",
+        "dim-13",
+        "dim-14",
+        "dim-15",
+        "dim-16",
+        "dim-17",
+        "dim-18",
+        "dim-19",
+        "dim-20",
+        "dim-21",
+        "dim-22",
+        "dim-23",
+        "dim-24",
+        "dim-25",
+        "dim-26",
+        "dim-27",
+        "dim-28",
+        "dim-29",
+        "dim-3",
+        "dim-30",
+        "dim-31",
+        "dim-32",
+        "dim-33",
+        "dim-34",
+        "dim-35",
+        "dim-36",
+        "dim-37",
+        "dim-38",
+        "dim-39",
+        "dim-40",
+        "dim-41",
+        "dim-42",
+        "dim-43",
+        "dim-44",
+        "dim-45",
+        "dim-46",
+        "dim-47",
+        "dim-48",
+        "dim-49",
+        "dim-5",
+        "dim-50",
+        "dim-51",
+        "dim-52",
+        "dim-53",
+        "dim-54",
+        "dim-55",
+        "dim-56",
+        "dim-57",
+        "dim-58",
+        "dim-59",
+        "dim-6",
+        "dim-60",
+        "dim-61",
+        "dim-62",
+        "dim-63",
+        "dim-64",
+        "dim-7",
+        "dim-8",
+        "dim-9"
       ]
     },
     {
@@ -7718,35 +8497,38 @@
       "program_bytes": 36,
       "submission_count": 32,
       "tracks": [
+        "dim-10",
+        "dim-11",
+        "dim-12",
+        "dim-13",
+        "dim-14",
+        "dim-15",
+        "dim-16",
+        "dim-17",
+        "dim-18",
+        "dim-19",
+        "dim-20",
+        "dim-21",
+        "dim-22",
+        "dim-23",
+        "dim-24",
+        "dim-25",
+        "dim-26",
+        "dim-27",
+        "dim-28",
+        "dim-29",
         "dim-3",
-        "dim-4",
-        "dim-5",
-        "dim-6",
-        "dim-7",
         "dim-30",
         "dim-31",
         "dim-32",
         "dim-33",
-        "dim-36"
-      ]
-    },
-    {
-      "program_sha256": "5bb4db01f46c3cd6fef0b47fab5c8586deb8a93bb9e22458c465b8d88156307e",
-      "family": "first-column-1limb",
-      "description": "Deterministic 1-limb first-column baseline copy on dim-2..36 (40 bytes, W = 6n + 4)",
-      "program_bytes": 40,
-      "submission_count": 10,
-      "tracks": [
-        "dim-2",
+        "dim-36",
         "dim-4",
+        "dim-5",
+        "dim-6",
+        "dim-7",
         "dim-8",
-        "dim-12",
-        "dim-16",
-        "dim-20",
-        "dim-24",
-        "dim-28",
-        "dim-32",
-        "dim-36"
+        "dim-9"
       ]
     },
     {
@@ -7756,10 +8538,6 @@
       "program_bytes": 44,
       "submission_count": 12,
       "tracks": [
-        "dim-72",
-        "dim-80",
-        "dim-88",
-        "dim-96",
         "dim-104",
         "dim-112",
         "dim-120",
@@ -7767,26 +8545,65 @@
         "dim-136",
         "dim-144",
         "dim-152",
-        "dim-160"
+        "dim-160",
+        "dim-72",
+        "dim-80",
+        "dim-88",
+        "dim-96"
       ]
     },
     {
-      "program_sha256": "45d0bf13539a3ffec50850f6883d60bf9077c25b682ca8528b24966bdf05d36f",
-      "family": "first-column-1to2limb",
-      "description": "Deterministic 1-to-2 limb sign-extending first-column baseline on dim-65..160 (48 bytes, W = 8n + 4)",
-      "program_bytes": 48,
-      "submission_count": 94,
+      "program_sha256": "5bb4db01f46c3cd6fef0b47fab5c8586deb8a93bb9e22458c465b8d88156307e",
+      "family": "first-column-1limb",
+      "description": "Deterministic 1-limb first-column baseline copy on dim-2..36 (40 bytes, W = 6n + 4)",
+      "program_bytes": 40,
+      "submission_count": 10,
       "tracks": [
-        "dim-65",
-        "dim-66",
-        "dim-67",
-        "dim-68",
-        "dim-69",
-        "dim-156",
-        "dim-157",
-        "dim-158",
-        "dim-159",
-        "dim-160"
+        "dim-12",
+        "dim-16",
+        "dim-2",
+        "dim-20",
+        "dim-24",
+        "dim-28",
+        "dim-32",
+        "dim-36",
+        "dim-4",
+        "dim-8"
+      ]
+    },
+    {
+      "program_sha256": "ccc61f9f90eb352af6e9d37ff2d5fb70333e35a0c0fcfd1f1b61ca40ce03c49c",
+      "family": "first-column-triple-sentinel-varlimb",
+      "description": "22-instruction triple-sentinel variable-limb copy on dim-192..1024 (88 bytes)",
+      "program_bytes": 88,
+      "submission_count": 9,
+      "tracks": [
+        "dim-1024",
+        "dim-192",
+        "dim-256",
+        "dim-320",
+        "dim-400",
+        "dim-512",
+        "dim-640",
+        "dim-768",
+        "dim-896"
+      ]
+    },
+    {
+      "program_sha256": "6d017b9fb60434f427a71a36037ec0a2a8f0007348c4bbb7de8eb66202a3cd09",
+      "family": "integer-lll-delta99-dim64",
+      "description": "Native delta = 99/100 exact integer Bareiss LLL via 11-word zero-PC-shift Lovasz patch + CapacityBudget (13972 bytes, gamma = 115)",
+      "program_bytes": 13972,
+      "submission_count": 8,
+      "tracks": [
+        "dim-12",
+        "dim-16",
+        "dim-20",
+        "dim-24",
+        "dim-28",
+        "dim-36",
+        "dim-64",
+        "dim-8"
       ]
     },
     {
@@ -7806,102 +8623,6 @@
       ]
     },
     {
-      "program_sha256": "ccc61f9f90eb352af6e9d37ff2d5fb70333e35a0c0fcfd1f1b61ca40ce03c49c",
-      "family": "first-column-triple-sentinel-varlimb",
-      "description": "22-instruction triple-sentinel variable-limb copy on dim-192..1024 (88 bytes)",
-      "program_bytes": 88,
-      "submission_count": 9,
-      "tracks": [
-        "dim-192",
-        "dim-256",
-        "dim-320",
-        "dim-400",
-        "dim-512",
-        "dim-640",
-        "dim-768",
-        "dim-896",
-        "dim-1024"
-      ]
-    },
-    {
-      "program_sha256": "0aa4bea6cad77ba652febcc6d1e4d4958a074f975a0d46e44408c815996d35fc",
-      "family": "first-column-varlimb",
-      "description": "Deterministic variable-limb sign-extending first-column baseline on dim-161..1024 (92 bytes)",
-      "program_bytes": 92,
-      "submission_count": 606,
-      "tracks": [
-        "dim-161",
-        "dim-162",
-        "dim-163",
-        "dim-164",
-        "dim-165",
-        "dim-1020",
-        "dim-1021",
-        "dim-1022",
-        "dim-1023",
-        "dim-1024"
-      ]
-    },
-    {
-      "program_sha256": "5b9880f7fad1ab39f8c82f84329463d31afb9186be8d839dfe47c266368d527c",
-      "family": "gauss-2d-sharp",
-      "description": "Compact 41-instruction 2D Gauss reduction on dim-2 (164 bytes, W = 557, S = 3872, gamma = 87967528/81863009)",
-      "program_bytes": 164,
-      "submission_count": 1,
-      "tracks": [
-        "dim-2"
-      ]
-    },
-    {
-      "program_sha256": "f839922cf9f09c61fa8cf512947aad13d07e7b050183ec0d2d131021c5bde5a6",
-      "family": "gauss-2d-exact",
-      "description": "Deterministic 2D integer Gauss lattice reduction on dim-2 (176 bytes, W = 1683, S = 3968; tightened to gamma = 537284965911771/500000000000000)",
-      "program_bytes": 176,
-      "submission_count": 2,
-      "tracks": [
-        "dim-2"
-      ]
-    },
-    {
-      "program_sha256": "6d017b9fb60434f427a71a36037ec0a2a8f0007348c4bbb7de8eb66202a3cd09",
-      "family": "integer-lll-delta99-dim64",
-      "description": "Native delta = 99/100 exact integer Bareiss LLL via 11-word zero-PC-shift Lovasz patch + CapacityBudget (13972 bytes, gamma = 115)",
-      "program_bytes": 13972,
-      "submission_count": 1,
-      "tracks": [
-        "dim-64"
-      ]
-    },
-    {
-      "program_sha256": "bb70da863977c55e68266540ec381468e3ef958e0fee815c0b2b137e54522468",
-      "family": "integer-lll-delta34-dim64",
-      "description": "Deterministic exact integer Bareiss/de Weger LLL (delta = 3/4, gamma = 2^16 = 65536, 13972 bytes; restricted across dim-3..64 via of_le)",
-      "program_bytes": 13972,
-      "submission_count": 55,
-      "tracks": [
-        "dim-3",
-        "dim-5",
-        "dim-6",
-        "dim-7",
-        "dim-9",
-        "dim-60",
-        "dim-61",
-        "dim-62",
-        "dim-63",
-        "dim-64"
-      ]
-    },
-    {
-      "program_sha256": "03ad7d14449fcfc515c0b03791dcb337e7feb98973b1e7284b2acd7a5b24b787",
-      "family": "integer-lll-delta34-dim128",
-      "description": "Deterministic exact integer Bareiss/de Weger LLL (delta = 3/4, gamma = 2^32, 14096 bytes, CapacityBudget + split-width active row)",
-      "program_bytes": 14096,
-      "submission_count": 1,
-      "tracks": [
-        "dim-128"
-      ]
-    },
-    {
       "program_sha256": "38053fe35c4ee81a6607b760b4748dcbb24076b56fa8630fedecc97084073d31",
       "family": "integer-lll-delta99-dim128",
       "description": "Native delta = 99/100 exact integer Bareiss LLL on dim-128 (14096 bytes, gamma = 14188; restricted to dim-100/104/127 via of_le)",
@@ -7912,17 +8633,6 @@
         "dim-104",
         "dim-127",
         "dim-128"
-      ]
-    },
-    {
-      "program_sha256": "3216a6006d299fb86dd6514063a41e1917f78187ab944d478b56247cd4ef80c5",
-      "family": "integer-lll-delta99-dim1024",
-      "description": "Native delta = 99/100 exact integer Bareiss LLL through dim-1024 with WideInput/WideOutput (14248 bytes, gamma = 2779634406731076061283386075274436; restricted to dim-800)",
-      "program_bytes": 14248,
-      "submission_count": 2,
-      "tracks": [
-        "dim-800",
-        "dim-1024"
       ]
     },
     {
@@ -7938,23 +8648,24 @@
       ]
     },
     {
-      "program_sha256": "d1ee724751b88b8d76c8520a7345ea15d7808c602777de11939ca077cad9e536",
-      "family": "integer-lll-delta34-dim1024",
-      "description": "Deterministic exact integer Bareiss LLL through dim-1024 with WideInput/WideOutput multi-limb ABI (delta = 3/4, gamma = 2^256, 14248 bytes)",
+      "program_sha256": "3216a6006d299fb86dd6514063a41e1917f78187ab944d478b56247cd4ef80c5",
+      "family": "integer-lll-delta99-dim1024",
+      "description": "Native delta = 99/100 exact integer Bareiss LLL through dim-1024 with WideInput/WideOutput (14248 bytes, gamma = 2779634406731076061283386075274436; restricted to dim-800)",
       "program_bytes": 14248,
-      "submission_count": 1,
+      "submission_count": 2,
       "tracks": [
-        "dim-1024"
+        "dim-1024",
+        "dim-800"
       ]
     },
     {
-      "program_sha256": "eda5e53cd8d006d9fac015510ae69f0572e702e4625f3adb6f52ce0388013ba8",
-      "family": "integer-lll-delta34-dim512",
-      "description": "Deterministic exact integer Bareiss LLL through dim-512 with WideInput/WideOutput multi-limb ABI (delta = 3/4, gamma = 2^128, 14248 bytes)",
-      "program_bytes": 14248,
-      "submission_count": 1,
+      "program_sha256": "f839922cf9f09c61fa8cf512947aad13d07e7b050183ec0d2d131021c5bde5a6",
+      "family": "gauss-2d-exact",
+      "description": "Deterministic 2D integer Gauss lattice reduction on dim-2 (176 bytes, W = 1683, S = 3968; tightened to gamma = 537284965911771/500000000000000)",
+      "program_bytes": 176,
+      "submission_count": 2,
       "tracks": [
-        "dim-512"
+        "dim-2"
       ]
     },
     {
@@ -7969,39 +8680,72 @@
       ]
     },
     {
-      "program_sha256": "ffc4edef86c04b0b4a91461235f70e84c841f05a06c49a72bdecfd9ef974791a",
-      "family": "integer-lll-delta34-dim256",
-      "description": "Deterministic exact integer Bareiss LLL through dim-256 with WideInput/WideOutput multi-limb ABI (delta = 3/4, gamma = 2^64, 14248 bytes)",
-      "program_bytes": 14248,
+      "program_sha256": "03ad7d14449fcfc515c0b03791dcb337e7feb98973b1e7284b2acd7a5b24b787",
+      "family": "integer-lll-delta34-dim128",
+      "description": "Deterministic exact integer Bareiss/de Weger LLL (delta = 3/4, gamma = 2^32, 14096 bytes, CapacityBudget + split-width active row)",
+      "program_bytes": 14096,
       "submission_count": 1,
       "tracks": [
-        "dim-256"
+        "dim-128"
       ]
     },
     {
-      "program_sha256": "6ffed0555a62fbfa5a34fc6802f7944243da53645bcc750f51881084c2040a1c",
-      "family": "primal-bkz-4-dim-128",
-      "description": "Deterministic Primal-Only Terminating BKZ-4 (T=1) spliced onto dim-128 LLL engine for dim-4 (gamma=671/500, 5086 insns / 20344 B)",
-      "program_bytes": 20344,
+      "program_sha256": "0b0aa5f194bedcf370a027725a5d17c7f3c5d23f86537d5d4522c3bc517d0e32",
+      "program_bytes": 20560,
+      "solvers": [
+        "hashsmasher420"
+      ],
+      "tracks": [
+        "dim-64"
+      ],
+      "submission_count": 1
+    },
+    {
+      "program_sha256": "1741b99f019608a559a9e0930f87440acc4b915e80bb8be4ce8ba7bb32a205ac",
+      "program_bytes": 20560,
+      "solvers": [
+        "hashsmasher420"
+      ],
+      "tracks": [
+        "dim-20"
+      ],
+      "submission_count": 1
+    },
+    {
+      "program_sha256": "18e332af549ee13b927925f13550812af380744481d16ff93d7a4264d1387b85",
+      "family": "primal-bkz-24-dim-256-99",
+      "description": "Deterministic Primal-Only Terminating BKZ-24 (T=573) spliced onto dim-256-99 LLL engine for dim-64 (gamma=711/50, 5140 insns / 20560 B)",
+      "program_bytes": 20560,
       "submission_count": 1,
       "tracks": [
-        "dim-4"
+        "dim-64"
       ]
     },
     {
-      "program_sha256": "4b4c8df428d41b2e43dba81f9951f53fb1718a42a857e3955283e3c4ceae9ab2",
-      "family": "primal-bkz-8-dim-128",
-      "description": "Deterministic Primal-Only Terminating BKZ-8 (T=1) spliced onto dim-128 LLL engine for dim-8 (gamma=1679/1000, 5086 insns / 20344 B)",
-      "program_bytes": 20344,
+      "program_sha256": "2b9d88bbab53a21fa64cb4484b403c3379cd0fcb6dfeac2f79ccaa56f7053974",
+      "family": "primal-bkz-12-dim-256-99",
+      "description": "Deterministic Primal-Only Terminating BKZ-12 (T=192) spliced onto dim-256-99 LLL engine for dim-32 (gamma=6813/1000, 5140 insns / 20560 B)",
+      "program_bytes": 20560,
       "submission_count": 1,
       "tracks": [
-        "dim-8"
+        "dim-32"
       ]
     },
     {
-      "program_sha256": "a1cbd1706682d84701bb9d407f12758133d3ce446d53b2a91d44605748348499",
-      "family": "primal-bkz-12-dim-128",
-      "description": "Deterministic Primal-Only Terminating BKZ-12 (T=1) spliced onto dim-128 LLL engine for dim-12 (gamma=1953/1000, 5086 insns / 20344 B)",
+      "program_sha256": "2ea885592ed44b7bc60b12a7a47c634652e0f7f2d6b274859915632375697dad",
+      "program_bytes": 20560,
+      "solvers": [
+        "hashsmasher420"
+      ],
+      "tracks": [
+        "dim-36"
+      ],
+      "submission_count": 1
+    },
+    {
+      "program_sha256": "312c3ec95642e5e43970459618860ba788679c2b8f128b5b10488c05fa384def",
+      "family": "primal-bkz-6-dim-128",
+      "description": "Deterministic Primal-Only Terminating BKZ-6 (T=56) spliced onto dim-128 LLL engine for dim-12 (gamma=322/125, 5086 insns / 20344 B)",
       "program_bytes": 20344,
       "submission_count": 1,
       "tracks": [
@@ -8019,14 +8763,15 @@
       ]
     },
     {
-      "program_sha256": "49d530d5bfee0e545ee86b088363aaa081f334e48c32e83f3d5c3548eb7100e9",
-      "family": "primal-bkz-20-dim-256-99",
-      "description": "Deterministic Primal-Only Terminating BKZ-20 (T=1) spliced onto dim-256-99 LLL engine for dim-20 (gamma=1201/500, 5140 insns / 20560 B)",
+      "program_sha256": "33dabc3d1110a8c0da1fc88e5bb5b4b745e300407118ad9c01e4816e9b19c2b1",
       "program_bytes": 20560,
-      "submission_count": 1,
+      "solvers": [
+        "hashsmasher420"
+      ],
       "tracks": [
-        "dim-20"
-      ]
+        "dim-64"
+      ],
+      "submission_count": 1
     },
     {
       "program_sha256": "3add9e9f9a14f20e91f709fa1c7d96503fdd712da14b94b92226edae16e30df9",
@@ -8039,53 +8784,108 @@
       ]
     },
     {
-      "program_sha256": "e2fff7cde00859ed2e1f5600787b543918fdaf2075744140395354641ece28b8",
-      "family": "primal-bkz-16-dim-256-99",
-      "description": "Deterministic Primal-Only Terminating BKZ-16 (T=164) spliced onto dim-256-99 LLL engine for dim-28 (gamma=4333/1000, 5140 insns / 20560 B)",
+      "program_sha256": "42b46555900a3e4dadc15158d2dc5d98e7ca6146d790101f43dab83123837cb5",
+      "program_bytes": 20560,
+      "solvers": [
+        "hashsmasher420"
+      ],
+      "tracks": [
+        "dim-24"
+      ],
+      "submission_count": 1
+    },
+    {
+      "program_sha256": "489eeacfffd813a46cf5bbdb5bd6019fea70baa789353bc3d5e1cdf48e51bef5",
+      "program_bytes": 20344,
+      "solvers": [
+        "hashsmasher420"
+      ],
+      "tracks": [
+        "dim-8"
+      ],
+      "submission_count": 1
+    },
+    {
+      "program_sha256": "49d530d5bfee0e545ee86b088363aaa081f334e48c32e83f3d5c3548eb7100e9",
+      "family": "primal-bkz-20-dim-256-99",
+      "description": "Deterministic Primal-Only Terminating BKZ-20 (T=1) spliced onto dim-256-99 LLL engine for dim-20 (gamma=1201/500, 5140 insns / 20560 B)",
       "program_bytes": 20560,
       "submission_count": 1,
       "tracks": [
-        "dim-28"
+        "dim-20"
       ]
     },
     {
-      "program_sha256": "2b9d88bbab53a21fa64cb4484b403c3379cd0fcb6dfeac2f79ccaa56f7053974",
-      "family": "primal-bkz-12-dim-256-99",
-      "description": "Deterministic Primal-Only Terminating BKZ-12 (T=192) spliced onto dim-256-99 LLL engine for dim-32 (gamma=6813/1000, 5140 insns / 20560 B)",
-      "program_bytes": 20560,
+      "program_sha256": "4b4c8df428d41b2e43dba81f9951f53fb1718a42a857e3955283e3c4ceae9ab2",
+      "family": "primal-bkz-8-dim-128",
+      "description": "Deterministic Primal-Only Terminating BKZ-8 (T=1) spliced onto dim-128 LLL engine for dim-8 (gamma=1679/1000, 5086 insns / 20344 B)",
+      "program_bytes": 20344,
       "submission_count": 1,
+      "tracks": [
+        "dim-8"
+      ]
+    },
+    {
+      "program_sha256": "5b9880f7fad1ab39f8c82f84329463d31afb9186be8d839dfe47c266368d527c",
+      "family": "gauss-2d-sharp",
+      "description": "Compact 41-instruction 2D Gauss reduction on dim-2 (164 bytes, W = 557, S = 3872, gamma = 87967528/81863009)",
+      "program_bytes": 164,
+      "submission_count": 1,
+      "tracks": [
+        "dim-2"
+      ]
+    },
+    {
+      "program_sha256": "6c5d256e7fd76d80d3aa89d7daa0268533ace514b1881474525be17401cc3b8c",
+      "program_bytes": 20560,
+      "solvers": [
+        "hashsmasher420"
+      ],
       "tracks": [
         "dim-32"
-      ]
+      ],
+      "submission_count": 1
     },
     {
-      "program_sha256": "aaf19abf011c9bba5af3d04e1468ec62e19372191db0f933ea9e091a78a9e801",
-      "family": "primal-bkz-20-dim-256-99",
-      "description": "Deterministic Primal-Only Terminating BKZ-20 (T=194) spliced onto dim-256-99 LLL engine for dim-36 (gamma=669/125, 5140 insns / 20560 B)",
+      "program_sha256": "6d4f1e549368c0ca6e5866a79baec3033312f0f474149a21325cdcc7a1e43099",
       "program_bytes": 20560,
+      "solvers": [
+        "hashsmasher420"
+      ],
+      "tracks": [
+        "dim-20"
+      ],
+      "submission_count": 1
+    },
+    {
+      "program_sha256": "6ffed0555a62fbfa5a34fc6802f7944243da53645bcc750f51881084c2040a1c",
+      "family": "primal-bkz-4-dim-128",
+      "description": "Deterministic Primal-Only Terminating BKZ-4 (T=1) spliced onto dim-128 LLL engine for dim-4 (gamma=671/500, 5086 insns / 20344 B)",
+      "program_bytes": 20344,
       "submission_count": 1,
       "tracks": [
-        "dim-36"
+        "dim-4"
       ]
     },
     {
-      "program_sha256": "18e332af549ee13b927925f13550812af380744481d16ff93d7a4264d1387b85",
-      "family": "primal-bkz-24-dim-256-99",
-      "description": "Deterministic Primal-Only Terminating BKZ-24 (T=573) spliced onto dim-256-99 LLL engine for dim-64 (gamma=711/50, 5140 insns / 20560 B)",
+      "program_sha256": "748c57b13f6fb9590a0e325d2392d7ae649bfb3514df7a10a592bf45c4403db4",
       "program_bytes": 20560,
-      "submission_count": 1,
+      "solvers": [
+        "hashsmasher420"
+      ],
       "tracks": [
-        "dim-64"
-      ]
+        "dim-32"
+      ],
+      "submission_count": 1
     },
     {
-      "program_sha256": "d6334f12b72110b92b6f464155668c8dcb008fd0ad562b0fe43aa566a8d7023f",
-      "family": "primal-bkz-24-dim-512-99",
-      "description": "Deterministic Primal-Only Terminating BKZ-24 (T=1760) spliced onto dim-512-99 LLL engine for dim-128 (gamma=989/5, 5398 insns / 21592 B)",
-      "program_bytes": 21592,
+      "program_sha256": "a1cbd1706682d84701bb9d407f12758133d3ce446d53b2a91d44605748348499",
+      "family": "primal-bkz-12-dim-128",
+      "description": "Deterministic Primal-Only Terminating BKZ-12 (T=1) spliced onto dim-128 LLL engine for dim-12 (gamma=1953/1000, 5086 insns / 20344 B)",
+      "program_bytes": 20344,
       "submission_count": 1,
       "tracks": [
-        "dim-128"
+        "dim-12"
       ]
     },
     {
@@ -8099,13 +8899,45 @@
       ]
     },
     {
-      "program_sha256": "312c3ec95642e5e43970459618860ba788679c2b8f128b5b10488c05fa384def",
-      "family": "primal-bkz-6-dim-128",
-      "description": "Deterministic Primal-Only Terminating BKZ-6 (T=56) spliced onto dim-128 LLL engine for dim-12 (gamma=322/125, 5086 insns / 20344 B)",
-      "program_bytes": 20344,
+      "program_sha256": "aaf19abf011c9bba5af3d04e1468ec62e19372191db0f933ea9e091a78a9e801",
+      "family": "primal-bkz-20-dim-256-99",
+      "description": "Deterministic Primal-Only Terminating BKZ-20 (T=194) spliced onto dim-256-99 LLL engine for dim-36 (gamma=669/125, 5140 insns / 20560 B)",
+      "program_bytes": 20560,
       "submission_count": 1,
       "tracks": [
-        "dim-12"
+        "dim-36"
+      ]
+    },
+    {
+      "program_sha256": "af12548652beac1de603174b32e21b4bb3cd63619205da01e8d208e60682c3fe",
+      "program_bytes": 20560,
+      "solvers": [
+        "hashsmasher420"
+      ],
+      "tracks": [
+        "dim-28"
+      ],
+      "submission_count": 1
+    },
+    {
+      "program_sha256": "c105185542491a0e72421ce453956fb36ea89053b5b5cc06c4250061de717983",
+      "program_bytes": 21592,
+      "solvers": [
+        "hashsmasher420"
+      ],
+      "tracks": [
+        "dim-128"
+      ],
+      "submission_count": 1
+    },
+    {
+      "program_sha256": "c8504402b09a7ebc833e804689ddce98ecd698a212bbd14e4e6b9275b8d833c1",
+      "family": "first-column-unrolled-dim2",
+      "description": "Unrolled 8-instruction first-column copy on dim-2 (32 bytes, W = 8, S = 2816)",
+      "program_bytes": 32,
+      "submission_count": 1,
+      "tracks": [
+        "dim-2"
       ]
     },
     {
@@ -8116,6 +8948,67 @@
       "submission_count": 1,
       "tracks": [
         "dim-16"
+      ]
+    },
+    {
+      "program_sha256": "d1ee724751b88b8d76c8520a7345ea15d7808c602777de11939ca077cad9e536",
+      "family": "integer-lll-delta34-dim1024",
+      "description": "Deterministic exact integer Bareiss LLL through dim-1024 with WideInput/WideOutput multi-limb ABI (delta = 3/4, gamma = 2^256, 14248 bytes)",
+      "program_bytes": 14248,
+      "submission_count": 1,
+      "tracks": [
+        "dim-1024"
+      ]
+    },
+    {
+      "program_sha256": "d6334f12b72110b92b6f464155668c8dcb008fd0ad562b0fe43aa566a8d7023f",
+      "family": "primal-bkz-24-dim-512-99",
+      "description": "Deterministic Primal-Only Terminating BKZ-24 (T=1760) spliced onto dim-512-99 LLL engine for dim-128 (gamma=989/5, 5398 insns / 21592 B)",
+      "program_bytes": 21592,
+      "submission_count": 1,
+      "tracks": [
+        "dim-128"
+      ]
+    },
+    {
+      "program_sha256": "e2fff7cde00859ed2e1f5600787b543918fdaf2075744140395354641ece28b8",
+      "family": "primal-bkz-16-dim-256-99",
+      "description": "Deterministic Primal-Only Terminating BKZ-16 (T=164) spliced onto dim-256-99 LLL engine for dim-28 (gamma=4333/1000, 5140 insns / 20560 B)",
+      "program_bytes": 20560,
+      "submission_count": 1,
+      "tracks": [
+        "dim-28"
+      ]
+    },
+    {
+      "program_sha256": "eda5e53cd8d006d9fac015510ae69f0572e702e4625f3adb6f52ce0388013ba8",
+      "family": "integer-lll-delta34-dim512",
+      "description": "Deterministic exact integer Bareiss LLL through dim-512 with WideInput/WideOutput multi-limb ABI (delta = 3/4, gamma = 2^128, 14248 bytes)",
+      "program_bytes": 14248,
+      "submission_count": 1,
+      "tracks": [
+        "dim-512"
+      ]
+    },
+    {
+      "program_sha256": "fc1cdd5a47ee2c264d2f5a195df48dcf9063e39129f2b4f01a030b4adcef61cb",
+      "program_bytes": 20560,
+      "solvers": [
+        "hashsmasher420"
+      ],
+      "tracks": [
+        "dim-36"
+      ],
+      "submission_count": 1
+    },
+    {
+      "program_sha256": "ffc4edef86c04b0b4a91461235f70e84c841f05a06c49a72bdecfd9ef974791a",
+      "family": "integer-lll-delta34-dim256",
+      "description": "Deterministic exact integer Bareiss LLL through dim-256 with WideInput/WideOutput multi-limb ABI (delta = 3/4, gamma = 2^64, 14248 bytes)",
+      "program_bytes": 14248,
+      "submission_count": 1,
+      "tracks": [
+        "dim-256"
       ]
     }
   ],
@@ -33945,6 +34838,897 @@
         "S": 470792768.0,
         "gamma": 3.128
       }
+    },
+    {
+      "submission_id": "89f5666f-6896-4955-8049-239f58b7faf2",
+      "benchmark_id": "422469a6-1d47-4cc1-b048-e4d6161c95c5",
+      "track": "dim-8",
+      "status": "accepted",
+      "promotion_status": "pareto-frontier",
+      "created_at": "2026-12-15T04:26:57.058Z",
+      "evaluated_at": "2026-12-15T09:25:48.200208+00:00",
+      "evaluated_commit": "b54e4c95de09fc469303da5a17fc676a4cd74fd3",
+      "evaluation_source_ref": "16065ff4045be6e7aee5fdfada67e8c23d1b4a9b",
+      "solver": "Holindauer",
+      "artifact_hashes": {
+        "program_sha256": "6d017b9fb60434f427a71a36037ec0a2a8f0007348c4bbb7de8eb66202a3cd09",
+        "source_sha256": "f2a85ee04378416012f59099a8f8e300c02aee1636222f42dd9433fd028454cf",
+        "trusted_sha256": "0f22b4da5acb7967b5e3f60eaaca68c3a89aba6d3de4d5225c4ffd13a589faa4",
+        "artifact_source_sha256": "4602836741f8fffe16ae9157eea2b9a78e476e89ef828cb7607eec809101aec1",
+        "reference_source_sha256": "63462e13b2498d42fc7fa5bb732f3ff1d3ddc9ea5afde44e7a00b0b4dbd4571a"
+      },
+      "metrics_exact": {
+        "W_exact": "851013412958200547",
+        "S_exact": "44120224",
+        "gamma_exact": "202378265/119486648",
+        "gamma_num": "202378265",
+        "gamma_den": "119486648",
+        "program_bytes": 13972
+      },
+      "metrics_float64": {
+        "W": 8.510134129582006e+17,
+        "S": 44120224.0,
+        "gamma": 1.6937312108713602
+      }
+    },
+    {
+      "submission_id": "df7dced3-3c71-48da-b4f7-8682bdca36c7",
+      "benchmark_id": "422469a6-1d47-4cc1-b048-e4d6161c95c5",
+      "track": "dim-8",
+      "status": "accepted",
+      "promotion_status": "pareto-frontier",
+      "created_at": "2026-12-15T08:58:08.076Z",
+      "evaluated_at": "2026-12-15T10:07:15.31819+00:00",
+      "evaluated_commit": "03af472b0dbd0b9a8f3e0e71c73b1ff33c965c72",
+      "evaluation_source_ref": "16065ff4045be6e7aee5fdfada67e8c23d1b4a9b",
+      "solver": "phileigenlabs",
+      "artifact_hashes": {
+        "program_sha256": "bb70da863977c55e68266540ec381468e3ef958e0fee815c0b2b137e54522468",
+        "source_sha256": "b8bc215d725cae7ffc7ab5546109bbe934b727e6065f05c94705109b3faadf88",
+        "trusted_sha256": "0f22b4da5acb7967b5e3f60eaaca68c3a89aba6d3de4d5225c4ffd13a589faa4",
+        "artifact_source_sha256": "f37bf78ff54357e6c48641c363d766dfdd08793fa8415938eeffc0a7f4efa57a",
+        "reference_source_sha256": "9e3434121d47aec6723c5348ccae16d94c331468cb7453fd7bf7b5c46a3d99e3"
+      },
+      "metrics_exact": {
+        "W_exact": "215930968355517",
+        "S_exact": "44120224",
+        "gamma_exact": "65536/1",
+        "gamma_num": "65536",
+        "gamma_den": "1",
+        "program_bytes": 13972
+      },
+      "metrics_float64": {
+        "W": 215930968355517.0,
+        "S": 44120224.0,
+        "gamma": 65536.0
+      }
+    },
+    {
+      "submission_id": "c5685d06-8bf5-4748-82ad-b767ee4a4142",
+      "benchmark_id": "422469a6-1d47-4cc1-b048-e4d6161c95c5",
+      "track": "dim-8",
+      "status": "accepted",
+      "promotion_status": "pareto-frontier",
+      "created_at": "2026-12-15T16:35:24.203Z",
+      "evaluated_at": "2026-12-15T17:00:26.480393+00:00",
+      "evaluated_commit": "30493a4cdf68cdcb8c22c4b02dfefe9a150a139a",
+      "evaluation_source_ref": "16065ff4045be6e7aee5fdfada67e8c23d1b4a9b",
+      "solver": "hashsmasher420",
+      "model": "Gemini 4 Carbon",
+      "harness": "Antigravity",
+      "artifact_hashes": {
+        "program_sha256": "489eeacfffd813a46cf5bbdb5bd6019fea70baa789353bc3d5e1cdf48e51bef5",
+        "source_sha256": "d3b4a0574e3d923066cf53df594b59473796ede62871638fbb339a16f681efb8",
+        "trusted_sha256": "0f22b4da5acb7967b5e3f60eaaca68c3a89aba6d3de4d5225c4ffd13a589faa4",
+        "artifact_source_sha256": "1d9f17c5c6a87131085eb1d122814b9116c7ba83f562ac0f3b8966b4335bbffc",
+        "reference_source_sha256": "1090a3a9af7993dfcdbbaf7a31db32b9f635f93d357a9ce0867e75e2fb65efcd"
+      },
+      "metrics_exact": {
+        "W_exact": "3172102407037965178624",
+        "S_exact": "469968448",
+        "gamma_exact": "2019/1000",
+        "gamma_num": "2019",
+        "gamma_den": "1000",
+        "program_bytes": 20344
+      },
+      "metrics_float64": {
+        "W": 3.172102407037965e+21,
+        "S": 469968448.0,
+        "gamma": 2.019
+      }
+    },
+    {
+      "submission_id": "78c198ca-0bf4-4508-8c49-7a331f4a8744",
+      "benchmark_id": "802b8a27-3916-42ba-b377-a62f4721424e",
+      "track": "dim-12",
+      "status": "accepted",
+      "promotion_status": "pareto-frontier",
+      "created_at": "2026-12-15T04:26:58.902Z",
+      "evaluated_at": "2026-12-15T09:24:22.535568+00:00",
+      "evaluated_commit": "e718e8906e09bb81649ac2116f8d0c171e4c2d84",
+      "evaluation_source_ref": "16065ff4045be6e7aee5fdfada67e8c23d1b4a9b",
+      "solver": "Holindauer",
+      "artifact_hashes": {
+        "program_sha256": "6d017b9fb60434f427a71a36037ec0a2a8f0007348c4bbb7de8eb66202a3cd09",
+        "source_sha256": "02bc434fabb9e70f30b84b40579b6c2047565ae74c7598a7abc884c08d839628",
+        "trusted_sha256": "0f22b4da5acb7967b5e3f60eaaca68c3a89aba6d3de4d5225c4ffd13a589faa4",
+        "artifact_source_sha256": "4602836741f8fffe16ae9157eea2b9a78e476e89ef828cb7607eec809101aec1",
+        "reference_source_sha256": "dcdd0f1fcaed27448fa6fcfe24b0924a4382336655ce3163d93ce05d64916490"
+      },
+      "metrics_exact": {
+        "W_exact": "851013412958200547",
+        "S_exact": "44120224",
+        "gamma_exact": "216818302/94729047",
+        "gamma_num": "216818302",
+        "gamma_den": "94729047",
+        "program_bytes": 13972
+      },
+      "metrics_float64": {
+        "W": 8.510134129582006e+17,
+        "S": 44120224.0,
+        "gamma": 2.288825960636973
+      }
+    },
+    {
+      "submission_id": "8b054bd0-53cb-4d17-8cd1-cf75dbd6e6f8",
+      "benchmark_id": "802b8a27-3916-42ba-b377-a62f4721424e",
+      "track": "dim-12",
+      "status": "accepted",
+      "promotion_status": "pareto-frontier",
+      "created_at": "2026-12-15T08:58:13.534Z",
+      "evaluated_at": "2026-12-15T10:02:17.156836+00:00",
+      "evaluated_commit": "47e51bf2a9235b60d9a702921df8041bde938253",
+      "evaluation_source_ref": "16065ff4045be6e7aee5fdfada67e8c23d1b4a9b",
+      "solver": "phileigenlabs",
+      "artifact_hashes": {
+        "program_sha256": "bb70da863977c55e68266540ec381468e3ef958e0fee815c0b2b137e54522468",
+        "source_sha256": "6aa45592741d853fef91c268df756b912c5bd98c87f7d9c57786e5e8654d9d0a",
+        "trusted_sha256": "0f22b4da5acb7967b5e3f60eaaca68c3a89aba6d3de4d5225c4ffd13a589faa4",
+        "artifact_source_sha256": "f37bf78ff54357e6c48641c363d766dfdd08793fa8415938eeffc0a7f4efa57a",
+        "reference_source_sha256": "3d952dad24abc9e7bfb33c525575af1392eceb1bb4cb642f60ced385c1ec32ef"
+      },
+      "metrics_exact": {
+        "W_exact": "215930968355517",
+        "S_exact": "44120224",
+        "gamma_exact": "65536/1",
+        "gamma_num": "65536",
+        "gamma_den": "1",
+        "program_bytes": 13972
+      },
+      "metrics_float64": {
+        "W": 215930968355517.0,
+        "S": 44120224.0,
+        "gamma": 65536.0
+      }
+    },
+    {
+      "submission_id": "821846be-18ee-4696-9fda-df5fa8e0882a",
+      "benchmark_id": "52826674-2880-4898-bd1d-867d683e631e",
+      "track": "dim-16",
+      "status": "accepted",
+      "promotion_status": "pareto-frontier",
+      "created_at": "2026-12-15T04:27:00.704Z",
+      "evaluated_at": "2026-12-15T09:24:16.581187+00:00",
+      "evaluated_commit": "37d1d519726567bf889876b0457ef5e7076709a9",
+      "evaluation_source_ref": "16065ff4045be6e7aee5fdfada67e8c23d1b4a9b",
+      "solver": "Holindauer",
+      "artifact_hashes": {
+        "program_sha256": "6d017b9fb60434f427a71a36037ec0a2a8f0007348c4bbb7de8eb66202a3cd09",
+        "source_sha256": "20be2effe7fdf061803f9e04129060691cd48d719f6ef11deec75bf587f4ead8",
+        "trusted_sha256": "0f22b4da5acb7967b5e3f60eaaca68c3a89aba6d3de4d5225c4ffd13a589faa4",
+        "artifact_source_sha256": "4602836741f8fffe16ae9157eea2b9a78e476e89ef828cb7607eec809101aec1",
+        "reference_source_sha256": "099737db5364148af7b8690149c475bed0bac3122f89ebccf84c89c6a8ab987d"
+      },
+      "metrics_exact": {
+        "W_exact": "851013412958200547",
+        "S_exact": "44120224",
+        "gamma_exact": "3278560231/1059990848",
+        "gamma_num": "3278560231",
+        "gamma_den": "1059990848",
+        "program_bytes": 13972
+      },
+      "metrics_float64": {
+        "W": 8.510134129582006e+17,
+        "S": 44120224.0,
+        "gamma": 3.093008054914829
+      }
+    },
+    {
+      "submission_id": "aea9560f-fb4b-45ed-83e2-0a486053f27d",
+      "benchmark_id": "52826674-2880-4898-bd1d-867d683e631e",
+      "track": "dim-16",
+      "status": "accepted",
+      "promotion_status": "pareto-frontier",
+      "created_at": "2026-12-15T08:58:19.071Z",
+      "evaluated_at": "2026-12-15T10:04:50.074262+00:00",
+      "evaluated_commit": "c33b8f55f29d20d3368b058c29141dbe29faa10d",
+      "evaluation_source_ref": "16065ff4045be6e7aee5fdfada67e8c23d1b4a9b",
+      "solver": "phileigenlabs",
+      "artifact_hashes": {
+        "program_sha256": "bb70da863977c55e68266540ec381468e3ef958e0fee815c0b2b137e54522468",
+        "source_sha256": "0563f37a92f3591795bb36905de5c6b6a0b5ea0a0bb311eb00ada12f99496e4f",
+        "trusted_sha256": "0f22b4da5acb7967b5e3f60eaaca68c3a89aba6d3de4d5225c4ffd13a589faa4",
+        "artifact_source_sha256": "f37bf78ff54357e6c48641c363d766dfdd08793fa8415938eeffc0a7f4efa57a",
+        "reference_source_sha256": "0b4e4b865cbf55820652ae5a3ecdce561031cd3b9228fc3bd89d23fc2db04c49"
+      },
+      "metrics_exact": {
+        "W_exact": "215930968355517",
+        "S_exact": "44120224",
+        "gamma_exact": "65536/1",
+        "gamma_num": "65536",
+        "gamma_den": "1",
+        "program_bytes": 13972
+      },
+      "metrics_float64": {
+        "W": 215930968355517.0,
+        "S": 44120224.0,
+        "gamma": 65536.0
+      }
+    },
+    {
+      "submission_id": "28187aab-9cce-41c1-8d60-32a952cbcde2",
+      "benchmark_id": "cc93a0fe-ef72-4d6e-970b-89b1e47fa47d",
+      "track": "dim-20",
+      "status": "accepted",
+      "promotion_status": "pareto-frontier",
+      "created_at": "2026-12-15T04:27:02.570Z",
+      "evaluated_at": "2026-12-15T09:25:26.276116+00:00",
+      "evaluated_commit": "263a1e9e78d23fd8ab747abf6a8bc71fab955007",
+      "evaluation_source_ref": "16065ff4045be6e7aee5fdfada67e8c23d1b4a9b",
+      "solver": "Holindauer",
+      "artifact_hashes": {
+        "program_sha256": "6d017b9fb60434f427a71a36037ec0a2a8f0007348c4bbb7de8eb66202a3cd09",
+        "source_sha256": "3ff6e1e9a1f8f0fe3d25f03ee741149804b5dd9b01689e48cabd073223122837",
+        "trusted_sha256": "0f22b4da5acb7967b5e3f60eaaca68c3a89aba6d3de4d5225c4ffd13a589faa4",
+        "artifact_source_sha256": "4602836741f8fffe16ae9157eea2b9a78e476e89ef828cb7607eec809101aec1",
+        "reference_source_sha256": "335ba8a5d72f9a06e146701f930ff31a92469f3e1c24bdf0990c55068d68e39f"
+      },
+      "metrics_exact": {
+        "W_exact": "851013412958200547",
+        "S_exact": "44120224",
+        "gamma_exact": "175870089/42076795",
+        "gamma_num": "175870089",
+        "gamma_den": "42076795",
+        "program_bytes": 13972
+      },
+      "metrics_float64": {
+        "W": 8.510134129582006e+17,
+        "S": 44120224.0,
+        "gamma": 4.179740614749769
+      }
+    },
+    {
+      "submission_id": "f893125a-0043-41ff-84f9-6e3f4a16b427",
+      "benchmark_id": "cc93a0fe-ef72-4d6e-970b-89b1e47fa47d",
+      "track": "dim-20",
+      "status": "accepted",
+      "promotion_status": "pareto-frontier",
+      "created_at": "2026-12-15T08:58:24.215Z",
+      "evaluated_at": "2026-12-15T10:05:17.698866+00:00",
+      "evaluated_commit": "0f55ad74357dea8f455f417ba072aaeff508b5de",
+      "evaluation_source_ref": "16065ff4045be6e7aee5fdfada67e8c23d1b4a9b",
+      "solver": "phileigenlabs",
+      "artifact_hashes": {
+        "program_sha256": "bb70da863977c55e68266540ec381468e3ef958e0fee815c0b2b137e54522468",
+        "source_sha256": "5215118782d92c8354948573a0f86e96571e8f1de4da067f2dfdaec942f355b8",
+        "trusted_sha256": "0f22b4da5acb7967b5e3f60eaaca68c3a89aba6d3de4d5225c4ffd13a589faa4",
+        "artifact_source_sha256": "f37bf78ff54357e6c48641c363d766dfdd08793fa8415938eeffc0a7f4efa57a",
+        "reference_source_sha256": "c7db1884e05e1b9417bfb83a17338e0ba40b5e94c53c2dc289c779c975e901ab"
+      },
+      "metrics_exact": {
+        "W_exact": "215930968355517",
+        "S_exact": "44120224",
+        "gamma_exact": "65536/1",
+        "gamma_num": "65536",
+        "gamma_den": "1",
+        "program_bytes": 13972
+      },
+      "metrics_float64": {
+        "W": 215930968355517.0,
+        "S": 44120224.0,
+        "gamma": 65536.0
+      }
+    },
+    {
+      "submission_id": "6a6f808f-5172-468f-be0e-dc003381eab0",
+      "benchmark_id": "cc93a0fe-ef72-4d6e-970b-89b1e47fa47d",
+      "track": "dim-20",
+      "status": "accepted",
+      "promotion_status": "pareto-frontier",
+      "created_at": "2026-12-15T16:35:32.119Z",
+      "evaluated_at": "2026-12-15T16:51:25.940984+00:00",
+      "evaluated_commit": "08165489bfa0d40dead5fbc766dd91186d6ae923",
+      "evaluation_source_ref": "16065ff4045be6e7aee5fdfada67e8c23d1b4a9b",
+      "solver": "hashsmasher420",
+      "model": "Gemini 4 Carbon",
+      "harness": "Antigravity",
+      "artifact_hashes": {
+        "program_sha256": "1741b99f019608a559a9e0930f87440acc4b915e80bb8be4ce8ba7bb32a205ac",
+        "source_sha256": "d155c4ab316cf60cf304b0c7ac26b424e24f1f475dfc2e204e443d67e9b24f0b",
+        "trusted_sha256": "0f22b4da5acb7967b5e3f60eaaca68c3a89aba6d3de4d5225c4ffd13a589faa4",
+        "artifact_source_sha256": "880296965b0ce02c9890c431e0196a06e5a7761667a6cd09fe50494802122472",
+        "reference_source_sha256": "0492f037a27b5b7f60b65544c69f0bf8bca414cdff6ec772729c80b2d3dd0c9e"
+      },
+      "metrics_exact": {
+        "W_exact": "368019731670200170941143197",
+        "S_exact": "5860249280",
+        "gamma_exact": "2907/1000",
+        "gamma_num": "2907",
+        "gamma_den": "1000",
+        "program_bytes": 20560
+      },
+      "metrics_float64": {
+        "W": 3.6801973167020014e+26,
+        "S": 5860249280.0,
+        "gamma": 2.907
+      }
+    },
+    {
+      "submission_id": "af16f61b-f5b2-4da6-a524-6509d3817e32",
+      "benchmark_id": "cc93a0fe-ef72-4d6e-970b-89b1e47fa47d",
+      "track": "dim-20",
+      "status": "accepted",
+      "promotion_status": "pareto-frontier",
+      "created_at": "2026-12-15T17:01:08.682Z",
+      "evaluated_at": "2026-12-15T17:16:55.675153+00:00",
+      "evaluated_commit": "25a904e1bcfc0d228069b3ce14d4d710286d08d0",
+      "evaluation_source_ref": "16065ff4045be6e7aee5fdfada67e8c23d1b4a9b",
+      "solver": "hashsmasher420",
+      "model": "Gemini 4 Carbon",
+      "harness": "Antigravity",
+      "artifact_hashes": {
+        "program_sha256": "6d4f1e549368c0ca6e5866a79baec3033312f0f474149a21325cdcc7a1e43099",
+        "source_sha256": "4999a13e4aee4e8d5ea19419d837315edfae70ef885cb00d00e49b714f1b35a2",
+        "trusted_sha256": "0f22b4da5acb7967b5e3f60eaaca68c3a89aba6d3de4d5225c4ffd13a589faa4",
+        "artifact_source_sha256": "200699c220b463d2259230870f575939a8e64ef41cb0b2962d25746238af4f6b",
+        "reference_source_sha256": "88a794dc086709902acaade342aaf2261be71c522513398850bc73d98b48d1a5"
+      },
+      "metrics_exact": {
+        "W_exact": "366442101518860065382325029",
+        "S_exact": "5857743296",
+        "gamma_exact": "3329/1000",
+        "gamma_num": "3329",
+        "gamma_den": "1000",
+        "program_bytes": 20560
+      },
+      "metrics_float64": {
+        "W": 3.664421015188601e+26,
+        "S": 5857743296.0,
+        "gamma": 3.329
+      }
+    },
+    {
+      "submission_id": "9423d516-2bb4-458e-8ed6-4ff439c43a25",
+      "benchmark_id": "e8976d41-8810-4322-bedb-9f0c0dfefce2",
+      "track": "dim-24",
+      "status": "accepted",
+      "promotion_status": "pareto-frontier",
+      "created_at": "2026-12-15T04:27:04.367Z",
+      "evaluated_at": "2026-12-15T09:25:42.885751+00:00",
+      "evaluated_commit": "83ef27c9a0387ac465f0f67942149a7c013bd1df",
+      "evaluation_source_ref": "16065ff4045be6e7aee5fdfada67e8c23d1b4a9b",
+      "solver": "Holindauer",
+      "artifact_hashes": {
+        "program_sha256": "6d017b9fb60434f427a71a36037ec0a2a8f0007348c4bbb7de8eb66202a3cd09",
+        "source_sha256": "284fed8d3812caad436bff30fa7e694a9e6cdfe4b9aaa971a31433c005bed953",
+        "trusted_sha256": "0f22b4da5acb7967b5e3f60eaaca68c3a89aba6d3de4d5225c4ffd13a589faa4",
+        "artifact_source_sha256": "4602836741f8fffe16ae9157eea2b9a78e476e89ef828cb7607eec809101aec1",
+        "reference_source_sha256": "0b0f4d9918c0a3f7247e4b3fce787ae9bcfd872d73bc187771b61fbea09bc3d8"
+      },
+      "metrics_exact": {
+        "W_exact": "851013412958200547",
+        "S_exact": "44120224",
+        "gamma_exact": "718371545/127183716",
+        "gamma_num": "718371545",
+        "gamma_den": "127183716",
+        "program_bytes": 13972
+      },
+      "metrics_float64": {
+        "W": 8.510134129582006e+17,
+        "S": 44120224.0,
+        "gamma": 5.648298128040228
+      }
+    },
+    {
+      "submission_id": "e8504f39-74db-4862-8a06-fa4a6e154448",
+      "benchmark_id": "e8976d41-8810-4322-bedb-9f0c0dfefce2",
+      "track": "dim-24",
+      "status": "accepted",
+      "promotion_status": "pareto-frontier",
+      "created_at": "2026-12-15T08:58:29.125Z",
+      "evaluated_at": "2026-12-15T10:02:22.990176+00:00",
+      "evaluated_commit": "2777aa581041493da81a280dfe6c0ce35ad4f33f",
+      "evaluation_source_ref": "16065ff4045be6e7aee5fdfada67e8c23d1b4a9b",
+      "solver": "phileigenlabs",
+      "artifact_hashes": {
+        "program_sha256": "bb70da863977c55e68266540ec381468e3ef958e0fee815c0b2b137e54522468",
+        "source_sha256": "8c0840d52e32a7e3e5668a60affb7b0e3ce870d42da12de94d23b1310af9ca6b",
+        "trusted_sha256": "0f22b4da5acb7967b5e3f60eaaca68c3a89aba6d3de4d5225c4ffd13a589faa4",
+        "artifact_source_sha256": "f37bf78ff54357e6c48641c363d766dfdd08793fa8415938eeffc0a7f4efa57a",
+        "reference_source_sha256": "0db8f192ae94995a7eb6358308490e0bcf33a3a481f7c18bb50301b45ae56baf"
+      },
+      "metrics_exact": {
+        "W_exact": "215930968355517",
+        "S_exact": "44120224",
+        "gamma_exact": "65536/1",
+        "gamma_num": "65536",
+        "gamma_den": "1",
+        "program_bytes": 13972
+      },
+      "metrics_float64": {
+        "W": 215930968355517.0,
+        "S": 44120224.0,
+        "gamma": 65536.0
+      }
+    },
+    {
+      "submission_id": "a9c7f41d-3ae7-40e3-9e48-c9d90a84e5c3",
+      "benchmark_id": "e8976d41-8810-4322-bedb-9f0c0dfefce2",
+      "track": "dim-24",
+      "status": "accepted",
+      "promotion_status": "pareto-frontier",
+      "created_at": "2026-12-15T16:42:01.290Z",
+      "evaluated_at": "2026-12-15T17:01:55.481386+00:00",
+      "evaluated_commit": "3d8a6161a86c8d96449fadb815c666ff377b2751",
+      "evaluation_source_ref": "16065ff4045be6e7aee5fdfada67e8c23d1b4a9b",
+      "solver": "hashsmasher420",
+      "model": "Gemini 4 Carbon",
+      "harness": "Antigravity",
+      "artifact_hashes": {
+        "program_sha256": "42b46555900a3e4dadc15158d2dc5d98e7ca6146d790101f43dab83123837cb5",
+        "source_sha256": "3e667b900627e3d82a85f7d52078376acf3f432aa405a56424434f205fbb0059",
+        "trusted_sha256": "0f22b4da5acb7967b5e3f60eaaca68c3a89aba6d3de4d5225c4ffd13a589faa4",
+        "artifact_source_sha256": "703bb86c82fd4b3608ecf3f5e7aa6841d7960b6de13e2de3dc8d2f1d1585bf11",
+        "reference_source_sha256": "57543816f6bc3cc06537463dcd5d810da9b86ef53b3a705dfe11592536fa83c5"
+      },
+      "metrics_exact": {
+        "W_exact": "554393136504396678511583332",
+        "S_exact": "5855951424",
+        "gamma_exact": "702/125",
+        "gamma_num": "702",
+        "gamma_den": "125",
+        "program_bytes": 20560
+      },
+      "metrics_float64": {
+        "W": 5.543931365043967e+26,
+        "S": 5855951424.0,
+        "gamma": 5.616
+      }
+    },
+    {
+      "submission_id": "4df9427a-a876-484b-ae3b-526c0cd6b4fc",
+      "benchmark_id": "2793c2a9-34ab-4fff-8b8b-94be0211d026",
+      "track": "dim-28",
+      "status": "accepted",
+      "promotion_status": "pareto-frontier",
+      "created_at": "2026-12-15T04:27:06.159Z",
+      "evaluated_at": "2026-12-15T09:25:41.254844+00:00",
+      "evaluated_commit": "58dc539d5bba610c35300db20653d1ed356c30f6",
+      "evaluation_source_ref": "16065ff4045be6e7aee5fdfada67e8c23d1b4a9b",
+      "solver": "Holindauer",
+      "artifact_hashes": {
+        "program_sha256": "6d017b9fb60434f427a71a36037ec0a2a8f0007348c4bbb7de8eb66202a3cd09",
+        "source_sha256": "b0f068516bd04cf1c3e48956e82ba12e14c5b4bd0e7490289b11b36882006280",
+        "trusted_sha256": "0f22b4da5acb7967b5e3f60eaaca68c3a89aba6d3de4d5225c4ffd13a589faa4",
+        "artifact_source_sha256": "4602836741f8fffe16ae9157eea2b9a78e476e89ef828cb7607eec809101aec1",
+        "reference_source_sha256": "289e4ff4707a0e1b0be67283cd3bb356e082550837b7c5ec6b51dea46ebb0e27"
+      },
+      "metrics_exact": {
+        "W_exact": "851013412958200547",
+        "S_exact": "44120224",
+        "gamma_exact": "709800437/92993024",
+        "gamma_num": "709800437",
+        "gamma_den": "92993024",
+        "program_bytes": 13972
+      },
+      "metrics_float64": {
+        "W": 8.510134129582006e+17,
+        "S": 44120224.0,
+        "gamma": 7.632835308162471
+      }
+    },
+    {
+      "submission_id": "b6830003-80e2-40b3-8fd4-50ac69090c8a",
+      "benchmark_id": "2793c2a9-34ab-4fff-8b8b-94be0211d026",
+      "track": "dim-28",
+      "status": "accepted",
+      "promotion_status": "pareto-frontier",
+      "created_at": "2026-12-15T08:58:34.056Z",
+      "evaluated_at": "2026-12-15T10:03:00.710253+00:00",
+      "evaluated_commit": "5c6df21fd76e71b466bd0f439b765b46322fa95f",
+      "evaluation_source_ref": "16065ff4045be6e7aee5fdfada67e8c23d1b4a9b",
+      "solver": "phileigenlabs",
+      "artifact_hashes": {
+        "program_sha256": "bb70da863977c55e68266540ec381468e3ef958e0fee815c0b2b137e54522468",
+        "source_sha256": "a77d814df84dcd723589ad5625ca87a7e6617dd23ac2fc62d54e4ec64d3eba11",
+        "trusted_sha256": "0f22b4da5acb7967b5e3f60eaaca68c3a89aba6d3de4d5225c4ffd13a589faa4",
+        "artifact_source_sha256": "f37bf78ff54357e6c48641c363d766dfdd08793fa8415938eeffc0a7f4efa57a",
+        "reference_source_sha256": "e270c9e417899779fe3cb705c0bb15584ed1f4bf01ed97bc1ea32060bc83065a"
+      },
+      "metrics_exact": {
+        "W_exact": "215930968355517",
+        "S_exact": "44120224",
+        "gamma_exact": "65536/1",
+        "gamma_num": "65536",
+        "gamma_den": "1",
+        "program_bytes": 13972
+      },
+      "metrics_float64": {
+        "W": 215930968355517.0,
+        "S": 44120224.0,
+        "gamma": 65536.0
+      }
+    },
+    {
+      "submission_id": "f94c324e-7725-4558-8dc4-cdc696c9d7d1",
+      "benchmark_id": "2793c2a9-34ab-4fff-8b8b-94be0211d026",
+      "track": "dim-28",
+      "status": "accepted",
+      "promotion_status": "pareto-frontier",
+      "created_at": "2026-12-15T16:35:34.818Z",
+      "evaluated_at": "2026-12-15T16:53:30.849871+00:00",
+      "evaluated_commit": "a378706b9dfa15e9a7b3a6062823c32f20cfc84d",
+      "evaluation_source_ref": "16065ff4045be6e7aee5fdfada67e8c23d1b4a9b",
+      "solver": "hashsmasher420",
+      "model": "Gemini 4 Carbon",
+      "harness": "Antigravity",
+      "artifact_hashes": {
+        "program_sha256": "af12548652beac1de603174b32e21b4bb3cd63619205da01e8d208e60682c3fe",
+        "source_sha256": "e69d75af0ec0e87a2c027bf445c57f0d27d7fe901761e4aefb2b9b059f37db14",
+        "trusted_sha256": "0f22b4da5acb7967b5e3f60eaaca68c3a89aba6d3de4d5225c4ffd13a589faa4",
+        "artifact_source_sha256": "05c8bda90df3966b9ec5b30c87c2560d6ce7825a4e8747e729804d031a58c13b",
+        "reference_source_sha256": "dd9000a4b517ac6406e6702e5182679028cce4ae074ad0321053ad05379a02d1"
+      },
+      "metrics_exact": {
+        "W_exact": "819452314777550101523899487",
+        "S_exact": "5856171968",
+        "gamma_exact": "1507/200",
+        "gamma_num": "1507",
+        "gamma_den": "200",
+        "program_bytes": 20560
+      },
+      "metrics_float64": {
+        "W": 8.194523147775501e+26,
+        "S": 5856171968.0,
+        "gamma": 7.535
+      }
+    },
+    {
+      "submission_id": "c932373e-d982-479e-8cb1-99964f72f345",
+      "benchmark_id": "5c29a5e4-bd14-4a9f-8149-ed6bdbf1e6db",
+      "track": "dim-32",
+      "status": "accepted",
+      "promotion_status": "pareto-frontier",
+      "created_at": "2026-12-15T08:58:39.279Z",
+      "evaluated_at": "2026-12-15T10:03:13.385952+00:00",
+      "evaluated_commit": "0b7bd671d025a1471cbfa6b823119ed11edaaaf6",
+      "evaluation_source_ref": "16065ff4045be6e7aee5fdfada67e8c23d1b4a9b",
+      "solver": "phileigenlabs",
+      "artifact_hashes": {
+        "program_sha256": "bb70da863977c55e68266540ec381468e3ef958e0fee815c0b2b137e54522468",
+        "source_sha256": "464041cb2d00f6c6b59bdbb7a62d52d1c78388c016af12b6adcd27fa461867da",
+        "trusted_sha256": "0f22b4da5acb7967b5e3f60eaaca68c3a89aba6d3de4d5225c4ffd13a589faa4",
+        "artifact_source_sha256": "f37bf78ff54357e6c48641c363d766dfdd08793fa8415938eeffc0a7f4efa57a",
+        "reference_source_sha256": "76195e0d6eca6b496183cdf00341ba8f37a3419b91c101af6234f889862bc014"
+      },
+      "metrics_exact": {
+        "W_exact": "215930968355517",
+        "S_exact": "44120224",
+        "gamma_exact": "65536/1",
+        "gamma_num": "65536",
+        "gamma_den": "1",
+        "program_bytes": 13972
+      },
+      "metrics_float64": {
+        "W": 215930968355517.0,
+        "S": 44120224.0,
+        "gamma": 65536.0
+      }
+    },
+    {
+      "submission_id": "a2713748-bee4-4f95-a57d-f1d5627f89c7",
+      "benchmark_id": "5c29a5e4-bd14-4a9f-8149-ed6bdbf1e6db",
+      "track": "dim-32",
+      "status": "accepted",
+      "promotion_status": "pareto-frontier",
+      "created_at": "2026-12-15T16:35:37.206Z",
+      "evaluated_at": "2026-12-15T16:51:33.501744+00:00",
+      "evaluated_commit": "82d48c6bf3684884580e369fac2db15e8eb99471",
+      "evaluation_source_ref": "16065ff4045be6e7aee5fdfada67e8c23d1b4a9b",
+      "solver": "hashsmasher420",
+      "model": "Gemini 4 Carbon",
+      "harness": "Antigravity",
+      "artifact_hashes": {
+        "program_sha256": "748c57b13f6fb9590a0e325d2392d7ae649bfb3514df7a10a592bf45c4403db4",
+        "source_sha256": "de5b96fbc21dcab66bd94eadbb28818d96aee97d962db2b1abe7b7567c7b53b6",
+        "trusted_sha256": "0f22b4da5acb7967b5e3f60eaaca68c3a89aba6d3de4d5225c4ffd13a589faa4",
+        "artifact_source_sha256": "1de123d7fb668b203744638cf339ada0afa701493193839bb591f6919b5280ee",
+        "reference_source_sha256": "5ef2a5c349472bc33d855f8c73cd77c9ea5deb01e74a40ac8408e8f5409dd72e"
+      },
+      "metrics_exact": {
+        "W_exact": "1272819528795066274508581887",
+        "S_exact": "5856394560",
+        "gamma_exact": "253/25",
+        "gamma_num": "253",
+        "gamma_den": "25",
+        "program_bytes": 20560
+      },
+      "metrics_float64": {
+        "W": 1.2728195287950662e+27,
+        "S": 5856394560.0,
+        "gamma": 10.12
+      }
+    },
+    {
+      "submission_id": "79b4eb54-fdc8-4d66-99df-c2e46a752622",
+      "benchmark_id": "5c29a5e4-bd14-4a9f-8149-ed6bdbf1e6db",
+      "track": "dim-32",
+      "status": "accepted",
+      "promotion_status": "pareto-frontier",
+      "created_at": "2026-12-15T17:01:26.657Z",
+      "evaluated_at": "2026-12-15T17:14:27.481415+00:00",
+      "evaluated_commit": "dde8425fa861c837118f6c0e22229808c7edfcd3",
+      "evaluation_source_ref": "16065ff4045be6e7aee5fdfada67e8c23d1b4a9b",
+      "solver": "hashsmasher420",
+      "model": "Gemini 4 Carbon",
+      "harness": "Antigravity",
+      "artifact_hashes": {
+        "program_sha256": "6c5d256e7fd76d80d3aa89d7daa0268533ace514b1881474525be17401cc3b8c",
+        "source_sha256": "027420f896e35e61bc9c3b221957e269eed119cddcec80ca46c3a5e11ad41ea8",
+        "trusted_sha256": "0f22b4da5acb7967b5e3f60eaaca68c3a89aba6d3de4d5225c4ffd13a589faa4",
+        "artifact_source_sha256": "9b160211576a14183935180f7aa5c50828f98544615d5db51cdecd6db52026df",
+        "reference_source_sha256": "07b463f9eb905ab07806a19a97a192d8467ae29f8418a631812fce32f1c11c27"
+      },
+      "metrics_exact": {
+        "W_exact": "2977051874976924958025008683",
+        "S_exact": "5854444352",
+        "gamma_exact": "2113/100",
+        "gamma_num": "2113",
+        "gamma_den": "100",
+        "program_bytes": 20560
+      },
+      "metrics_float64": {
+        "W": 2.977051874976925e+27,
+        "S": 5854444352.0,
+        "gamma": 21.13
+      }
+    },
+    {
+      "submission_id": "9b20efb3-efda-479f-9439-336191f7a2be",
+      "benchmark_id": "c1b234ab-f121-4877-ac09-82e41b0c3a9b",
+      "track": "dim-36",
+      "status": "accepted",
+      "promotion_status": "pareto-frontier",
+      "created_at": "2026-12-15T04:27:09.716Z",
+      "evaluated_at": "2026-12-15T09:27:36.163648+00:00",
+      "evaluated_commit": "0bdff0698a0c5f8215d812cdab318534dec2e966",
+      "evaluation_source_ref": "16065ff4045be6e7aee5fdfada67e8c23d1b4a9b",
+      "solver": "Holindauer",
+      "artifact_hashes": {
+        "program_sha256": "6d017b9fb60434f427a71a36037ec0a2a8f0007348c4bbb7de8eb66202a3cd09",
+        "source_sha256": "1d7c387ac38903986cd0109873937d4bacaeda618de7bd5441fc9ee2e6bddee4",
+        "trusted_sha256": "0f22b4da5acb7967b5e3f60eaaca68c3a89aba6d3de4d5225c4ffd13a589faa4",
+        "artifact_source_sha256": "4602836741f8fffe16ae9157eea2b9a78e476e89ef828cb7607eec809101aec1",
+        "reference_source_sha256": "b172c9cab7160c3938e2831fefeac1d093df134bd4519d1938b740981b6d0f48"
+      },
+      "metrics_exact": {
+        "W_exact": "851013412958200547",
+        "S_exact": "44120224",
+        "gamma_exact": "660769465/47405367",
+        "gamma_num": "660769465",
+        "gamma_den": "47405367",
+        "program_bytes": 13972
+      },
+      "metrics_float64": {
+        "W": 8.510134129582006e+17,
+        "S": 44120224.0,
+        "gamma": 13.938705822064408
+      }
+    },
+    {
+      "submission_id": "866f97cd-4981-4fe9-aee2-198aba3456cc",
+      "benchmark_id": "c1b234ab-f121-4877-ac09-82e41b0c3a9b",
+      "track": "dim-36",
+      "status": "accepted",
+      "promotion_status": "pareto-frontier",
+      "created_at": "2026-12-15T16:42:06.224Z",
+      "evaluated_at": "2026-12-15T16:55:47.87303+00:00",
+      "evaluated_commit": "5b5d2cabb13e4b3e185dfaa96dab9ec7b911c5c1",
+      "evaluation_source_ref": "16065ff4045be6e7aee5fdfada67e8c23d1b4a9b",
+      "solver": "hashsmasher420",
+      "model": "Gemini 4 Carbon",
+      "harness": "Antigravity",
+      "artifact_hashes": {
+        "program_sha256": "fc1cdd5a47ee2c264d2f5a195df48dcf9063e39129f2b4f01a030b4adcef61cb",
+        "source_sha256": "d53130f06caef014b8b2df440deeaa08ca67e9ced2b596b662f6a2baf2e79699",
+        "trusted_sha256": "0f22b4da5acb7967b5e3f60eaaca68c3a89aba6d3de4d5225c4ffd13a589faa4",
+        "artifact_source_sha256": "f92f8f5b61c1da6d92ed1ab0aa73210a3018b11d517514fb890099a38d9000d5",
+        "reference_source_sha256": "eb8bf958c1e3ba293c82c87dfe99eeaa5648a8da51aefaf6752d1680969be8f7"
+      },
+      "metrics_exact": {
+        "W_exact": "1868087110982910796603001842",
+        "S_exact": "5856619200",
+        "gamma_exact": "1359/100",
+        "gamma_num": "1359",
+        "gamma_den": "100",
+        "program_bytes": 20560
+      },
+      "metrics_float64": {
+        "W": 1.8680871109829107e+27,
+        "S": 5856619200.0,
+        "gamma": 13.59
+      }
+    },
+    {
+      "submission_id": "a15a7c7e-f7b8-4faf-b467-6916bcb880c8",
+      "benchmark_id": "c1b234ab-f121-4877-ac09-82e41b0c3a9b",
+      "track": "dim-36",
+      "status": "accepted",
+      "promotion_status": "pareto-frontier",
+      "created_at": "2026-12-15T17:01:29.665Z",
+      "evaluated_at": "2026-12-15T17:14:53.449563+00:00",
+      "evaluated_commit": "2d2f9f3725016140dd255962ba6cb1be1865cc43",
+      "evaluation_source_ref": "16065ff4045be6e7aee5fdfada67e8c23d1b4a9b",
+      "solver": "hashsmasher420",
+      "model": "Gemini 4 Carbon",
+      "harness": "Antigravity",
+      "artifact_hashes": {
+        "program_sha256": "2ea885592ed44b7bc60b12a7a47c634652e0f7f2d6b274859915632375697dad",
+        "source_sha256": "7de90a6a788f6d810699906b3ef84357b4bf5afc48a4e94297f7eff2fa695cdb",
+        "trusted_sha256": "0f22b4da5acb7967b5e3f60eaaca68c3a89aba6d3de4d5225c4ffd13a589faa4",
+        "artifact_source_sha256": "f0ad6381fa87a788567cf80c6702e304d67db8471b1fc1f1aaf9b91f6956ceac",
+        "reference_source_sha256": "e2ca5ed8b2cdb81c9256781243586057642f7c908624bf597632b97d91d5b442"
+      },
+      "metrics_exact": {
+        "W_exact": "4310736844689010367327239807",
+        "S_exact": "5854523840",
+        "gamma_exact": "3127/100",
+        "gamma_num": "3127",
+        "gamma_den": "100",
+        "program_bytes": 20560
+      },
+      "metrics_float64": {
+        "W": 4.31073684468901e+27,
+        "S": 5854523840.0,
+        "gamma": 31.27
+      }
+    },
+    {
+      "submission_id": "0a087ffc-987c-49d1-82af-16e3c1790a0d",
+      "benchmark_id": "02fa77d9-02f4-409f-980c-fd02cf717d6f",
+      "track": "dim-64",
+      "status": "accepted",
+      "promotion_status": "pareto-frontier",
+      "created_at": "2026-12-15T04:27:17.321Z",
+      "evaluated_at": "2026-12-15T09:23:52.539649+00:00",
+      "evaluated_commit": "48664844852308b2bb5769cfe2e97e60d8ab92cf",
+      "evaluation_source_ref": "16065ff4045be6e7aee5fdfada67e8c23d1b4a9b",
+      "solver": "Holindauer",
+      "artifact_hashes": {
+        "program_sha256": "45d0bf13539a3ffec50850f6883d60bf9077c25b682ca8528b24966bdf05d36f",
+        "source_sha256": "b570050aec1690340d2850b8aeac1e6b6927a0e90f4cd180c91169a5dd9c9dda",
+        "trusted_sha256": "0f22b4da5acb7967b5e3f60eaaca68c3a89aba6d3de4d5225c4ffd13a589faa4",
+        "artifact_source_sha256": "badbbf88a598a90e76d39360e9dc3e74661f844bf51e8c4aa0a0313d0ffb5302",
+        "reference_source_sha256": "7df973563ad350c1f70b72960eebde30f0fe20fe65e61838c26aa30d97844640"
+      },
+      "metrics_exact": {
+        "W_exact": "516",
+        "S_exact": "272896",
+        "gamma_exact": "145776023991/1",
+        "gamma_num": "145776023991",
+        "gamma_den": "1",
+        "program_bytes": 48
+      },
+      "metrics_float64": {
+        "W": 516.0,
+        "S": 272896.0,
+        "gamma": 145776023991.0
+      }
+    },
+    {
+      "submission_id": "cdacf72d-f633-4ae2-b8a2-ca7a26bc2dab",
+      "benchmark_id": "02fa77d9-02f4-409f-980c-fd02cf717d6f",
+      "track": "dim-64",
+      "status": "accepted",
+      "promotion_status": "pareto-frontier",
+      "created_at": "2026-12-15T16:35:39.866Z",
+      "evaluated_at": "2026-12-15T16:55:56.867165+00:00",
+      "evaluated_commit": "e3b84aaf3465bffa4e2a47f60a71f80b33e40cb5",
+      "evaluation_source_ref": "16065ff4045be6e7aee5fdfada67e8c23d1b4a9b",
+      "solver": "hashsmasher420",
+      "model": "Gemini 4 Carbon",
+      "harness": "Antigravity",
+      "artifact_hashes": {
+        "program_sha256": "33dabc3d1110a8c0da1fc88e5bb5b4b745e300407118ad9c01e4816e9b19c2b1",
+        "source_sha256": "36e5508dc70e570e430f1467482c1307cf6bc11635587bf4b03b7c7d2f0c6b5c",
+        "trusted_sha256": "0f22b4da5acb7967b5e3f60eaaca68c3a89aba6d3de4d5225c4ffd13a589faa4",
+        "artifact_source_sha256": "d4e5e375b43d71053eb0029180cc666d0a049c20845dc8c412574205285cfb7d",
+        "reference_source_sha256": "9ec7011554cd41631d11e890b664239776096fa5751c7660aa3fe5f8abb05701"
+      },
+      "metrics_exact": {
+        "W_exact": "139186764219719338077542251092616",
+        "S_exact": "5876234048",
+        "gamma_exact": "1901/100",
+        "gamma_num": "1901",
+        "gamma_den": "100",
+        "program_bytes": 20560
+      },
+      "metrics_float64": {
+        "W": 1.3918676421971934e+32,
+        "S": 5876234048.0,
+        "gamma": 19.01
+      }
+    },
+    {
+      "submission_id": "5e6762e2-0906-461d-b721-3e3d090e0235",
+      "benchmark_id": "02fa77d9-02f4-409f-980c-fd02cf717d6f",
+      "track": "dim-64",
+      "status": "accepted",
+      "promotion_status": "pareto-frontier",
+      "created_at": "2026-12-15T17:01:33.435Z",
+      "evaluated_at": "2026-12-15T17:16:17.964056+00:00",
+      "evaluated_commit": "80e31fe68d3027ed71fbbf53015821c95d1f0217",
+      "evaluation_source_ref": "16065ff4045be6e7aee5fdfada67e8c23d1b4a9b",
+      "solver": "hashsmasher420",
+      "model": "Gemini 4 Carbon",
+      "harness": "Antigravity",
+      "artifact_hashes": {
+        "program_sha256": "0b0aa5f194bedcf370a027725a5d17c7f3c5d23f86537d5d4522c3bc517d0e32",
+        "source_sha256": "6cca71d2d2087b43ee13bb24aaf0c9657496a0ecfbd534b7eefc76c8f9794556",
+        "trusted_sha256": "0f22b4da5acb7967b5e3f60eaaca68c3a89aba6d3de4d5225c4ffd13a589faa4",
+        "artifact_source_sha256": "4a55abf381e9793dd94801155070f2615dfb1b0938421b6c5b417b8a270b63b2",
+        "reference_source_sha256": "5ae09afe0bff3e7c723ea299d2565385a845cad35aca45ed8b915f8b02aadc25"
+      },
+      "metrics_exact": {
+        "W_exact": "7348500318273567924220472733",
+        "S_exact": "5868797248",
+        "gamma_exact": "686/25",
+        "gamma_num": "686",
+        "gamma_den": "25",
+        "program_bytes": 20560
+      },
+      "metrics_float64": {
+        "W": 7.348500318273568e+27,
+        "S": 5868797248.0,
+        "gamma": 27.44
+      }
+    },
+    {
+      "submission_id": "1aff4c4b-dffc-4931-a7df-567c1038bc61",
+      "benchmark_id": "80916870-9cd1-4f2e-aecc-e6187a93a032",
+      "track": "dim-128",
+      "status": "accepted",
+      "promotion_status": "pareto-frontier",
+      "created_at": "2026-12-15T16:51:21.671Z",
+      "evaluated_at": "2026-12-15T17:05:05.151144+00:00",
+      "evaluated_commit": "4eed5384c370158661af85d11f88ef08f120f0b9",
+      "evaluation_source_ref": "16065ff4045be6e7aee5fdfada67e8c23d1b4a9b",
+      "solver": "hashsmasher420",
+      "model": "Gemini 4 Carbon",
+      "harness": "Antigravity",
+      "artifact_hashes": {
+        "program_sha256": "c105185542491a0e72421ce453956fb36ea89053b5b5cc06c4250061de717983",
+        "source_sha256": "65e74cf27fa5b37b90b0ffa70537fc2d3df706af6a4a15cde18fa1b31b4e2e59",
+        "trusted_sha256": "0f22b4da5acb7967b5e3f60eaaca68c3a89aba6d3de4d5225c4ffd13a589faa4",
+        "artifact_source_sha256": "178878b429b0b3fab073795535c22a7f231f07ee8cebfebfa0fb75dee365d0c9",
+        "reference_source_sha256": "9c0e35b84ed85d116d042c71cdc8c115e39c83ef5c4da3b162220f61e2ac096c"
+      },
+      "metrics_exact": {
+        "W_exact": "13112345726641924555170020219644656",
+        "S_exact": "81228354176",
+        "gamma_exact": "358/1",
+        "gamma_num": "358",
+        "gamma_den": "1",
+        "program_bytes": 21592
+      },
+      "metrics_float64": {
+        "W": 1.3112345726641925e+34,
+        "S": 81228354176.0,
+        "gamma": 358.0
+      }
     }
-  ]
+  ],
+  "challenge_status": "paused",
+  "challenge_paused_at": "2026-12-15T18:40:27.489Z",
+  "upstream_evaluator_note": "Pinned v3 evaluator commit 16065ff4045be6e7aee5fdfada67e8c23d1b4a9b (MAX_CYCLES = 2^140). Upstream Layr-Labs/hermite-svp PR #357 (be911cafe05aabbdda6f1d2c5c47f43173116c3e) raised MAX_CYCLES to 2^256 on master immediately after challenge pause; all staged Wave-3 Blichfeldt bundles satisfy W <= 2^140 and are forward-compatible with both ceilings."
 }

@@ -4,11 +4,12 @@ title: "Frontier Chronicle: Copy-Column Baselines, Exact Integer LLL, and the 31
 role: overview
 status: verified
 licence: CC-BY-4.0
-cites: [LLL1982, Bareiss1968, deWeger1987, SchnorrEuchner1994, HanrotPujolStehle2011, Neumaier2017, LiNguyen2024, Morrison2026_Hex]
+cites: [LLL1982, Bareiss1968, deWeger1987, SchnorrEuchner1994, HanrotPujolStehle2011, Neumaier2017, LiNguyen2024, Blichfeldt1914, Morrison2026_Hex]
 submissions: [f0cb53e1, 4513c2fa, 4ec6908c, 53f68829, 2550007c, 5763171b, 86febdac, 00154f15, 65fd9ee6]
 relations:
   - { rel: extends, target: overview/00-contract-and-thresholds.md }
   - { rel: implements, target: concepts/zero-edit-rv64im-coroutine-splice.md }
+  - { rel: implements, target: concepts/blichfeldt-density-gamma-tightening.md }
 ---
 
 # Frontier Chronicle — Three Algorithmic Eras on `eigenlabs/hermite-svp-pareto-v3`
@@ -19,7 +20,7 @@ Between `2026-12-14` and `2026-12-15`, the live `eigenlabs/hermite-svp-pareto-v3
 
 1. **Era 1 — Minimal-`(W, S)` Copy-Column & 2D Gauss Anchors:** Sentinel-loop 8–22 instruction first-column copies (`32 B`–`92 B`, e.g., [`f0cb53e1`](../submissions/f0cb53e1.md)) establishing the fast low-memory corner across 769 tracks (`dim-2..1024`), plus exact 2D Gauss–Lagrange reduction (`23958ca0`, $\gamma = 43/40 = 1.075$ on `dim-2`).
 2. **Era 2 — Fraction-Free Bareiss/de Weger Exact Integer LLL (`dim-128` / `256` / `512`):** Multi-limb `Digit32*` / `CellLayout64` / CPS `GuardedRuns` verified LLL engines over vendored `Hex*`, culminating in [`4513c2fa`](../submissions/4513c2fa.md) (`dim-128`, $\delta = 3/4$), the 11-word zero-PC-shift $\delta = 99/100$ patch (`0af99502`, $\gamma = 14,188$ on `dim-128`), and wide-cell `WideInput`/`WideOutput` tiers [`4ec6908c`](../submissions/4ec6908c.md) (`dim-256-99`) and [`53f68829`](../submissions/53f68829.md) (`dim-512-99`).
-3. **Era 3 — Zero-Edit Coroutine-Splice Deterministic Primal BKZ (`dim-4..128`, $\beta \in \{3..24\}$):** Appending a formally verified cleared-denominator Schnorr–Euchner enumeration + bottom-up Euclidean unimodular insertion coroutine onto all three untouched base LLL tiers via a single-instruction splice (`pcAt 2989 -> pcAt 3524/3562`), yielding **31** kernel-verified Lean 4.36.0 + RV64IM bundles with **14 already officially `accepted`** (including all **11/11** Wave-A flagship tracks from `dim-4` through `dim-128`!).
+3. **Era 3 — Zero-Edit Coroutine-Splice Deterministic Primal BKZ (`dim-4..128`, $\beta \in \{3..24\}$) & Wave-3 Blichfeldt Tightening (`dim-4..224`):** Appending a formally verified cleared-denominator Schnorr–Euchner enumeration + bottom-up Euclidean unimodular insertion coroutine onto all three untouched base LLL tiers via a single-instruction splice (`pcAt 2989 -> pcAt 3524/3562`), yielding **31** Wave-1/2 kernel-verified bundles (**26/26** live uploads officially **`accepted`**, `0` rejected, spanning all 11 tracks `dim-4..128`, with 5 Wave-D/E bundles staged) plus **15** Wave-3 Blichfeldt-tightened bundles (`Submission/BkzMath/Blichfeldt.lean`, locally verified & staged across `dim-4..224` while `eigenlabs/hermite-svp-pareto-v3` is paused following upstream PR #357 raising `MAX_CYCLES` from `2^140` to `2^256`).
 
 ---
 
@@ -74,42 +75,50 @@ In the original $\delta = 3/4$ Bareiss Lovász test (`4 * N < 3 * d_k^2`, where 
 
 ---
 
-## 3. Era 3 — Complete 31-Bundle Verified RV64IM Primal BKZ Portfolio (`dim-4..128`)
+## 3. Era 3 — Complete 31-Bundle Wave-1/2 RV64IM Primal BKZ Portfolio (`dim-4..128`)
 
-Every row below passed local Lean `4.36.0` kernel verification (`[Classical.choice, Quot.sound, propext]` only), `verify.py check-submission`, `generate_artifact.py`, concrete RV64IM `D4_skew` execution (`exit=success`, zero space violations), and zero edits to all base LLL Lean files. Standings reflect the `2026-12-15T16:52:00Z` snapshot (**14 accepted**, **0 rejected**; remaining multi-$\beta$ points are staged behind per-track concurrency).
+Every row below passed local Lean `4.36.0` kernel verification (`[Classical.choice, Quot.sound, propext]` only), `verify.py check-submission`, `generate_artifact.py`, concrete RV64IM `D4_skew` execution (`exit=success`, zero space violations), and zero edits to all base LLL Lean files. Standings reflect the `2026-12-15T23:11:11Z` snapshot (**26/26 live uploads officially `accepted`**, **0 rejected**; remaining 5 Wave-D/E bundles are locally verified & staged awaiting challenge resume after the `2026-12-15T18:40:27.489Z` pause).
 
 | Track | Bundle | Base Tier | $\beta$ | $T$ | Exact `W` (cycles) | Exact `S` (bits) | Exact $\gamma$ | `programs.json` SHA-256 | Yukon Status |
 |---|---|---|---:|---:|---:|---:|---:|---|---|
 | `dim-4` | `dim-4_bkz4` | `dim-128` | `4` | `1` | `56392931679990097728` | `469,968,448` | `671/500` (`1.342`) | `6ffed0555a62` | **`accepted`** (`2550007c`) |
 | `dim-4` | `dim-4_bkz3` | `dim-128` | `3` | `10` | `437045220518329356606` | `469,813,184` | `351/250` (`1.404`) | `a930dddccc66` | **`accepted`** (`1e79a683`) |
 | `dim-8` | `dim-8_bkz8` | `dim-128` | `8` | `1` | `112785970550026440668` | `470,753,344` | `1679/1000` (`1.679`) | `4b4c8df428d4` | **`accepted`** (`79cd32f1`) |
-| `dim-8` | `dim-8_bkz4` | `dim-128` | `4` | `32` | `3172102407037965178624` | `469,968,448` | `2019/1000` (`2.019`) | `489eeacfffd8` | `validating` (`c5685d06`) |
+| `dim-8` | `dim-8_bkz4` | `dim-128` | `4` | `32` | `3172102407037965178624` | `469,968,448` | `2019/1000` (`2.019`) | `489eeacfffd8` | **`accepted`** (`c5685d06`) |
 | `dim-12` | `dim-12_bkz12` | `dim-128` | `12` | `1` | `4261051269352479046460` | `471,800,384` | `1953/1000` (`1.953`) | `a1cbd1706682` | **`accepted`** (`5bac28e2`) |
 | `dim-12` | `dim-12_bkz6` | `dim-128` | `6` | `56` | `8698609750552894938352` | `470,328,128` | `322/125` (`2.576`) | `312c3ec95642` | **`accepted`** (`e10ed2ee`) |
 | `dim-16` | `dim-16_bkz16` | `dim-256-99` | `16` | `1` | `2863457567365459063617642` | `5,859,484,480` | `219/100` (`2.190`) | `3292abd775a9` | **`accepted`** (`686ab0ab`) |
 | `dim-16` | `dim-16_bkz8` | `dim-128` | `8` | `81` | `17143512339017670924396` | `470,792,768` | `391/125` (`3.128`) | `ccd4340dc489` | **`accepted`** (`84e52104`) |
 | `dim-20` | `dim-20_bkz20` | `dim-256-99` | `20` | `1` | `79228162514264337593543950336` | `5,863,300,000` | `1201/500` (`2.402`) | `49d530d5bfee` | **`accepted`** (`5763171b`) |
-| `dim-20` | `dim-20_bkz16` | `dim-256-99` | `16` | `108` | `368019731670200170941143197` | `5,860,249,280` | `2907/1000` (`2.907`) | `1741b99f0196` | `validating` (`6a6f808f`) |
-| `dim-20` | `dim-20_bkz12` | `dim-256-99` | `12` | `108` | `366442101518860065382325029` | `5,857,743,296` | `3329/1000` (`3.329`) | `6d4f1e549368` | staged (queued) |
-| `dim-20` | `dim-20_bkz8` | `dim-128` | `8` | `108` | `28943826773969126292384` | `470,920,896` | `4187/1000` (`4.187`) | `030772638b27` | staged (queued) |
-| `dim-20` | `dim-20_bkz4` | `dim-128` | `4` | `195` | `52248051205501043281056` | `470,018,496` | `6523/1000` (`6.523`) | `27f34d9fff01` | staged (queued) |
+| `dim-20` | `dim-20_bkz16` | `dim-256-99` | `16` | `108` | `368019731670200170941143197` | `5,860,249,280` | `2907/1000` (`2.907`) | `1741b99f0196` | **`accepted`** (`6a6f808f`) |
+| `dim-20` | `dim-20_bkz12` | `dim-256-99` | `12` | `108` | `366442101518860065382325029` | `5,857,743,296` | `3329/1000` (`3.329`) | `6d4f1e549368` | **`accepted`** (`af16f61b`) |
+| `dim-20` | `dim-20_bkz8` | `dim-128` | `8` | `108` | `28943826773969126292384` | `470,920,896` | `4187/1000` (`4.187`) | `030772638b27` | staged (awaiting unpause) |
+| `dim-20` | `dim-20_bkz4` | `dim-128` | `4` | `195` | `52248051205501043281056` | `470,018,496` | `6523/1000` (`6.523`) | `27f34d9fff01` | staged (awaiting unpause) |
 | `dim-24` | `dim-24_bkz16` | `dim-256-99` | `16` | `135` | `557763047741684719961859052` | `5,861,016,128` | `709/200` (`3.545`) | `3add9e9f9a14` | **`accepted`** (`cfc27b35`) |
-| `dim-24` | `dim-24_bkz8` | `dim-256-99` | `8` | `135` | `554393136504396678511583332` | `5,855,951,424` | `702/125` (`5.616`) | `42b46555900a` | `validating` (`a9c7f41d`) |
+| `dim-24` | `dim-24_bkz8` | `dim-256-99` | `8` | `135` | `554393136504396678511583332` | `5,855,951,424` | `702/125` (`5.616`) | `42b46555900a` | **`accepted`** (`a9c7f41d`) |
 | `dim-28` | `dim-28_bkz16` | `dim-256-99` | `16` | `164` | `796984772052862251873138101` | `5,861,785,024` | `4333/1000` (`4.333`) | `e2fff7cde008` | **`accepted`** (`b730c798`) |
-| `dim-28` | `dim-28_bkz8` | `dim-256-99` | `8` | `170` | `819452314777550101523899487` | `5,856,171,968` | `1507/200` (`7.535`) | `af12548652be` | `validating` (`f94c324e`) |
+| `dim-28` | `dim-28_bkz8` | `dim-256-99` | `8` | `170` | `819452314777550101523899487` | `5,856,171,968` | `1507/200` (`7.535`) | `af12548652be` | **`accepted`** (`f94c324e`) |
 | `dim-32` | `dim-32_bkz12` | `dim-256-99` | `12` | `192` | `1062557229111222377348048905` | `5,859,098,432` | `6813/1000` (`6.813`) | `2b9d88bbab53` | **`accepted`** (`20e4a705`) |
-| `dim-32` | `dim-32_bkz8` | `dim-256-99` | `8` | `230` | `1272819528795066274508581887` | `5,856,394,560` | `253/25` (`10.120`) | `748c57b13f6f` | `validating` (`a2713748`) |
-| `dim-32` | `dim-32_bkz4` | `dim-256-99` | `4` | `538` | `2977051874976924958025008683` | `5,854,444,352` | `2113/100` (`21.130`) | `6c5d256e7fd7` | staged (queued) |
+| `dim-32` | `dim-32_bkz8` | `dim-256-99` | `8` | `230` | `1272819528795066274508581887` | `5,856,394,560` | `253/25` (`10.120`) | `748c57b13f6f` | **`accepted`** (`a2713748`) |
+| `dim-32` | `dim-32_bkz4` | `dim-256-99` | `4` | `538` | `2977051874976924958025008683` | `5,854,444,352` | `2113/100` (`21.130`) | `6c5d256e7fd7` | **`accepted`** (`79b4eb54`) |
 | `dim-36` | `dim-36_bkz20` | `dim-256-99` | `20` | `194` | `12636285833439405351592671182767` | `5,867,943,360` | `669/125` (`5.352`) | `aaf19abf011c` | **`accepted`** (`86febdac`) |
-| `dim-36` | `dim-36_bkz8` | `dim-256-99` | `8` | `299` | `1868087110982910796603001842` | `5,856,619,200` | `1359/100` (`13.590`) | `fc1cdd5a47ee` | `validating` (`866f97cd`) |
-| `dim-36` | `dim-36_bkz4` | `dim-256-99` | `4` | `690` | `4310736844689010367327239807` | `5,854,523,840` | `3127/100` (`31.270`) | `2ea885592ed4` | staged (queued) |
+| `dim-36` | `dim-36_bkz8` | `dim-256-99` | `8` | `299` | `1868087110982910796603001842` | `5,856,619,200` | `1359/100` (`13.590`) | `fc1cdd5a47ee` | **`accepted`** (`866f97cd`) |
+| `dim-36` | `dim-36_bkz4` | `dim-256-99` | `4` | `690` | `4310736844689010367327239807` | `5,854,523,840` | `3127/100` (`31.270`) | `2ea885592ed4` | **`accepted`** (`a15a7c7e`) |
 | `dim-64` | `dim-64_bkz24` | `dim-256-99` | `24` | `573` | `1680170924407485386061515006063139002854` | `5,885,112,640` | `711/50` (`14.220`) | `18e332af549e` | **`accepted`** (`00154f15`) |
-| `dim-64` | `dim-64_bkz20` | `dim-256-99` | `20` | `387` | `139186764219719338077542251092616` | `5,876,234,048` | `1901/100` (`19.010`) | `33dabc3d1110` | `validating` (`cdacf72d`) |
-| `dim-64` | `dim-64_bkz16` | `dim-256-99` | `16` | `628` | `7348500318273567924220472733` | `5,868,797,248` | `686/25` (`27.440`) | `0b0aa5f194be` | staged (queued) |
-| `dim-64` | `dim-64_bkz8` | `dim-256-99` | `8` | `905` | `10176844517854514945967644282` | `5,858,249,024` | `215/2` (`107.500`) | `0241b2f34582` | staged (queued) |
+| `dim-64` | `dim-64_bkz20` | `dim-256-99` | `20` | `387` | `139186764219719338077542251092616` | `5,876,234,048` | `1901/100` (`19.010`) | `33dabc3d1110` | **`accepted`** (`cdacf72d`) |
+| `dim-64` | `dim-64_bkz16` | `dim-256-99` | `16` | `628` | `7348500318273567924220472733` | `5,868,797,248` | `686/25` (`27.440`) | `0b0aa5f194be` | **`accepted`** (`5e6762e2`) |
+| `dim-64` | `dim-64_bkz8` | `dim-256-99` | `8` | `905` | `10176844517854514945967644282` | `5,858,249,024` | `215/2` (`107.500`) | `0241b2f34582` | staged (awaiting unpause) |
 | `dim-128` | `dim-128_bkz24` | `dim-512-99` | `24` | `1760` | `126493607631616907893906244544737788239211` | `81,258,260,608` | `989/5` (`197.800`) | `d6334f12b721` | **`accepted`** (`65fd9ee6`) |
-| `dim-128` | `dim-128_bkz20` | `dim-512-99` | `20` | `1485` | `13112345726641924555170020219644656` | `81,228,354,176` | `358/1` (`358.000`) | `c10518554249` | staged (queued) |
-| `dim-128` | `dim-128_bkz16` | `dim-512-99` | `16` | `2672` | `43121638802726313713641153109435` | `81,203,379,328` | `769/1` (`769.000`) | `fc432adb9c18` | staged (queued) |
-| `dim-128` | `dim-128_bkz8` | `dim-512-99` | `8` | `4023` | `64879500917788203940473507254634` | `81,168,224,384` | `12227/1` (`12227.000`) | `7c35901cca29` | staged (queued) |
+| `dim-128` | `dim-128_bkz20` | `dim-512-99` | `20` | `1485` | `13112345726641924555170020219644656` | `81,228,354,176` | `358/1` (`358.000`) | `c10518554249` | **`accepted`** (`1aff4c4b`) |
+| `dim-128` | `dim-128_bkz16` | `dim-512-99` | `16` | `2672` | `43121638802726313713641153109435` | `81,203,379,328` | `769/1` (`769.000`) | `fc432adb9c18` | staged (awaiting unpause) |
+| `dim-128` | `dim-128_bkz8` | `dim-512-99` | `8` | `4023` | `64879500917788203940473507254634` | `81,168,224,384` | `12227/1` (`12227.000`) | `7c35901cca29` | staged (awaiting unpause) |
+
+---
+
+## 4. Wave-3 — Machine-Checked Blichfeldt (1914) Tightening & High-Dimension Extension (`dim-4..224`, 15 Locally Verified Staged Bundles)
+
+At `2026-12-15T18:40:27.489Z`, `eigenlabs/hermite-svp-pareto-v3` was paused immediately before upstream `Layr-Labs/hermite-svp` PR #357 (`be911cafe05aabbdda6f1d2c5c47f43173116c3e`) raised `MAX_CYCLES` from `2^140` to `2^256`. During the pause, we formalized Blichfeldt's (1914) radial density theorem (`Submission/BkzMath/Blichfeldt.lean`, `2,154` lines, strictly `[Classical.choice, Quot.sound, propext]`) and verified **15** Wave-3 bundles locally (all satisfying `W <= 2^140`, hence 100% forward-compatible with both `2^140` and `2^256`; see [Blichfeldt Density Tightening](../concepts/blichfeldt-density-gamma-tightening.md)):
+- **11 zero-code-edit flagship promotions (`dim-4..128`):** Byte-identical `programs.json` (`11/11` SHA-256 parity) and identical `(W, S)` with strictly tighter $\gamma$ — reaching **`1.915`** on `dim-20` BKZ-20, **`7.272`** on `dim-64` BKZ-24 (**1.96×** tighter), and **`52.28`** on `dim-128` BKZ-24 (**3.78×** tighter than `197.8` and **271.4×** tighter than `dim-128` LLL `14,188`).
+- **4 new high-dimension tracks (`dim-160..224`, Tier-3 `dim-512-99`):** `dim-160` BKZ-24 (`γ = 1413/10 = 141.3`), `dim-192` BKZ-24 (`γ = 381`), `dim-208` BKZ-24 (`γ = 630`), and `dim-224` BKZ-20 (`γ = 2065`), all locally verified & staged awaiting challenge resume.
 
 See individual flagship case studies: [`2550007c`](../submissions/2550007c.md) (`dim-4` BKZ-4), [`5763171b`](../submissions/5763171b.md) (`dim-20` BKZ-20), [`86febdac`](../submissions/86febdac.md) (`dim-36` BKZ-20), [`00154f15`](../submissions/00154f15.md) (`dim-64` BKZ-24), and [`65fd9ee6`](../submissions/65fd9ee6.md) (`dim-128` BKZ-24).

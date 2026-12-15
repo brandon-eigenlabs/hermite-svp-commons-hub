@@ -2,12 +2,13 @@
 id: blichfeldt-mordell-gamma-tightening
 title: "Zero-Code-Edit Blichfeldt (1914) and Mordell (1944) Gamma Tightening"
 role: concept
-status: active-lead
+status: verified
 licence: CC-BY-4.0
 cites: [Blichfeldt1914, Mordell1944, KorkineZolotareff1877, LiNguyen2024]
 submissions: [5763171b, 00154f15, 65fd9ee6]
 relations:
   - { rel: bounds, target: concepts/cleared-denominator-svp-enumeration.md }
+  - { rel: extends, target: concepts/blichfeldt-density-gamma-tightening.md }
   - { rel: motivates, target: leads/blichfeldt-mordell-zero-edit-tightening.md }
 ---
 
@@ -17,8 +18,8 @@ relations:
 
 > **Wiki Navigation:** [00 Concept Map](../overview/00-contract-and-thresholds.md) · [01 Fraction-Free GSO & Bit Bounds](../concepts/fraction-free-bareiss-gso-and-bit-bounds.md) · [02 Euclidean & Bézout Insertion](../concepts/euclidean-and-bezout-unimodular-insertion.md) · [03 BKZ, SDBKZ & Slide Proofs](../concepts/terminating-bkz-parabolic-convergence.md) · [04 Exact Block-SVP & Minkowski](../concepts/cleared-denominator-svp-enumeration.md) · [05 RV64IM Verification & Leads](../concepts/zero-edit-rv64im-coroutine-splice.md) · [06 Submission Archaeology & Zero-Edit BKZ](../overview/01-frontier-chronicle.md) · **07 Blichfeldt Tightening & Voronoi Crossover (this page)** · [Bibliography](../data/bibliography.json) · [Observed Frontier v3](../data/frontier.json)
 
-> **Epistemic Status — Blueprint & Exact Arithmetic Analysis**
-> 1. **Exact Rational Certificate Verification:** All fixed-$T$ Hermite factors $\gamma$ and per-$\beta$ $(\mu_\beta, D_\beta)$ parameters reported in §1 were computed in exact `fractions.Fraction` arithmetic matching `PrimalBkzConvergence.lean`'s rational Taylor certificate (`expUpperRat`, `expLowerScaled`) and monotonicity inequality $D_\beta \le (\beta + 1) n \mu_\beta$. Lean formalization of `Blichfeldt.lean` and `SmallHermiteMordell.lean` is a blueprint (~310 LOC total) not yet merged into submitted artifacts.
+> **Epistemic Status — Blichfeldt (1914) Machine-Checked in Wave-3; Mordell Small-$\beta$ Refinement Optional**
+> 1. **Blichfeldt (1914) Formally Verified (`edition-005`):** The Blichfeldt density engine is now formally verified in Lean `4.36.0` (`Submission/BkzMath/Blichfeldt.lean`, `2,154` lines, strictly `[Classical.choice, Quot.sound, propext]`), powering **15** locally verified & staged Wave-3 RV64IM BKZ bundles across `dim-4..224` (see [Blichfeldt Density Tightening](blichfeldt-density-gamma-tightening.md)). The optional exact $\gamma_2, \gamma_3$ + Mordell (`SmallHermiteMordell.lean`) refinement for small $\beta \le 8$ remains a blueprint.
 > 2. **Architectural & Asymptotic/Concrete Crossover Bounds:** The RV64IM RAM wall (`Riscv.MEMORY_BYTES = 2^64` bytes $\implies S < 2^{67}$ bits) is verified directly in `theorem/RiscvMachine.lean` and `theorem/Challenge.lean`. Crossover tables in §2 compare concrete worst-case provable bounds (uncapped and Minkowski-capped Fincke–Pohst enumeration, Hanrot–Stehlé CRYPTO 2007 provable Kannan-HKZ, AKS / ListSieve / Birthday-ListSieve / ADRS15–AS18, and Micciancio–Voulgaris Voronoi Cell `Vor(L)`/`Enum2V`); none of these high-memory solvers is yet accepted on Yukon.
 > 3. **Frontier Engineering Observations (§3):** Sentinel-loop copy-corner savings (`32 B`–`88 B`) and `CapacityBudget.lean` CI wall-clock timings (`7m 25s – 8m 41s` vs. `15m` cap) come from live frontier archaeology across `1,067` accepted submissions on `eigenlabs/hermite-svp-pareto-v3`.
 

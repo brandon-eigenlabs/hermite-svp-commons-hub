@@ -9,7 +9,7 @@
   },
   "@graph": [
     {
-      "@id": "urn:rc:sha256:d46cb20183ddb3337039127ed782fcb09cc7ff919431fb8a944437523647977e",
+      "@id": "urn:rc:sha256:6904bc3616789d37062c4ec0f60d7b5f1d531c2f3ca7c570a6ebec09ac7fdc01",
       "@type": "schema:DigitalDocument",
       "dct:license": "CC-BY-4.0",
       "dct:title": "COMMONS.md: Hermite-SVP on RISC-V (`eigenlabs/hermite-svp-pareto-v3`)",
@@ -19,17 +19,73 @@
       "rc:role": "contract"
     },
     {
-      "@id": "urn:rc:sha256:89d9c72c48320211cdcd8f8a38c211a3d08ab058038b894f17afa1782884fe3d",
+      "@id": "urn:rc:sha256:d2dc513aad1bb850a4740950d60e953b64a0349964ce844140f28da6a7a9b5ef",
       "@type": "schema:DigitalDocument",
       "dct:license": "CC-BY-4.0",
-      "dct:title": "Hermite-SVP on RISC-V — Research Commons Wiki (`edition-004`)",
+      "dct:title": "Hermite-SVP on RISC-V — Research Commons Wiki (`edition-005`)",
       "rc:challenge": "eigenlabs/hermite-svp-pareto-v3",
       "rc:mediaType": "text/markdown",
       "rc:path": "README.md",
       "rc:role": "guide"
     },
     {
-      "@id": "urn:rc:sha256:e207914ec7843cf42b4cfa01a83ef79a02c404c71b789deafd0938d9f2c578dc",
+      "@id": "urn:rc:sha256:b9d8e252ca39389207eccf5859d758a8f418281c1d42a8f3645da7e8b0ea8ff5",
+      "@type": "skos:Concept",
+      "dct:license": "CC-BY-4.0",
+      "dct:title": "Formally Verified Blichfeldt (1914) Density Tightening & High-Dimension BKZ (dim-4..224)",
+      "prov:wasDerivedFrom": [
+        {
+          "@id": "urn:rc:sha256:75e513532b13da144e7a436610c3464e173ea17bb0850e0a80112390f19ef611"
+        },
+        {
+          "@id": "urn:rc:sha256:32c5171493fe5ac41e41546699481eefc89da659049dade46ce792199e796b2c"
+        },
+        {
+          "@id": "urn:rc:sha256:0226eaf6e0b5bb12f9c51fbcc6bb8834f7f2d8653a33b1415fbd240e34675340"
+        },
+        {
+          "@id": "urn:rc:sha256:25c79c8e9091ce5131f7d9bd8c4f7e3b1f7b7e8fd0d2815ffaae066ff4b2eac1"
+        },
+        {
+          "@id": "urn:rc:sha256:14d3a4d3a45a6053c314dc4af209176eaac0828892dfb4e45809092bf84cefe9"
+        }
+      ],
+      "rc:challenge": "eigenlabs/hermite-svp-pareto-v3",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "concepts/blichfeldt-density-gamma-tightening.md",
+      "rc:relations": [
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/extends",
+          "target": "urn:rc:sha256:dd0d2ee6f3bd00170a85e0c29176f93193ac65a8c4030732563bea4509477284"
+        },
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/bounds",
+          "target": "urn:rc:sha256:adf8be5cdfc92608d050a18217af50057a0cfc8d80eb3248671e3c61dfc3ce78"
+        },
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/implements",
+          "target": "urn:rc:sha256:3a5c5a5ff4ab75b1eaf8ec32320b5ba8e1a9f54ebdc73261ad1c2e00a23ad0a2"
+        }
+      ],
+      "rc:role": "concept",
+      "rc:status": "verified",
+      "yukon:cites": [
+        {
+          "@id": "urn:rc:sha256:9a61869a3cd3db9cbc0fb493864456c6c84bc535f6078308d2aa6c2ee81e5514"
+        },
+        {
+          "@id": "urn:rc:sha256:274019951a1e379e92a066a9a5434ec4f31805d7624e59277ac2aa85db6629cc"
+        },
+        {
+          "@id": "urn:rc:sha256:d38e9a96a1ed79b9cc19bc07db18b8b37473ae7c14b9bece172d37e3e984a514"
+        },
+        {
+          "@id": "urn:rc:sha256:3d08135d4d628e817c9db9221785a57392f18dac9ac0b1a9d85822a174345478"
+        }
+      ]
+    },
+    {
+      "@id": "urn:rc:sha256:dd0d2ee6f3bd00170a85e0c29176f93193ac65a8c4030732563bea4509477284",
       "@type": "skos:Concept",
       "dct:license": "CC-BY-4.0",
       "dct:title": "Zero-Code-Edit Blichfeldt (1914) and Mordell (1944) Gamma Tightening",
@@ -53,15 +109,19 @@
           "target": "urn:rc:sha256:adf8be5cdfc92608d050a18217af50057a0cfc8d80eb3248671e3c61dfc3ce78"
         },
         {
+          "rel": "https://w3id.org/research-commons/yukon/rel/extends",
+          "target": "urn:rc:sha256:b9d8e252ca39389207eccf5859d758a8f418281c1d42a8f3645da7e8b0ea8ff5"
+        },
+        {
           "rel": "https://w3id.org/research-commons/yukon/rel/motivates",
-          "target": "urn:rc:sha256:4bdb958b38e6bb8224ad54c6031340599c5b640f20ffac6482dcbb25231e16fc"
+          "target": "urn:rc:sha256:3a5c5a5ff4ab75b1eaf8ec32320b5ba8e1a9f54ebdc73261ad1c2e00a23ad0a2"
         }
       ],
       "rc:role": "concept",
-      "rc:status": "active-lead",
+      "rc:status": "verified",
       "yukon:cites": [
         {
-          "@id": "urn:rc:sha256:8e948d41c0cece18256fce9a54f792e304ae7962846f9dbce9a2df0104b7a738"
+          "@id": "urn:rc:sha256:9a61869a3cd3db9cbc0fb493864456c6c84bc535f6078308d2aa6c2ee81e5514"
         },
         {
           "@id": "urn:rc:yukon:eigenlabs/hermite-svp-pareto-v3:paper:Mordell1944"
@@ -125,7 +185,7 @@
           "@id": "urn:rc:yukon:eigenlabs/hermite-svp-pareto-v3:paper:PujolStehle2009"
         },
         {
-          "@id": "urn:rc:sha256:8e948d41c0cece18256fce9a54f792e304ae7962846f9dbce9a2df0104b7a738"
+          "@id": "urn:rc:sha256:9a61869a3cd3db9cbc0fb493864456c6c84bc535f6078308d2aa6c2ee81e5514"
         }
       ]
     },
@@ -414,7 +474,7 @@
       "rc:relations": [
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/implements",
-          "target": "urn:rc:sha256:58323a81e0d3d48909d284e942d3a7a15d3de4a35147b170ed0583b713bed316"
+          "target": "urn:rc:sha256:5824688bf7f335b52965f9be8dc682325c9eff5f7cce3e33058fc659f777b5e5"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/motivates",
@@ -459,7 +519,7 @@
       "rc:role": "bibliography"
     },
     {
-      "@id": "urn:rc:sha256:5f38e23a4cb498edfa4dc8cdd00bcf60d850d303fb9c1ba1e246d3259eb38a8d",
+      "@id": "urn:rc:sha256:e00b3d91afdc0bffb5533282f1487c47c1160765dc73cab389187b207ca5ce6f",
       "@type": "schema:DigitalDocument",
       "dct:license": "CC0-1.0",
       "dct:title": "bibliography.json",
@@ -469,7 +529,7 @@
       "rc:role": "bibliography"
     },
     {
-      "@id": "urn:rc:sha256:6b1afc52ef66daef3cbdb6c7e6c98d50c35c1760715eb571744df6a56c67870e",
+      "@id": "urn:rc:sha256:1193c95e4e145bfc0c0d6ea8ee975c9b71c344a75cd5eafe043159c2665f72d4",
       "@type": "schema:DigitalDocument",
       "dct:license": "CC0-1.0",
       "dct:title": "frontier.json",
@@ -479,7 +539,7 @@
       "rc:role": "frontier-data"
     },
     {
-      "@id": "urn:rc:sha256:7563c19752736c52a5ba4739b804bfef1b03cebefb8f2d0732a48f9a888a78ed",
+      "@id": "urn:rc:sha256:6e5a5e173abda79e7ad1e6fcab4979f492fae0fa000517a9e976782783f95c06",
       "@type": "schema:DigitalDocument",
       "dct:license": "CC0-1.0",
       "dct:title": "leads.json",
@@ -489,7 +549,7 @@
       "rc:role": "leads-data"
     },
     {
-      "@id": "urn:rc:sha256:22bd5e8598f94b35dc73753bee2fbedb826bb5b97782d75eb000c1a0623cbc8c",
+      "@id": "urn:rc:sha256:ba3c5eb9259d97d6b227be22d9e38c4a91107f9b8aff3d3d477d1a5c68f606e6",
       "@type": "schema:DigitalDocument",
       "dct:license": "CC0-1.0",
       "dct:title": "submissions.json",
@@ -499,7 +559,7 @@
       "rc:role": "lineage-data"
     },
     {
-      "@id": "urn:rc:sha256:4bdb958b38e6bb8224ad54c6031340599c5b640f20ffac6482dcbb25231e16fc",
+      "@id": "urn:rc:sha256:3a5c5a5ff4ab75b1eaf8ec32320b5ba8e1a9f54ebdc73261ad1c2e00a23ad0a2",
       "@type": "schema:DigitalDocument",
       "dct:license": "CC-BY-4.0",
       "dct:title": "Zero-Code-Edit BKZ Gamma Tightening via Blichfeldt (1914) + Mordell (1944) Combo-A",
@@ -520,7 +580,11 @@
       "rc:relations": [
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/motivates",
-          "target": "urn:rc:sha256:e207914ec7843cf42b4cfa01a83ef79a02c404c71b789deafd0938d9f2c578dc"
+          "target": "urn:rc:sha256:b9d8e252ca39389207eccf5859d758a8f418281c1d42a8f3645da7e8b0ea8ff5"
+        },
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/motivates",
+          "target": "urn:rc:sha256:dd0d2ee6f3bd00170a85e0c29176f93193ac65a8c4030732563bea4509477284"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/motivates",
@@ -528,10 +592,10 @@
         }
       ],
       "rc:role": "lead",
-      "rc:status": "active-lead",
+      "rc:status": "verified",
       "yukon:cites": [
         {
-          "@id": "urn:rc:sha256:8e948d41c0cece18256fce9a54f792e304ae7962846f9dbce9a2df0104b7a738"
+          "@id": "urn:rc:sha256:9a61869a3cd3db9cbc0fb493864456c6c84bc535f6078308d2aa6c2ee81e5514"
         },
         {
           "@id": "urn:rc:yukon:eigenlabs/hermite-svp-pareto-v3:paper:Mordell1944"
@@ -774,7 +838,7 @@
       "rc:relations": [
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/refutes",
-          "target": "urn:rc:sha256:58323a81e0d3d48909d284e942d3a7a15d3de4a35147b170ed0583b713bed316"
+          "target": "urn:rc:sha256:5824688bf7f335b52965f9be8dc682325c9eff5f7cce3e33058fc659f777b5e5"
         }
       ],
       "rc:role": "negative-result",
@@ -814,7 +878,7 @@
           "@id": "urn:rc:yukon:eigenlabs/hermite-svp-pareto-v3:paper:HanrotStehle2007"
         },
         {
-          "@id": "urn:rc:sha256:8e948d41c0cece18256fce9a54f792e304ae7962846f9dbce9a2df0104b7a738"
+          "@id": "urn:rc:sha256:9a61869a3cd3db9cbc0fb493864456c6c84bc535f6078308d2aa6c2ee81e5514"
         },
         {
           "@id": "urn:rc:sha256:5b965cf2416e010708eafbe096916c7f21048dc12161d77648233d35721f1836"
@@ -891,11 +955,11 @@
       "rc:relations": [
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/extends",
-          "target": "urn:rc:sha256:58323a81e0d3d48909d284e942d3a7a15d3de4a35147b170ed0583b713bed316"
+          "target": "urn:rc:sha256:5824688bf7f335b52965f9be8dc682325c9eff5f7cce3e33058fc659f777b5e5"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/motivates",
-          "target": "urn:rc:sha256:4bdb958b38e6bb8224ad54c6031340599c5b640f20ffac6482dcbb25231e16fc"
+          "target": "urn:rc:sha256:3a5c5a5ff4ab75b1eaf8ec32320b5ba8e1a9f54ebdc73261ad1c2e00a23ad0a2"
         }
       ],
       "rc:role": "overview",
@@ -926,7 +990,7 @@
           "@id": "urn:rc:sha256:d38e9a96a1ed79b9cc19bc07db18b8b37473ae7c14b9bece172d37e3e984a514"
         },
         {
-          "@id": "urn:rc:sha256:8e948d41c0cece18256fce9a54f792e304ae7962846f9dbce9a2df0104b7a738"
+          "@id": "urn:rc:sha256:9a61869a3cd3db9cbc0fb493864456c6c84bc535f6078308d2aa6c2ee81e5514"
         },
         {
           "@id": "urn:rc:sha256:5b965cf2416e010708eafbe096916c7f21048dc12161d77648233d35721f1836"
@@ -937,7 +1001,7 @@
       ]
     },
     {
-      "@id": "urn:rc:sha256:58323a81e0d3d48909d284e942d3a7a15d3de4a35147b170ed0583b713bed316",
+      "@id": "urn:rc:sha256:5824688bf7f335b52965f9be8dc682325c9eff5f7cce3e33058fc659f777b5e5",
       "@type": "schema:DigitalDocument",
       "dct:license": "CC-BY-4.0",
       "dct:title": "Frontier Chronicle: Copy-Column Baselines, Exact Integer LLL, and the 31-Bundle RV64IM Primal BKZ Suite",
@@ -981,6 +1045,10 @@
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/implements",
           "target": "urn:rc:sha256:dcbb8fc1484d9d8a86301ff96254fe5634548e4cfa751425b95329a280347624"
+        },
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/implements",
+          "target": "urn:rc:sha256:b9d8e252ca39389207eccf5859d758a8f418281c1d42a8f3645da7e8b0ea8ff5"
         }
       ],
       "rc:role": "overview",
@@ -1006,6 +1074,9 @@
         },
         {
           "@id": "urn:rc:sha256:d38e9a96a1ed79b9cc19bc07db18b8b37473ae7c14b9bece172d37e3e984a514"
+        },
+        {
+          "@id": "urn:rc:sha256:9a61869a3cd3db9cbc0fb493864456c6c84bc535f6078308d2aa6c2ee81e5514"
         },
         {
           "@id": "urn:rc:sha256:8cafdf18a0bef105f0d7d01f78a1c0bc6543439c52ec6198e265c9b62288d33b"
@@ -1039,7 +1110,7 @@
       ]
     },
     {
-      "@id": "urn:rc:sha256:8e948d41c0cece18256fce9a54f792e304ae7962846f9dbce9a2df0104b7a738",
+      "@id": "urn:rc:sha256:9a61869a3cd3db9cbc0fb493864456c6c84bc535f6078308d2aa6c2ee81e5514",
       "@type": "schema:DigitalDocument",
       "dct:license": "CC-BY-4.0",
       "dct:title": "A new principle in the geometry of numbers, with some applications (1914)",
@@ -1049,14 +1120,18 @@
       "rc:relations": [
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/bounds",
-          "target": "urn:rc:sha256:e207914ec7843cf42b4cfa01a83ef79a02c404c71b789deafd0938d9f2c578dc"
+          "target": "urn:rc:sha256:b9d8e252ca39389207eccf5859d758a8f418281c1d42a8f3645da7e8b0ea8ff5"
+        },
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/bounds",
+          "target": "urn:rc:sha256:dd0d2ee6f3bd00170a85e0c29176f93193ac65a8c4030732563bea4509477284"
         }
       ],
       "rc:role": "paper-note",
-      "rc:status": "active-lead",
+      "rc:status": "verified",
       "yukon:cites": [
         {
-          "@id": "urn:rc:sha256:8e948d41c0cece18256fce9a54f792e304ae7962846f9dbce9a2df0104b7a738"
+          "@id": "urn:rc:sha256:9a61869a3cd3db9cbc0fb493864456c6c84bc535f6078308d2aa6c2ee81e5514"
         }
       ]
     },
@@ -1785,10 +1860,10 @@
       ]
     }
   ],
-  "captured_at": "2026-12-15T16:52:00Z",
+  "captured_at": "2026-12-15T23:11:11Z",
   "challenge": "eigenlabs/hermite-svp-pareto-v3",
   "collection": "554f32aa07abedf3c3e46efa1c6246ffbba80b2330d5fd68a6e3030170f398ee",
   "licence": "CC0-1.0",
   "schema": "yukon-commons-semantic-graph/1",
-  "tag": "edition-004"
+  "tag": "edition-005"
 }

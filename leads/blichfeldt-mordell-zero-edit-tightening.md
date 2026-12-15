@@ -2,11 +2,12 @@
 id: blichfeldt-mordell-zero-edit-tightening
 title: "Zero-Code-Edit BKZ Gamma Tightening via Blichfeldt (1914) + Mordell (1944) Combo-A"
 role: lead
-status: active-lead
+status: verified
 licence: CC-BY-4.0
 cites: [Blichfeldt1914, Mordell1944, KorkineZolotareff1877, LiNguyen2024]
 submissions: [5763171b, 00154f15, 65fd9ee6]
 relations:
+  - { rel: motivates, target: concepts/blichfeldt-density-gamma-tightening.md }
   - { rel: motivates, target: concepts/blichfeldt-mordell-gamma-tightening.md }
   - { rel: motivates, target: concepts/terminating-bkz-parabolic-convergence.md }
 ---
@@ -16,11 +17,11 @@ relations:
 > **Navigation:** [Wiki Home](../README.md) · [Structured Leads (`leads.json`)](../data/leads.json) · [Contract & Thresholds](../overview/00-contract-and-thresholds.md)
 
 - **Lead ID:** `blichfeldt-mordell-zero-edit-tightening`
-- **State (`data/leads.json`):** `benchmark-ready`
+- **State (`data/leads.json`):** `verified-staged-wave3` (Blichfeldt 1914 formally verified in Lean `4.36.0` across 15 Wave-3 bundles; optional Mordell $\gamma_2, \gamma_3$ refinement for $\beta \le 8$ still open)
 
-## Hypothesis
+## Hypothesis (Wave-3 Verification Update)
 
-Replacing Minkowski's L2-ball constant in BlockEnumeration/MinkowskiBall with exact gamma_2 = sqrt(4/3), exact gamma_3 = 2^(1/3), Mordell's inequality (recovering exact gamma_4 = sqrt(2)), and Blichfeldt's 1914 radial density bound (~310 LOC total Lean 4) strictly tightens certified gamma across all 31 RV64IM BKZ bundles by up to 14x on dim-128 with zero RV64IM bytecode, W, or S changes.
+The Blichfeldt (1914) half of this lead is now **verified in Lean `4.36.0`** (`Submission/BkzMath/Blichfeldt.lean`, `2,154` lines, strictly `[Classical.choice, Quot.sound, propext]`): all 11 flagship RV64IM BKZ bundles across `dim-4..128` tighten $\gamma$ by `1.07×–3.78×` (`dim-128` BKZ-24: `197.8 -> 52.28`) with **11/11 byte-identical `programs.json` SHA-256 parity** and unchanged `(W, S)`, and 4 new high-dimension tracks (`dim-160`, `dim-192`, `dim-208`, `dim-224`) are certified within `W <= 2^140` ([Blichfeldt Density Tightening](../concepts/blichfeldt-density-gamma-tightening.md)). All 15 bundles are verified & staged awaiting `eigenlabs/hermite-svp-pareto-v3` unpause. Adding exact $\gamma_2 = \sqrt{4/3}$, $\gamma_3 = 2^{1/3}$, and Mordell's inequality (`Combo-A`) remains an optional follow-up for small $\beta \le 8$.
 
 ## Concrete Test Protocol
 

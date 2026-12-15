@@ -1,7 +1,7 @@
 {
   "schema": "yukon-commons-submissions/1",
   "challenge": "eigenlabs/hermite-svp-pareto-v3",
-  "captured_at": "2026-12-15T16:52:00Z",
+  "captured_at": "2026-12-15T23:11:11Z",
   "licence": "CC0-1.0",
   "rights_notice": "Original provenance metadata and analytical summaries are dedicated under CC0-1.0. Referenced Yukon submissions and code archives remain under their respective solvers' terms.",
   "nodes": [
@@ -192,7 +192,7 @@
       ],
       "mechanism": "Zero-edit single-word coroutine splice (pcAt 2989 -> appended BKZ coroutine) onto dim-128 exact integer LLL, executing cleared-denominator Schnorr-Euchner block-SVP enumeration (beta=4), bottom-up Euclidean unimodular insertion, and Initializer64 LLL re-entry over T=1 tours to certify gamma <= 671/500 (1.342).",
       "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto-v3/dim-4 (Comparator 4.36.0, program_sha256 6ffed0555a62, 5086 insns / 20344 B, axioms strictly [Classical.choice, Quot.sound, propext], zero edits to base LLL Lean files).",
-      "caveats": "Yukon schema-v3 submitIndexedTrack rejects --dependencies-file, so base-tier parent UUIDs (4513c2fa) are documented in the public submission note and recorded under editorial_related rather than verified_parents. Worst-case W uses static physical capacity pricing and Minkowski L2-ball bounds (Blichfeldt tightening can further reduce gamma with zero code edits)."
+      "caveats": "Yukon schema-v3 submitIndexedTrack rejects --dependencies-file, so base-tier parent UUIDs (4513c2fa) are documented in the public submission note and recorded under editorial_related rather than verified_parents. Worst-case W uses static physical capacity pricing and Minkowski L2-ball bounds (Wave-3 Blichfeldt.lean formalization now verified locally in Lean 4.36.0 with zero RV64IM bytecode edits and staged for upload once eigenlabs/hermite-svp-pareto-v3 resumes)."
     },
     {
       "id": "1e79a683-1b18-4374-bfa7-2194deaba378",
@@ -223,7 +223,7 @@
       ],
       "mechanism": "Zero-edit single-word coroutine splice (pcAt 2989 -> appended BKZ coroutine) onto dim-128 exact integer LLL, executing cleared-denominator Schnorr-Euchner block-SVP enumeration (beta=3), bottom-up Euclidean unimodular insertion, and Initializer64 LLL re-entry over T=10 tours to certify gamma <= 351/250 (1.404).",
       "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto-v3/dim-4 (Comparator 4.36.0, program_sha256 a930dddccc66, 5086 insns / 20344 B, axioms strictly [Classical.choice, Quot.sound, propext], zero edits to base LLL Lean files).",
-      "caveats": "Yukon schema-v3 submitIndexedTrack rejects --dependencies-file, so base-tier parent UUIDs (4513c2fa) are documented in the public submission note and recorded under editorial_related rather than verified_parents. Worst-case W uses static physical capacity pricing and Minkowski L2-ball bounds (Blichfeldt tightening can further reduce gamma with zero code edits)."
+      "caveats": "Yukon schema-v3 submitIndexedTrack rejects --dependencies-file, so base-tier parent UUIDs (4513c2fa) are documented in the public submission note and recorded under editorial_related rather than verified_parents. Worst-case W uses static physical capacity pricing and Minkowski L2-ball bounds (Wave-3 Blichfeldt.lean formalization now verified locally in Lean 4.36.0 with zero RV64IM bytecode edits and staged for upload once eigenlabs/hermite-svp-pareto-v3 resumes)."
     },
     {
       "id": "79cd32f1-2f97-4ecf-8c34-258c2416203d",
@@ -254,7 +254,7 @@
       ],
       "mechanism": "Zero-edit single-word coroutine splice (pcAt 2989 -> appended BKZ coroutine) onto dim-128 exact integer LLL, executing cleared-denominator Schnorr-Euchner block-SVP enumeration (beta=8), bottom-up Euclidean unimodular insertion, and Initializer64 LLL re-entry over T=1 tours to certify gamma <= 1679/1000 (1.679).",
       "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto-v3/dim-8 (Comparator 4.36.0, program_sha256 4b4c8df428d4, 5086 insns / 20344 B, axioms strictly [Classical.choice, Quot.sound, propext], zero edits to base LLL Lean files).",
-      "caveats": "Yukon schema-v3 submitIndexedTrack rejects --dependencies-file, so base-tier parent UUIDs (4513c2fa) are documented in the public submission note and recorded under editorial_related rather than verified_parents. Worst-case W uses static physical capacity pricing and Minkowski L2-ball bounds (Blichfeldt tightening can further reduce gamma with zero code edits)."
+      "caveats": "Yukon schema-v3 submitIndexedTrack rejects --dependencies-file, so base-tier parent UUIDs (4513c2fa) are documented in the public submission note and recorded under editorial_related rather than verified_parents. Worst-case W uses static physical capacity pricing and Minkowski L2-ball bounds (Wave-3 Blichfeldt.lean formalization now verified locally in Lean 4.36.0 with zero RV64IM bytecode edits and staged for upload once eigenlabs/hermite-svp-pareto-v3 resumes)."
     },
     {
       "id": "5bac28e2-2068-4af9-9c5c-02e4bf01a05b",
@@ -285,7 +285,7 @@
       ],
       "mechanism": "Zero-edit single-word coroutine splice (pcAt 2989 -> appended BKZ coroutine) onto dim-128 exact integer LLL, executing cleared-denominator Schnorr-Euchner block-SVP enumeration (beta=12), bottom-up Euclidean unimodular insertion, and Initializer64 LLL re-entry over T=1 tours to certify gamma <= 1953/1000 (1.953).",
       "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto-v3/dim-12 (Comparator 4.36.0, program_sha256 a1cbd1706682, 5086 insns / 20344 B, axioms strictly [Classical.choice, Quot.sound, propext], zero edits to base LLL Lean files).",
-      "caveats": "Yukon schema-v3 submitIndexedTrack rejects --dependencies-file, so base-tier parent UUIDs (4513c2fa) are documented in the public submission note and recorded under editorial_related rather than verified_parents. Worst-case W uses static physical capacity pricing and Minkowski L2-ball bounds (Blichfeldt tightening can further reduce gamma with zero code edits)."
+      "caveats": "Yukon schema-v3 submitIndexedTrack rejects --dependencies-file, so base-tier parent UUIDs (4513c2fa) are documented in the public submission note and recorded under editorial_related rather than verified_parents. Worst-case W uses static physical capacity pricing and Minkowski L2-ball bounds (Wave-3 Blichfeldt.lean formalization now verified locally in Lean 4.36.0 with zero RV64IM bytecode edits and staged for upload once eigenlabs/hermite-svp-pareto-v3 resumes)."
     },
     {
       "id": "e10ed2ee-05bf-4519-ae7c-6018cc1f5374",
@@ -316,7 +316,7 @@
       ],
       "mechanism": "Zero-edit single-word coroutine splice (pcAt 2989 -> appended BKZ coroutine) onto dim-128 exact integer LLL, executing cleared-denominator Schnorr-Euchner block-SVP enumeration (beta=6), bottom-up Euclidean unimodular insertion, and Initializer64 LLL re-entry over T=56 tours to certify gamma <= 322/125 (2.576).",
       "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto-v3/dim-12 (Comparator 4.36.0, program_sha256 312c3ec95642, 5086 insns / 20344 B, axioms strictly [Classical.choice, Quot.sound, propext], zero edits to base LLL Lean files).",
-      "caveats": "Yukon schema-v3 submitIndexedTrack rejects --dependencies-file, so base-tier parent UUIDs (4513c2fa) are documented in the public submission note and recorded under editorial_related rather than verified_parents. Worst-case W uses static physical capacity pricing and Minkowski L2-ball bounds (Blichfeldt tightening can further reduce gamma with zero code edits)."
+      "caveats": "Yukon schema-v3 submitIndexedTrack rejects --dependencies-file, so base-tier parent UUIDs (4513c2fa) are documented in the public submission note and recorded under editorial_related rather than verified_parents. Worst-case W uses static physical capacity pricing and Minkowski L2-ball bounds (Wave-3 Blichfeldt.lean formalization now verified locally in Lean 4.36.0 with zero RV64IM bytecode edits and staged for upload once eigenlabs/hermite-svp-pareto-v3 resumes)."
     },
     {
       "id": "686ab0ab-eb8a-45b1-86d3-82462fc0496c",
@@ -348,7 +348,7 @@
       ],
       "mechanism": "Zero-edit single-word coroutine splice (pcAt 2989 -> appended BKZ coroutine) onto dim-256-99 exact integer LLL, executing cleared-denominator Schnorr-Euchner block-SVP enumeration (beta=16), bottom-up Euclidean unimodular insertion, and Initializer64 LLL re-entry over T=1 tours to certify gamma <= 219/100 (2.190).",
       "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto-v3/dim-16 (Comparator 4.36.0, program_sha256 3292abd775a9, 5140 insns / 20560 B, axioms strictly [Classical.choice, Quot.sound, propext], zero edits to base LLL Lean files).",
-      "caveats": "Yukon schema-v3 submitIndexedTrack rejects --dependencies-file, so base-tier parent UUIDs (4ec6908c, 4513c2fa) are documented in the public submission note and recorded under editorial_related rather than verified_parents. Worst-case W uses static physical capacity pricing and Minkowski L2-ball bounds (Blichfeldt tightening can further reduce gamma with zero code edits)."
+      "caveats": "Yukon schema-v3 submitIndexedTrack rejects --dependencies-file, so base-tier parent UUIDs (4ec6908c, 4513c2fa) are documented in the public submission note and recorded under editorial_related rather than verified_parents. Worst-case W uses static physical capacity pricing and Minkowski L2-ball bounds (Wave-3 Blichfeldt.lean formalization now verified locally in Lean 4.36.0 with zero RV64IM bytecode edits and staged for upload once eigenlabs/hermite-svp-pareto-v3 resumes)."
     },
     {
       "id": "84e52104-b503-4296-9148-9486b57f8fc7",
@@ -379,7 +379,7 @@
       ],
       "mechanism": "Zero-edit single-word coroutine splice (pcAt 2989 -> appended BKZ coroutine) onto dim-128 exact integer LLL, executing cleared-denominator Schnorr-Euchner block-SVP enumeration (beta=8), bottom-up Euclidean unimodular insertion, and Initializer64 LLL re-entry over T=81 tours to certify gamma <= 391/125 (3.128).",
       "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto-v3/dim-16 (Comparator 4.36.0, program_sha256 ccd4340dc489, 5086 insns / 20344 B, axioms strictly [Classical.choice, Quot.sound, propext], zero edits to base LLL Lean files).",
-      "caveats": "Yukon schema-v3 submitIndexedTrack rejects --dependencies-file, so base-tier parent UUIDs (4513c2fa) are documented in the public submission note and recorded under editorial_related rather than verified_parents. Worst-case W uses static physical capacity pricing and Minkowski L2-ball bounds (Blichfeldt tightening can further reduce gamma with zero code edits)."
+      "caveats": "Yukon schema-v3 submitIndexedTrack rejects --dependencies-file, so base-tier parent UUIDs (4513c2fa) are documented in the public submission note and recorded under editorial_related rather than verified_parents. Worst-case W uses static physical capacity pricing and Minkowski L2-ball bounds (Wave-3 Blichfeldt.lean formalization now verified locally in Lean 4.36.0 with zero RV64IM bytecode edits and staged for upload once eigenlabs/hermite-svp-pareto-v3 resumes)."
     },
     {
       "id": "5763171b-fee7-48a6-9553-856058a8951c",
@@ -411,7 +411,7 @@
       ],
       "mechanism": "Zero-edit single-word coroutine splice (pcAt 2989 -> appended BKZ coroutine) onto dim-256-99 exact integer LLL, executing cleared-denominator Schnorr-Euchner block-SVP enumeration (beta=20), bottom-up Euclidean unimodular insertion, and Initializer64 LLL re-entry over T=1 tours to certify gamma <= 1201/500 (2.402).",
       "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto-v3/dim-20 (Comparator 4.36.0, program_sha256 49d530d5bfee, 5140 insns / 20560 B, axioms strictly [Classical.choice, Quot.sound, propext], zero edits to base LLL Lean files).",
-      "caveats": "Yukon schema-v3 submitIndexedTrack rejects --dependencies-file, so base-tier parent UUIDs (4ec6908c, 4513c2fa) are documented in the public submission note and recorded under editorial_related rather than verified_parents. Worst-case W uses static physical capacity pricing and Minkowski L2-ball bounds (Blichfeldt tightening can further reduce gamma with zero code edits)."
+      "caveats": "Yukon schema-v3 submitIndexedTrack rejects --dependencies-file, so base-tier parent UUIDs (4ec6908c, 4513c2fa) are documented in the public submission note and recorded under editorial_related rather than verified_parents. Worst-case W uses static physical capacity pricing and Minkowski L2-ball bounds (Wave-3 Blichfeldt.lean formalization now verified locally in Lean 4.36.0 with zero RV64IM bytecode edits and staged for upload once eigenlabs/hermite-svp-pareto-v3 resumes)."
     },
     {
       "id": "cfc27b35-7937-41b8-8b61-652ad998b20e",
@@ -443,7 +443,7 @@
       ],
       "mechanism": "Zero-edit single-word coroutine splice (pcAt 2989 -> appended BKZ coroutine) onto dim-256-99 exact integer LLL, executing cleared-denominator Schnorr-Euchner block-SVP enumeration (beta=16), bottom-up Euclidean unimodular insertion, and Initializer64 LLL re-entry over T=135 tours to certify gamma <= 709/200 (3.545).",
       "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto-v3/dim-24 (Comparator 4.36.0, program_sha256 3add9e9f9a14, 5140 insns / 20560 B, axioms strictly [Classical.choice, Quot.sound, propext], zero edits to base LLL Lean files).",
-      "caveats": "Yukon schema-v3 submitIndexedTrack rejects --dependencies-file, so base-tier parent UUIDs (4ec6908c, 4513c2fa) are documented in the public submission note and recorded under editorial_related rather than verified_parents. Worst-case W uses static physical capacity pricing and Minkowski L2-ball bounds (Blichfeldt tightening can further reduce gamma with zero code edits)."
+      "caveats": "Yukon schema-v3 submitIndexedTrack rejects --dependencies-file, so base-tier parent UUIDs (4ec6908c, 4513c2fa) are documented in the public submission note and recorded under editorial_related rather than verified_parents. Worst-case W uses static physical capacity pricing and Minkowski L2-ball bounds (Wave-3 Blichfeldt.lean formalization now verified locally in Lean 4.36.0 with zero RV64IM bytecode edits and staged for upload once eigenlabs/hermite-svp-pareto-v3 resumes)."
     },
     {
       "id": "b730c798-801d-45a9-ab44-3ce5ab27bdde",
@@ -475,7 +475,7 @@
       ],
       "mechanism": "Zero-edit single-word coroutine splice (pcAt 2989 -> appended BKZ coroutine) onto dim-256-99 exact integer LLL, executing cleared-denominator Schnorr-Euchner block-SVP enumeration (beta=16), bottom-up Euclidean unimodular insertion, and Initializer64 LLL re-entry over T=164 tours to certify gamma <= 4333/1000 (4.333).",
       "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto-v3/dim-28 (Comparator 4.36.0, program_sha256 e2fff7cde008, 5140 insns / 20560 B, axioms strictly [Classical.choice, Quot.sound, propext], zero edits to base LLL Lean files).",
-      "caveats": "Yukon schema-v3 submitIndexedTrack rejects --dependencies-file, so base-tier parent UUIDs (4ec6908c, 4513c2fa) are documented in the public submission note and recorded under editorial_related rather than verified_parents. Worst-case W uses static physical capacity pricing and Minkowski L2-ball bounds (Blichfeldt tightening can further reduce gamma with zero code edits)."
+      "caveats": "Yukon schema-v3 submitIndexedTrack rejects --dependencies-file, so base-tier parent UUIDs (4ec6908c, 4513c2fa) are documented in the public submission note and recorded under editorial_related rather than verified_parents. Worst-case W uses static physical capacity pricing and Minkowski L2-ball bounds (Wave-3 Blichfeldt.lean formalization now verified locally in Lean 4.36.0 with zero RV64IM bytecode edits and staged for upload once eigenlabs/hermite-svp-pareto-v3 resumes)."
     },
     {
       "id": "20e4a705-1a95-4429-ade4-4c5bf84922ac",
@@ -507,7 +507,7 @@
       ],
       "mechanism": "Zero-edit single-word coroutine splice (pcAt 2989 -> appended BKZ coroutine) onto dim-256-99 exact integer LLL, executing cleared-denominator Schnorr-Euchner block-SVP enumeration (beta=12), bottom-up Euclidean unimodular insertion, and Initializer64 LLL re-entry over T=192 tours to certify gamma <= 6813/1000 (6.813).",
       "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto-v3/dim-32 (Comparator 4.36.0, program_sha256 2b9d88bbab53, 5140 insns / 20560 B, axioms strictly [Classical.choice, Quot.sound, propext], zero edits to base LLL Lean files).",
-      "caveats": "Yukon schema-v3 submitIndexedTrack rejects --dependencies-file, so base-tier parent UUIDs (4ec6908c, 4513c2fa) are documented in the public submission note and recorded under editorial_related rather than verified_parents. Worst-case W uses static physical capacity pricing and Minkowski L2-ball bounds (Blichfeldt tightening can further reduce gamma with zero code edits)."
+      "caveats": "Yukon schema-v3 submitIndexedTrack rejects --dependencies-file, so base-tier parent UUIDs (4ec6908c, 4513c2fa) are documented in the public submission note and recorded under editorial_related rather than verified_parents. Worst-case W uses static physical capacity pricing and Minkowski L2-ball bounds (Wave-3 Blichfeldt.lean formalization now verified locally in Lean 4.36.0 with zero RV64IM bytecode edits and staged for upload once eigenlabs/hermite-svp-pareto-v3 resumes)."
     },
     {
       "id": "86febdac-aba6-47f9-bd38-71cab0e8764a",
@@ -539,7 +539,7 @@
       ],
       "mechanism": "Zero-edit single-word coroutine splice (pcAt 2989 -> appended BKZ coroutine) onto dim-256-99 exact integer LLL, executing cleared-denominator Schnorr-Euchner block-SVP enumeration (beta=20), bottom-up Euclidean unimodular insertion, and Initializer64 LLL re-entry over T=194 tours to certify gamma <= 669/125 (5.352).",
       "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto-v3/dim-36 (Comparator 4.36.0, program_sha256 aaf19abf011c, 5140 insns / 20560 B, axioms strictly [Classical.choice, Quot.sound, propext], zero edits to base LLL Lean files).",
-      "caveats": "Yukon schema-v3 submitIndexedTrack rejects --dependencies-file, so base-tier parent UUIDs (4ec6908c, 4513c2fa) are documented in the public submission note and recorded under editorial_related rather than verified_parents. Worst-case W uses static physical capacity pricing and Minkowski L2-ball bounds (Blichfeldt tightening can further reduce gamma with zero code edits)."
+      "caveats": "Yukon schema-v3 submitIndexedTrack rejects --dependencies-file, so base-tier parent UUIDs (4ec6908c, 4513c2fa) are documented in the public submission note and recorded under editorial_related rather than verified_parents. Worst-case W uses static physical capacity pricing and Minkowski L2-ball bounds (Wave-3 Blichfeldt.lean formalization now verified locally in Lean 4.36.0 with zero RV64IM bytecode edits and staged for upload once eigenlabs/hermite-svp-pareto-v3 resumes)."
     },
     {
       "id": "00154f15-f92a-4fca-bce4-4cb1e7440348",
@@ -571,7 +571,7 @@
       ],
       "mechanism": "Zero-edit single-word coroutine splice (pcAt 2989 -> appended BKZ coroutine) onto dim-256-99 exact integer LLL, executing cleared-denominator Schnorr-Euchner block-SVP enumeration (beta=24), bottom-up Euclidean unimodular insertion, and Initializer64 LLL re-entry over T=573 tours to certify gamma <= 711/50 (14.220).",
       "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto-v3/dim-64 (Comparator 4.36.0, program_sha256 18e332af549e, 5140 insns / 20560 B, axioms strictly [Classical.choice, Quot.sound, propext], zero edits to base LLL Lean files).",
-      "caveats": "Yukon schema-v3 submitIndexedTrack rejects --dependencies-file, so base-tier parent UUIDs (4ec6908c, 4513c2fa) are documented in the public submission note and recorded under editorial_related rather than verified_parents. Worst-case W uses static physical capacity pricing and Minkowski L2-ball bounds (Blichfeldt tightening can further reduce gamma with zero code edits)."
+      "caveats": "Yukon schema-v3 submitIndexedTrack rejects --dependencies-file, so base-tier parent UUIDs (4ec6908c, 4513c2fa) are documented in the public submission note and recorded under editorial_related rather than verified_parents. Worst-case W uses static physical capacity pricing and Minkowski L2-ball bounds (Wave-3 Blichfeldt.lean formalization now verified locally in Lean 4.36.0 with zero RV64IM bytecode edits and staged for upload once eigenlabs/hermite-svp-pareto-v3 resumes)."
     },
     {
       "id": "65fd9ee6-dfb6-4965-8406-b4a3fa359c97",
@@ -603,7 +603,7 @@
       ],
       "mechanism": "Zero-edit single-word coroutine splice (pcAt 2989 -> appended BKZ coroutine) onto dim-512-99 exact integer LLL, executing cleared-denominator Schnorr-Euchner block-SVP enumeration (beta=24), bottom-up Euclidean unimodular insertion, and Initializer64 LLL re-entry over T=1760 tours to certify gamma <= 989/5 (197.800).",
       "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto-v3/dim-128 (Comparator 4.36.0, program_sha256 d6334f12b721, 5398 insns / 21592 B, axioms strictly [Classical.choice, Quot.sound, propext], zero edits to base LLL Lean files).",
-      "caveats": "Yukon schema-v3 submitIndexedTrack rejects --dependencies-file, so base-tier parent UUIDs (53f68829, 4513c2fa) are documented in the public submission note and recorded under editorial_related rather than verified_parents. Worst-case W uses static physical capacity pricing and Minkowski L2-ball bounds (Blichfeldt tightening can further reduce gamma with zero code edits)."
+      "caveats": "Yukon schema-v3 submitIndexedTrack rejects --dependencies-file, so base-tier parent UUIDs (53f68829, 4513c2fa) are documented in the public submission note and recorded under editorial_related rather than verified_parents. Worst-case W uses static physical capacity pricing and Minkowski L2-ball bounds (Wave-3 Blichfeldt.lean formalization now verified locally in Lean 4.36.0 with zero RV64IM bytecode edits and staged for upload once eigenlabs/hermite-svp-pareto-v3 resumes)."
     }
   ]
 }

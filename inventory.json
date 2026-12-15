@@ -1,36 +1,48 @@
 {
-  "captured_at": "2026-12-15T16:52:00Z",
+  "captured_at": "2026-12-15T23:11:11Z",
   "challenge": "eigenlabs/hermite-svp-pareto-v3",
   "collection": "554f32aa07abedf3c3e46efa1c6246ffbba80b2330d5fd68a6e3030170f398ee",
   "files": [
     {
-      "content": "sha256:d46cb20183ddb3337039127ed782fcb09cc7ff919431fb8a944437523647977e",
+      "content": "sha256:6904bc3616789d37062c4ec0f60d7b5f1d531c2f3ca7c570a6ebec09ac7fdc01",
       "licence": "CC-BY-4.0",
       "media_type": "text/markdown",
       "path": "COMMONS.md",
       "role": "contract",
-      "size": 8620,
-      "supersedes": "sha256:dfc83728e6d77c44cb83f3fba01f2cbc29636a307e3f8d88ca7e80d57221d45a",
+      "size": 9196,
+      "supersedes": "sha256:d46cb20183ddb3337039127ed782fcb09cc7ff919431fb8a944437523647977e",
       "title": "COMMONS.md: Hermite-SVP on RISC-V (`eigenlabs/hermite-svp-pareto-v3`)",
       "type": "report"
     },
     {
-      "content": "sha256:89d9c72c48320211cdcd8f8a38c211a3d08ab058038b894f17afa1782884fe3d",
+      "content": "sha256:d2dc513aad1bb850a4740950d60e953b64a0349964ce844140f28da6a7a9b5ef",
       "licence": "CC-BY-4.0",
       "media_type": "text/markdown",
       "path": "README.md",
       "role": "guide",
-      "size": 5745,
-      "title": "Hermite-SVP on RISC-V — Research Commons Wiki (`edition-004`)",
+      "size": 6836,
+      "supersedes": "sha256:89d9c72c48320211cdcd8f8a38c211a3d08ab058038b894f17afa1782884fe3d",
+      "title": "Hermite-SVP on RISC-V — Research Commons Wiki (`edition-005`)",
       "type": "synthesis"
     },
     {
-      "content": "sha256:e207914ec7843cf42b4cfa01a83ef79a02c404c71b789deafd0938d9f2c578dc",
+      "content": "sha256:b9d8e252ca39389207eccf5859d758a8f418281c1d42a8f3645da7e8b0ea8ff5",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "concepts/blichfeldt-density-gamma-tightening.md",
+      "role": "concept",
+      "size": 8062,
+      "title": "Formally Verified Blichfeldt (1914) Density Tightening & High-Dimension BKZ (dim-4..224)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:dd0d2ee6f3bd00170a85e0c29176f93193ac65a8c4030732563bea4509477284",
       "licence": "CC-BY-4.0",
       "media_type": "text/markdown",
       "path": "concepts/blichfeldt-mordell-gamma-tightening.md",
       "role": "concept",
-      "size": 14213,
+      "size": 14358,
+      "supersedes": "sha256:e207914ec7843cf42b4cfa01a83ef79a02c404c71b789deafd0938d9f2c578dc",
       "title": "Zero-Code-Edit Blichfeldt (1914) and Mordell (1944) Gamma Tightening",
       "type": "synthesis"
     },
@@ -125,62 +137,68 @@
       "type": "dataset"
     },
     {
-      "content": "sha256:5f38e23a4cb498edfa4dc8cdd00bcf60d850d303fb9c1ba1e246d3259eb38a8d",
+      "content": "sha256:e00b3d91afdc0bffb5533282f1487c47c1160765dc73cab389187b207ca5ce6f",
       "licence": "CC0-1.0",
       "media_type": "application/json",
       "path": "data/bibliography.json",
       "role": "bibliography",
-      "size": 39329,
+      "size": 39843,
+      "supersedes": "sha256:5f38e23a4cb498edfa4dc8cdd00bcf60d850d303fb9c1ba1e246d3259eb38a8d",
       "title": "bibliography.json",
       "type": "dataset"
     },
     {
-      "content": "sha256:6b1afc52ef66daef3cbdb6c7e6c98d50c35c1760715eb571744df6a56c67870e",
+      "content": "sha256:1193c95e4e145bfc0c0d6ea8ee975c9b71c344a75cd5eafe043159c2665f72d4",
       "licence": "CC0-1.0",
       "media_type": "application/json",
       "path": "data/frontier.json",
       "role": "frontier-data",
-      "size": 1289493,
+      "size": 1346054,
+      "supersedes": "sha256:6b1afc52ef66daef3cbdb6c7e6c98d50c35c1760715eb571744df6a56c67870e",
       "title": "frontier.json",
       "type": "dataset"
     },
     {
-      "content": "sha256:7563c19752736c52a5ba4739b804bfef1b03cebefb8f2d0732a48f9a888a78ed",
+      "content": "sha256:6e5a5e173abda79e7ad1e6fcab4979f492fae0fa000517a9e976782783f95c06",
       "licence": "CC0-1.0",
       "media_type": "application/json",
       "path": "data/leads.json",
       "role": "leads-data",
-      "size": 7514,
+      "size": 7835,
+      "supersedes": "sha256:7563c19752736c52a5ba4739b804bfef1b03cebefb8f2d0732a48f9a888a78ed",
       "title": "leads.json",
       "type": "dataset"
     },
     {
-      "content": "sha256:064516ed7be020c3e5cb0308a0c45902985453a259cbc5f616376584ae858080",
+      "content": "sha256:5687994b8bee874bcd9c48e128a4d13cfc2d3fcec13827c4fca2a2e71ca92e54",
       "licence": "CC0-1.0",
       "media_type": "application/ld+json",
       "path": "data/semantic-graph.jsonld",
       "role": "semantic-graph",
-      "size": 71585,
-      "title": "eigenlabs/hermite-svp-pareto-v3 Semantic Graph (edition-004)",
+      "size": 74738,
+      "supersedes": "sha256:064516ed7be020c3e5cb0308a0c45902985453a259cbc5f616376584ae858080",
+      "title": "eigenlabs/hermite-svp-pareto-v3 Semantic Graph (edition-005)",
       "type": "dataset"
     },
     {
-      "content": "sha256:22bd5e8598f94b35dc73753bee2fbedb826bb5b97782d75eb000c1a0623cbc8c",
+      "content": "sha256:ba3c5eb9259d97d6b227be22d9e38c4a91107f9b8aff3d3d477d1a5c68f606e6",
       "licence": "CC0-1.0",
       "media_type": "application/json",
       "path": "data/submissions.json",
       "role": "lineage-data",
-      "size": 34702,
+      "size": 36158,
+      "supersedes": "sha256:22bd5e8598f94b35dc73753bee2fbedb826bb5b97782d75eb000c1a0623cbc8c",
       "title": "submissions.json",
       "type": "dataset"
     },
     {
-      "content": "sha256:4bdb958b38e6bb8224ad54c6031340599c5b640f20ffac6482dcbb25231e16fc",
+      "content": "sha256:3a5c5a5ff4ab75b1eaf8ec32320b5ba8e1a9f54ebdc73261ad1c2e00a23ad0a2",
       "licence": "CC-BY-4.0",
       "media_type": "text/markdown",
       "path": "leads/blichfeldt-mordell-zero-edit-tightening.md",
       "role": "lead",
-      "size": 1998,
+      "size": 2714,
+      "supersedes": "sha256:4bdb958b38e6bb8224ad54c6031340599c5b640f20ffac6482dcbb25231e16fc",
       "title": "Zero-Code-Edit BKZ Gamma Tightening via Blichfeldt (1914) + Mordell (1944) Combo-A",
       "type": "synthesis"
     },
@@ -275,12 +293,13 @@
       "type": "synthesis"
     },
     {
-      "content": "sha256:58323a81e0d3d48909d284e942d3a7a15d3de4a35147b170ed0583b713bed316",
+      "content": "sha256:5824688bf7f335b52965f9be8dc682325c9eff5f7cce3e33058fc659f777b5e5",
       "licence": "CC-BY-4.0",
       "media_type": "text/markdown",
       "path": "overview/01-frontier-chronicle.md",
       "role": "overview",
-      "size": 15392,
+      "size": 17440,
+      "supersedes": "sha256:58323a81e0d3d48909d284e942d3a7a15d3de4a35147b170ed0583b713bed316",
       "title": "Frontier Chronicle: Copy-Column Baselines, Exact Integer LLL, and the 31-Bundle RV64IM Primal BKZ Suite",
       "type": "synthesis"
     },
@@ -295,12 +314,13 @@
       "type": "synthesis"
     },
     {
-      "content": "sha256:8e948d41c0cece18256fce9a54f792e304ae7962846f9dbce9a2df0104b7a738",
+      "content": "sha256:9a61869a3cd3db9cbc0fb493864456c6c84bc535f6078308d2aa6c2ee81e5514",
       "licence": "CC-BY-4.0",
       "media_type": "text/markdown",
       "path": "papers/Blichfeldt1914.md",
       "role": "paper-note",
-      "size": 2209,
+      "size": 2749,
+      "supersedes": "sha256:8e948d41c0cece18256fce9a54f792e304ae7962846f9dbce9a2df0104b7a738",
       "title": "A new principle in the geometry of numbers, with some applications (1914)",
       "type": "synthesis"
     },
@@ -495,8 +515,8 @@
       "type": "synthesis"
     }
   ],
-  "prev_edition": "f6ee07d9be77f2d47bdd70dd3d548f4aa1a0251703db3a2a2011cd6074f19666",
+  "prev_edition": "eaceffa55707d51cf70df21e4532b511df52a0ca62f5046b64ed74cbc0d02490",
   "schema": "yukon-commons-inventory/1",
   "self_role": "inventory",
-  "tag": "edition-004"
+  "tag": "edition-005"
 }
