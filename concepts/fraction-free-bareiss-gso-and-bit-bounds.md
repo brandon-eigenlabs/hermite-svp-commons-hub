@@ -1,10 +1,25 @@
+---
+id: fraction-free-bareiss-gso-and-bit-bounds
+title: "Fraction-Free Bareiss Gram-Schmidt Orthogonalization and Tour-Independent Bit Bounds"
+role: concept
+status: verified
+licence: CC-BY-4.0
+cites: [Bareiss1968, LLL1982, deWeger1987, Jebelean1993, NguyenStehle2009, DivasonEtAl2020, Morrison2026_Hex]
+submissions: [4513c2fa, 4ec6908c, 53f68829]
+relations:
+  - { rel: bounds, target: overview/00-contract-and-thresholds.md }
+  - { rel: motivates, target: concepts/zero-edit-rv64im-coroutine-splice.md }
+---
+
+> **Navigation:** [Wiki Home](../README.md) · [Contract & Thresholds](../overview/00-contract-and-thresholds.md) · [Euclidean Insertion](euclidean-and-bezout-unimodular-insertion.md)
+
 # 01 — Fraction-Free Gram–Schmidt Orthogonalization and Tour-Independent Bit Bounds
 
-> **Wiki Navigation:** [00 Concept Map](./00-concept-map-and-pareto-regimes.md) · **01 Fraction-Free GSO & Bit Bounds (this page)** · [02 Euclidean & Bézout Insertion](./02-euclidean-and-bezout-unimodular-insertion.md) · [03 BKZ, SDBKZ & Slide Proofs](./03-terminating-bkz-sdbkz-and-slide-reduction-proofs.md) · [04 Exact Block-SVP & Minkowski](./04-exact-integer-block-svp-enumeration-and-minkowski-bounds.md) · [05 RV64IM Verification & Leads](./05-rv64im-verification-architecture-and-optimization-leads.md) · [Bibliography](./bibliography.json)
+> **Wiki Navigation:** [00 Concept Map](../overview/00-contract-and-thresholds.md) · **01 Fraction-Free GSO & Bit Bounds (this page)** · [02 Euclidean & Bézout Insertion](../concepts/euclidean-and-bezout-unimodular-insertion.md) · [03 BKZ, SDBKZ & Slide Proofs](../concepts/terminating-bkz-parabolic-convergence.md) · [04 Exact Block-SVP & Minkowski](../concepts/cleared-denominator-svp-enumeration.md) · [05 RV64IM Verification & Leads](../concepts/zero-edit-rv64im-coroutine-splice.md) · [Bibliography](../data/bibliography.json)
 
 ## 1. The Bareiss / de Weger Fraction-Free State $(B, \nu, d)$
 
-In exact integer lattice reduction ([Bareiss1968](./bibliography.json), [deWeger1987](./bibliography.json), [DivasonEtAl2020](./bibliography.json), [Morrison2026_Hex](./bibliography.json)), rational Gram–Schmidt orthogonalization (GSO) is completely eliminated by scaling all GSO coefficients by leading principal Gram determinants.
+In exact integer lattice reduction ([Bareiss1968](../data/bibliography.json), [deWeger1987](../data/bibliography.json), [DivasonEtAl2020](../data/bibliography.json), [Morrison2026_Hex](../data/bibliography.json)), rational Gram–Schmidt orthogonalization (GSO) is completely eliminated by scaling all GSO coefficients by leading principal Gram determinants.
 
 Following the row-basis convention used by `HexLLL` and the accepted RV64IM LLL submissions (`f908997e` on `dim-64`, `4513c2fa` on `dim-128`, where input columns are transposed to rows $b_1, \dots, b_k \in \mathbb{Z}^k$):
 
@@ -19,7 +34,7 @@ Following the row-basis convention used by `HexLLL` and the accepted RV64IM LLL 
 
 ### 1.1 Fraction-Free Bareiss / Schur Initialization
 
-Starting from $\sigma_{i,j}^{(0)} = \langle b_i, b_j \rangle$ ($1 \le j \le i \le k$) and $d_0 = 1$, Bareiss's multistep Schur-complement recurrence ([Bareiss1968](./bibliography.json)) computes:
+Starting from $\sigma_{i,j}^{(0)} = \langle b_i, b_j \rangle$ ($1 \le j \le i \le k$) and $d_0 = 1$, Bareiss's multistep Schur-complement recurrence ([Bareiss1968](../data/bibliography.json)) computes:
 $$\sigma_{i,j}^{(\ell)} = \frac{d_\ell \, \sigma_{i,j}^{(\ell-1)} - \nu_{i,\ell}\,\nu_{j,\ell}}{d_{\ell-1}} \qquad (1 \le \ell < j \le i \le k),$$
 with $d_j = \sigma_{j,j}^{(j-1)}$ and $\nu_{i,j} = \sigma_{i,j}^{(j-1)}$. By Sylvester's determinant identity, every division by $d_{\ell-1}$ is **exact** (zero remainder).
 
@@ -37,13 +52,13 @@ with $d_j = \sigma_{j,j}^{(j-1)}$ and $\nu_{i,j} = \sigma_{i,j}^{(j-1)}$. By Syl
    $$d'_{i-1} = \frac{d_{i-2} d_i + \nu_{i,i-1}^2}{d_{i-1}} \in \mathbb{Z}_{>0}.$$
    For $r < i-1$: swap $\nu_{i-1,r} \leftrightarrow \nu_{i,r}$. For every trailing row $m > i$:
    $$\nu'_{m, i-1} = \frac{d_{i-2} \nu_{m,i} + \nu_{i,i-1} \nu_{m,i-1}}{d_{i-1}}, \qquad \nu'_{m, i} = \frac{d_i \nu_{m,i-1} - \nu_{i,i-1} \nu_{m,i}}{d_{i-1}}$$
-   (check: $\nu'_{m,i} = (d'_{i-1} \nu_{m,i} - \nu'_{m,i-1} \nu_{i,i-1}) / d_{i-2}$ is algebraically equivalent; both expressions use exact divisions by $d_{i-1}$!). Every division in the swap update is exact, making it a prime target for Jebelean's 2-adic `exactDiv` ([05](./05-rv64im-verification-architecture-and-optimization-leads.md)).
+   (check: $\nu'_{m,i} = (d'_{i-1} \nu_{m,i} - \nu'_{m,i-1} \nu_{i,i-1}) / d_{i-2}$ is algebraically equivalent; both expressions use exact divisions by $d_{i-1}$!). Every division in the swap update is exact, making it a prime target for Jebelean's 2-adic `exactDiv` ([05](../concepts/zero-edit-rv64im-coroutine-splice.md)).
 
 ## 2. Static `LLL_Number_Bounds` and Split-Width Active-Row `f_bound`
 
 ### 2.1 Classical Static Bounds (`LLL_Number_Bounds`)
 
-In [DivasonEtAl2020](./bibliography.json) (Isabelle AFP `LLL_Number_Bounds`), let $N_0 := \max_{1 \le i \le k} \|b_i^{(0)}\|_2^2$. During pure LLL:
+In [DivasonEtAl2020](../data/bibliography.json) (Isabelle AFP `LLL_Number_Bounds`), let $N_0 := \max_{1 \le i \le k} \|b_i^{(0)}\|_2^2$. During pure LLL:
 
 - **Monotonicity of $\max_i \|b_i^*\|_2^2$:** Size reduction leaves all $b_i^*$ invariant. On a Lovász swap $(i-1, i)$, the new $b_{i-1}^{*\prime}$ satisfies $\|b_{i-1}^{*\prime}\|^2 < \delta \|b_{i-1}^*\|^2 < \|b_{i-1}^*\|^2$, while $b_i^{*\prime}$ is the orthogonal projection of $b_{i-1}$ onto the orthogonal complement of a *larger* subspace $\operatorname{span}(b_1, \dots, b_{i-2}, b_i) \supset \operatorname{span}(b_1, \dots, b_{i-2})$, so $\|b_i^{*\prime}\|^2 \le \|b_{i-1}^*\|^2$. Hence $\max_i \|b_i^*\|_2^2 \le N_0$ holds globally throughout all LLL iterations.
 - **Consequences for $(d, \nu)$:**
@@ -70,7 +85,7 @@ This split keeps total scratch at `58.5 MB` (`S = 469,213,184` bits) instead of 
 
 ### 3.1 Why Naive Multi-Tour Bounds Fail
 
-When generalizing from LLL to multi-tour blockwise reduction (Primal BKZ, Self-Dual BKZ, or Slide Reduction; see [02](./02-euclidean-and-bezout-unimodular-insertion.md) and [03](./03-terminating-bkz-sdbkz-and-slide-reduction-proofs.md)), dual steps and Bézout basis insertions do **not** preserve the monotone LLL invariant $\max_i \|b_i^*\|^2 \le N_0$! Specifically, a dual block-SVP minimizes the dual norm $\|b_b^*\|^{-1}$, which *increases* $\|b_b^*\|$. A naive per-tour growth bound $N_{t+1} \le C(k,\beta)\,N_t$ grows exponentially in the tour count $T$, completely destroying static scratch-capacity proofs on RV64IM.
+When generalizing from LLL to multi-tour blockwise reduction (Primal BKZ, Self-Dual BKZ, or Slide Reduction; see [02](../concepts/euclidean-and-bezout-unimodular-insertion.md) and [03](../concepts/terminating-bkz-parabolic-convergence.md)), dual steps and Bézout basis insertions do **not** preserve the monotone LLL invariant $\max_i \|b_i^*\|^2 \le N_0$! Specifically, a dual block-SVP minimizes the dual norm $\|b_b^*\|^{-1}$, which *increases* $\|b_b^*\|$. A naive per-tour growth bound $N_{t+1} \le C(k,\beta)\,N_t$ grows exponentially in the tour count $T$, completely destroying static scratch-capacity proofs on RV64IM.
 
 ### 3.2 Successive-Minima Clamping Theorem
 
@@ -95,4 +110,4 @@ The escape hatch is a **lattice-intrinsic, tour-independent clamp** using the $k
 
 - **Zero tour-count drift:** Running an LLL pass after each block insertion (as BKZ, SDBKZ, and Slide already do!) resets every cell back under the static tour-independent envelope of Theorem 3.2.
 - **Tight $\delta = 99/100$ shrinks the clamping overhead too:** With $\delta = 3/4$ ($\alpha = 2$), $\alpha^{k-1}$ adds $k-1$ bits to $\|b_i^*\|^2$. With $\delta = 99/100$ ($\alpha = 50/37$), $\log_2 \alpha \approx 0.4344$, more than halving the clamping bit-overhead!
-- **Combined with anti-cascade Bézout insertion ([02](./02-euclidean-and-bezout-unimodular-insertion.md)):** Theorem 3.2 clamps persistent state between block calls, while intermediate size-reduction inside Bézout insertion bounds transient growth *within* each block call—giving a complete static `CapacityBudget` across arbitrarily many tours.
+- **Combined with anti-cascade Bézout insertion ([02](../concepts/euclidean-and-bezout-unimodular-insertion.md)):** Theorem 3.2 clamps persistent state between block calls, while intermediate size-reduction inside Bézout insertion bounds transient growth *within* each block call—giving a complete static `CapacityBudget` across arbitrarily many tours.

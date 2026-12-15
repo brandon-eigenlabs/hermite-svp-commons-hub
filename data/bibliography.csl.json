@@ -1,0 +1,663 @@
+[
+  {
+    "id": "KorkineZolotareff1877",
+    "type": "article-journal",
+    "title": "Sur les formes quadratiques positives",
+    "author": [
+      {
+        "given": "Aleksandr",
+        "family": "Korkine"
+      },
+      {
+        "given": "Yegor",
+        "family": "Zolotarev"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1877
+        ]
+      ]
+    },
+    "container-title": "Mathematische Annalen",
+    "DOI": "10.1007/BF01442667",
+    "URL": "https://doi.org/10.1007/BF01442667",
+    "volume": "11",
+    "issue": "2",
+    "page": "242-292"
+  },
+  {
+    "id": "Blichfeldt1914",
+    "type": "article-journal",
+    "title": "A new principle in the geometry of numbers, with some applications",
+    "author": [
+      {
+        "given": "Hans F.",
+        "family": "Blichfeldt"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1914
+        ]
+      ]
+    },
+    "container-title": "Transactions of the American Mathematical Society",
+    "DOI": "10.1090/S0002-9947-1914-1500976-6",
+    "URL": "https://doi.org/10.1090/S0002-9947-1914-1500976-6",
+    "volume": "15",
+    "issue": "3",
+    "page": "227-235"
+  },
+  {
+    "id": "Mordell1944",
+    "type": "article-journal",
+    "title": "Observation on the Minimum of a Positive Quadratic Form in Eight Variables",
+    "author": [
+      {
+        "given": "Louis J.",
+        "family": "Mordell"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1944
+        ]
+      ]
+    },
+    "container-title": "Journal of the London Mathematical Society",
+    "DOI": "10.1112/jlms/19.73_Part_1.3",
+    "URL": "https://doi.org/10.1112/jlms/19.73_Part_1.3",
+    "volume": "19",
+    "issue": "73_Part_1",
+    "page": "3-6"
+  },
+  {
+    "id": "LLL1982",
+    "type": "article-journal",
+    "title": "Factoring polynomials with rational coefficients",
+    "author": [
+      {
+        "given": "Arjen K.",
+        "family": "Lenstra"
+      },
+      {
+        "given": "Hendrik W. Lenstra",
+        "family": "Jr."
+      },
+      {
+        "given": "László",
+        "family": "Lovász"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1982
+        ]
+      ]
+    },
+    "container-title": "Mathematische Annalen",
+    "DOI": "10.1007/BF01457454",
+    "URL": "https://doi.org/10.1007/BF01457454",
+    "volume": "261",
+    "issue": "4",
+    "page": "515-534"
+  },
+  {
+    "id": "Bareiss1968",
+    "type": "article-journal",
+    "title": "Sylvester's Identity and Multistep Integer-Preserving Gaussian Elimination",
+    "author": [
+      {
+        "given": "Erwin H.",
+        "family": "Bareiss"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1968
+        ]
+      ]
+    },
+    "container-title": "Mathematics of Computation",
+    "DOI": "10.1090/S0025-5718-1968-0226829-0",
+    "URL": "https://doi.org/10.1090/S0025-5718-1968-0226829-0",
+    "volume": "22",
+    "issue": "103",
+    "page": "565-578"
+  },
+  {
+    "id": "deWeger1987",
+    "type": "article-journal",
+    "title": "Solving exponential Diophantine equations using lattice basis reduction algorithms",
+    "author": [
+      {
+        "given": "Benjamin M. M. de",
+        "family": "Weger"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1987
+        ]
+      ]
+    },
+    "container-title": "Journal of Number Theory",
+    "DOI": "10.1016/0022-314X(87)90088-6",
+    "URL": "https://doi.org/10.1016/0022-314X(87)90088-6",
+    "volume": "26",
+    "issue": "3",
+    "page": "325-367"
+  },
+  {
+    "id": "Jebelean1993",
+    "type": "article-journal",
+    "title": "An Algorithm for Exact Division",
+    "author": [
+      {
+        "given": "Tudor",
+        "family": "Jebelean"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1993
+        ]
+      ]
+    },
+    "container-title": "Journal of Symbolic Computation",
+    "DOI": "10.1006/jsco.1993.1012",
+    "URL": "https://doi.org/10.1006/jsco.1993.1012",
+    "volume": "15",
+    "issue": "2",
+    "page": "169-180"
+  },
+  {
+    "id": "SchnorrEuchner1994",
+    "type": "article-journal",
+    "title": "Lattice basis reduction: Improved practical algorithms and solving subset sum problems",
+    "author": [
+      {
+        "given": "Claus-Peter",
+        "family": "Schnorr"
+      },
+      {
+        "given": "Martin",
+        "family": "Euchner"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1994
+        ]
+      ]
+    },
+    "container-title": "Mathematical Programming",
+    "DOI": "10.1007/BF01581144",
+    "URL": "https://doi.org/10.1007/BF01581144",
+    "volume": "66",
+    "issue": "1-3",
+    "page": "181-199"
+  },
+  {
+    "id": "HanrotStehle2007",
+    "type": "paper-conference",
+    "title": "Improved Analysis of Kannan's Shortest Lattice Vector Algorithm",
+    "author": [
+      {
+        "given": "Guillaume",
+        "family": "Hanrot"
+      },
+      {
+        "given": "Damien",
+        "family": "Stehlé"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2007
+        ]
+      ]
+    },
+    "container-title": "Advances in Cryptology – CRYPTO 2007 (LNCS 4622)",
+    "DOI": "10.1007/978-3-540-74143-5_10",
+    "URL": "https://doi.org/10.1007/978-3-540-74143-5_10",
+    "page": "170-186"
+  },
+  {
+    "id": "GamaNguyen2008",
+    "type": "paper-conference",
+    "title": "Finding Short Lattice Vectors within Mordell's Inequality",
+    "author": [
+      {
+        "given": "Nicolas",
+        "family": "Gama"
+      },
+      {
+        "given": "Phong Q.",
+        "family": "Nguyen"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2008
+        ]
+      ]
+    },
+    "container-title": "Proceedings of the 40th Annual ACM Symposium on Theory of Computing (STOC 2008)",
+    "DOI": "10.1145/1374376.1374408",
+    "URL": "https://doi.org/10.1145/1374376.1374408",
+    "page": "207-216"
+  },
+  {
+    "id": "NguyenStehle2009",
+    "type": "article-journal",
+    "title": "An LLL Algorithm with Quadratic Complexity",
+    "author": [
+      {
+        "given": "Phong Q.",
+        "family": "Nguyen"
+      },
+      {
+        "given": "Damien",
+        "family": "Stehlé"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2009
+        ]
+      ]
+    },
+    "container-title": "SIAM Journal on Computing",
+    "DOI": "10.1137/070705702",
+    "URL": "https://doi.org/10.1137/070705702",
+    "volume": "39",
+    "issue": "3",
+    "page": "874-903"
+  },
+  {
+    "id": "PujolStehle2009",
+    "type": "software",
+    "title": "Solving the Shortest Lattice Vector Problem in Time 2^(2.465n)",
+    "author": [
+      {
+        "given": "Xavier",
+        "family": "Pujol"
+      },
+      {
+        "given": "Damien",
+        "family": "Stehlé"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2009
+        ]
+      ]
+    },
+    "container-title": "IACR Cryptology ePrint Archive",
+    "URL": "https://eprint.iacr.org/2009/605"
+  },
+  {
+    "id": "MicciancioVoulgaris2010_SODA",
+    "type": "paper-conference",
+    "title": "Faster Exponential Time Algorithms for the Shortest Vector Problem",
+    "author": [
+      {
+        "given": "Daniele",
+        "family": "Micciancio"
+      },
+      {
+        "given": "Panagiotis",
+        "family": "Voulgaris"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2010
+        ]
+      ]
+    },
+    "container-title": "Proceedings of the 21st Annual ACM-SIAM Symposium on Discrete Algorithms (SODA 2010)",
+    "DOI": "10.1137/1.9781611973075.119",
+    "URL": "https://doi.org/10.1137/1.9781611973075.119",
+    "page": "1468-1480"
+  },
+  {
+    "id": "MicciancioVoulgaris2010_STOC",
+    "type": "paper-conference",
+    "title": "A Deterministic Single Exponential Time Algorithm for Most Lattice Problems Based on Voronoi Cell Computations",
+    "author": [
+      {
+        "given": "Daniele",
+        "family": "Micciancio"
+      },
+      {
+        "given": "Panagiotis",
+        "family": "Voulgaris"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2010
+        ]
+      ]
+    },
+    "container-title": "Proceedings of the 42nd ACM Symposium on Theory of Computing (STOC 2010)",
+    "DOI": "10.1145/1806689.1806739",
+    "URL": "https://doi.org/10.1145/1806689.1806739",
+    "page": "351-358"
+  },
+  {
+    "id": "MicciancioVoulgaris2013_SICOMP",
+    "type": "article-journal",
+    "title": "A Deterministic Single Exponential Time Algorithm for Most Lattice Problems Based on Voronoi Cell Computations",
+    "author": [
+      {
+        "given": "Daniele",
+        "family": "Micciancio"
+      },
+      {
+        "given": "Panagiotis",
+        "family": "Voulgaris"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2013
+        ]
+      ]
+    },
+    "container-title": "SIAM Journal on Computing",
+    "DOI": "10.1137/100811970",
+    "URL": "https://doi.org/10.1137/100811970",
+    "volume": "42",
+    "issue": "3",
+    "page": "1364-1391"
+  },
+  {
+    "id": "HanrotPujolStehle2011",
+    "type": "paper-conference",
+    "title": "Analyzing Blockwise Lattice Algorithms Using Dynamical Systems",
+    "author": [
+      {
+        "given": "Guillaume",
+        "family": "Hanrot"
+      },
+      {
+        "given": "Xavier",
+        "family": "Pujol"
+      },
+      {
+        "given": "Damien",
+        "family": "Stehlé"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2011
+        ]
+      ]
+    },
+    "container-title": "Advances in Cryptology – CRYPTO 2011 (LNCS 6841)",
+    "DOI": "10.1007/978-3-642-22792-9_25",
+    "URL": "https://eprint.iacr.org/2011/198",
+    "page": "447-464"
+  },
+  {
+    "id": "AggarwalEtAl2015_STOC",
+    "type": "paper-conference",
+    "title": "Solving the Shortest Vector Problem in 2^n Time Using Discrete Gaussian Sampling",
+    "author": [
+      {
+        "given": "Divesh",
+        "family": "Aggarwal"
+      },
+      {
+        "given": "Daniel",
+        "family": "Dadush"
+      },
+      {
+        "given": "Oded",
+        "family": "Regev"
+      },
+      {
+        "given": "Noah",
+        "family": "Stephens-Davidowitz"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2015
+        ]
+      ]
+    },
+    "container-title": "Proceedings of the 47th Annual ACM Symposium on Theory of Computing (STOC 2015)",
+    "DOI": "10.1145/2746539.2746606",
+    "URL": "https://arxiv.org/abs/1412.7994",
+    "page": "733-742"
+  },
+  {
+    "id": "AggarwalStephensDavidowitz2018",
+    "type": "paper-conference",
+    "title": "Just Take the Average! An Embarrassingly Simple 2^n-Time Algorithm for SVP (and CVP)",
+    "author": [
+      {
+        "given": "Divesh",
+        "family": "Aggarwal"
+      },
+      {
+        "given": "Noah",
+        "family": "Stephens-Davidowitz"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    },
+    "container-title": "1st Symposium on Simplicity in Algorithms (SOSA 2018), OASIcs Volume 61",
+    "DOI": "10.4230/OASIcs.SOSA.2018.12",
+    "URL": "https://arxiv.org/abs/1709.01535",
+    "page": "12:1-12:19"
+  },
+  {
+    "id": "MicciancioWalter2016",
+    "type": "paper-conference",
+    "title": "Practical, Predictable Lattice Basis Reduction",
+    "author": [
+      {
+        "given": "Daniele",
+        "family": "Micciancio"
+      },
+      {
+        "given": "Michael",
+        "family": "Walter"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2016
+        ]
+      ]
+    },
+    "container-title": "Advances in Cryptology – EUROCRYPT 2016, Part I (LNCS 9665)",
+    "DOI": "10.1007/978-3-662-49890-3_31",
+    "URL": "https://eprint.iacr.org/2015/1123",
+    "page": "820-849"
+  },
+  {
+    "id": "Neumaier2017",
+    "type": "article-journal",
+    "title": "Bounding basis reduction properties",
+    "author": [
+      {
+        "given": "Arnold",
+        "family": "Neumaier"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2017
+        ]
+      ]
+    },
+    "container-title": "Designs, Codes and Cryptography",
+    "DOI": "10.1007/s10623-016-0273-9",
+    "URL": "https://doi.org/10.1007/s10623-016-0273-9",
+    "volume": "84",
+    "issue": "1-2",
+    "page": "237-259"
+  },
+  {
+    "id": "DivasonEtAl2020",
+    "type": "article-journal",
+    "title": "Formalizing the LLL Basis Reduction Algorithm and the LLL Factorization Algorithm in Isabelle/HOL",
+    "author": [
+      {
+        "given": "René",
+        "family": "Thiemann"
+      },
+      {
+        "given": "Ralph",
+        "family": "Bottesch"
+      },
+      {
+        "given": "Jose",
+        "family": "Divasón"
+      },
+      {
+        "given": "Max W.",
+        "family": "Haslbeck"
+      },
+      {
+        "given": "Sebastiaan J. C.",
+        "family": "Joosten"
+      },
+      {
+        "given": "Akihisa",
+        "family": "Yamada"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "container-title": "Journal of Automated Reasoning",
+    "DOI": "10.1007/s10817-020-09552-1",
+    "URL": "https://www.isa-afp.org/entries/LLL_Basis_Reduction.html",
+    "volume": "64",
+    "issue": "5",
+    "page": "827-856"
+  },
+  {
+    "id": "AggarwalEtAl2020",
+    "type": "paper-conference",
+    "title": "Slide Reduction, Revisited — Filling the Gaps in SVP Approximation",
+    "author": [
+      {
+        "given": "Divesh",
+        "family": "Aggarwal"
+      },
+      {
+        "given": "Jianwei",
+        "family": "Li"
+      },
+      {
+        "given": "Phong Q.",
+        "family": "Nguyen"
+      },
+      {
+        "given": "Noah",
+        "family": "Stephens-Davidowitz"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "container-title": "Advances in Cryptology – CRYPTO 2020, Part II (LNCS 12171)",
+    "DOI": "10.1007/978-3-030-56880-1_10",
+    "URL": "https://arxiv.org/abs/1908.03724",
+    "page": "274-295"
+  },
+  {
+    "id": "LiNguyen2024",
+    "type": "article-journal",
+    "title": "A Complete Analysis of the BKZ Lattice Reduction Algorithm",
+    "author": [
+      {
+        "given": "Jianwei",
+        "family": "Li"
+      },
+      {
+        "given": "Phong Q.",
+        "family": "Nguyen"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "container-title": "Journal of Cryptology",
+    "DOI": "10.1007/s00145-024-09527-0",
+    "URL": "https://hal.science/hal-04728596",
+    "volume": "38",
+    "page": "Article 1 (1-58)"
+  },
+  {
+    "id": "Morrison2026_Hex",
+    "type": "software",
+    "title": "HexLLL, HexGramSchmidt, HexBareiss, and hex-lll-theory: Verified Fraction-Free Lattice Basis Reduction in Lean 4",
+    "author": [
+      {
+        "given": "Kim",
+        "family": "Morrison"
+      },
+      {
+        "given": "Lean FRO",
+        "family": "contributors"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "GitHub (leanprover / Lean FRO, Apache-2.0)",
+    "URL": "https://github.com/leanprover/hex-lll"
+  }
+]

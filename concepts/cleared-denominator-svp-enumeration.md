@@ -1,12 +1,27 @@
+---
+id: cleared-denominator-svp-enumeration
+title: "Cleared-Denominator Exact Integer Block-SVP Enumeration and Minkowski Bounds"
+role: concept
+status: verified
+licence: CC-BY-4.0
+cites: [Bareiss1968, SchnorrEuchner1994, HanrotStehle2007, PujolStehle2009, Blichfeldt1914]
+submissions: [2550007c, 5763171b, 86febdac, 00154f15, 65fd9ee6]
+relations:
+  - { rel: bounds, target: overview/00-contract-and-thresholds.md }
+  - { rel: refutes, target: negatives/floating-point-gso-soundness-gap.md }
+---
+
+> **Navigation:** [Wiki Home](../README.md) · [Blichfeldt Tightening](blichfeldt-mordell-gamma-tightening.md) · [Negative: beta >= 28 Ceiling](../negatives/minkowski-enum-above-beta28-cycle-ceiling.md)
+
 # 04 — Exact Integer Block-SVP Enumeration and Minkowski Bounds
 
-> **Wiki Navigation:** [00 Concept Map](./00-concept-map-and-pareto-regimes.md) · [01 Fraction-Free GSO & Bit Bounds](./01-fraction-free-gso-and-tour-independent-bit-bounds.md) · [02 Euclidean & Bézout Insertion](./02-euclidean-and-bezout-unimodular-insertion.md) · [03 BKZ, SDBKZ & Slide Proofs](./03-terminating-bkz-sdbkz-and-slide-reduction-proofs.md) · **04 Exact Block-SVP & Minkowski (this page)** · [05 RV64IM Verification & Leads](./05-rv64im-verification-architecture-and-optimization-leads.md) · [Bibliography](./bibliography.json)
+> **Wiki Navigation:** [00 Concept Map](../overview/00-contract-and-thresholds.md) · [01 Fraction-Free GSO & Bit Bounds](../concepts/fraction-free-bareiss-gso-and-bit-bounds.md) · [02 Euclidean & Bézout Insertion](../concepts/euclidean-and-bezout-unimodular-insertion.md) · [03 BKZ, SDBKZ & Slide Proofs](../concepts/terminating-bkz-parabolic-convergence.md) · **04 Exact Block-SVP & Minkowski (this page)** · [05 RV64IM Verification & Leads](../concepts/zero-edit-rv64im-coroutine-splice.md) · [Bibliography](../data/bibliography.json)
 
 ## 1. Cleared-Denominator Schnorr–Euchner Enumeration on $(B, \nu, d)$
 
 Inside a projected block $[a, b]$ of rank $\beta = b - a + 1$, every integer combination $v = \sum_{j=a}^b x_j b_j$ ($x \in \mathbb{Z}^\beta \setminus \{0\}$) has projected squared norm
 $$\|\pi_a(v)\|_2^2 = \sum_{j=a}^b \left(x_j + \sum_{i=j+1}^b x_i \mu_{i,j}\right)^2 \|b_j^*\|_2^2.$$
-Substituting $\|b_j^*\|_2^2 = d_j / d_{j-1}$ and $\mu_{i,j} = \nu_{i,j} / d_j$ from the fraction-free Bareiss state ([01](./01-fraction-free-gso-and-tour-independent-bit-bounds.md)) gives the **exact rational formula**:
+Substituting $\|b_j^*\|_2^2 = d_j / d_{j-1}$ and $\mu_{i,j} = \nu_{i,j} / d_j$ from the fraction-free Bareiss state ([01](../concepts/fraction-free-bareiss-gso-and-bit-bounds.md)) gives the **exact rational formula**:
 $$\|\pi_a(v)\|_2^2 = \sum_{j=a}^b \frac{u_j^2}{d_{j-1} d_j}, \qquad u_j := d_j x_j + s_j \in \mathbb{Z}, \qquad s_j := \sum_{i=j+1}^b x_i \nu_{i,j} \in \mathbb{Z}.$$
 
 ### 1.1 Exact Integer Pruning Without Floating-Point Error
@@ -43,7 +58,7 @@ At level $j$ with fixed upper coordinates $(x_{j+1}, \dots, x_b)$, the inner shi
 
 ### 1.3 Dual Block-SVP Enumeration
 
-For SDBKZ and Slide Reduction ([02](./02-euclidean-and-bezout-unimodular-insertion.md), [03](./03-terminating-bkz-sdbkz-and-slide-reduction-proofs.md)), dual block-SVP on $\mathcal{L}_{[a,b]}^\vee$ minimizes $\|w^\vee\|_2^2$ over $y \in \mathbb{Z}^\beta \setminus \{0\}$. Reversing the basis order to $(b_b^\vee, b_{b-1}^\vee, \dots, b_a^\vee)$ produces a lower-triangular GSO representation whose orthogonal norms are exact reciprocals $\|(b_j^\vee)^*\|_2^2 = \|b_j^*\|_2^{-2} = d_{j-1}/d_j$, and whose GSO coefficients $\mu^\vee$ are obtained by inverting the unit upper-triangular matrix $M_{[a,b]}$ over $\mathbb{Z}$ (cleared by $\prod d_r$ or recursive back-substitution $y_j^{\text{dual}} = y_j - \sum_{i=a}^{j-1} \mu_{j,i} y_i^{\text{dual}}$!). Thus **the exact same center-outward SE enumerator** solves both primal and dual block-SVP!
+For SDBKZ and Slide Reduction ([02](../concepts/euclidean-and-bezout-unimodular-insertion.md), [03](../concepts/terminating-bkz-parabolic-convergence.md)), dual block-SVP on $\mathcal{L}_{[a,b]}^\vee$ minimizes $\|w^\vee\|_2^2$ over $y \in \mathbb{Z}^\beta \setminus \{0\}$. Reversing the basis order to $(b_b^\vee, b_{b-1}^\vee, \dots, b_a^\vee)$ produces a lower-triangular GSO representation whose orthogonal norms are exact reciprocals $\|(b_j^\vee)^*\|_2^2 = \|b_j^*\|_2^{-2} = d_{j-1}/d_j$, and whose GSO coefficients $\mu^\vee$ are obtained by inverting the unit upper-triangular matrix $M_{[a,b]}$ over $\mathbb{Z}$ (cleared by $\prod d_r$ or recursive back-substitution $y_j^{\text{dual}} = y_j - \sum_{i=a}^{j-1} \mu_{j,i} y_i^{\text{dual}}$!). Thus **the exact same center-outward SE enumerator** solves both primal and dual block-SVP!
 
 ## 2. Mathlib v4.36.0 `GeometryOfNumbers` and Minkowski's $L_2$-Ball Bound
 
@@ -106,4 +121,4 @@ Two immediate refinements push certified enumeration well past $\beta = 24$:
 1. **Ellipsoid lattice-point volume bound:** Instead of bounding each level independently by a hyper-box $\prod (\lfloor 2 R_j \rfloor + 1)$ (which overcounts an $m$-dimensional ellipsoid by $2^m / V_m(1) \approx (2/\sqrt{\pi})^m \Gamma(m/2+1)$ — a factor of $\sim 2^{27}$ at $m = 32$!), cover each lattice point $x \in \mathbb{Z}^m$ in the sub-ellipsoid by a unit fundamental parallelepiped of half-diagonal $h_m = \frac{1}{2}\sqrt{\sum_{r=b-m+1}^b \|b_r^*\|_2^2}$:
    $$\#\{\text{nodes at depth } m\} \le \frac{V_m(R + h_m)}{\prod_{r=b-m+1}^b \|b_r^*\|_2}.$$
    This cuts the $\beta = 32$ worst-case node bound from $2^{142.5}$ down below $2^{116}$, fitting squarely inside $W \le 2^{140}$!
-2. **Progressive BKZ pre-reduction ([05](./05-rv64im-verification-architecture-and-optimization-leads.md)):** Before running $\beta = 32$, running a $\beta' = 16$ pass compresses the block GSO slope from $\log_2(\alpha)/2 \approx 0.217$ down to $\log_2(\gamma_{16})/(2 \cdot 15) \approx 0.075$, reducing the $\beta = 32$ box bound from $2^{142.5}$ to $\approx 2^{65}$!
+2. **Progressive BKZ pre-reduction ([05](../concepts/zero-edit-rv64im-coroutine-splice.md)):** Before running $\beta = 32$, running a $\beta' = 16$ pass compresses the block GSO slope from $\log_2(\alpha)/2 \approx 0.217$ down to $\log_2(\gamma_{16})/(2 \cdot 15) \approx 0.075$, reducing the $\beta = 32$ box bound from $2^{142.5}$ to $\approx 2^{65}$!

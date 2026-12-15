@@ -1,12 +1,27 @@
+---
+id: euclidean-and-bezout-unimodular-insertion
+title: "Primal and Dual Euclidean / Bezout Unimodular Insertion"
+role: concept
+status: verified
+licence: CC-BY-4.0
+cites: [Bareiss1968, LLL1982, SchnorrEuchner1994, GamaNguyen2008, MicciancioWalter2016]
+submissions: [2550007c, 5763171b, 00154f15, 65fd9ee6]
+relations:
+  - { rel: implements, target: concepts/terminating-bkz-parabolic-convergence.md }
+  - { rel: refutes, target: negatives/naive-cascade-insertion-bit-explosion.md }
+---
+
+> **Navigation:** [Wiki Home](../README.md) · [Fraction-Free GSO](fraction-free-bareiss-gso-and-bit-bounds.md) · [Block-SVP Enumeration](cleared-denominator-svp-enumeration.md)
+
 # 02 — Primal and Dual Euclidean / Bézout Unimodular Insertion
 
-> **Wiki Navigation:** [00 Concept Map](./00-concept-map-and-pareto-regimes.md) · [01 Fraction-Free GSO & Bit Bounds](./01-fraction-free-gso-and-tour-independent-bit-bounds.md) · **02 Euclidean & Bézout Insertion (this page)** · [03 BKZ, SDBKZ & Slide Proofs](./03-terminating-bkz-sdbkz-and-slide-reduction-proofs.md) · [04 Exact Block-SVP & Minkowski](./04-exact-integer-block-svp-enumeration-and-minkowski-bounds.md) · [05 RV64IM Verification & Leads](./05-rv64im-verification-architecture-and-optimization-leads.md) · [Bibliography](./bibliography.json)
+> **Wiki Navigation:** [00 Concept Map](../overview/00-contract-and-thresholds.md) · [01 Fraction-Free GSO & Bit Bounds](../concepts/fraction-free-bareiss-gso-and-bit-bounds.md) · **02 Euclidean & Bézout Insertion (this page)** · [03 BKZ, SDBKZ & Slide Proofs](../concepts/terminating-bkz-parabolic-convergence.md) · [04 Exact Block-SVP & Minkowski](../concepts/cleared-denominator-svp-enumeration.md) · [05 RV64IM Verification & Leads](../concepts/zero-edit-rv64im-coroutine-splice.md) · [Bibliography](../data/bibliography.json)
 
 ## 1. Why Unimodular Insertion Is Essential for Exact Bareiss $(B, \nu, d)$
 
-In textbook floating-point BKZ ([SchnorrEuchner1994](./bibliography.json)), inserting a short block vector $v = \sum_{j=a}^b x_j b_j$ into position $a$ prepends $v$ to produce a linearly dependent $(k+1)$-vector list $(b_1, \dots, b_{a-1}, v, b_a, \dots, b_k)$ and invokes LLL (modified to tolerate zero-norm vectors) to eliminate the redundant dependency.
+In textbook floating-point BKZ ([SchnorrEuchner1994](../data/bibliography.json)), inserting a short block vector $v = \sum_{j=a}^b x_j b_j$ into position $a$ prepends $v$ to produce a linearly dependent $(k+1)$-vector list $(b_1, \dots, b_{a-1}, v, b_a, \dots, b_k)$ and invokes LLL (modified to tolerate zero-norm vectors) to eliminate the redundant dependency.
 
-In a **fraction-free Bareiss/de Weger state $(B, \nu, d)$** ([01](./01-fraction-free-gso-and-tour-independent-bit-bounds.md)), linear dependence is fatal: a singular prefix produces $d_j = 0$, breaking exact division by $d_j$ and invalidating all `d_j > 0` invariants. Instead, exact blockwise reducers perform **direct unimodular insertion** via elementary $2 \times 2$ Euclidean / Bézout updates on adjacent basis vectors, keeping $B \in \mathbb{Z}^{k \times k}$ full-rank and $d_j > 0$ at **every single micro-step**.
+In a **fraction-free Bareiss/de Weger state $(B, \nu, d)$** ([01](../concepts/fraction-free-bareiss-gso-and-bit-bounds.md)), linear dependence is fatal: a singular prefix produces $d_j = 0$, breaking exact division by $d_j$ and invalidating all `d_j > 0` invariants. Instead, exact blockwise reducers perform **direct unimodular insertion** via elementary $2 \times 2$ Euclidean / Bézout updates on adjacent basis vectors, keeping $B \in \mathbb{Z}^{k \times k}$ full-rank and $d_j > 0$ at **every single micro-step**.
 
 ## 2. Bottom-Up Primal Euclidean / Bézout Zero-Cascade Insertion
 
@@ -36,11 +51,11 @@ For $j = b$ down to $a + 1$:
   - Lower-triangular shear $b_j \leftarrow b_j + q b_{j-1}$ preserves $d_1, \dots, d_k$ and updates only row $j$ of $\nu$ (identical to size-reduction!).
   - Upper-triangular shear $b_{j-1} \leftarrow b_{j-1} + q b_j$ decomposes as: **swap** $(j-1, j)$ $\to$ **lower shear** $b_j \leftarrow b_j + q b_{j-1}$ $\to$ **swap** $(j-1, j)$!
   Thus **every** primal Euclidean/Bézout step compiles exclusively to existing verified `sizeReduceStep` and `swapStep` primitives in $(B, \nu, d)$ — **zero new GSO algebra formulas needed** for primal insertion!
-- **Intermediate size-reduction:** After each step $j$ finishes (once $x_j = 0$), size-reducing $b_j$ against $b_1, \dots, b_{j-1}$ leaves $x_a b_a + \dots + x_{j-1} b_{j-1}$ completely untouched (since $x_j = 0$!), preventing norm cascade across the $\beta - 1$ steps! After insertion completes at slot $a$, running LLL on $[1, b]$ (or $[a, b]$) restores full LLL reduction and activates tour-independent clamping ([01](./01-fraction-free-gso-and-tour-independent-bit-bounds.md)).
+- **Intermediate size-reduction:** After each step $j$ finishes (once $x_j = 0$), size-reducing $b_j$ against $b_1, \dots, b_{j-1}$ leaves $x_a b_a + \dots + x_{j-1} b_{j-1}$ completely untouched (since $x_j = 0$!), preventing norm cascade across the $\beta - 1$ steps! After insertion completes at slot $a$, running LLL on $[1, b]$ (or $[a, b]$) restores full LLL reduction and activates tour-independent clamping ([01](../concepts/fraction-free-bareiss-gso-and-bit-bounds.md)).
 
 ## 3. Top-Down Dual Bézout Insertion with Intermediate Size-Reduction Anti-Cascade
 
-Self-Dual BKZ ([MicciancioWalter2016](./bibliography.json)) and Slide Reduction ([GamaNguyen2008](./bibliography.json), [AggarwalEtAl2020](./bibliography.json)) additionally require **dual block-SVP insertion** on block $[a, b]$.
+Self-Dual BKZ ([MicciancioWalter2016](../data/bibliography.json)) and Slide Reduction ([GamaNguyen2008](../data/bibliography.json), [AggarwalEtAl2020](../data/bibliography.json)) additionally require **dual block-SVP insertion** on block $[a, b]$.
 
 ### 3.1 Dual Basis Convention and Goal
 

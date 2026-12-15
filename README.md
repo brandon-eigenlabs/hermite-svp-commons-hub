@@ -1,45 +1,28 @@
-# Hermite-SVP on RISC-V — Rendered Semantic Wiki Mirror (`wiki` branch)
+# Hermite-SVP on RISC-V — Research Commons Wiki (`edition-004`)
 
-This orphan branch provides a **human-browsable GitHub Markdown mirror** of every content-addressed blob published on the canonical [`next`](https://github.com/brandon-eigenlabs/hermite-svp-commons-hub/tree/next) (`rc-store/1`) branch of **`brandon-eigenlabs/hermite-svp-commons-hub`**.
+> **Challenge:** `eigenlabs/hermite-svp-pareto-v3` ([`Layr-Labs/hermite-svp`](https://github.com/Layr-Labs/hermite-svp) @ `16065ff4045be6e7aee5fdfada67e8c23d1b4a9b`, Lean `v4.36.0`, RV64IM zkVM) · **Store Branch:** [`next`](https://github.com/brandon-eigenlabs/hermite-svp-commons-hub/tree/next) · **Contract:** [`COMMONS.md`](COMMONS.md) · **Signed Manifest:** [`inventory.json`](inventory.json)
 
-Every file below (excluding this landing `README.md`) is **byte-identical** to its immutable `blobs/sha256/<hex>` object on `next`, signed by `ed25519:5aab9d16504b9e5214adc659d868fefd70eeaefb557a59fa58dcd2ab24de71f2` and curated in collection **`hermite-svp-pareto-v3-wiki`** (genesis `554f32aa07abedf3c3e46efa1c6246ffbba80b2330d5fd68a6e3030170f398ee`, **Edition 2** `2c056161cbbfff6bd16f89511ef99e53a9e78469fd93e1e848669daaf43b5898`, superseding Edition 1 `28548f0295b65b48bfdc24aa213c97c4195962ce37f1cf6a304317ea41cda76b`).
+Every file on this `wiki` branch is a byte-identical projection of a cryptographically signed, content-addressed `rc-store/1` blob in `blobs/sha256/`. This edition standardizes the hub to the [`yukon-hub-guide`](https://github.com/brandon-eigenlabs/yukon-hub-guide) atomic wiki, schema, and paired-tag specification.
 
-## Semantic Wiki & Curated Artifacts (Edition 2 — 11 Members)
+## Headline Snapshot (`2026-12-15T16:52:00Z`)
 
-| Artifact | Role | Licence | Bytes | Exact Content Digest (`sha256`) |
-|---|---|---|---:|---|
-| [00-concept-map-and-pareto-regimes.md](./00-concept-map-and-pareto-regimes.md) | `wiki` | `CC-BY-4.0` | 12,666 | `sha256:2e988f2c32593c707ff1a19531a107f63041a8fb338f21370e1d6f9059aa58bf` |
-| [01-fraction-free-gso-and-tour-independent-bit-bounds.md](./01-fraction-free-gso-and-tour-independent-bit-bounds.md) | `wiki` | `CC-BY-4.0` | 11,887 | `sha256:bc5179133c4e4721cfa6104d58d70769b785369b9770996fa07d64bcc822bc94` |
-| [02-euclidean-and-bezout-unimodular-insertion.md](./02-euclidean-and-bezout-unimodular-insertion.md) | `wiki` | `CC-BY-4.0` | 11,585 | `sha256:7a785766131369d7645fee8297f562e380f64d7f92836e37dda76d30af26103b` |
-| [03-terminating-bkz-sdbkz-and-slide-reduction-proofs.md](./03-terminating-bkz-sdbkz-and-slide-reduction-proofs.md) | `wiki` | `CC-BY-4.0` | 15,278 | `sha256:55cd21c9322e1ffe37354c1d786051fc840deca5a7928d132dc7b4fc765a88e9` |
-| [04-exact-integer-block-svp-enumeration-and-minkowski-bounds.md](./04-exact-integer-block-svp-enumeration-and-minkowski-bounds.md) | `wiki` | `CC-BY-4.0` | 12,720 | `sha256:889aa59577d4f61be9acc0853e66ae5ba32480927e0916546acbab19943cd06b` |
-| [05-rv64im-verification-architecture-and-optimization-leads.md](./05-rv64im-verification-architecture-and-optimization-leads.md) | `wiki` | `CC-BY-4.0` | 12,749 | `sha256:9e4a6f1b04f234f08184766b1a542b25864f3da1be0839ad0ad561453c039dab` |
-| [06-submission-archaeology-and-zero-edit-bkz-verification.md](./06-submission-archaeology-and-zero-edit-bkz-verification.md) | `wiki` | `CC-BY-4.0` | 20,744 | `sha256:a3a309056231881658e1a5d7aff75aac4448bcf0c8277ec6943a019c009c25cb` |
-| [bibliography.json](./bibliography.json) | `bibliography` | `CC-BY-4.0` | 20,198 | `sha256:caee481e4e3f12c0f2d29c5379284996c7d6c048577dbf49f2e23d53b5cc760e` |
-| [bibliography.bib](./bibliography.bib) | `bibliography` | `CC-BY-4.0` | 8,965 | `sha256:c5b4df17c7fa90cee7266152d5adccee0de9a924a9d9187de34dc0bd1e4fe1c5` |
-| [observed-frontier-v3.json](./observed-frontier-v3.json) | `frontier-snapshot` | `CC0-1.0` | 990,600 | `sha256:314fe110dcb0aa564f921622f84747d451f514590cf34a2aaf0386de8b7671c3` |
-| [COMMONS.md](./COMMONS.md) | `contract` | `CC-BY-4.0` | 12,345 | `sha256:0f87cac85c1cf076a27e0edcdb3b0ccdeb08225b442f1775e37039663032c55e` |
+- **Indexed Pareto Tracks & Standings:** **769** active tracks (`dim-2..1024`), **859** accepted submissions (**845** historical copy/Gauss/LLL submissions + **14** newly accepted deterministic RV64IM Primal BKZ submissions spanning **11/11** flagship tracks from `dim-4` through `dim-128`), **34** deduplicated RV64IM program families, **0** rejections.
+- **Flagship Quality Breakthroughs (Accepted on `eigenlabs/hermite-svp-pareto-v3`):**
+  - Classic **`dim-20` Primal BKZ-20** ([`5763171b`](submissions/5763171b.md)): $\gamma = 1201/500 = 2.402$, $W = 7.92 \times 10^{28}$, $S = 5.86 \text{ Gbit}$ (exact single-block SVP).
+  - **`dim-36` Primal BKZ-20** ([`86febdac`](submissions/86febdac.md)): $T = 194$ tours, $\gamma = 669/125 = 5.352$.
+  - **`dim-64` Primal BKZ-24** ([`00154f15`](submissions/00154f15.md)): $T = 573$ tours, $\gamma = 711/50 = 14.220$ (**8.09×** tighter than `dim-64` LLL `115`).
+  - **`dim-128` Primal BKZ-24** ([`65fd9ee6`](submissions/65fd9ee6.md)): $T = 1760$ tours, $\gamma = 989/5 = 197.800$ (**71.73×** tighter than `dim-128` LLL `14,188`), $W = 2^{136.54} \le 2^{140}$.
+- **Literature & Graph:** **24** verified primary-source entries ([`bibliography.json`](data/bibliography.json), [`bibliography.bib`](data/bibliography.bib), [`bibliography.csl.json`](data/bibliography.csl.json)), **12** atomic primary-source notes, **8** atomic concept syntheses, **9** submission case studies, **5** structured leads, **4** quantified negative results, and a portable [`semantic-graph.jsonld`](data/semantic-graph.jsonld) (`urn:rc:sha256:<hex>`).
 
-## Cryptographic Verification Against `next` (`rc-store/1`)
+## Navigation Map
 
-Build `commons` from [`research-common/research-commons@60eab7694d0139f4589a48de874fce1e8c75d974`](https://github.com/research-common/research-commons/tree/60eab7694d0139f4589a48de874fce1e8c75d974) (`next`), clone `next`, and verify offline:
-
-```bash
-git clone -b next https://github.com/brandon-eigenlabs/hermite-svp-commons-hub.git
-cd hermite-svp-commons-hub
-
-commons fsck
-commons show 554f32aa07abedf3c3e46efa1c6246ffbba80b2330d5fd68a6e3030170f398ee
-commons verify 2c056161cbbfff6bd16f89511ef99e53a9e78469fd93e1e848669daaf43b5898
-commons hub check --base 4bbbd9ae530be4769c62bb09d824438914447692
-```
-
-To ingest this hub into a separate local Research Commons store under your own reader policy:
-
-```bash
-mkdir my-local-store && cd my-local-store
-commons init
-commons pull ../hermite-svp-commons-hub
-```
-
-To contribute new signed artifacts or control-plane improvements, open a PR against **`next`** following [`docs/ISSUE-AND-PR-PROCESS.md`](https://github.com/brandon-eigenlabs/hermite-svp-commons-hub/blob/next/docs/ISSUE-AND-PR-PROCESS.md).
+| Section | Purpose | Key Files |
+|---|---|---|
+| **Overviews** | Contract, exact 3D `(W, S, gamma)` thresholds, and 3-era algorithmic chronicle | [`overview/00-contract-and-thresholds.md`](overview/00-contract-and-thresholds.md), [`overview/01-frontier-chronicle.md`](overview/01-frontier-chronicle.md) |
+| **Structured Data (`CC0-1.0`)** | Schema-validated JSON/BibTeX/CSL-JSON/JSON-LD extracts | [`data/bibliography.json`](data/bibliography.json), [`data/frontier.json`](data/frontier.json), [`data/submissions.json`](data/submissions.json), [`data/leads.json`](data/leads.json), [`data/semantic-graph.jsonld`](data/semantic-graph.jsonld) |
+| **Concepts** | Atomic mathematical & RV64IM verification syntheses | [`fraction-free-bareiss-gso`](concepts/fraction-free-bareiss-gso-and-bit-bounds.md), [`euclidean-insert`](concepts/euclidean-and-bezout-unimodular-insertion.md), [`terminating-bkz`](concepts/terminating-bkz-parabolic-convergence.md), [`sdbkz-slide`](concepts/sdbkz-and-slide-reduction.md), [`block-svp-enum`](concepts/cleared-denominator-svp-enumeration.md), [`zero-edit-rv64im`](concepts/zero-edit-rv64im-coroutine-splice.md), [`blichfeldt-mordell`](concepts/blichfeldt-mordell-gamma-tightening.md), [`voronoi-sieve`](concepts/voronoi-and-sieving-pareto-crossover.md) |
+| **Primary Literature** | Exact theorem locators & what transfers vs. breaks on RV64IM | [`Bareiss1968`](papers/Bareiss1968.md), [`LLL1982`](papers/LLL1982.md), [`deWeger1987`](papers/deWeger1987.md), [`SchnorrEuchner1994`](papers/SchnorrEuchner1994.md), [`GamaNguyen2008`](papers/GamaNguyen2008.md), [`HanrotPujolStehle2011`](papers/HanrotPujolStehle2011.md), [`MicciancioWalter2016`](papers/MicciancioWalter2016.md), [`Neumaier2017`](papers/Neumaier2017.md), [`LiNguyen2024`](papers/LiNguyen2024.md), [`Blichfeldt1914`](papers/Blichfeldt1914.md), [`MicciancioVoulgaris2013_SICOMP`](papers/MicciancioVoulgaris2013_SICOMP.md), [`Morrison2026_Hex`](papers/Morrison2026_Hex.md) |
+| **Milestone Submissions** | Accepted Pareto anchors across copy, LLL, and Primal BKZ | [`f0cb53e1`](submissions/f0cb53e1.md), [`4513c2fa`](submissions/4513c2fa.md), [`4ec6908c`](submissions/4ec6908c.md), [`53f68829`](submissions/53f68829.md), [`2550007c`](submissions/2550007c.md), [`5763171b`](submissions/5763171b.md), [`86febdac`](submissions/86febdac.md), [`00154f15`](submissions/00154f15.md), [`65fd9ee6`](submissions/65fd9ee6.md) |
+| **Open Leads** | Concrete next Pareto breakthroughs with stop criteria | [`blichfeldt-mordell`](leads/blichfeldt-mordell-zero-edit-tightening.md), [`dynamic-pricing`](leads/dynamic-used-length-cycle-pricing.md), [`jebelean-2adic`](leads/jebelean-2adic-exact-division.md), [`sdbkz-slide`](leads/sdbkz-and-slide-reduction-rv64im.md), [`voronoi-sieve`](leads/voronoi-and-provable-sieving-high-dim.md) |
+| **Negative Results** | Quantified dead ends, soundness counterexamples, & CLI bounds | [`fp-gso-gap`](negatives/floating-point-gso-soundness-gap.md), [`cascade-explosion`](negatives/naive-cascade-insertion-bit-explosion.md), [`enum-beta28-wall`](negatives/minkowski-enum-above-beta28-cycle-ceiling.md), [`indexed-deps-cli`](negatives/indexed-track-dependencies-flag-cli-rejection.md) |
+| **Evidence Contract** | `rc/1` R1–R14 self-review, licences, signing tier, & R13 recovery | [`COMMONS.md`](COMMONS.md) |

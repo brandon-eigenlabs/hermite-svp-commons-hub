@@ -1,59 +1,59 @@
-# 06 — Submission Archaeology and Zero-Edit BKZ Verification Architecture
-
-> **Wiki Navigation:** [00 Concept Map](./00-concept-map-and-pareto-regimes.md) · [01 Fraction-Free GSO & Bit Bounds](./01-fraction-free-gso-and-tour-independent-bit-bounds.md) · [02 Euclidean & Bézout Insertion](./02-euclidean-and-bezout-unimodular-insertion.md) · [03 BKZ, SDBKZ & Slide Proofs](./03-terminating-bkz-sdbkz-and-slide-reduction-proofs.md) · [04 Exact Block-SVP & Minkowski](./04-exact-integer-block-svp-enumeration-and-minkowski-bounds.md) · [05 RV64IM Verification & Leads](./05-rv64im-verification-architecture-and-optimization-leads.md) · **06 Submission Archaeology & Zero-Edit BKZ (this page)** · [07 Blichfeldt Tightening & Voronoi Crossover](./07-blichfeldt-tightening-and-voronoi-crossover.md) · [Bibliography](./bibliography.json) · [Observed Frontier v3](./observed-frontier-v3.json)
-
-> **Epistemic Status — Three Evidence Tiers (Edition 3)**
-> 1. **Live Yukon `v3` Baseline Snapshot ([observed-frontier-v3.json](./observed-frontier-v3.json), captured `2026-12-15T07:47:56Z`):** Independently reproducible baseline on `eigenlabs/hermite-svp-pareto-v3` (`Layr-Labs/hermite-svp`, evaluator `16065ff4045be6e7aee5fdfada67e8c23d1b4a9b`): **769 active tracks**, **845 accepted submissions**, **20 distinct RV64IM binaries**, **3 solvers** (`Holindauer`, `mmurrs`, `phileigenlabs`), **74 non-copy submissions** (`3` 2D Gauss + `71` exact Bareiss LLL), and **0 prior BKZ submissions**.
-> 2. **End-to-End Lean 4.36.0 + RV64IM Verified & Live-Submitted BKZ Suite (`31` verified bundles across `11` tracks `dim-4..128`, Edition 3):** All **31** full RV64IM binaries (`5,086` insns on Tier 1 `dim-128`, `5,140` insns on Tier 2 `dim-256-99`, `5,398` insns on Tier 3 `dim-512-99`) passed concrete RV64IM execution, `.yukon/verify.py check-submission`, `.yukon/generate_artifact.py`, `lake build +RiscvMain:olean` (`image = RiscvArtifact.image := by rfl`), and `#print axioms` strictly `⊆ [propext, Classical.choice, Quot.sound]` with **zero edits to all 477/494 base LLL files**. **8** distinct-track flagships are already officially **accepted** on `eigenlabs/hermite-svp-pareto-v3` (`dim-4_bkz4` `2550007c`, `dim-8_bkz8` `79cd32f1`, `dim-12_bkz12` `5bac28e2`, `dim-16_bkz16` `686ab0ab`, `dim-20_bkz20` `5763171b`, `dim-28_bkz16` `b730c798`, `dim-32_bkz12` `20e4a705`, `dim-64_bkz24` `00154f15`), with `dim-24_bkz16` (`cfc27b35`), `dim-36_bkz20` (`86febdac`), `dim-128_bkz24` (`65fd9ee6`), and `8` Wave-B secondary block lengths currently validating (`19/31` uploaded live; remaining `12/31` verified and queued behind per-track concurrency).
-> 3. **Open Next-Wave Engineering Leads (NOT yet implemented/submitted):** `Combo-A` Blichfeldt/Mordell zero-code-edit $\gamma$ tightening and deterministic Micciancio–Voulgaris Voronoi Cell (`Vor(L)/Enum2V`, [07](./07-blichfeldt-tightening-and-voronoi-crossover.md)), `W2-Compact` heap shrinking, disjoint-shifted-cubes Fubini ball enumeration (`β = 28`), and Kannan HKZ sub-block preprocessing (`β = 32`).
-
+---
+id: zero-edit-rv64im-coroutine-splice
+title: "Zero-Edit RV64IM Coroutine-Append Verification, CPS GuardedRuns, and RealizesLive"
+role: concept
+status: verified
+licence: CC-BY-4.0
+cites: [Bareiss1968, deWeger1987, Morrison2026_Hex, LiNguyen2024]
+submissions: [4513c2fa, 4ec6908c, 53f68829, 2550007c, 5763171b, 00154f15, 65fd9ee6]
+relations:
+  - { rel: implements, target: overview/01-frontier-chronicle.md }
+  - { rel: motivates, target: leads/dynamic-used-length-cycle-pricing.md }
 ---
 
-## 1. Live Frontier Archaeology (`769` Tracks, `845` Submissions, `20` Binaries)
+# Zero-Edit RV64IM Coroutine-Append Verification, CPS `GuardedRuns`, and `RealizesLive`
 
-Between Edition 1 (`33` tracks / `35` accepted submissions / `6` binaries) and Edition 2 (`769` tracks / `845` accepted submissions / `20` binaries), public activity on `eigenlabs/hermite-svp-pareto-v3` expanded across four distinct engineering patterns:
+> **Navigation:** [Wiki Home](../README.md) · [Frontier Chronicle](../overview/01-frontier-chronicle.md) · [Lead: Dynamic Pricing](../leads/dynamic-used-length-cycle-pricing.md)
 
-### 1.1 Sentinel-Loop First-Column Copy `(W, S)` Corner Family (`32 B`–`92 B`)
-Eight compact copy binaries occupy the ultra-low-$(W, S)$ Pareto corner across `dim-2..1024`:
-- **Unrolled `dim-2` (`c8504402b09a`, `32 B`, 8 insns):** `W = 8`, `S = 2,816`, $\gamma = 322324057653 / 1738886$.
-- **Sentinel-loop 1-limb (`8bc3119f4f49`, `36 B`, 9 insns, `dim-3..36`):** Replaces counted loop overhead with pointer-sentinel termination, cutting cycles from $6n + 4$ (`40 B`, `5bb4db01f46c`) to **$5n + 4$** (e.g., `dim-36`: `W = 184`, `S = 87,712`).
-- **Adaptive sentinel-loop (`bbbb33e8535f`, `52 B`, 13 insns, `dim-40..64`):** Bridges the 1-limb-to-2-limb transition at `dim-40..64` (`dim-64`: `W = 580`, `S = 272,928`).
-- **Sentinel sign-extending 1→2 limb (`3a181d83bf73`, `44 B`, 11 insns, `dim-72..160`):** Cuts the `48 B` (`45d0bf13539a`, $8n + 4$) baseline down to **$7n + 4$** (`dim-160`: `W = 1,124`, `S = 1,661,408`).
-- **Triple-sentinel variable-limb (`ccc61f9f90eb`, `88 B`, 22 insns, `dim-192..1024`):** Cuts the `92 B` (`0aa4bea6cad7`, `606` tracks `dim-161..1024`) variable-limb copy on `dim-1024` from `W = 54,279` to **`W = 44,041`** (`S = 336,137,024`).
+## 1. The 4-Layer CPS `GuardedRuns` + `CapacityBudget` Verification Architecture
 
-### 1.2 Dimension-2 Gauss Tightening (`mmurrs` & `Holindauer`)
-- **`mmurrs` (`a7ea8557-3fdd-43da-8820-46848954ed1b`, commit `9fc2d79802`):** Reused the exact `176 B` Gauss binary `f839922cf9f0` (`W = 1,683`, `S = 3,968`) and tightened the certified Hermite bound from `43/40` (`1.075`) to **`537284965911771/500000000000000`** (`1.074569931823542`, matching $(4/3)^{1/4}$ to 15 decimal places!).
-- **`Holindauer` (`8e7289f0-8ceb-48d7-a27e-f95cddcf259a`, commit `140960b967`):** Shipped a compact **`164 B`** (`41`-instruction) Gauss binary `5b9880f7fad1` cutting cycles $3\times$ (`W = 557`, `S = 3,872`, $\gamma = 87967528/81863009 \approx 1.07456993185$).
+The certified exact Bareiss LLL submissions now accepted across `dim-64` (`13,972 B`, `474`–`520` modules), `dim-128` (`14,096 B`, `477` modules), and `dim-256`/`512`/`1024` (`14,248 B`, `494` modules with `WideInput`/`WideOutput` multi-limb I/O) at both $\delta = 3/4$ and native $\delta = 99/100$ ([observed-frontier-v3.json](../data/frontier.json)) demonstrate a scalable four-layer verification pattern in Lean 4.36.0 (`propext`, `Classical.choice`, `Quot.sound` only; zero custom axioms, zero `native_decide`, zero `sorry`):
 
-### 1.3 `WideInput` / `WideOutput` Multi-Limb LLL ABI & `of_le` Sweeps (`dim-3..1024`)
-- **`WideInput` (`38` insns, `[3493..3531)`) & `WideOutput` (`29` insns, `[3532..3561)`):** Extending exact Bareiss LLL beyond `dim-128` (where input entries exceed 64 bits: $b(256) = 80$, $b(512) = 144$, $b(1024) = 272$) required replacing single-word input/output loops with arbitrary multi-limb streaming helpers, producing a uniform **`14,248 B` (`3,562`-instruction, `494`-module)** RV64IM LLL template accepted across **`dim-256`**, **`dim-512`**, and **`dim-1024`** at both $\delta = 3/4$ and $\delta = 99/100$.
-- **Downward `of_le` restriction sweeps:** `Holindauer` and `phileigenlabs` (`5151b6aa` on `dim-36`) projected accepted higher-dimension certificates downward via `RiscvPrefixCertificate.of_le` across `dim-3..64` (`bb70da863977`), `dim-100/104/127` (`38053fe35c4e`), `dim-200/255` (`699bff9b652d`), `dim-511` (`fd90ce02bacf`), and `dim-800` (`3216a6006d29`).
+```mermaid
+flowchart TB
+    L1["Layer 1: Instruction & Memory-Region Guarded Steps<br/>fetch_of_code, ordinaryStep, MemoryRegions.permits, exact cycle prices (1/2/4)"]
+    L2["Layer 2: CPS GuardedRuns Compositional Triples<br/>Continuation-passing frame lemmas, JAL/RET linkage, charge_add"]
+    L3["Layer 3: Physical Cell Heap & CapacityBudget<br/>Base-2^32 canonical cells, disjoint CellAbi64Layout, static digit capacities"]
+    L4["Layer 4: Native Algorithm Refinement & RiscvPrefixCertificate<br/>HexLLL / BKZ native spec -> IO bridge -> executeRandomized_eq_pure_of_success -> image_matches_artifact"]
 
----
+    L1 --> L2 --> L3 --> L4
+```
 
-## 2. `Holindauer`'s 11-Word Zero-PC-Shift `δ = 3/4 → 99/100` Lovász Patch
+### Layer 1 — Instruction-Level Guarded Semantics
+Built on `theorem/RiscvMachine.lean` (`riscv-zkvm@b878729f`, `Layr-Labs/commit.golf@181f74f6`) and `theorem/helper_theorems/RiscvCandidate/Execution.lean`:
+- `fetch_of_code` proves that an instruction word at PC `0x1000 + 4 * idx` decodes to the expected `Riscv.Instruction`.
+- Every load/store discharges `accessValid` (natural alignment + non-wrapping `Nat` range `< 2^64`) and `MemoryRegions.permits` (contained wholly within `input`, `output`, `scratch`, or read-only `data`).
+- Exact modeled cycle accounting: `1` ordinary ALU/branch/load/store/`ECALL`, `2` for RV64M multiply (`MUL*`), `4` for RV64M divide/remainder (`DIV*`/`REM*`).
 
-All five native `LLL(δ = 99/100)` submissions on the live frontier were produced from their $\delta = 3/4$ counterparts without shifting a single program counter across `3,524`–`3,562` instructions:
+### Layer 2 — Continuation-Passing (`CPS`) `GuardedRuns`
+Proving a 3,500-instruction program by directly unfolding `Riscv.execute` explodes Lean's kernel term size. Instead, every subroutine and basic block is specified via a **CPS `GuardedRuns` judgment**:
+- *Given* a post-condition continuation $Q$ on `(state, remaining_fuel)` that runs safely to completion within `budget_tail`, *executing* block $P$ from a state satisfying precondition $P_{\text{pre}}$ reaches an exit state satisfying $P_{\text{post}}$ (with preserved caller-saved registers and untouched disjoint heap regions) while consuming at most `c_P` cycles and shifting `charge` cleanly via `charge_add`.
+- **Why CPS wins:** Sequential composition `seq`, counted loop induction `loop_fuel`, and `JAL`/`RET` subroutine calls become $O(1)$ composition lemmas; the kernel never re-evaluates the body of a called arithmetic leaf inside outer LLL/BKZ loops!
 
-| Track | Submission ID (prefix) | Commit SHA (prefix) | `program_sha256` (prefix) | Bytes | Modules | Exact $W$ (cycles) | Exact $S$ (bits) | Exact $\gamma$ |
-|---|---|---|---|---:|---:|---:|---:|---:|
-| `dim-64` | `2070622e` | `69f20bdffc` | `6d017b9fb604` | 13,972 | 474 | `851,013,412,958,200,547` ($\approx 2^{59.6}$) | `44,120,224` | `115` |
-| `dim-128` | `0af99502` | `ef5728e372` | `38053fe35c4e` | 14,096 | 477 | `328,928,127,323,818,455,923` ($\approx 2^{68.1}$) | `469,213,184` | `14,188` |
-| `dim-256` | `4ec6908c` | `66725bea79` | `699bff9b652d` | 14,248 | 494 | `178,491,029,137,051,244,062,019` ($\approx 2^{77.2}$) | `5,861,520,192` | `217,009,061` |
-| `dim-512` | `53f68829` | `26cf213893` | `fd90ce02bacf` | 14,248 | 494 | `126,985,138,470,697,067,965,779,971` ($\approx 2^{86.7}$) | `81,201,973,312` | `50,774,751,242,147,852` |
-| `dim-1024` | `9ee452c1` | `d1afea2e2a` | `3216a6006d29` | 14,248 | 494 | `103,509,136,716,849,086,601,379,600,387` ($\approx 2^{96.4}$) | `1,199,986,755,648` | `2,779,634,406,731,076,061,283,386,075,274,436` |
+### Layer 3 — Canonical Cell Heap & `CapacityBudget`
+In the `dim-64` and `dim-128` LLL certificates:
+- **Cell representation:** Each arbitrary-precision signed integer occupies a disjoint physical cell with a `used_len` header word, a `sign` header word, and little-endian base-$2^{32}$ magnitude digits stored in 64-bit RV64 words (allowing exact 32×32→64 products and carry accumulation without overflow!). Canonical zero uses `used_len = 1`, `digit[0] = 0`.
+- **Disjoint physical layout (`CellAbi64Layout`):** All cells (persistent $B$, persistent $\nu$, persistent $d$, active row $B^{\text{act}}, \nu^{\text{act}}$, division workspace, loop control slots) are laid out at static byte offsets from scratch base `a5`. Frame lemmas prove disjointness once per offset table.
+- **`CapacityBudget` vs. Effective-Width Costing:**
+  - `dim-128` (`4513c2fa`) uses `CapacityBudget`, pricing every arithmetic call by its **physical cell capacity** (up to 26,584 digits for work cells!). This makes cost proofs short and modular, yielding `W = 14,098,232,919,935,093,276` ($\approx 2^{63.6}$), even though an actual 128-dim shear test ran in only `663,846,972` cycles — a **$2 \times 10^{10}\times$ gap** between the proof bound and actual runtime!
+  - `dim-64` (`f908997e`) uses tighter **effective operand digit widths**, bounding a reduction phase at `241,000,000` cycles (vs. `2.76e12` in `dim-128`) and keeping `W = 2.16e14` ($\approx 2^{47.6}$).
 
-*(Note: on `dim-256/512/1024`, switching to $\delta = 99/100$ even slightly **reduces** total space $S$ — e.g., `5,861,536,576 → 5,861,520,192` bits on `dim-256` — because the evaluator's `output_bytes(p, k, a, b)` formula shrinks alongside $\gamma$!)*
+### Layer 4 — Native Refinement & Coroutine Block-Append Image Assembly
+- **Coroutine / Block-Append Pattern:** Instead of emitting a monolithic list of 3,500 instruction words and proving `image.code[idx]? = some w` at thousands of positions (which triggered a default recursion-depth failure on the initial `dim-64` entry build!), programs are assembled by **appending modular relocated code blocks** (`code := initBlock ++ arithLib ++ gsoBlock ++ enumBlock ++ controllerBlock`).
+  - Each block carries its own local relative offsets and exports a slice-inclusion lemma (`code.extract base (base + len) = block`).
+  - Adding a new block (e.g., an exact-SVP enumerator or Bézout inserter) leaves all earlier blocks' `GuardedRuns` proofs **completely unchanged**, scaling modularly to multi-kilobyte BKZ binaries under the 15-minute runner build timeout! For the concrete zero-edit 1-word coroutine-append pattern (`insn[2989]`, `pcAt 337` re-entry, `region_monotone_frame`, `OutputTrap`, and `RealizesLive` heap soundness), see [06 Submission Archaeology & Zero-Edit BKZ](../overview/01-frontier-chronicle.md).
+- **Final Certificate Assembly:** Deterministic reducers invoke `Riscv.executeRandomized_eq_pure_of_success` (`theorem/helper_theorems/RandomizedExecution.lean`), upgrading deterministic success directly to probability $1 \ge 99/100$. `image_matches_artifact` checks byte equality against `.yukon/generate_artifact.py` with zero axioms.
 
-### How the 11-Word In-Place Patch Achieves Zero PC Shifts
-In the original $\delta = 3/4$ Bareiss Lovász test (`4 * N < 3 * d_k^2`, where $N = d_{k-1} d_{k+1} + \nu_{k,k-1}^2$), `Initializer64` seeded two small constant cells `.constant[2] = 2` and `.constant[3] = 3`, Call 5 computed `w1 := w0 + w0` (`4*N` via `.add (wide 1) (wide 0) (wide 0)` after doubling `N` into `w0`), and Call 7 computed `w0 * constant[3]` (`3 * d_k^2`). Upgrading to $\delta = 99/100$ (`100 * N < 99 * d_k^2`) changes only **11 instruction words in place**:
-
-1. **Constant-table immediates (2 words):** `insn[277]` (`addi x10, x0, 2 → 50`) and `insn[291]` (`addi x10, x0, 3 → 99`), establishing `CellLovasz64.Constants` (`constantThree = 99 ∧ constantFifty = 50`).
-2. **Outer-loop fuel immediate (3 words):** `insn[992, 994, 996]` raise the swap-fuel counter to cover the tighter potential contraction ratio.
-3. **Call 5 (`call_1944`, 6 words at `insn[1920..1928, 1944]`):** Swaps `.add (wide 1) (wide 0) (wide 0)` (`jal 3119`, `4N`) to `.mul (wide 1) (wide 0) (constant 2)` (`jal 3065`, `(2N) · 50 = 100N`), while Call 7 (`w0 * constant[3]`) automatically evaluates `99 * d_k^2` with **0 instructions added or removed**!
-4. **Proof & build streamlining:**
-   - `TargetIterationBounds` replaces $3^3 \cdot 2 < 4^3$ (3 swaps per potential bit) with **$99^{70} \cdot 2 < 100^{70}$** (70 swaps per potential bit — exact integer arithmetic in Lean, accounting for the $\approx 23.3\times$ jump in certified $W$).
-   - On `dim-64`, `CapacityBudget.lean` (`81` lines) replaces **53** fine-grained `*Profile*` / `*Weighted*` costing modules (`526 → 474` files), cutting CI build times to `7m32s–10m36s` across all five cutoffs (`dim-64` through `dim-1024`).
 
 ---
 
@@ -94,7 +94,7 @@ A subtle formal-verification trap arises whenever extra arbitrary-precision cell
 ## 4. Sharp Constant-`1` Row-Norm Bounds, `gammaBarRatFine`, and the 52-Bit Enumeration Collapse
 
 ### 4.1 Constant-`1` Tour-Independent LLL Row-Norm Bounds
-In Edition 1 ([01](./01-fraction-free-gso-and-tour-independent-bit-bounds.md)), combining successive-minima clamping $\|b_j^*\|_2^2 \le \alpha^{k-1-j} A_0$ with size reduction $|\mu_{i,j}| \le 1/2$ naively gave $\|b_i\|_2^2 \le (k/4 + 1)\alpha^{k-1} A_0$. By telescoping the descending geometric series directly inside the GSO decomposition $\|b_i\|_2^2 = \|b_i^*\|_2^2 + \sum_{j=0}^{i-1} \mu_{i,j}^2 \|b_j^*\|_2^2$, both $\delta = 3/4$ and $\delta = 99/100$ drop the $(k/4 + 1)$ factor to **exact constant `1`** (Lean-kernel-verified in `BkzMathBridge.lean` and `BkzCertTable.lean`, zero `sorry`):
+In Edition 1 ([01](../concepts/fraction-free-bareiss-gso-and-bit-bounds.md)), combining successive-minima clamping $\|b_j^*\|_2^2 \le \alpha^{k-1-j} A_0$ with size reduction $|\mu_{i,j}| \le 1/2$ naively gave $\|b_i\|_2^2 \le (k/4 + 1)\alpha^{k-1} A_0$. By telescoping the descending geometric series directly inside the GSO decomposition $\|b_i\|_2^2 = \|b_i^*\|_2^2 + \sum_{j=0}^{i-1} \mu_{i,j}^2 \|b_j^*\|_2^2$, both $\delta = 3/4$ and $\delta = 99/100$ drop the $(k/4 + 1)$ factor to **exact constant `1`** (Lean-kernel-verified in `BkzMathBridge.lean` and `BkzCertTable.lean`, zero `sorry`):
 
 1. **At $\delta = 3/4$ ($\alpha = 2$, `lll_reduced_rowNorm_le_threeQuarters`):**
    $$\sum_{j=0}^{i-1} 2^{k-1-j} + 2^{k-i} = 2^k \implies 2^{k-1-i} + \frac{1}{4}\sum_{j=0}^{i-1} 2^{k-1-j} = \frac{1}{2}\,2^{k-1-i} + \frac{1}{2}\,2^{k-1} \le 2^{k-1},$$
@@ -108,7 +108,7 @@ In Edition 1 ([01](./01-fraction-free-gso-and-tour-independent-bit-bounds.md)), 
 ### 4.2 `gammaBarRatFine`, Decoupled `8,091`-Target DAG, and the 52-Bit Enumeration Collapse
 - **$10^{-5}$-resolution Minkowski certificates (`gammaBarRatFine`):** `BkzMathBridge.lean` certifies rational upper bounds $\bar{\gamma}_d \le \texttt{gammaBarRatFine}\;d$ at $10^{-5}$ resolution for all $1 \le d \le 36$ directly from Mathlib's `GeometryOfNumbers`, feeding uniform $O(1)$ rational BKZ quality proofs (`bkzHermiteBound_le_rat_uniform`) with zero per-dimension case splits.
 - **Decoupled `8,091`-target Lake DAG:** Isolating `BkzMath/*` (`BkzMathBridge.lean`, `BkzCertTable.lean`) from the `477`/`494`-module RV64IM proof trees lets all `33` pre-certified `(n, β, T, δ, γ)` quality + `postInsertBoundCheck[99]` theorems rebuild independently and quickly (`propext`, `Classical.choice`, `Quot.sound` only).
-- **The 52-bit enumeration collapse (`δ = 3/4 → 99/100`):** In the exact cleared-denominator Schnorr–Euchner box bound $N_{\text{box}}(\beta, \alpha) = \prod_{j=0}^{\beta-1}\big(2\lfloor \alpha^{j/2} \rfloor + 1\big)$ ([04](./04-exact-integer-block-svp-enumeration-and-minkowski-bounds.md)), tightening the pre-reduction slope from $\alpha = 2$ to $\alpha = 50/37$ collapses worst-case node counts exponentially in $\beta^2$:
+- **The 52-bit enumeration collapse (`δ = 3/4 → 99/100`):** In the exact cleared-denominator Schnorr–Euchner box bound $N_{\text{box}}(\beta, \alpha) = \prod_{j=0}^{\beta-1}\big(2\lfloor \alpha^{j/2} \rfloor + 1\big)$ ([04](../concepts/cleared-denominator-svp-enumeration.md)), tightening the pre-reduction slope from $\alpha = 2$ to $\alpha = 50/37$ collapses worst-case node counts exponentially in $\beta^2$:
   - **$\beta = 20$:** $2^{117.13}$ (`1.82e35`) $\longrightarrow$ **$2^{64.48}$ (`2.56e19`)** — a **52.65-bit ($7.1 \times 10^{15}\times$) collapse**!
   - **$\beta = 24$:** $2^{163.57}$ (exceeds $W \le 2^{140}$) $\longrightarrow$ **$2^{86.62}$ (`1.22e26`)** — a **76.95-bit collapse**, bringing both **`BKZ-20`** and **`BKZ-24`** cleanly inside $W \le 2^{140}$ through **`dim-128`**!
 
