@@ -1,9 +1,14 @@
 {
   "blobs": "stored",
-  "limits": {},
+  "limits": {
+    "blob_bytes": 16777216
+  },
   "not_served": [],
   "policy": "rc-hub-policy/1",
+  "selection": {
+    "refuse_incomplete": true
+  },
   "series": {
-    "refuse_premature_freeze": false
+    "refuse_premature_freeze": true
   }
 }
