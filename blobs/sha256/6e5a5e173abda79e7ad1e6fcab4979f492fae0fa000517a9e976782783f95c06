@@ -1,0 +1,125 @@
+{
+  "schema": "yukon-commons-leads/1",
+  "challenge": "eigenlabs/hermite-svp-pareto-v3",
+  "as_of": "2026-12-15T23:11:11Z",
+  "licence": "CC0-1.0",
+  "leads": [
+    {
+      "id": "blichfeldt-mordell-zero-edit-tightening",
+      "title": "Zero-Code-Edit BKZ Gamma Tightening via Blichfeldt (1914) + Mordell (1944) Combo-A",
+      "state": "verified-staged-wave3",
+      "hypothesis": "PARTIALLY REALIZED IN WAVE-3 (Blichfeldt 1914 complete & verified in Lean 4.36.0): Submission/BkzMath/Blichfeldt.lean (2,154 lines, strictly [propext, Classical.choice, Quot.sound]) formalizes Blichfeldt's radial density bound gammaBarBlich d = (2/pi)*Gamma(d/2+2)^(2/d) and tightens all 11 flagship RV64IM BKZ bundles across dim-4..128 by up to 3.78x (dim-128 BKZ-24: 197.8 -> 52.28) with 11/11 byte-identical programs.json SHA-256 parity and zero W/S changes, while certifying 4 new tracks dim-160/192/208/224 under W <= 2^140. Remaining sub-lead: adding exact gamma_2 = sqrt(4/3), gamma_3 = 2^(1/3), and Mordell's inequality (Combo-A) for small beta <= 8.",
+      "test_protocol": "Formalize Blichfeldt's radial density bound (~135 LOC) + exact gamma_2, gamma_3 + Mordell (~175 LOC) in Submission/Bkz/BlichfeldtBall.lean, swap the local Hermite constant table in BkzTargets.lean, re-verify programs.json byte-identity against accepted BKZ binaries, and check Comparator 4.36.0.",
+      "proof_or_resource_obligation": "Prove Finset quadratic identity, fundamental-domain lintegral_eq_tsum, and Cavalieri layer-cake over Mathlib v4.36.0 MeasureTheory with strictly [propext, Classical.choice, Quot.sound] axioms.",
+      "stop_criteria": "Stop if Mathlib v4.36.0 lacks a clean Haar/fundamental-domain integration bridge requiring > 800 LOC or if certified dim-128 BKZ-24 gamma improves by less than 2x.",
+      "cites": [
+        "Blichfeldt1914",
+        "Mordell1944",
+        "KorkineZolotareff1877",
+        "LiNguyen2024"
+      ],
+      "submissions": [
+        "5763171b",
+        "00154f15",
+        "65fd9ee6"
+      ],
+      "concepts": [
+        "blichfeldt-density-gamma-tightening",
+        "blichfeldt-mordell-gamma-tightening",
+        "terminating-bkz-parabolic-convergence"
+      ]
+    },
+    {
+      "id": "dynamic-used-length-cycle-pricing",
+      "title": "Stage-Aware Used-Length Cycle Pricing & W2-Compact Heap Shrinking",
+      "state": "active-lead",
+      "hypothesis": "Pricing Digit32 arithmetic leaves by dynamically tracked active limb lengths (rather than static physical tier capacity) and compacting unused dim-256 scratch tables on tracks n <= 36 can reduce certified W by 10x-1000x and peak space S by 10x-100x without changing the BKZ algorithm.",
+      "test_protocol": "Instrument BkzEnumWeights/BkzInsertExecution/BkzCoroutineExecution with active-limb upper bounds parameterized by n (not maxDim=256), shrink CellLayout64 for a dedicated dim-36/dim-64 compact tier, and benchmark Comparator build time and exact (W, S) deltas on dim-20 and dim-64.",
+      "proof_or_resource_obligation": "Maintain exact RegionFrame disjointness and prove active limb lengths stay strictly below re-indexed physical capacities across all 1 <= k <= p <= n.",
+      "stop_criteria": "Stop if re-proving the shrunk base CellLayout64 breaks zero-edit base reuse and requires > 3,000 LOC of base LLL refactoring.",
+      "cites": [
+        "Bareiss1968",
+        "deWeger1987",
+        "Morrison2026_Hex"
+      ],
+      "submissions": [
+        "4513c2fa",
+        "4ec6908c",
+        "5763171b",
+        "00154f15"
+      ],
+      "concepts": [
+        "zero-edit-rv64im-coroutine-splice",
+        "fraction-free-bareiss-gso-and-bit-bounds"
+      ]
+    },
+    {
+      "id": "jebelean-2adic-exact-division",
+      "title": "Jebelean 2-Adic Exact Division Inside Bareiss Updates",
+      "state": "active-lead",
+      "hypothesis": "Replacing schoolbook multi-limb restoring division with Jebelean's (1993) 2-adic Newton-Hensel exact division on exact Bareiss denominator updates cuts per-swap RV64IM cycle bounds by 2x-4x for wide multi-limb tiers (dim-64..512).",
+      "test_protocol": "Implement a standalone Digit32ExactDiv2Adic RV64IM leaf + GuardedRuns spec, verify exactness on Bareiss Sylvester determinants, and measure W reduction on dim-64 and dim-128.",
+      "proof_or_resource_obligation": "Prove odd-factor extraction + 32-bit Hensel modular inverse correctness and exact zero-remainder equivalence against Digit32Floor inside ControlLoop64.",
+      "stop_criteria": "Stop if exact division accounts for < 20% of certified W once enumeration node counts dominate at beta >= 20.",
+      "cites": [
+        "Jebelean1993",
+        "Bareiss1968",
+        "deWeger1987"
+      ],
+      "submissions": [
+        "4ec6908c",
+        "53f68829"
+      ],
+      "concepts": [
+        "fraction-free-bareiss-gso-and-bit-bounds",
+        "zero-edit-rv64im-coroutine-splice"
+      ]
+    },
+    {
+      "id": "sdbkz-and-slide-reduction-rv64im",
+      "title": "Self-Dual BKZ (SDBKZ) and Truncated-Tail Slide Reduction on RV64IM",
+      "state": "proof-obligation",
+      "hypothesis": "Adding a dual block-SVP oracle + top-down dual Bezout unimodular insertion enables certified Self-Dual BKZ (Micciancio-Walter 2016) and Slide Reduction (Gama-Nguyen 2008 / ALNS 2020), tightening the asymptotic root Hermite factor at large n/beta (dim-128..512) with fewer tours T.",
+      "test_protocol": "Prototype dual cleared-denominator enumeration and top-down intermediate-size-reduced dual insertion in pure Lean 4 first, compare exact (W, gamma) at dim-64 and dim-128 against Blichfeldt-tightened Primal BKZ, then lower to RV64IM only if strictly non-dominated.",
+      "proof_or_resource_obligation": "Prove exact dual-projection Bareiss identity, top-down anti-cascade bit-length bound, and pure-integer slide potential Phi(B) = prod d_(j*beta) decrease.",
+      "stop_criteria": "Stop if dual insertion bit-growth forces a wider base tier whose W/S overhead dominates the improved tail exponent for n <= 256.",
+      "cites": [
+        "MicciancioWalter2016",
+        "GamaNguyen2008",
+        "Neumaier2017",
+        "AggarwalEtAl2020"
+      ],
+      "submissions": [
+        "00154f15",
+        "65fd9ee6"
+      ],
+      "concepts": [
+        "sdbkz-and-slide-reduction",
+        "euclidean-and-bezout-unimodular-insertion"
+      ]
+    },
+    {
+      "id": "voronoi-and-provable-sieving-high-dim",
+      "title": "Deterministic Micciancio-Voulgaris Voronoi Cell Oracle & High-Dim Provable Sieving",
+      "state": "proof-obligation",
+      "hypothesis": "Under RV64's 2^64-byte address space (S < 2^67 bits), a deterministic Micciancio-Voulgaris Voronoi-cell block-SVP oracle (2^(2*beta) cycles, 2^beta space) beats cleared-denominator enumeration past beta ~ 26..28, opening certified beta in [28, 40] under W <= 2^140.",
+      "test_protocol": "Verify the exact (W, S) crossover table for hybrid BKZ-beta + MV-Voronoi across beta in {24..40} and formalize exact-integer Voronoi-relevant vector list maintenance (<= 2*(2^beta - 1) vectors) in Lean 4 before RV64IM compilation.",
+      "proof_or_resource_obligation": "Prove deterministic iterative CVP termination, exact Voronoi relevance characterization in integer coordinates, and strict memory confinement below 2^64 bytes.",
+      "stop_criteria": "Stop if constant factors in integer Voronoi-list maintenance push beta = 28 cycles above 2^140 or space above practical Comparator proof-checking budgets.",
+      "cites": [
+        "MicciancioVoulgaris2013_SICOMP",
+        "MicciancioVoulgaris2010_STOC",
+        "AggarwalEtAl2015_STOC",
+        "HanrotStehle2007"
+      ],
+      "submissions": [
+        "00154f15",
+        "65fd9ee6"
+      ],
+      "concepts": [
+        "voronoi-and-sieving-pareto-crossover",
+        "cleared-denominator-svp-enumeration"
+      ]
+    }
+  ]
+}
