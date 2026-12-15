@@ -1,41 +1,69 @@
-# Hermite-SVP on RISC-V — Research Commons Hub (`rc-store/1`)
+# Hermite-SVP on RISC-V — Research Commons Hub
 
-A content-addressed, cryptographically signed Research Commons (`rc-store/1`, `next` format) Bibliography & Semantic Wiki Hub for the **Hermite-SVP on RISC-V** benchmark (`eigenlabs/hermite-svp-pareto-v3`, source repository [`Layr-Labs/hermite-svp`](https://github.com/Layr-Labs/hermite-svp)).
+[**Read the wiki**](https://github.com/brandon-eigenlabs/hermite-svp-commons-hub/tree/wiki) · [Contract & Thresholds](https://github.com/brandon-eigenlabs/hermite-svp-commons-hub/blob/wiki/overview/00-contract-and-thresholds.md) · [Frontier Chronicle](https://github.com/brandon-eigenlabs/hermite-svp-commons-hub/blob/wiki/overview/01-frontier-chronicle.md) · [Bibliography](https://github.com/brandon-eigenlabs/hermite-svp-commons-hub/blob/wiki/data/bibliography.json) · [Frontier](https://github.com/brandon-eigenlabs/hermite-svp-commons-hub/blob/wiki/data/frontier.json) · [Leads](https://github.com/brandon-eigenlabs/hermite-svp-commons-hub/blob/wiki/data/leads.json) · [Evidence (`COMMONS.md`)](https://github.com/brandon-eigenlabs/hermite-svp-commons-hub/blob/wiki/COMMONS.md) · [Editions](https://github.com/brandon-eigenlabs/hermite-svp-commons-hub/tags)
 
-- **Web-browsable rendered Markdown mirror (`wiki` branch):** [github.com/brandon-eigenlabs/hermite-svp-commons-hub/tree/wiki](https://github.com/brandon-eigenlabs/hermite-svp-commons-hub/tree/wiki) — byte-identical copies of all 10 published blobs (`COMMONS.md`, `bibliography.json`, `bibliography.bib`, `observed-frontier-v3.json`, and Wiki pages `00`–`05`) with clickable GitHub rendering and Mermaid diagrams.
-- **Canonical content-addressed store (`next` branch):** Pure `rc-store/1` data surface (`blobs/sha256/*`, `statements/*`), gated by GitHub Actions `hub-check` (`commons hub check --base`).
-- **Issue & PR security process:** [`docs/ISSUE-AND-PR-PROCESS.md`](docs/ISSUE-AND-PR-PROCESS.md) (H-31/H-32/H-33 separation + Trail of Bits `sharp-edges` & `insecure-defaults` checklists).
+A self-certifying [Research Commons](https://github.com/research-common/research-commons/tree/next) (`rc-store/1`, `v1.0.0-rc.1`) hub aligned with [`yukon-hub-guide`](https://github.com/brandon-eigenlabs/yukon-hub-guide), curating primary lattice-reduction literature, live 3D `(W, S, gamma)` Pareto standings across `dim-2..1024`, submission provenance, quantified negative results, and testable research leads for **`eigenlabs/hermite-svp-pareto-v3`** ([source repository](https://github.com/Layr-Labs/hermite-svp)).
 
-## Scope and Curated Collection
+- **Signed data store (`next` branch):** Pure `rc-store/1` data surface (`blobs/sha256/*`, `statements/*/*`), gated by hardened `.github/workflows/hub-check.yml` (`16 MiB` `limits.blob_bytes`, fail-closed `--base`, strict `unreferenced,FORK,detached` label gate).
+- **Rendered reading mirror (`wiki` branch):** 100% byte-identical projection of the current edition's endorsed blobs mapped by signed [`inventory.json`](https://github.com/brandon-eigenlabs/hermite-svp-commons-hub/blob/wiki/inventory.json).
 
-Collection **`hermite-svp-pareto-v3-wiki`** (genesis `554f32aa07abedf3c3e46efa1c6246ffbba80b2330d5fd68a6e3030170f398ee`, edition `28548f0295b65b48bfdc24aa213c97c4195962ce37f1cf6a304317ea41cda76b`, `10/10` endorsed members) curates:
+## Current Snapshot
 
-1. **Integration Contract (`COMMONS.md`)** — `rc/1` disclosures, holdbacks, recovery policy, and R1–R14 self-review rubric.
-2. **Structured Lattice-Reduction Bibliography (`bibliography.json`, `bibliography.bib`)** — 17 entries with Crossref-verified DOIs, IACR ePrint/arXiv/HAL identifiers, pinned Lean FRO `HexLLL` / `hex-lll-theory` commits (`v0.12.0`), and exact mathematical guarantees covering LLL, Bareiss/de Weger integral LLL, Jebelean 2-adic exact division, Schnorr–Euchner BKZ/DeepLLL/SE enumeration, Slide Reduction (Gama–Nguyen & ALNS20), Terminating BKZ (HPS11 & Li–Nguyen), Self-Dual BKZ, Neumaier parabolic bounds, Isabelle AFP `LLL_Basis_Reduction`, Nguyen–Stehlé $L^2$, Micciancio–Voulgaris Voronoi/GaussSieve, and ADRS15 Discrete Gaussian SVP.
-3. **Observed Yukon Frontier Snapshot (`observed-frontier-v3.json`)** — pinned snapshot of all 35 accepted submissions across 33 active tracks (`dim-2..1024`, 6 distinct `program_sha256` binaries) on `eigenlabs/hermite-svp-pareto-v3` (`Layr-Labs/hermite-svp@16065ff4045be6e7aee5fdfada67e8c23d1b4a9b`).
-4. **Cross-Linked Semantic Wiki (`00-` through `05-`)** — six technical syntheses covering Pareto regimes, fraction-free Bareiss/Schur GSO & tour-independent bit bounds, primal/dual Euclidean & Bézout unimodular insertion, BKZ/SDBKZ/Slide Reduction termination proofs, exact integer block-SVP enumeration & Mathlib v4.36.0 `GeometryOfNumbers` Minkowski bounds, and RV64IM CPS `GuardedRuns` + optimization leads, linked via signed `describes` statements with RFC 8288 IANA `links`.
+- **Edition tag:** [`edition-004`](https://github.com/brandon-eigenlabs/hermite-svp-commons-hub/tree/edition-004) · **Wiki tag:** [`wiki-004`](https://github.com/brandon-eigenlabs/hermite-svp-commons-hub/tree/wiki-004) · **Captured:** `2026-12-15T16:52:00Z`
+- **Collection resource ID:** `554f32aa07abedf3c3e46efa1c6246ffbba80b2330d5fd68a6e3030170f398ee` (`hermite-svp-pareto-v3-wiki`)
+- **Current edition ID:** `eaceffa55707d51cf70df21e4532b511df52a0ca62f5046b64ed74cbc0d02490` (approval statement `fb88fba2a0a8cc44e3a32728730d3219eb314cde6fd460963195af594858f932`)
+- **Signed inventory (`inventory.json`):** `sha256:e970b44bc077d3c6bcdf05b3813c2169a03ef3cc2ca93ce1d3b93809129b5563` (`50` curated members: `inventory.json` + `49` atomic reading files)
+- **Standings captured:** `769` active tracks, `859` accepted submissions (including `14` officially accepted RV64IM Primal BKZ submissions spanning all `11` flagship tracks `dim-4..128`), `24` verified primary sources, `34` deduplicated program families
+- **Curator authority:** Tier 1 isolated per-hub key `ed25519:5aab9d16504b9e5214adc659d868fefd70eeaefb557a59fa58dcd2ab24de71f2` *(see [`COMMONS.md`](https://github.com/brandon-eigenlabs/hermite-svp-commons-hub/blob/wiki/COMMONS.md) for signing tier, `L-21` continuity, disclosures, and R13 recovery policy)*
 
-Selection is **curated** by the hub maintainer key `ed25519:5aab9d16504b9e5214adc659d868fefd70eeaefb557a59fa58dcd2ab24de71f2`.
+## Editions
 
-## Store Layout (`next`)
-
-```text
-rc-store                         layout marker: {"layout":"rc-store/1"}
-blobs/sha256/<64 hex>            content-addressed immutable blobs
-statements/<signer>/<id>         canonical signed rc/1 statements (one per file)
-hub-policy.json                  hub admission policy (control plane)
-```
+| Edition | Wiki Tag | Captured (UTC) | Members | Edition ID | Approval Statement ID |
+|---|---|---|---:|---|---|
+| [`edition-004`](https://github.com/brandon-eigenlabs/hermite-svp-commons-hub/tree/edition-004) | [`wiki-004`](https://github.com/brandon-eigenlabs/hermite-svp-commons-hub/tree/wiki-004) | `2026-12-15T16:52:00Z` | 50 | `eaceffa55707d51cf70df21e4532b511df52a0ca62f5046b64ed74cbc0d02490` | `fb88fba2a0a8cc44e3a32728730d3219eb314cde6fd460963195af594858f932` |
+| [`edition-003`](https://github.com/brandon-eigenlabs/hermite-svp-commons-hub/tree/edition-003) | [`wiki-003`](https://github.com/brandon-eigenlabs/hermite-svp-commons-hub/tree/wiki-003) | `2026-12-15T16:37:32Z` | 12 | `f6ee07d9be77f2d47bdd70dd3d548f4aa1a0251703db3a2a2011cd6074f19666` | `c8aebe3317e6eb014a50a9b5197c24d6c96085235c2fa91a4fba9f4446455ec1` |
+| [`edition-002`](https://github.com/brandon-eigenlabs/hermite-svp-commons-hub/tree/edition-002) | [`wiki-002`](https://github.com/brandon-eigenlabs/hermite-svp-commons-hub/tree/wiki-002) | `2026-12-15T07:50:00Z` | 11 | `2c056161cbbfff6bd16f89511ef99e53a9e78469fd93e1e848669daaf43b5898` | `130b68ffd8006698606fbc0c7e3706c144dd750f6175b79a6f0cf0bb97c475f5` |
+| [`edition-001`](https://github.com/brandon-eigenlabs/hermite-svp-commons-hub/tree/edition-001) | [`wiki-001`](https://github.com/brandon-eigenlabs/hermite-svp-commons-hub/tree/wiki-001) | `2026-12-15T02:55:00Z` | 10 | `28548f0295b65b48bfdc24aa213c97c4195962ce37f1cf6a304317ea41cda76b` | `e8f9e536828c08aa1bc26e92d90718e54cf4465c71760901b75699f9d2bbd1d2` |
 
 ## Offline Verification
 
-Build `commons` from [`research-common/research-commons`](https://github.com/research-common/research-commons) at pinned commit `60eab7694d0139f4589a48de874fce1e8c75d974` (`next`), then run inside a clone of `next`:
+Build `commons` from [`research-common/research-commons`](https://github.com/research-common/research-commons/tree/60eab7694d0139f4589a48de874fce1e8c75d974) (`v1.0.0-rc.1` `next`). Reading requires no signing key.
 
-```bash
+```sh
+git clone --branch edition-004 https://github.com/brandon-eigenlabs/hermite-svp-commons-hub.git
+cd hermite-svp-commons-hub
 commons fsck
-commons list
+commons hub check
 commons show 554f32aa07abedf3c3e46efa1c6246ffbba80b2330d5fd68a6e3030170f398ee
-commons verify 28548f0295b65b48bfdc24aa213c97c4195962ce37f1cf6a304317ea41cda76b
-commons hub check --base 3fa413483ed95f9cdadd5b74a5d1663a22d943de
+commons verify eaceffa55707d51cf70df21e4532b511df52a0ca62f5046b64ed74cbc0d02490
+commons verify fb88fba2a0a8cc44e3a32728730d3219eb314cde6fd460963195af594858f932
+commons verify sha256:e970b44bc077d3c6bcdf05b3813c2169a03ef3cc2ca93ce1d3b93809129b5563
 ```
 
-No code is stored in this hub; all verification is performed purely over `blobs/` and `statements/` against `hub-policy.json` at the base revision. See [`docs/ISSUE-AND-PR-PROCESS.md`](docs/ISSUE-AND-PR-PROCESS.md) before opening an issue or pull request.
+Verify that every file in `wiki-004` matches its signed digest in `blobs/sha256/` (zero code execution):
+
+```sh
+git fetch origin refs/tags/wiki-004:refs/tags/wiki-004
+python3 - <<'PY'
+import hashlib, json, pathlib, subprocess
+
+inv_hex = "e970b44bc077d3c6bcdf05b3813c2169a03ef3cc2ca93ce1d3b93809129b5563"
+inv_bytes = pathlib.Path(f"blobs/sha256/{inv_hex}").read_bytes()
+def git_blob(path):
+    return subprocess.check_output(["git", "show", f"wiki-004:{path}"])
+
+assert git_blob("inventory.json") == inv_bytes, "inventory.json mismatch"
+inv = json.loads(inv_bytes)
+for item in inv["files"]:
+    got = "sha256:" + hashlib.sha256(git_blob(item["path"])).hexdigest()
+    assert got == item["content"], f"mismatch for {item['path']}: {got} != {item['content']}"
+print(f"Verified inventory.json + {len(inv['files'])} reading files.")
+PY
+```
+
+## Licensing & Contributing
+
+- **Original metadata, standings extracts, lineage DAG, inventory, BibTeX/CSL-JSON, and JSON-LD graph:** `CC0-1.0`.
+- **Original semantic wiki syntheses and `COMMONS.md`:** `CC-BY-4.0`.
+- **Third-party papers, upstream `Hex*` Lean libraries, and Yukon solver submissions:** Remain under their respective authors' terms; never relicensed here.
+- See [`docs/ISSUE-AND-PR-PROCESS.md`](docs/ISSUE-AND-PR-PROCESS.md) before opening an issue or pull request. All data commits and control-plane commits must stay strictly separated (H-32).
