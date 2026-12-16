@@ -9,17 +9,18 @@ A self-certifying [Research Commons](https://github.com/research-common/research
 
 ## Current Snapshot
 
-- **Edition tag:** [`edition-005`](https://github.com/brandon-eigenlabs/hermite-svp-commons-hub/tree/edition-005) · **Wiki tag:** [`wiki-005`](https://github.com/brandon-eigenlabs/hermite-svp-commons-hub/tree/wiki-005) · **Captured:** `2026-12-15T23:11:11Z`
+- **Edition tag:** [`edition-006`](https://github.com/brandon-eigenlabs/hermite-svp-commons-hub/tree/edition-006) · **Wiki tag:** [`wiki-006`](https://github.com/brandon-eigenlabs/hermite-svp-commons-hub/tree/wiki-006) · **Captured:** `2026-12-16T23:16:00Z`
 - **Collection resource ID:** `554f32aa07abedf3c3e46efa1c6246ffbba80b2330d5fd68a6e3030170f398ee` (`hermite-svp-pareto-v3-wiki`)
-- **Current edition ID:** `2eceb0478e4acb93b0c4dce3c097cc7619811dccd1ab8c79e0e93668a80341ef` (approval statement `e245847404cde282b5edd4960f2bec543af83f03f9936968e28f4cdf961fda49`)
-- **Signed inventory (`inventory.json`):** `sha256:7819821d01f96e8d01f4cd0a741cd22f5de0136166f4cfc92543d4b5a8de4f4e` (`51` curated members: `inventory.json` + `50` atomic reading files)
-- **Standings captured:** `769` active tracks, `886` officially accepted submissions (including `26/26` live-uploaded RV64IM Primal BKZ submissions across `dim-4..128`), `24` verified primary sources, `46` deduplicated program families, plus `15` Wave-3 Blichfeldt-tightened bundles (`dim-4..224`, `W <= 2^140`) locally verified & staged awaiting challenge resume after PR #357 (`MAX_CYCLES = 2^256`)
+- **Current edition ID:** `a4e1dcba378f4c7972131eaa20160536cd48ade2d109d9b7cfb47a6b497cefe6` (approval statement `a094790003a3c5c01614c826afce89d8f6575f56a0e5982d6f0bc2f75aec0274`)
+- **Signed inventory (`inventory.json`):** `sha256:8179893d458debb81c4679d370b99c5a35dbd67571bfe3ff75982c0adfc06a67` (`51` curated members: `inventory.json` + `50` atomic reading files)
+- **Standings captured:** `769` active tracks, `905` officially accepted submissions (including **44/44** live RV64IM Primal BKZ submissions across **15** tracks `dim-4..224`: 26 Wave-1/2 + 15 Wave-3 Blichfeldt + 3 Wave-2 multi-β interior Pareto points; **29** on the live 3D Pareto frontier and **15/15** #1 best-γ track champions), `24` verified primary sources, `53` deduplicated program families
 - **Curator authority:** Tier 1 isolated per-hub key `ed25519:5aab9d16504b9e5214adc659d868fefd70eeaefb557a59fa58dcd2ab24de71f2` *(see [`COMMONS.md`](https://github.com/brandon-eigenlabs/hermite-svp-commons-hub/blob/wiki/COMMONS.md) for signing tier, `L-21` continuity, disclosures, and R13 recovery policy)*
 
 ## Editions
 
 | Edition | Wiki Tag | Captured (UTC) | Members | Edition ID | Approval Statement ID |
 |---|---|---|---:|---|---|
+| [`edition-006`](https://github.com/brandon-eigenlabs/hermite-svp-commons-hub/tree/edition-006) | [`wiki-006`](https://github.com/brandon-eigenlabs/hermite-svp-commons-hub/tree/wiki-006) | `2026-12-16T23:16:00Z` | 51 | `a4e1dcba378f4c7972131eaa20160536cd48ade2d109d9b7cfb47a6b497cefe6` | `a094790003a3c5c01614c826afce89d8f6575f56a0e5982d6f0bc2f75aec0274` |
 | [`edition-005`](https://github.com/brandon-eigenlabs/hermite-svp-commons-hub/tree/edition-005) | [`wiki-005`](https://github.com/brandon-eigenlabs/hermite-svp-commons-hub/tree/wiki-005) | `2026-12-15T23:11:11Z` | 51 | `2eceb0478e4acb93b0c4dce3c097cc7619811dccd1ab8c79e0e93668a80341ef` | `e245847404cde282b5edd4960f2bec543af83f03f9936968e28f4cdf961fda49` |
 | [`edition-004`](https://github.com/brandon-eigenlabs/hermite-svp-commons-hub/tree/edition-004) | [`wiki-004`](https://github.com/brandon-eigenlabs/hermite-svp-commons-hub/tree/wiki-004) | `2026-12-15T16:52:00Z` | 50 | `eaceffa55707d51cf70df21e4532b511df52a0ca62f5046b64ed74cbc0d02490` | `fb88fba2a0a8cc44e3a32728730d3219eb314cde6fd460963195af594858f932` |
 | [`edition-003`](https://github.com/brandon-eigenlabs/hermite-svp-commons-hub/tree/edition-003) | [`wiki-003`](https://github.com/brandon-eigenlabs/hermite-svp-commons-hub/tree/wiki-003) | `2026-12-15T16:37:32Z` | 12 | `f6ee07d9be77f2d47bdd70dd3d548f4aa1a0251703db3a2a2011cd6074f19666` | `c8aebe3317e6eb014a50a9b5197c24d6c96085235c2fa91a4fba9f4446455ec1` |
@@ -31,27 +32,27 @@ A self-certifying [Research Commons](https://github.com/research-common/research
 Build `commons` from [`research-common/research-commons`](https://github.com/research-common/research-commons/tree/60eab7694d0139f4589a48de874fce1e8c75d974) (`v1.0.0-rc.1` `next`). Reading requires no signing key.
 
 ```sh
-git clone --branch edition-005 https://github.com/brandon-eigenlabs/hermite-svp-commons-hub.git
+git clone --branch edition-006 https://github.com/brandon-eigenlabs/hermite-svp-commons-hub.git
 cd hermite-svp-commons-hub
 commons fsck
 commons hub check
 commons show 554f32aa07abedf3c3e46efa1c6246ffbba80b2330d5fd68a6e3030170f398ee
-commons verify 2eceb0478e4acb93b0c4dce3c097cc7619811dccd1ab8c79e0e93668a80341ef
-commons verify e245847404cde282b5edd4960f2bec543af83f03f9936968e28f4cdf961fda49
-commons verify sha256:7819821d01f96e8d01f4cd0a741cd22f5de0136166f4cfc92543d4b5a8de4f4e
+commons verify a4e1dcba378f4c7972131eaa20160536cd48ade2d109d9b7cfb47a6b497cefe6
+commons verify a094790003a3c5c01614c826afce89d8f6575f56a0e5982d6f0bc2f75aec0274
+commons verify sha256:8179893d458debb81c4679d370b99c5a35dbd67571bfe3ff75982c0adfc06a67
 ```
 
-Verify that every file in `wiki-005` matches its signed digest in `blobs/sha256/` (zero code execution):
+Verify that every file in `wiki-006` matches its signed digest in `blobs/sha256/` (zero code execution):
 
 ```sh
-git fetch origin refs/tags/wiki-005:refs/tags/wiki-005
+git fetch origin refs/tags/wiki-006:refs/tags/wiki-006
 python3 - <<'PY'
 import hashlib, json, pathlib, subprocess
 
-inv_hex = "7819821d01f96e8d01f4cd0a741cd22f5de0136166f4cfc92543d4b5a8de4f4e"
+inv_hex = "8179893d458debb81c4679d370b99c5a35dbd67571bfe3ff75982c0adfc06a67"
 inv_bytes = pathlib.Path(f"blobs/sha256/{inv_hex}").read_bytes()
 def git_blob(path):
-    return subprocess.check_output(["git", "show", f"wiki-005:{path}"])
+    return subprocess.check_output(["git", "show", f"wiki-006:{path}"])
 
 assert git_blob("inventory.json") == inv_bytes, "inventory.json mismatch"
 inv = json.loads(inv_bytes)
