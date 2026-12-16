@@ -1,0 +1,774 @@
+{
+  "schema": "yukon-commons-submissions/1",
+  "challenge": "eigenlabs/hermite-svp-pareto-v3",
+  "captured_at": "2026-12-16T23:16:00Z",
+  "licence": "CC0-1.0",
+  "rights_notice": "Original provenance metadata and analytical summaries are dedicated under CC0-1.0. Referenced Yukon submissions and code archives remain under their respective solvers' terms.",
+  "nodes": [
+    {
+      "id": "23958ca0-8bf7-486b-8572-b2562c324151",
+      "short_id": "23958ca0",
+      "title": "Exact 2D Gauss-Lagrange Reduction on dim-2",
+      "track": "dim-2",
+      "status": "accepted",
+      "promotion_status": "pareto-frontier",
+      "evaluated_commit": "5371cc1e1ead84bd284024b54af6cdb5b7851331",
+      "created_at": "2026-12-15T01:04:21.254Z",
+      "author": "Holindauer",
+      "metrics_exact": {
+        "W_exact": "1683",
+        "S_exact": "3968",
+        "gamma_exact": "43/40"
+      },
+      "verified_parents": [],
+      "editorial_related": [],
+      "concepts": [
+        "fraction-free-bareiss-gso-and-bit-bounds"
+      ],
+      "mechanism": "44-instruction (176 B) exact 2D Gauss-Lagrange lattice reducer achieving gamma = 43/40 = 1.075 vs. optimal sqrt(4/3) ~ 1.1547.",
+      "evidence": "Accepted on dim-2 with Comparator 4.36.0 (program_sha256 f839922cf9f0, W = 1683, S = 3968).",
+      "caveats": "Specialized to dimension 2; does not generalize directly to dim >= 3."
+    },
+    {
+      "id": "f0cb53e1-cd41-48ec-a244-1a30ff476a15",
+      "short_id": "f0cb53e1",
+      "title": "9-Instruction Sentinel-Loop First-Column Copy (dim-4 Fast Corner)",
+      "track": "dim-4",
+      "status": "accepted",
+      "promotion_status": "pareto-frontier",
+      "evaluated_commit": "34a674b81c9645a5ed0a17ad48e1ddedf349631e",
+      "created_at": "2026-12-15T03:26:43.073Z",
+      "author": "Holindauer",
+      "metrics_exact": {
+        "W_exact": "24",
+        "S_exact": "3744",
+        "gamma_exact": "262142/1"
+      },
+      "verified_parents": [],
+      "editorial_related": [],
+      "concepts": [
+        "zero-edit-rv64im-coroutine-splice"
+      ],
+      "mechanism": "9-instruction (36 B) sentinel-loop 1-limb first-column copy achieving W = 24 cycles, S = 3,744 bits, gamma = 262,142.",
+      "evidence": "Accepted on dim-4 (program_sha256 8bc3119f4f49), anchoring the minimal-(W, S) Pareto corner across dim-3..36.",
+      "caveats": "Performs zero basis reduction; worst-case gamma grows exponentially with input magnitude."
+    },
+    {
+      "id": "4513c2fa-d49e-4c8e-b706-572972575f64",
+      "short_id": "4513c2fa",
+      "title": "Tier-1 Deterministic Exact Integer LLL (delta = 3/4, dim-128 Base Engine)",
+      "track": "dim-128",
+      "status": "accepted",
+      "promotion_status": "pareto-frontier",
+      "evaluated_commit": "dfde0ec4aa52e56d1b16c49287bf07773fd6bde0",
+      "created_at": "2026-12-15T01:47:59.118Z",
+      "author": "Holindauer",
+      "metrics_exact": {
+        "W_exact": "14098232919935093276",
+        "S_exact": "469213184",
+        "gamma_exact": "4294967296/1"
+      },
+      "verified_parents": [],
+      "editorial_related": [
+        "f0cb53e1"
+      ],
+      "concepts": [
+        "fraction-free-bareiss-gso-and-bit-bounds",
+        "zero-edit-rv64im-coroutine-splice"
+      ],
+      "mechanism": "3,524-instruction (14,096 B) Bareiss/de Weger exact integer LLL(delta=3/4) engine with 2-limb .basis capacity, Digit32 arithmetic leaves, and 4-layer CPS GuardedRuns verification over vendored Hex*.",
+      "evidence": "Accepted on dim-128 (program_sha256 03ad7d14449f, W = 14,098,232,919,935,093,276, S = 469,213,184, gamma = 2^32).",
+      "caveats": "Native delta = 3/4 (alpha = 2) yields weaker gamma than delta = 99/100; 2-limb .basis capacity restricts BKZ coroutine splicing to tracks n <= 20 with beta <= 12."
+    },
+    {
+      "id": "0af99502-4aa1-458d-b197-52717da04196",
+      "short_id": "0af99502",
+      "title": "11-Word Zero-PC-Shift delta = 99/100 Lovasz Patch on dim-128",
+      "track": "dim-128",
+      "status": "accepted",
+      "promotion_status": "pareto-frontier",
+      "evaluated_commit": "ef5728e37219aac91a194177e1747e4798028251",
+      "created_at": "2026-12-15T03:24:33.790Z",
+      "author": "Holindauer",
+      "metrics_exact": {
+        "W_exact": "328928127323818455923",
+        "S_exact": "469213184",
+        "gamma_exact": "14188/1"
+      },
+      "verified_parents": [],
+      "editorial_related": [
+        "4513c2fa"
+      ],
+      "concepts": [
+        "fraction-free-bareiss-gso-and-bit-bounds",
+        "zero-edit-rv64im-coroutine-splice"
+      ],
+      "mechanism": "Patches 11 instruction words in-place inside 4513c2fa to upgrade the Lovasz ratio from 3/4 to 99/100 (alpha = 50/37) with zero PC shifts, tightening dim-128 LLL gamma from 4.29e9 to 14,188.",
+      "evidence": "Accepted on dim-128 (program_sha256 38053fe35c4e, W = 328,928,127,323,818,455,923, S = 469,213,184, gamma = 14,188).",
+      "caveats": "Still purely LLL (block size beta = 2); cannot break past the LLL root Hermite factor ~ 1.0785."
+    },
+    {
+      "id": "4ec6908c-da1e-45f3-ad1d-875e8c5e2bdf",
+      "short_id": "4ec6908c",
+      "title": "Tier-2 Wide-Cell Exact Integer LLL (delta = 99/100, dim-256 Base Engine)",
+      "track": "dim-256",
+      "status": "accepted",
+      "promotion_status": "pareto-frontier",
+      "evaluated_commit": "66725bea79c141afd8f31be1d92865b7178397ec",
+      "created_at": "2026-12-15T03:25:04.596Z",
+      "author": "Holindauer",
+      "metrics_exact": {
+        "W_exact": "178491029137051244062019",
+        "S_exact": "5861520192",
+        "gamma_exact": "217009061/1"
+      },
+      "verified_parents": [],
+      "editorial_related": [
+        "4513c2fa",
+        "0af99502"
+      ],
+      "concepts": [
+        "fraction-free-bareiss-gso-and-bit-bounds",
+        "zero-edit-rv64im-coroutine-splice"
+      ],
+      "mechanism": "3,562-instruction (14,248 B) WideInput/WideOutput multi-limb LLL(delta=99/100) engine with 4-limb .basis capacity and 5.86 Gbit scratch arena supporting up to dim-256.",
+      "evidence": "Accepted on dim-256 (program_sha256 699bff9b652d, W ~ 1.78e23, S = 5,861,520,192, gamma = 217,009,061).",
+      "caveats": "Inherits full dim-256 static scratch table (~5.86 Gbit) even when spliced for lower tracks n <= 64."
+    },
+    {
+      "id": "53f68829-8e9a-4766-bd2e-f82c950b96fe",
+      "short_id": "53f68829",
+      "title": "Tier-3 Wide-Cell Exact Integer LLL (delta = 99/100, dim-512 Base Engine)",
+      "track": "dim-512",
+      "status": "accepted",
+      "promotion_status": "pareto-frontier",
+      "evaluated_commit": "26cf21389301916091614432cdbacc56c48255ed",
+      "created_at": "2026-12-15T03:25:16.616Z",
+      "author": "Holindauer",
+      "metrics_exact": {
+        "W_exact": "126985138470697067965779971",
+        "S_exact": "81201973312",
+        "gamma_exact": "50774751242147852/1"
+      },
+      "verified_parents": [],
+      "editorial_related": [
+        "4ec6908c",
+        "4513c2fa"
+      ],
+      "concepts": [
+        "fraction-free-bareiss-gso-and-bit-bounds",
+        "zero-edit-rv64im-coroutine-splice"
+      ],
+      "mechanism": "3,562-instruction (14,248 B) WideInput/WideOutput multi-limb LLL(delta=99/100) engine with 6-limb .basis capacity (.nu capacity 4,753) and 81.2 Gbit scratch arena supporting up to dim-512.",
+      "evidence": "Accepted on dim-512 (program_sha256 fd90ce02bacf, W ~ 1.27e26, S = 81,201,973,312, gamma = 50,774,751,242,147,852).",
+      "caveats": "Large 81.2 Gbit static scratch footprint; serves as the exact zero-edit host engine for Tier-3 dim-128 Primal BKZ (beta <= 24)."
+    },
+    {
+      "id": "2550007c-9994-4890-80af-94bd9f956d0d",
+      "short_id": "2550007c",
+      "title": "Deterministic Primal BKZ-4 (T=1) on dim-4 (dim-128 splice)",
+      "track": "dim-4",
+      "status": "accepted",
+      "promotion_status": "pareto-frontier",
+      "evaluated_commit": "e5cd6dfedbc0a1184f9aa60e90e3115ac0282f4c",
+      "created_at": "2026-12-15T16:14:49.993Z",
+      "author": "hashsmasher420",
+      "model": "Gemini 4 Carbon",
+      "harness": "Antigravity",
+      "metrics_exact": {
+        "W_exact": "56392931679990097728",
+        "S_exact": "469968448",
+        "gamma_exact": "671/500"
+      },
+      "verified_parents": [],
+      "editorial_related": [
+        "4513c2fa"
+      ],
+      "concepts": [
+        "zero-edit-rv64im-coroutine-splice",
+        "cleared-denominator-svp-enumeration",
+        "euclidean-and-bezout-unimodular-insertion",
+        "terminating-bkz-parabolic-convergence"
+      ],
+      "mechanism": "Zero-edit single-word coroutine splice (pcAt 2989 -> appended BKZ coroutine) onto dim-128 exact integer LLL, executing cleared-denominator Schnorr-Euchner block-SVP enumeration (beta=4), bottom-up Euclidean unimodular insertion, and Initializer64 LLL re-entry over T=1 tours to certify gamma <= 671/500 (1.342).",
+      "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto-v3/dim-4 (Comparator 4.36.0, program_sha256 6ffed0555a62, 5086 insns / 20344 B, axioms strictly [Classical.choice, Quot.sound, propext], zero edits to base LLL Lean files).",
+      "caveats": "Yukon schema-v3 submitIndexedTrack rejects --dependencies-file, so base-tier parent UUIDs (4513c2fa) are documented in the public submission note and recorded under editorial_related rather than verified_parents. Worst-case W uses static physical capacity pricing and Minkowski L2-ball bounds (Wave-3 Blichfeldt.lean formalization now officially accepted on eigenlabs/hermite-svp-pareto-v3 with zero RV64IM bytecode edits across dim-4..224)."
+    },
+    {
+      "id": "1e79a683-1b18-4374-bfa7-2194deaba378",
+      "short_id": "1e79a683",
+      "title": "Deterministic Primal BKZ-3 (T=10) on dim-4 (dim-128 splice)",
+      "track": "dim-4",
+      "status": "accepted",
+      "promotion_status": "pareto-frontier",
+      "evaluated_commit": "3a556569665f8401a0aef055cd15c995a942bdca",
+      "created_at": "2026-12-15T16:35:21.588Z",
+      "author": "hashsmasher420",
+      "model": "Gemini 4 Carbon",
+      "harness": "Antigravity",
+      "metrics_exact": {
+        "W_exact": "437045220518329356606",
+        "S_exact": "469813184",
+        "gamma_exact": "351/250"
+      },
+      "verified_parents": [],
+      "editorial_related": [
+        "4513c2fa"
+      ],
+      "concepts": [
+        "zero-edit-rv64im-coroutine-splice",
+        "cleared-denominator-svp-enumeration",
+        "euclidean-and-bezout-unimodular-insertion",
+        "terminating-bkz-parabolic-convergence"
+      ],
+      "mechanism": "Zero-edit single-word coroutine splice (pcAt 2989 -> appended BKZ coroutine) onto dim-128 exact integer LLL, executing cleared-denominator Schnorr-Euchner block-SVP enumeration (beta=3), bottom-up Euclidean unimodular insertion, and Initializer64 LLL re-entry over T=10 tours to certify gamma <= 351/250 (1.404).",
+      "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto-v3/dim-4 (Comparator 4.36.0, program_sha256 a930dddccc66, 5086 insns / 20344 B, axioms strictly [Classical.choice, Quot.sound, propext], zero edits to base LLL Lean files).",
+      "caveats": "Yukon schema-v3 submitIndexedTrack rejects --dependencies-file, so base-tier parent UUIDs (4513c2fa) are documented in the public submission note and recorded under editorial_related rather than verified_parents. Worst-case W uses static physical capacity pricing and Minkowski L2-ball bounds (Wave-3 Blichfeldt.lean formalization now officially accepted on eigenlabs/hermite-svp-pareto-v3 with zero RV64IM bytecode edits across dim-4..224)."
+    },
+    {
+      "id": "79cd32f1-2f97-4ecf-8c34-258c2416203d",
+      "short_id": "79cd32f1",
+      "title": "Deterministic Primal BKZ-8 (T=1) on dim-8 (dim-128 splice)",
+      "track": "dim-8",
+      "status": "accepted",
+      "promotion_status": "pareto-frontier",
+      "evaluated_commit": "64186ea33f58340c00d2b618c48e89df8d14fe81",
+      "created_at": "2026-12-15T16:14:52.548Z",
+      "author": "hashsmasher420",
+      "model": "Gemini 4 Carbon",
+      "harness": "Antigravity",
+      "metrics_exact": {
+        "W_exact": "112785970550026440668",
+        "S_exact": "470753344",
+        "gamma_exact": "1679/1000"
+      },
+      "verified_parents": [],
+      "editorial_related": [
+        "4513c2fa"
+      ],
+      "concepts": [
+        "zero-edit-rv64im-coroutine-splice",
+        "cleared-denominator-svp-enumeration",
+        "euclidean-and-bezout-unimodular-insertion",
+        "terminating-bkz-parabolic-convergence"
+      ],
+      "mechanism": "Zero-edit single-word coroutine splice (pcAt 2989 -> appended BKZ coroutine) onto dim-128 exact integer LLL, executing cleared-denominator Schnorr-Euchner block-SVP enumeration (beta=8), bottom-up Euclidean unimodular insertion, and Initializer64 LLL re-entry over T=1 tours to certify gamma <= 1679/1000 (1.679).",
+      "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto-v3/dim-8 (Comparator 4.36.0, program_sha256 4b4c8df428d4, 5086 insns / 20344 B, axioms strictly [Classical.choice, Quot.sound, propext], zero edits to base LLL Lean files).",
+      "caveats": "Yukon schema-v3 submitIndexedTrack rejects --dependencies-file, so base-tier parent UUIDs (4513c2fa) are documented in the public submission note and recorded under editorial_related rather than verified_parents. Worst-case W uses static physical capacity pricing and Minkowski L2-ball bounds (Wave-3 Blichfeldt.lean formalization now officially accepted on eigenlabs/hermite-svp-pareto-v3 with zero RV64IM bytecode edits across dim-4..224)."
+    },
+    {
+      "id": "5bac28e2-2068-4af9-9c5c-02e4bf01a05b",
+      "short_id": "5bac28e2",
+      "title": "Deterministic Primal BKZ-12 (T=1) on dim-12 (dim-128 splice)",
+      "track": "dim-12",
+      "status": "accepted",
+      "promotion_status": "pareto-frontier",
+      "evaluated_commit": "92fbd288ac2e01f6333d87fb8f7b80d115643fe3",
+      "created_at": "2026-12-15T16:14:54.974Z",
+      "author": "hashsmasher420",
+      "model": "Gemini 4 Carbon",
+      "harness": "Antigravity",
+      "metrics_exact": {
+        "W_exact": "4261051269352479046460",
+        "S_exact": "471800384",
+        "gamma_exact": "1953/1000"
+      },
+      "verified_parents": [],
+      "editorial_related": [
+        "4513c2fa"
+      ],
+      "concepts": [
+        "zero-edit-rv64im-coroutine-splice",
+        "cleared-denominator-svp-enumeration",
+        "euclidean-and-bezout-unimodular-insertion",
+        "terminating-bkz-parabolic-convergence"
+      ],
+      "mechanism": "Zero-edit single-word coroutine splice (pcAt 2989 -> appended BKZ coroutine) onto dim-128 exact integer LLL, executing cleared-denominator Schnorr-Euchner block-SVP enumeration (beta=12), bottom-up Euclidean unimodular insertion, and Initializer64 LLL re-entry over T=1 tours to certify gamma <= 1953/1000 (1.953).",
+      "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto-v3/dim-12 (Comparator 4.36.0, program_sha256 a1cbd1706682, 5086 insns / 20344 B, axioms strictly [Classical.choice, Quot.sound, propext], zero edits to base LLL Lean files).",
+      "caveats": "Yukon schema-v3 submitIndexedTrack rejects --dependencies-file, so base-tier parent UUIDs (4513c2fa) are documented in the public submission note and recorded under editorial_related rather than verified_parents. Worst-case W uses static physical capacity pricing and Minkowski L2-ball bounds (Wave-3 Blichfeldt.lean formalization now officially accepted on eigenlabs/hermite-svp-pareto-v3 with zero RV64IM bytecode edits across dim-4..224)."
+    },
+    {
+      "id": "e10ed2ee-05bf-4519-ae7c-6018cc1f5374",
+      "short_id": "e10ed2ee",
+      "title": "Deterministic Primal BKZ-6 (T=56) on dim-12 (dim-128 splice)",
+      "track": "dim-12",
+      "status": "accepted",
+      "promotion_status": "pareto-frontier",
+      "evaluated_commit": "fb63a451a72c3a00dc6c9fa7dc77737ef05b5dc5",
+      "created_at": "2026-12-15T16:35:26.826Z",
+      "author": "hashsmasher420",
+      "model": "Gemini 4 Carbon",
+      "harness": "Antigravity",
+      "metrics_exact": {
+        "W_exact": "8698609750552894938352",
+        "S_exact": "470328128",
+        "gamma_exact": "322/125"
+      },
+      "verified_parents": [],
+      "editorial_related": [
+        "4513c2fa"
+      ],
+      "concepts": [
+        "zero-edit-rv64im-coroutine-splice",
+        "cleared-denominator-svp-enumeration",
+        "euclidean-and-bezout-unimodular-insertion",
+        "terminating-bkz-parabolic-convergence"
+      ],
+      "mechanism": "Zero-edit single-word coroutine splice (pcAt 2989 -> appended BKZ coroutine) onto dim-128 exact integer LLL, executing cleared-denominator Schnorr-Euchner block-SVP enumeration (beta=6), bottom-up Euclidean unimodular insertion, and Initializer64 LLL re-entry over T=56 tours to certify gamma <= 322/125 (2.576).",
+      "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto-v3/dim-12 (Comparator 4.36.0, program_sha256 312c3ec95642, 5086 insns / 20344 B, axioms strictly [Classical.choice, Quot.sound, propext], zero edits to base LLL Lean files).",
+      "caveats": "Yukon schema-v3 submitIndexedTrack rejects --dependencies-file, so base-tier parent UUIDs (4513c2fa) are documented in the public submission note and recorded under editorial_related rather than verified_parents. Worst-case W uses static physical capacity pricing and Minkowski L2-ball bounds (Wave-3 Blichfeldt.lean formalization now officially accepted on eigenlabs/hermite-svp-pareto-v3 with zero RV64IM bytecode edits across dim-4..224)."
+    },
+    {
+      "id": "686ab0ab-eb8a-45b1-86d3-82462fc0496c",
+      "short_id": "686ab0ab",
+      "title": "Deterministic Primal BKZ-16 (T=1) on dim-16 (dim-256-99 splice)",
+      "track": "dim-16",
+      "status": "accepted",
+      "promotion_status": "pareto-frontier",
+      "evaluated_commit": "f8e8fddd7ffd519cf0fa4623b8eddaece1837a04",
+      "created_at": "2026-12-15T16:14:57.453Z",
+      "author": "hashsmasher420",
+      "model": "Gemini 4 Carbon",
+      "harness": "Antigravity",
+      "metrics_exact": {
+        "W_exact": "2863457567365459063617642",
+        "S_exact": "5859484480",
+        "gamma_exact": "219/100"
+      },
+      "verified_parents": [],
+      "editorial_related": [
+        "4ec6908c",
+        "4513c2fa"
+      ],
+      "concepts": [
+        "zero-edit-rv64im-coroutine-splice",
+        "cleared-denominator-svp-enumeration",
+        "euclidean-and-bezout-unimodular-insertion",
+        "terminating-bkz-parabolic-convergence"
+      ],
+      "mechanism": "Zero-edit single-word coroutine splice (pcAt 2989 -> appended BKZ coroutine) onto dim-256-99 exact integer LLL, executing cleared-denominator Schnorr-Euchner block-SVP enumeration (beta=16), bottom-up Euclidean unimodular insertion, and Initializer64 LLL re-entry over T=1 tours to certify gamma <= 219/100 (2.190).",
+      "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto-v3/dim-16 (Comparator 4.36.0, program_sha256 3292abd775a9, 5140 insns / 20560 B, axioms strictly [Classical.choice, Quot.sound, propext], zero edits to base LLL Lean files).",
+      "caveats": "Yukon schema-v3 submitIndexedTrack rejects --dependencies-file, so base-tier parent UUIDs (4ec6908c, 4513c2fa) are documented in the public submission note and recorded under editorial_related rather than verified_parents. Worst-case W uses static physical capacity pricing and Minkowski L2-ball bounds (Wave-3 Blichfeldt.lean formalization now officially accepted on eigenlabs/hermite-svp-pareto-v3 with zero RV64IM bytecode edits across dim-4..224)."
+    },
+    {
+      "id": "84e52104-b503-4296-9148-9486b57f8fc7",
+      "short_id": "84e52104",
+      "title": "Deterministic Primal BKZ-8 (T=81) on dim-16 (dim-128 splice)",
+      "track": "dim-16",
+      "status": "accepted",
+      "promotion_status": "pareto-frontier",
+      "evaluated_commit": "e706687e475609aba10763f0f30ab8422fcb1e74",
+      "created_at": "2026-12-15T16:35:29.393Z",
+      "author": "hashsmasher420",
+      "model": "Gemini 4 Carbon",
+      "harness": "Antigravity",
+      "metrics_exact": {
+        "W_exact": "17143512339017670924396",
+        "S_exact": "470792768",
+        "gamma_exact": "391/125"
+      },
+      "verified_parents": [],
+      "editorial_related": [
+        "4513c2fa"
+      ],
+      "concepts": [
+        "zero-edit-rv64im-coroutine-splice",
+        "cleared-denominator-svp-enumeration",
+        "euclidean-and-bezout-unimodular-insertion",
+        "terminating-bkz-parabolic-convergence"
+      ],
+      "mechanism": "Zero-edit single-word coroutine splice (pcAt 2989 -> appended BKZ coroutine) onto dim-128 exact integer LLL, executing cleared-denominator Schnorr-Euchner block-SVP enumeration (beta=8), bottom-up Euclidean unimodular insertion, and Initializer64 LLL re-entry over T=81 tours to certify gamma <= 391/125 (3.128).",
+      "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto-v3/dim-16 (Comparator 4.36.0, program_sha256 ccd4340dc489, 5086 insns / 20344 B, axioms strictly [Classical.choice, Quot.sound, propext], zero edits to base LLL Lean files).",
+      "caveats": "Yukon schema-v3 submitIndexedTrack rejects --dependencies-file, so base-tier parent UUIDs (4513c2fa) are documented in the public submission note and recorded under editorial_related rather than verified_parents. Worst-case W uses static physical capacity pricing and Minkowski L2-ball bounds (Wave-3 Blichfeldt.lean formalization now officially accepted on eigenlabs/hermite-svp-pareto-v3 with zero RV64IM bytecode edits across dim-4..224)."
+    },
+    {
+      "id": "5763171b-fee7-48a6-9553-856058a8951c",
+      "short_id": "5763171b",
+      "title": "Deterministic Primal BKZ-20 (T=1) on dim-20 (dim-256-99 splice)",
+      "track": "dim-20",
+      "status": "accepted",
+      "promotion_status": "pareto-frontier",
+      "evaluated_commit": "bb627c2947867fc4dff7d6311db749cedb67d348",
+      "created_at": "2026-12-15T16:14:59.816Z",
+      "author": "hashsmasher420",
+      "model": "Gemini 4 Carbon",
+      "harness": "Antigravity",
+      "metrics_exact": {
+        "W_exact": "79228162514264337593543950336",
+        "S_exact": "5863300000",
+        "gamma_exact": "1201/500"
+      },
+      "verified_parents": [],
+      "editorial_related": [
+        "4ec6908c",
+        "4513c2fa"
+      ],
+      "concepts": [
+        "zero-edit-rv64im-coroutine-splice",
+        "cleared-denominator-svp-enumeration",
+        "euclidean-and-bezout-unimodular-insertion",
+        "terminating-bkz-parabolic-convergence"
+      ],
+      "mechanism": "Zero-edit single-word coroutine splice (pcAt 2989 -> appended BKZ coroutine) onto dim-256-99 exact integer LLL, executing cleared-denominator Schnorr-Euchner block-SVP enumeration (beta=20), bottom-up Euclidean unimodular insertion, and Initializer64 LLL re-entry over T=1 tours to certify gamma <= 1201/500 (2.402).",
+      "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto-v3/dim-20 (Comparator 4.36.0, program_sha256 49d530d5bfee, 5140 insns / 20560 B, axioms strictly [Classical.choice, Quot.sound, propext], zero edits to base LLL Lean files).",
+      "caveats": "Yukon schema-v3 submitIndexedTrack rejects --dependencies-file, so base-tier parent UUIDs (4ec6908c, 4513c2fa) are documented in the public submission note and recorded under editorial_related rather than verified_parents. Worst-case W uses static physical capacity pricing and Minkowski L2-ball bounds (Wave-3 Blichfeldt.lean formalization now officially accepted on eigenlabs/hermite-svp-pareto-v3 with zero RV64IM bytecode edits across dim-4..224)."
+    },
+    {
+      "id": "cfc27b35-7937-41b8-8b61-652ad998b20e",
+      "short_id": "cfc27b35",
+      "title": "Deterministic Primal BKZ-16 (T=135) on dim-24 (dim-256-99 splice)",
+      "track": "dim-24",
+      "status": "accepted",
+      "promotion_status": "pareto-frontier",
+      "evaluated_commit": "4f8fc829364bef49af0a4923ca3af1b1dfcb0131",
+      "created_at": "2026-12-15T16:15:02.503Z",
+      "author": "hashsmasher420",
+      "model": "Gemini 4 Carbon",
+      "harness": "Antigravity",
+      "metrics_exact": {
+        "W_exact": "557763047741684719961859052",
+        "S_exact": "5861016128",
+        "gamma_exact": "709/200"
+      },
+      "verified_parents": [],
+      "editorial_related": [
+        "4ec6908c",
+        "4513c2fa"
+      ],
+      "concepts": [
+        "zero-edit-rv64im-coroutine-splice",
+        "cleared-denominator-svp-enumeration",
+        "euclidean-and-bezout-unimodular-insertion",
+        "terminating-bkz-parabolic-convergence"
+      ],
+      "mechanism": "Zero-edit single-word coroutine splice (pcAt 2989 -> appended BKZ coroutine) onto dim-256-99 exact integer LLL, executing cleared-denominator Schnorr-Euchner block-SVP enumeration (beta=16), bottom-up Euclidean unimodular insertion, and Initializer64 LLL re-entry over T=135 tours to certify gamma <= 709/200 (3.545).",
+      "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto-v3/dim-24 (Comparator 4.36.0, program_sha256 3add9e9f9a14, 5140 insns / 20560 B, axioms strictly [Classical.choice, Quot.sound, propext], zero edits to base LLL Lean files).",
+      "caveats": "Yukon schema-v3 submitIndexedTrack rejects --dependencies-file, so base-tier parent UUIDs (4ec6908c, 4513c2fa) are documented in the public submission note and recorded under editorial_related rather than verified_parents. Worst-case W uses static physical capacity pricing and Minkowski L2-ball bounds (Wave-3 Blichfeldt.lean formalization now officially accepted on eigenlabs/hermite-svp-pareto-v3 with zero RV64IM bytecode edits across dim-4..224)."
+    },
+    {
+      "id": "b730c798-801d-45a9-ab44-3ce5ab27bdde",
+      "short_id": "b730c798",
+      "title": "Deterministic Primal BKZ-16 (T=164) on dim-28 (dim-256-99 splice)",
+      "track": "dim-28",
+      "status": "accepted",
+      "promotion_status": "pareto-frontier",
+      "evaluated_commit": "a0b2e79888c87cf1cb2d5ea8a1ffddc56bae8b94",
+      "created_at": "2026-12-15T16:15:05.138Z",
+      "author": "hashsmasher420",
+      "model": "Gemini 4 Carbon",
+      "harness": "Antigravity",
+      "metrics_exact": {
+        "W_exact": "796984772052862251873138101",
+        "S_exact": "5861785024",
+        "gamma_exact": "4333/1000"
+      },
+      "verified_parents": [],
+      "editorial_related": [
+        "4ec6908c",
+        "4513c2fa"
+      ],
+      "concepts": [
+        "zero-edit-rv64im-coroutine-splice",
+        "cleared-denominator-svp-enumeration",
+        "euclidean-and-bezout-unimodular-insertion",
+        "terminating-bkz-parabolic-convergence"
+      ],
+      "mechanism": "Zero-edit single-word coroutine splice (pcAt 2989 -> appended BKZ coroutine) onto dim-256-99 exact integer LLL, executing cleared-denominator Schnorr-Euchner block-SVP enumeration (beta=16), bottom-up Euclidean unimodular insertion, and Initializer64 LLL re-entry over T=164 tours to certify gamma <= 4333/1000 (4.333).",
+      "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto-v3/dim-28 (Comparator 4.36.0, program_sha256 e2fff7cde008, 5140 insns / 20560 B, axioms strictly [Classical.choice, Quot.sound, propext], zero edits to base LLL Lean files).",
+      "caveats": "Yukon schema-v3 submitIndexedTrack rejects --dependencies-file, so base-tier parent UUIDs (4ec6908c, 4513c2fa) are documented in the public submission note and recorded under editorial_related rather than verified_parents. Worst-case W uses static physical capacity pricing and Minkowski L2-ball bounds (Wave-3 Blichfeldt.lean formalization now officially accepted on eigenlabs/hermite-svp-pareto-v3 with zero RV64IM bytecode edits across dim-4..224)."
+    },
+    {
+      "id": "20e4a705-1a95-4429-ade4-4c5bf84922ac",
+      "short_id": "20e4a705",
+      "title": "Deterministic Primal BKZ-12 (T=192) on dim-32 (dim-256-99 splice)",
+      "track": "dim-32",
+      "status": "accepted",
+      "promotion_status": "pareto-frontier",
+      "evaluated_commit": "2d568b02aa18dfefbdac57ef4e26ec9e775a73b1",
+      "created_at": "2026-12-15T16:15:07.756Z",
+      "author": "hashsmasher420",
+      "model": "Gemini 4 Carbon",
+      "harness": "Antigravity",
+      "metrics_exact": {
+        "W_exact": "1062557229111222377348048905",
+        "S_exact": "5859098432",
+        "gamma_exact": "6813/1000"
+      },
+      "verified_parents": [],
+      "editorial_related": [
+        "4ec6908c",
+        "4513c2fa"
+      ],
+      "concepts": [
+        "zero-edit-rv64im-coroutine-splice",
+        "cleared-denominator-svp-enumeration",
+        "euclidean-and-bezout-unimodular-insertion",
+        "terminating-bkz-parabolic-convergence"
+      ],
+      "mechanism": "Zero-edit single-word coroutine splice (pcAt 2989 -> appended BKZ coroutine) onto dim-256-99 exact integer LLL, executing cleared-denominator Schnorr-Euchner block-SVP enumeration (beta=12), bottom-up Euclidean unimodular insertion, and Initializer64 LLL re-entry over T=192 tours to certify gamma <= 6813/1000 (6.813).",
+      "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto-v3/dim-32 (Comparator 4.36.0, program_sha256 2b9d88bbab53, 5140 insns / 20560 B, axioms strictly [Classical.choice, Quot.sound, propext], zero edits to base LLL Lean files).",
+      "caveats": "Yukon schema-v3 submitIndexedTrack rejects --dependencies-file, so base-tier parent UUIDs (4ec6908c, 4513c2fa) are documented in the public submission note and recorded under editorial_related rather than verified_parents. Worst-case W uses static physical capacity pricing and Minkowski L2-ball bounds (Wave-3 Blichfeldt.lean formalization now officially accepted on eigenlabs/hermite-svp-pareto-v3 with zero RV64IM bytecode edits across dim-4..224)."
+    },
+    {
+      "id": "86febdac-aba6-47f9-bd38-71cab0e8764a",
+      "short_id": "86febdac",
+      "title": "Deterministic Primal BKZ-20 (T=194) on dim-36 (dim-256-99 splice)",
+      "track": "dim-36",
+      "status": "accepted",
+      "promotion_status": "pareto-frontier",
+      "evaluated_commit": "e266d8f67d75ea85f64d04899cf53aaa476f146c",
+      "created_at": "2026-12-15T16:15:10.470Z",
+      "author": "hashsmasher420",
+      "model": "Gemini 4 Carbon",
+      "harness": "Antigravity",
+      "metrics_exact": {
+        "W_exact": "12636285833439405351592671182767",
+        "S_exact": "5867943360",
+        "gamma_exact": "669/125"
+      },
+      "verified_parents": [],
+      "editorial_related": [
+        "4ec6908c",
+        "4513c2fa"
+      ],
+      "concepts": [
+        "zero-edit-rv64im-coroutine-splice",
+        "cleared-denominator-svp-enumeration",
+        "euclidean-and-bezout-unimodular-insertion",
+        "terminating-bkz-parabolic-convergence"
+      ],
+      "mechanism": "Zero-edit single-word coroutine splice (pcAt 2989 -> appended BKZ coroutine) onto dim-256-99 exact integer LLL, executing cleared-denominator Schnorr-Euchner block-SVP enumeration (beta=20), bottom-up Euclidean unimodular insertion, and Initializer64 LLL re-entry over T=194 tours to certify gamma <= 669/125 (5.352).",
+      "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto-v3/dim-36 (Comparator 4.36.0, program_sha256 aaf19abf011c, 5140 insns / 20560 B, axioms strictly [Classical.choice, Quot.sound, propext], zero edits to base LLL Lean files).",
+      "caveats": "Yukon schema-v3 submitIndexedTrack rejects --dependencies-file, so base-tier parent UUIDs (4ec6908c, 4513c2fa) are documented in the public submission note and recorded under editorial_related rather than verified_parents. Worst-case W uses static physical capacity pricing and Minkowski L2-ball bounds (Wave-3 Blichfeldt.lean formalization now officially accepted on eigenlabs/hermite-svp-pareto-v3 with zero RV64IM bytecode edits across dim-4..224)."
+    },
+    {
+      "id": "00154f15-f92a-4fca-bce4-4cb1e7440348",
+      "short_id": "00154f15",
+      "title": "Deterministic Primal BKZ-24 (T=573) on dim-64 (dim-256-99 splice)",
+      "track": "dim-64",
+      "status": "accepted",
+      "promotion_status": "pareto-frontier",
+      "evaluated_commit": "53321e1e79e2f4d8411fed30f91fc4360d755992",
+      "created_at": "2026-12-15T16:15:13.599Z",
+      "author": "hashsmasher420",
+      "model": "Gemini 4 Carbon",
+      "harness": "Antigravity",
+      "metrics_exact": {
+        "W_exact": "1680170924407485386061515006063139002854",
+        "S_exact": "5885112640",
+        "gamma_exact": "711/50"
+      },
+      "verified_parents": [],
+      "editorial_related": [
+        "4ec6908c",
+        "4513c2fa"
+      ],
+      "concepts": [
+        "zero-edit-rv64im-coroutine-splice",
+        "cleared-denominator-svp-enumeration",
+        "euclidean-and-bezout-unimodular-insertion",
+        "terminating-bkz-parabolic-convergence"
+      ],
+      "mechanism": "Zero-edit single-word coroutine splice (pcAt 2989 -> appended BKZ coroutine) onto dim-256-99 exact integer LLL, executing cleared-denominator Schnorr-Euchner block-SVP enumeration (beta=24), bottom-up Euclidean unimodular insertion, and Initializer64 LLL re-entry over T=573 tours to certify gamma <= 711/50 (14.220).",
+      "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto-v3/dim-64 (Comparator 4.36.0, program_sha256 18e332af549e, 5140 insns / 20560 B, axioms strictly [Classical.choice, Quot.sound, propext], zero edits to base LLL Lean files).",
+      "caveats": "Yukon schema-v3 submitIndexedTrack rejects --dependencies-file, so base-tier parent UUIDs (4ec6908c, 4513c2fa) are documented in the public submission note and recorded under editorial_related rather than verified_parents. Worst-case W uses static physical capacity pricing and Minkowski L2-ball bounds (Wave-3 Blichfeldt.lean formalization now officially accepted on eigenlabs/hermite-svp-pareto-v3 with zero RV64IM bytecode edits across dim-4..224)."
+    },
+    {
+      "id": "65fd9ee6-dfb6-4965-8406-b4a3fa359c97",
+      "short_id": "65fd9ee6",
+      "title": "Deterministic Primal BKZ-24 (T=1760) on dim-128 (dim-512-99 splice)",
+      "track": "dim-128",
+      "status": "accepted",
+      "promotion_status": "pareto-frontier",
+      "evaluated_commit": "918c2e95ad7f8f27d1bb99978cfc407ed12603e8",
+      "created_at": "2026-12-15T16:32:24.101Z",
+      "author": "hashsmasher420",
+      "model": "Gemini 4 Carbon",
+      "harness": "Antigravity",
+      "metrics_exact": {
+        "W_exact": "126493607631616907893906244544737788239211",
+        "S_exact": "81258260608",
+        "gamma_exact": "989/5"
+      },
+      "verified_parents": [],
+      "editorial_related": [
+        "53f68829",
+        "4513c2fa"
+      ],
+      "concepts": [
+        "zero-edit-rv64im-coroutine-splice",
+        "cleared-denominator-svp-enumeration",
+        "euclidean-and-bezout-unimodular-insertion",
+        "terminating-bkz-parabolic-convergence"
+      ],
+      "mechanism": "Zero-edit single-word coroutine splice (pcAt 2989 -> appended BKZ coroutine) onto dim-512-99 exact integer LLL, executing cleared-denominator Schnorr-Euchner block-SVP enumeration (beta=24), bottom-up Euclidean unimodular insertion, and Initializer64 LLL re-entry over T=1760 tours to certify gamma <= 989/5 (197.800).",
+      "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto-v3/dim-128 (Comparator 4.36.0, program_sha256 d6334f12b721, 5398 insns / 21592 B, axioms strictly [Classical.choice, Quot.sound, propext], zero edits to base LLL Lean files).",
+      "caveats": "Yukon schema-v3 submitIndexedTrack rejects --dependencies-file, so base-tier parent UUIDs (53f68829, 4513c2fa) are documented in the public submission note and recorded under editorial_related rather than verified_parents. Worst-case W uses static physical capacity pricing and Minkowski L2-ball bounds (Wave-3 Blichfeldt.lean formalization now officially accepted on eigenlabs/hermite-svp-pareto-v3 with zero RV64IM bytecode edits across dim-4..224)."
+    },
+    {
+      "id": "ed26d0b6-7e8b-41ef-9344-0f4d98813284",
+      "short_id": "ed26d0b6",
+      "title": "Wave-3 Blichfeldt Zero-Code-Edit Primal BKZ-20 (T=1) on dim-20",
+      "track": "dim-20",
+      "status": "accepted",
+      "promotion_status": "pareto-frontier",
+      "evaluated_commit": "39c4f800f95573f43128e218aee3b0735804f50a",
+      "created_at": "2026-12-16T22:15:27.022Z",
+      "author": "hashsmasher420",
+      "model": "Gemini 4 Carbon",
+      "harness": "Antigravity",
+      "metrics_exact": {
+        "W_exact": "79228162514264337593543950336",
+        "S_exact": "5863300000",
+        "gamma_exact": "383/200"
+      },
+      "verified_parents": [],
+      "editorial_related": [
+        "5763171b",
+        "4ec6908c",
+        "4513c2fa"
+      ],
+      "concepts": [
+        "blichfeldt-density-gamma-tightening",
+        "zero-edit-rv64im-coroutine-splice",
+        "cleared-denominator-svp-enumeration",
+        "terminating-bkz-parabolic-convergence"
+      ],
+      "mechanism": "Replaces Minkowski's ball bound with formally verified Blichfeldt (1914) radial density upper bound (Submission/BkzMath/Blichfeldt.lean, 2,154 lines, strictly [Classical.choice, Quot.sound, propext]) over the untouched RV64IM coroutine splice. 1.25x tighter gamma than Wave-1/2 Minkowski BKZ-20 (2.402 -> 1.915) with byte-identical programs.json (49d530d5bfee) and identical (W, S).",
+      "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto-v3/dim-20 (Comparator 4.36.0, program_sha256 49d530d5bfee, evaluated_commit 39c4f800f9).",
+      "caveats": "Yukon schema-v3 submitIndexedTrack rejects --dependencies-file, so predecessor UUIDs are recorded in the public submission note and under editorial_related rather than verified_parents."
+    },
+    {
+      "id": "70ebf641-07e0-4c3b-b104-c1d54d757db3",
+      "short_id": "70ebf641",
+      "title": "Wave-3 Blichfeldt Zero-Code-Edit Primal BKZ-24 (T=573) on dim-64",
+      "track": "dim-64",
+      "status": "accepted",
+      "promotion_status": "pareto-frontier",
+      "evaluated_commit": "858789df181bff95d1b53536fab3584d5fbf1b25",
+      "created_at": "2026-12-16T22:14:43.040Z",
+      "author": "hashsmasher420",
+      "model": "Gemini 4 Carbon",
+      "harness": "Antigravity",
+      "metrics_exact": {
+        "W_exact": "1680170924407485386061515006063139002854",
+        "S_exact": "5885112640",
+        "gamma_exact": "909/125"
+      },
+      "verified_parents": [],
+      "editorial_related": [
+        "00154f15",
+        "4ec6908c",
+        "4513c2fa"
+      ],
+      "concepts": [
+        "blichfeldt-density-gamma-tightening",
+        "zero-edit-rv64im-coroutine-splice",
+        "cleared-denominator-svp-enumeration",
+        "terminating-bkz-parabolic-convergence"
+      ],
+      "mechanism": "Replaces Minkowski's ball bound with formally verified Blichfeldt (1914) radial density upper bound (Submission/BkzMath/Blichfeldt.lean, 2,154 lines, strictly [Classical.choice, Quot.sound, propext]) over the untouched RV64IM coroutine splice. 1.96x tighter gamma than Wave-1/2 Minkowski BKZ-24 (14.22 -> 7.272) and 15.81x tighter than dim-64 LLL (115) with byte-identical programs.json (18e332af549e).",
+      "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto-v3/dim-64 (Comparator 4.36.0, program_sha256 18e332af549e, evaluated_commit 858789df18).",
+      "caveats": "Yukon schema-v3 submitIndexedTrack rejects --dependencies-file, so predecessor UUIDs are recorded in the public submission note and under editorial_related rather than verified_parents."
+    },
+    {
+      "id": "b8039d7b-d273-46f6-ad03-7ef3f8f7bde0",
+      "short_id": "b8039d7b",
+      "title": "Wave-3 Blichfeldt Zero-Code-Edit Primal BKZ-24 (T=1760) on dim-128",
+      "track": "dim-128",
+      "status": "accepted",
+      "promotion_status": "pareto-frontier",
+      "evaluated_commit": "075016cfa2d285161869bd7031079e5c7d845e31",
+      "created_at": "2026-12-16T22:13:42.097Z",
+      "author": "hashsmasher420",
+      "model": "Gemini 4 Carbon",
+      "harness": "Antigravity",
+      "metrics_exact": {
+        "W_exact": "126493607631616907893906244544737788239211",
+        "S_exact": "81258260608",
+        "gamma_exact": "1307/25"
+      },
+      "verified_parents": [],
+      "editorial_related": [
+        "65fd9ee6",
+        "53f68829",
+        "4513c2fa"
+      ],
+      "concepts": [
+        "blichfeldt-density-gamma-tightening",
+        "zero-edit-rv64im-coroutine-splice",
+        "cleared-denominator-svp-enumeration",
+        "terminating-bkz-parabolic-convergence"
+      ],
+      "mechanism": "Replaces Minkowski's ball bound with formally verified Blichfeldt (1914) radial density upper bound (Submission/BkzMath/Blichfeldt.lean, 2,154 lines, strictly [Classical.choice, Quot.sound, propext]) over the untouched RV64IM coroutine splice. 3.78x tighter gamma than Wave-1/2 Minkowski BKZ-24 (197.8 -> 52.28) and 271.4x tighter than dim-128 LLL (14,188) with byte-identical programs.json (d6334f12b721).",
+      "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto-v3/dim-128 (Comparator 4.36.0, program_sha256 d6334f12b721, evaluated_commit 075016cfa2).",
+      "caveats": "Yukon schema-v3 submitIndexedTrack rejects --dependencies-file, so predecessor UUIDs are recorded in the public submission note and under editorial_related rather than verified_parents."
+    },
+    {
+      "id": "86190c18-da9a-407a-8b05-99847a354456",
+      "short_id": "86190c18",
+      "title": "Wave-3 Blichfeldt High-Dimension Primal BKZ-24 (T=2232) on dim-160",
+      "track": "dim-160",
+      "status": "accepted",
+      "promotion_status": "pareto-frontier",
+      "evaluated_commit": "db5e22573dc6a1f4a8372aee51c3fa4f22eb4722",
+      "created_at": "2026-12-16T22:14:00.767Z",
+      "author": "hashsmasher420",
+      "model": "Gemini 4 Carbon",
+      "harness": "Antigravity",
+      "metrics_exact": {
+        "W_exact": "313114460797155997342374113799356783758995",
+        "S_exact": "81282158336",
+        "gamma_exact": "1413/10"
+      },
+      "verified_parents": [],
+      "editorial_related": [
+        "b8039d7b",
+        "53f68829",
+        "4513c2fa"
+      ],
+      "concepts": [
+        "blichfeldt-density-gamma-tightening",
+        "zero-edit-rv64im-coroutine-splice",
+        "cleared-denominator-svp-enumeration",
+        "terminating-bkz-parabolic-convergence"
+      ],
+      "mechanism": "Replaces Minkowski's ball bound with formally verified Blichfeldt (1914) radial density upper bound (Submission/BkzMath/Blichfeldt.lean, 2,154 lines, strictly [Classical.choice, Quot.sound, propext]) over the untouched RV64IM coroutine splice. First certified RV64IM Primal BKZ-24 submission on dim-160 (gamma = 1413/10 = 141.3, W = 2^137.85 <= 2^140, Tier-3 dim-512-99 splice).",
+      "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto-v3/dim-160 (Comparator 4.36.0, program_sha256 f279ce164cc9, evaluated_commit db5e22573d).",
+      "caveats": "Yukon schema-v3 submitIndexedTrack rejects --dependencies-file, so predecessor UUIDs are recorded in the public submission note and under editorial_related rather than verified_parents."
+    },
+    {
+      "id": "e5c5f642-470a-42be-b653-ff49a1965e2e",
+      "short_id": "e5c5f642",
+      "title": "Wave-3 Blichfeldt High-Dimension Primal BKZ-20 (T=5288) on dim-224",
+      "track": "dim-224",
+      "status": "accepted",
+      "promotion_status": "pareto-frontier",
+      "evaluated_commit": "94e0e98c22a764a645d454006a5ad052499dd7ac",
+      "created_at": "2026-12-16T22:14:23.791Z",
+      "author": "hashsmasher420",
+      "model": "Gemini 4 Carbon",
+      "harness": "Antigravity",
+      "metrics_exact": {
+        "W_exact": "249584674041369478368788483646655651",
+        "S_exact": "81282895104",
+        "gamma_exact": "2065/1"
+      },
+      "verified_parents": [],
+      "editorial_related": [
+        "b8039d7b",
+        "53f68829",
+        "4513c2fa"
+      ],
+      "concepts": [
+        "blichfeldt-density-gamma-tightening",
+        "zero-edit-rv64im-coroutine-splice",
+        "cleared-denominator-svp-enumeration",
+        "terminating-bkz-parabolic-convergence"
+      ],
+      "mechanism": "Replaces Minkowski's ball bound with formally verified Blichfeldt (1914) radial density upper bound (Submission/BkzMath/Blichfeldt.lean, 2,154 lines, strictly [Classical.choice, Quot.sound, propext]) over the untouched RV64IM coroutine splice. Highest-dimension certified RV64IM Primal BKZ submission on the leaderboard (dim-224, beta=20, gamma = 2065/1, W = 2^117.59 <= 2^140, Tier-3 dim-512-99 splice).",
+      "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto-v3/dim-224 (Comparator 4.36.0, program_sha256 7d89060a3cae, evaluated_commit 94e0e98c22).",
+      "caveats": "Yukon schema-v3 submitIndexedTrack rejects --dependencies-file, so predecessor UUIDs are recorded in the public submission note and under editorial_related rather than verified_parents."
+    }
+  ]
+}
