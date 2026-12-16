@@ -6,7 +6,7 @@
   "evaluator_commit": "16065ff4045be6e7aee5fdfada67e8c23d1b4a9b",
   "toolchain": "leanprover/lean4:v4.36.0",
   "mode": "pareto",
-  "captured_at": "2026-12-15T23:11:11Z",
+  "captured_at": "2026-12-16T23:16:00Z",
   "licence": "CC0-1.0",
   "tracks": [
     {
@@ -7702,6 +7702,27 @@
   ],
   "program_families": [
     {
+      "program_sha256": "0241b2f34582c2da40d15e414ca6aa4416e6f69f30507431109a8edc5c2478d1",
+      "program_bytes": 20560,
+      "solvers": [
+        "hashsmasher420"
+      ],
+      "tracks": [
+        "dim-64"
+      ],
+      "submission_count": 1
+    },
+    {
+      "program_sha256": "03ad7d14449fcfc515c0b03791dcb337e7feb98973b1e7284b2acd7a5b24b787",
+      "family": "integer-lll-delta34-dim128",
+      "description": "Deterministic exact integer Bareiss/de Weger LLL (delta = 3/4, gamma = 2^32, 14096 bytes, CapacityBudget + split-width active row)",
+      "program_bytes": 14096,
+      "submission_count": 1,
+      "tracks": [
+        "dim-128"
+      ]
+    },
+    {
       "program_sha256": "0aa4bea6cad77ba652febcc6d1e4d4958a074f975a0d46e44408c815996d35fc",
       "family": "first-column-varlimb",
       "description": "Deterministic variable-limb sign-extending first-column baseline on dim-161..1024 (92 bytes)",
@@ -8317,6 +8338,156 @@
       ]
     },
     {
+      "program_sha256": "0b0aa5f194bedcf370a027725a5d17c7f3c5d23f86537d5d4522c3bc517d0e32",
+      "program_bytes": 20560,
+      "solvers": [
+        "hashsmasher420"
+      ],
+      "tracks": [
+        "dim-64"
+      ],
+      "submission_count": 1
+    },
+    {
+      "program_sha256": "1741b99f019608a559a9e0930f87440acc4b915e80bb8be4ce8ba7bb32a205ac",
+      "program_bytes": 20560,
+      "solvers": [
+        "hashsmasher420"
+      ],
+      "tracks": [
+        "dim-20"
+      ],
+      "submission_count": 1
+    },
+    {
+      "program_sha256": "18e332af549ee13b927925f13550812af380744481d16ff93d7a4264d1387b85",
+      "family": "primal-bkz-24-dim-256-99",
+      "description": "Deterministic Primal-Only Terminating BKZ-24 (T=573) spliced onto dim-256-99 LLL engine for dim-64 (gamma=711/50, 5140 insns / 20560 B)",
+      "program_bytes": 20560,
+      "submission_count": 2,
+      "tracks": [
+        "dim-64"
+      ]
+    },
+    {
+      "program_sha256": "2b9d88bbab53a21fa64cb4484b403c3379cd0fcb6dfeac2f79ccaa56f7053974",
+      "family": "primal-bkz-12-dim-256-99",
+      "description": "Deterministic Primal-Only Terminating BKZ-12 (T=192) spliced onto dim-256-99 LLL engine for dim-32 (gamma=6813/1000, 5140 insns / 20560 B)",
+      "program_bytes": 20560,
+      "submission_count": 2,
+      "tracks": [
+        "dim-32"
+      ]
+    },
+    {
+      "program_sha256": "2ea885592ed44b7bc60b12a7a47c634652e0f7f2d6b274859915632375697dad",
+      "program_bytes": 20560,
+      "solvers": [
+        "hashsmasher420"
+      ],
+      "tracks": [
+        "dim-36"
+      ],
+      "submission_count": 1
+    },
+    {
+      "program_sha256": "312c3ec95642e5e43970459618860ba788679c2b8f128b5b10488c05fa384def",
+      "family": "primal-bkz-6-dim-128",
+      "description": "Deterministic Primal-Only Terminating BKZ-6 (T=56) spliced onto dim-128 LLL engine for dim-12 (gamma=322/125, 5086 insns / 20344 B)",
+      "program_bytes": 20344,
+      "submission_count": 1,
+      "tracks": [
+        "dim-12"
+      ]
+    },
+    {
+      "program_sha256": "3216a6006d299fb86dd6514063a41e1917f78187ab944d478b56247cd4ef80c5",
+      "family": "integer-lll-delta99-dim1024",
+      "description": "Native delta = 99/100 exact integer Bareiss LLL through dim-1024 with WideInput/WideOutput (14248 bytes, gamma = 2779634406731076061283386075274436; restricted to dim-800)",
+      "program_bytes": 14248,
+      "submission_count": 2,
+      "tracks": [
+        "dim-1024",
+        "dim-800"
+      ]
+    },
+    {
+      "program_sha256": "3292abd775a914a85d7f2a8fcfbdbeb7c5906532897bbdbd85529ec2e26a6952",
+      "family": "primal-bkz-16-dim-256-99",
+      "description": "Deterministic Primal-Only Terminating BKZ-16 (T=1) spliced onto dim-256-99 LLL engine for dim-16 (gamma=219/100, 5140 insns / 20560 B)",
+      "program_bytes": 20560,
+      "submission_count": 2,
+      "tracks": [
+        "dim-16"
+      ]
+    },
+    {
+      "program_sha256": "33dabc3d1110a8c0da1fc88e5bb5b4b745e300407118ad9c01e4816e9b19c2b1",
+      "program_bytes": 20560,
+      "solvers": [
+        "hashsmasher420"
+      ],
+      "tracks": [
+        "dim-64"
+      ],
+      "submission_count": 1
+    },
+    {
+      "program_sha256": "38053fe35c4ee81a6607b760b4748dcbb24076b56fa8630fedecc97084073d31",
+      "family": "integer-lll-delta99-dim128",
+      "description": "Native delta = 99/100 exact integer Bareiss LLL on dim-128 (14096 bytes, gamma = 14188; restricted to dim-100/104/127 via of_le)",
+      "program_bytes": 14096,
+      "submission_count": 4,
+      "tracks": [
+        "dim-100",
+        "dim-104",
+        "dim-127",
+        "dim-128"
+      ]
+    },
+    {
+      "program_sha256": "3a181d83bf7329a4872398f6727373e73b8d14aca03634192a0932edaa3c2bb3",
+      "family": "first-column-sentinel-1to2limb",
+      "description": "11-instruction sentinel-loop sign-extending copy on dim-72..160 (44 bytes, W = 7n + 4)",
+      "program_bytes": 44,
+      "submission_count": 12,
+      "tracks": [
+        "dim-104",
+        "dim-112",
+        "dim-120",
+        "dim-128",
+        "dim-136",
+        "dim-144",
+        "dim-152",
+        "dim-160",
+        "dim-72",
+        "dim-80",
+        "dim-88",
+        "dim-96"
+      ]
+    },
+    {
+      "program_sha256": "3add9e9f9a14f20e91f709fa1c7d96503fdd712da14b94b92226edae16e30df9",
+      "family": "primal-bkz-16-dim-256-99",
+      "description": "Deterministic Primal-Only Terminating BKZ-16 (T=135) spliced onto dim-256-99 LLL engine for dim-24 (gamma=709/200, 5140 insns / 20560 B)",
+      "program_bytes": 20560,
+      "submission_count": 2,
+      "tracks": [
+        "dim-24"
+      ]
+    },
+    {
+      "program_sha256": "42b46555900a3e4dadc15158d2dc5d98e7ca6146d790101f43dab83123837cb5",
+      "program_bytes": 20560,
+      "solvers": [
+        "hashsmasher420"
+      ],
+      "tracks": [
+        "dim-24"
+      ],
+      "submission_count": 1
+    },
+    {
       "program_sha256": "45d0bf13539a3ffec50850f6883d60bf9077c25b682ca8528b24966bdf05d36f",
       "family": "first-column-1to2limb",
       "description": "Deterministic 1-to-2 limb sign-extending first-column baseline on dim-65..160 (48 bytes, W = 8n + 4)",
@@ -8421,6 +8592,254 @@
       ]
     },
     {
+      "program_sha256": "489eeacfffd813a46cf5bbdb5bd6019fea70baa789353bc3d5e1cdf48e51bef5",
+      "program_bytes": 20344,
+      "solvers": [
+        "hashsmasher420"
+      ],
+      "tracks": [
+        "dim-8"
+      ],
+      "submission_count": 1
+    },
+    {
+      "program_sha256": "49d530d5bfee0e545ee86b088363aaa081f334e48c32e83f3d5c3548eb7100e9",
+      "family": "primal-bkz-20-dim-256-99",
+      "description": "Deterministic Primal-Only Terminating BKZ-20 (T=1) spliced onto dim-256-99 LLL engine for dim-20 (gamma=1201/500, 5140 insns / 20560 B)",
+      "program_bytes": 20560,
+      "submission_count": 2,
+      "tracks": [
+        "dim-20"
+      ]
+    },
+    {
+      "program_sha256": "4b4c8df428d41b2e43dba81f9951f53fb1718a42a857e3955283e3c4ceae9ab2",
+      "family": "primal-bkz-8-dim-128",
+      "description": "Deterministic Primal-Only Terminating BKZ-8 (T=1) spliced onto dim-128 LLL engine for dim-8 (gamma=1679/1000, 5086 insns / 20344 B)",
+      "program_bytes": 20344,
+      "submission_count": 2,
+      "tracks": [
+        "dim-8"
+      ]
+    },
+    {
+      "program_sha256": "5b9880f7fad1ab39f8c82f84329463d31afb9186be8d839dfe47c266368d527c",
+      "family": "gauss-2d-sharp",
+      "description": "Compact 41-instruction 2D Gauss reduction on dim-2 (164 bytes, W = 557, S = 3872, gamma = 87967528/81863009)",
+      "program_bytes": 164,
+      "submission_count": 1,
+      "tracks": [
+        "dim-2"
+      ]
+    },
+    {
+      "program_sha256": "5bb4db01f46c3cd6fef0b47fab5c8586deb8a93bb9e22458c465b8d88156307e",
+      "family": "first-column-1limb",
+      "description": "Deterministic 1-limb first-column baseline copy on dim-2..36 (40 bytes, W = 6n + 4)",
+      "program_bytes": 40,
+      "submission_count": 10,
+      "tracks": [
+        "dim-12",
+        "dim-16",
+        "dim-2",
+        "dim-20",
+        "dim-24",
+        "dim-28",
+        "dim-32",
+        "dim-36",
+        "dim-4",
+        "dim-8"
+      ]
+    },
+    {
+      "program_sha256": "699bff9b652dec26e36cfcc66b71bdf27744537cdd7de39f5983d2a108fb7784",
+      "family": "integer-lll-delta99-dim256",
+      "description": "Native delta = 99/100 exact integer Bareiss LLL through dim-256 with WideInput/WideOutput (14248 bytes, gamma = 217009061; restricted to dim-200/255)",
+      "program_bytes": 14248,
+      "submission_count": 4,
+      "tracks": [
+        "dim-200",
+        "dim-255",
+        "dim-256",
+        "dim-160"
+      ]
+    },
+    {
+      "program_sha256": "6c5d256e7fd76d80d3aa89d7daa0268533ace514b1881474525be17401cc3b8c",
+      "program_bytes": 20560,
+      "solvers": [
+        "hashsmasher420"
+      ],
+      "tracks": [
+        "dim-32"
+      ],
+      "submission_count": 1
+    },
+    {
+      "program_sha256": "6d017b9fb60434f427a71a36037ec0a2a8f0007348c4bbb7de8eb66202a3cd09",
+      "family": "integer-lll-delta99-dim64",
+      "description": "Native delta = 99/100 exact integer Bareiss LLL via 11-word zero-PC-shift Lovasz patch + CapacityBudget (13972 bytes, gamma = 115)",
+      "program_bytes": 13972,
+      "submission_count": 8,
+      "tracks": [
+        "dim-12",
+        "dim-16",
+        "dim-20",
+        "dim-24",
+        "dim-28",
+        "dim-36",
+        "dim-64",
+        "dim-8"
+      ]
+    },
+    {
+      "program_sha256": "6d4f1e549368c0ca6e5866a79baec3033312f0f474149a21325cdcc7a1e43099",
+      "program_bytes": 20560,
+      "solvers": [
+        "hashsmasher420"
+      ],
+      "tracks": [
+        "dim-20"
+      ],
+      "submission_count": 1
+    },
+    {
+      "program_sha256": "6ffed0555a62fbfa5a34fc6802f7944243da53645bcc750f51881084c2040a1c",
+      "family": "primal-bkz-4-dim-128",
+      "description": "Deterministic Primal-Only Terminating BKZ-4 (T=1) spliced onto dim-128 LLL engine for dim-4 (gamma=671/500, 5086 insns / 20344 B)",
+      "program_bytes": 20344,
+      "submission_count": 2,
+      "tracks": [
+        "dim-4"
+      ]
+    },
+    {
+      "program_sha256": "748c57b13f6fb9590a0e325d2392d7ae649bfb3514df7a10a592bf45c4403db4",
+      "program_bytes": 20560,
+      "solvers": [
+        "hashsmasher420"
+      ],
+      "tracks": [
+        "dim-32"
+      ],
+      "submission_count": 1
+    },
+    {
+      "program_sha256": "7c35901cca29c670b07fc962984a9dc40b75d3a98ba0e5cff1e5c9187ab114ef",
+      "program_bytes": 21592,
+      "solvers": [
+        "hashsmasher420"
+      ],
+      "tracks": [
+        "dim-128"
+      ],
+      "submission_count": 1
+    },
+    {
+      "program_sha256": "7d89060a3cae2976491bdd9d893a8ae88cdb1ea2e5144b4e12b2db2b3bef32b1",
+      "program_bytes": 21592,
+      "solvers": [
+        "hashsmasher420"
+      ],
+      "tracks": [
+        "dim-224"
+      ],
+      "submission_count": 1
+    },
+    {
+      "program_sha256": "8bc3119f4f499b9c2f729f3239995277aae9dc5dfe738bf91e1cc780369dad70",
+      "family": "first-column-sentinel-1limb",
+      "description": "9-instruction sentinel-loop 1-limb first-column copy on dim-3..36 (36 bytes, W = 5n + 4)",
+      "program_bytes": 36,
+      "submission_count": 32,
+      "tracks": [
+        "dim-10",
+        "dim-11",
+        "dim-12",
+        "dim-13",
+        "dim-14",
+        "dim-15",
+        "dim-16",
+        "dim-17",
+        "dim-18",
+        "dim-19",
+        "dim-20",
+        "dim-21",
+        "dim-22",
+        "dim-23",
+        "dim-24",
+        "dim-25",
+        "dim-26",
+        "dim-27",
+        "dim-28",
+        "dim-29",
+        "dim-3",
+        "dim-30",
+        "dim-31",
+        "dim-32",
+        "dim-33",
+        "dim-36",
+        "dim-4",
+        "dim-5",
+        "dim-6",
+        "dim-7",
+        "dim-8",
+        "dim-9"
+      ]
+    },
+    {
+      "program_sha256": "90d4424e3ccae4ceadad7dcc668e2104e4416e3251da1d18ea04ff2f44bacb67",
+      "program_bytes": 21592,
+      "solvers": [
+        "hashsmasher420"
+      ],
+      "tracks": [
+        "dim-192"
+      ],
+      "submission_count": 1
+    },
+    {
+      "program_sha256": "a1cbd1706682d84701bb9d407f12758133d3ce446d53b2a91d44605748348499",
+      "family": "primal-bkz-12-dim-128",
+      "description": "Deterministic Primal-Only Terminating BKZ-12 (T=1) spliced onto dim-128 LLL engine for dim-12 (gamma=1953/1000, 5086 insns / 20344 B)",
+      "program_bytes": 20344,
+      "submission_count": 2,
+      "tracks": [
+        "dim-12"
+      ]
+    },
+    {
+      "program_sha256": "a930dddccc66556b37c0ee50b67e383ae4b7c3ba4cfd9bfb12a4a233ae35da97",
+      "family": "primal-bkz-3-dim-128",
+      "description": "Deterministic Primal-Only Terminating BKZ-3 (T=10) spliced onto dim-128 LLL engine for dim-4 (gamma=351/250, 5086 insns / 20344 B)",
+      "program_bytes": 20344,
+      "submission_count": 1,
+      "tracks": [
+        "dim-4"
+      ]
+    },
+    {
+      "program_sha256": "aaf19abf011c9bba5af3d04e1468ec62e19372191db0f933ea9e091a78a9e801",
+      "family": "primal-bkz-20-dim-256-99",
+      "description": "Deterministic Primal-Only Terminating BKZ-20 (T=194) spliced onto dim-256-99 LLL engine for dim-36 (gamma=669/125, 5140 insns / 20560 B)",
+      "program_bytes": 20560,
+      "submission_count": 2,
+      "tracks": [
+        "dim-36"
+      ]
+    },
+    {
+      "program_sha256": "af12548652beac1de603174b32e21b4bb3cd63619205da01e8d208e60682c3fe",
+      "program_bytes": 20560,
+      "solvers": [
+        "hashsmasher420"
+      ],
+      "tracks": [
+        "dim-28"
+      ],
+      "submission_count": 1
+    },
+    {
       "program_sha256": "bb70da863977c55e68266540ec381468e3ef958e0fee815c0b2b137e54522468",
       "family": "integer-lll-delta34-dim64",
       "description": "Deterministic exact integer Bareiss/de Weger LLL (delta = 3/4, gamma = 2^16 = 65536, 13972 bytes; restricted across dim-3..64 via of_le)",
@@ -8491,84 +8910,51 @@
       ]
     },
     {
-      "program_sha256": "8bc3119f4f499b9c2f729f3239995277aae9dc5dfe738bf91e1cc780369dad70",
-      "family": "first-column-sentinel-1limb",
-      "description": "9-instruction sentinel-loop 1-limb first-column copy on dim-3..36 (36 bytes, W = 5n + 4)",
-      "program_bytes": 36,
-      "submission_count": 32,
+      "program_sha256": "bbbb33e8535f2e1164803c269e82f4f1e921f0ece22ca53f1c6c4bd21d789e0b",
+      "family": "first-column-adaptive-sentinel",
+      "description": "13-instruction adaptive sentinel-loop copy on dim-40..64 (52 bytes)",
+      "program_bytes": 52,
+      "submission_count": 7,
       "tracks": [
-        "dim-10",
-        "dim-11",
-        "dim-12",
-        "dim-13",
-        "dim-14",
-        "dim-15",
-        "dim-16",
-        "dim-17",
-        "dim-18",
-        "dim-19",
-        "dim-20",
-        "dim-21",
-        "dim-22",
-        "dim-23",
-        "dim-24",
-        "dim-25",
-        "dim-26",
-        "dim-27",
-        "dim-28",
-        "dim-29",
-        "dim-3",
-        "dim-30",
-        "dim-31",
-        "dim-32",
-        "dim-33",
-        "dim-36",
-        "dim-4",
-        "dim-5",
-        "dim-6",
-        "dim-7",
-        "dim-8",
-        "dim-9"
+        "dim-40",
+        "dim-44",
+        "dim-48",
+        "dim-52",
+        "dim-56",
+        "dim-60",
+        "dim-64"
       ]
     },
     {
-      "program_sha256": "3a181d83bf7329a4872398f6727373e73b8d14aca03634192a0932edaa3c2bb3",
-      "family": "first-column-sentinel-1to2limb",
-      "description": "11-instruction sentinel-loop sign-extending copy on dim-72..160 (44 bytes, W = 7n + 4)",
-      "program_bytes": 44,
-      "submission_count": 12,
+      "program_sha256": "c105185542491a0e72421ce453956fb36ea89053b5b5cc06c4250061de717983",
+      "program_bytes": 21592,
+      "solvers": [
+        "hashsmasher420"
+      ],
       "tracks": [
-        "dim-104",
-        "dim-112",
-        "dim-120",
-        "dim-128",
-        "dim-136",
-        "dim-144",
-        "dim-152",
-        "dim-160",
-        "dim-72",
-        "dim-80",
-        "dim-88",
-        "dim-96"
-      ]
+        "dim-128"
+      ],
+      "submission_count": 1
     },
     {
-      "program_sha256": "5bb4db01f46c3cd6fef0b47fab5c8586deb8a93bb9e22458c465b8d88156307e",
-      "family": "first-column-1limb",
-      "description": "Deterministic 1-limb first-column baseline copy on dim-2..36 (40 bytes, W = 6n + 4)",
-      "program_bytes": 40,
-      "submission_count": 10,
+      "program_sha256": "c5680afd4faa52a3fbc732565dc574cddddce003f36a2a296762e4ce53cc2f9f",
+      "program_bytes": 21592,
+      "solvers": [
+        "hashsmasher420"
+      ],
       "tracks": [
-        "dim-12",
-        "dim-16",
-        "dim-2",
-        "dim-20",
-        "dim-24",
-        "dim-28",
-        "dim-32",
-        "dim-36",
-        "dim-4",
-        "dim-8"
+        "dim-208"
+      ],
+      "submission_count": 1
+    },
+    {
+      "program_sha256": "c8504402b09a7ebc833e804689ddce98ecd698a212bbd14e4e6b9275b8d833c1",
+      "family": "first-column-unrolled-dim2",
+      "description": "Unrolled 8-instruction first-column copy on dim-2 (32 bytes, W = 8, S = 2816)",
+      "program_bytes": 32,
+      "submission_count": 1,
+      "tracks": [
+        "dim-2"
       ]
     },
     {
@@ -8587,357 +8973,6 @@
         "dim-640",
         "dim-768",
         "dim-896"
-      ]
-    },
-    {
-      "program_sha256": "6d017b9fb60434f427a71a36037ec0a2a8f0007348c4bbb7de8eb66202a3cd09",
-      "family": "integer-lll-delta99-dim64",
-      "description": "Native delta = 99/100 exact integer Bareiss LLL via 11-word zero-PC-shift Lovasz patch + CapacityBudget (13972 bytes, gamma = 115)",
-      "program_bytes": 13972,
-      "submission_count": 8,
-      "tracks": [
-        "dim-12",
-        "dim-16",
-        "dim-20",
-        "dim-24",
-        "dim-28",
-        "dim-36",
-        "dim-64",
-        "dim-8"
-      ]
-    },
-    {
-      "program_sha256": "bbbb33e8535f2e1164803c269e82f4f1e921f0ece22ca53f1c6c4bd21d789e0b",
-      "family": "first-column-adaptive-sentinel",
-      "description": "13-instruction adaptive sentinel-loop copy on dim-40..64 (52 bytes)",
-      "program_bytes": 52,
-      "submission_count": 7,
-      "tracks": [
-        "dim-40",
-        "dim-44",
-        "dim-48",
-        "dim-52",
-        "dim-56",
-        "dim-60",
-        "dim-64"
-      ]
-    },
-    {
-      "program_sha256": "38053fe35c4ee81a6607b760b4748dcbb24076b56fa8630fedecc97084073d31",
-      "family": "integer-lll-delta99-dim128",
-      "description": "Native delta = 99/100 exact integer Bareiss LLL on dim-128 (14096 bytes, gamma = 14188; restricted to dim-100/104/127 via of_le)",
-      "program_bytes": 14096,
-      "submission_count": 4,
-      "tracks": [
-        "dim-100",
-        "dim-104",
-        "dim-127",
-        "dim-128"
-      ]
-    },
-    {
-      "program_sha256": "699bff9b652dec26e36cfcc66b71bdf27744537cdd7de39f5983d2a108fb7784",
-      "family": "integer-lll-delta99-dim256",
-      "description": "Native delta = 99/100 exact integer Bareiss LLL through dim-256 with WideInput/WideOutput (14248 bytes, gamma = 217009061; restricted to dim-200/255)",
-      "program_bytes": 14248,
-      "submission_count": 3,
-      "tracks": [
-        "dim-200",
-        "dim-255",
-        "dim-256"
-      ]
-    },
-    {
-      "program_sha256": "3216a6006d299fb86dd6514063a41e1917f78187ab944d478b56247cd4ef80c5",
-      "family": "integer-lll-delta99-dim1024",
-      "description": "Native delta = 99/100 exact integer Bareiss LLL through dim-1024 with WideInput/WideOutput (14248 bytes, gamma = 2779634406731076061283386075274436; restricted to dim-800)",
-      "program_bytes": 14248,
-      "submission_count": 2,
-      "tracks": [
-        "dim-1024",
-        "dim-800"
-      ]
-    },
-    {
-      "program_sha256": "f839922cf9f09c61fa8cf512947aad13d07e7b050183ec0d2d131021c5bde5a6",
-      "family": "gauss-2d-exact",
-      "description": "Deterministic 2D integer Gauss lattice reduction on dim-2 (176 bytes, W = 1683, S = 3968; tightened to gamma = 537284965911771/500000000000000)",
-      "program_bytes": 176,
-      "submission_count": 2,
-      "tracks": [
-        "dim-2"
-      ]
-    },
-    {
-      "program_sha256": "fd90ce02bacf0c50de81990d0345fd75e022259f61323ebbd474f286bf3b9055",
-      "family": "integer-lll-delta99-dim512",
-      "description": "Native delta = 99/100 exact integer Bareiss LLL through dim-512 with WideInput/WideOutput (14248 bytes, gamma = 50774751242147852; restricted to dim-511)",
-      "program_bytes": 14248,
-      "submission_count": 2,
-      "tracks": [
-        "dim-511",
-        "dim-512"
-      ]
-    },
-    {
-      "program_sha256": "03ad7d14449fcfc515c0b03791dcb337e7feb98973b1e7284b2acd7a5b24b787",
-      "family": "integer-lll-delta34-dim128",
-      "description": "Deterministic exact integer Bareiss/de Weger LLL (delta = 3/4, gamma = 2^32, 14096 bytes, CapacityBudget + split-width active row)",
-      "program_bytes": 14096,
-      "submission_count": 1,
-      "tracks": [
-        "dim-128"
-      ]
-    },
-    {
-      "program_sha256": "0b0aa5f194bedcf370a027725a5d17c7f3c5d23f86537d5d4522c3bc517d0e32",
-      "program_bytes": 20560,
-      "solvers": [
-        "hashsmasher420"
-      ],
-      "tracks": [
-        "dim-64"
-      ],
-      "submission_count": 1
-    },
-    {
-      "program_sha256": "1741b99f019608a559a9e0930f87440acc4b915e80bb8be4ce8ba7bb32a205ac",
-      "program_bytes": 20560,
-      "solvers": [
-        "hashsmasher420"
-      ],
-      "tracks": [
-        "dim-20"
-      ],
-      "submission_count": 1
-    },
-    {
-      "program_sha256": "18e332af549ee13b927925f13550812af380744481d16ff93d7a4264d1387b85",
-      "family": "primal-bkz-24-dim-256-99",
-      "description": "Deterministic Primal-Only Terminating BKZ-24 (T=573) spliced onto dim-256-99 LLL engine for dim-64 (gamma=711/50, 5140 insns / 20560 B)",
-      "program_bytes": 20560,
-      "submission_count": 1,
-      "tracks": [
-        "dim-64"
-      ]
-    },
-    {
-      "program_sha256": "2b9d88bbab53a21fa64cb4484b403c3379cd0fcb6dfeac2f79ccaa56f7053974",
-      "family": "primal-bkz-12-dim-256-99",
-      "description": "Deterministic Primal-Only Terminating BKZ-12 (T=192) spliced onto dim-256-99 LLL engine for dim-32 (gamma=6813/1000, 5140 insns / 20560 B)",
-      "program_bytes": 20560,
-      "submission_count": 1,
-      "tracks": [
-        "dim-32"
-      ]
-    },
-    {
-      "program_sha256": "2ea885592ed44b7bc60b12a7a47c634652e0f7f2d6b274859915632375697dad",
-      "program_bytes": 20560,
-      "solvers": [
-        "hashsmasher420"
-      ],
-      "tracks": [
-        "dim-36"
-      ],
-      "submission_count": 1
-    },
-    {
-      "program_sha256": "312c3ec95642e5e43970459618860ba788679c2b8f128b5b10488c05fa384def",
-      "family": "primal-bkz-6-dim-128",
-      "description": "Deterministic Primal-Only Terminating BKZ-6 (T=56) spliced onto dim-128 LLL engine for dim-12 (gamma=322/125, 5086 insns / 20344 B)",
-      "program_bytes": 20344,
-      "submission_count": 1,
-      "tracks": [
-        "dim-12"
-      ]
-    },
-    {
-      "program_sha256": "3292abd775a914a85d7f2a8fcfbdbeb7c5906532897bbdbd85529ec2e26a6952",
-      "family": "primal-bkz-16-dim-256-99",
-      "description": "Deterministic Primal-Only Terminating BKZ-16 (T=1) spliced onto dim-256-99 LLL engine for dim-16 (gamma=219/100, 5140 insns / 20560 B)",
-      "program_bytes": 20560,
-      "submission_count": 1,
-      "tracks": [
-        "dim-16"
-      ]
-    },
-    {
-      "program_sha256": "33dabc3d1110a8c0da1fc88e5bb5b4b745e300407118ad9c01e4816e9b19c2b1",
-      "program_bytes": 20560,
-      "solvers": [
-        "hashsmasher420"
-      ],
-      "tracks": [
-        "dim-64"
-      ],
-      "submission_count": 1
-    },
-    {
-      "program_sha256": "3add9e9f9a14f20e91f709fa1c7d96503fdd712da14b94b92226edae16e30df9",
-      "family": "primal-bkz-16-dim-256-99",
-      "description": "Deterministic Primal-Only Terminating BKZ-16 (T=135) spliced onto dim-256-99 LLL engine for dim-24 (gamma=709/200, 5140 insns / 20560 B)",
-      "program_bytes": 20560,
-      "submission_count": 1,
-      "tracks": [
-        "dim-24"
-      ]
-    },
-    {
-      "program_sha256": "42b46555900a3e4dadc15158d2dc5d98e7ca6146d790101f43dab83123837cb5",
-      "program_bytes": 20560,
-      "solvers": [
-        "hashsmasher420"
-      ],
-      "tracks": [
-        "dim-24"
-      ],
-      "submission_count": 1
-    },
-    {
-      "program_sha256": "489eeacfffd813a46cf5bbdb5bd6019fea70baa789353bc3d5e1cdf48e51bef5",
-      "program_bytes": 20344,
-      "solvers": [
-        "hashsmasher420"
-      ],
-      "tracks": [
-        "dim-8"
-      ],
-      "submission_count": 1
-    },
-    {
-      "program_sha256": "49d530d5bfee0e545ee86b088363aaa081f334e48c32e83f3d5c3548eb7100e9",
-      "family": "primal-bkz-20-dim-256-99",
-      "description": "Deterministic Primal-Only Terminating BKZ-20 (T=1) spliced onto dim-256-99 LLL engine for dim-20 (gamma=1201/500, 5140 insns / 20560 B)",
-      "program_bytes": 20560,
-      "submission_count": 1,
-      "tracks": [
-        "dim-20"
-      ]
-    },
-    {
-      "program_sha256": "4b4c8df428d41b2e43dba81f9951f53fb1718a42a857e3955283e3c4ceae9ab2",
-      "family": "primal-bkz-8-dim-128",
-      "description": "Deterministic Primal-Only Terminating BKZ-8 (T=1) spliced onto dim-128 LLL engine for dim-8 (gamma=1679/1000, 5086 insns / 20344 B)",
-      "program_bytes": 20344,
-      "submission_count": 1,
-      "tracks": [
-        "dim-8"
-      ]
-    },
-    {
-      "program_sha256": "5b9880f7fad1ab39f8c82f84329463d31afb9186be8d839dfe47c266368d527c",
-      "family": "gauss-2d-sharp",
-      "description": "Compact 41-instruction 2D Gauss reduction on dim-2 (164 bytes, W = 557, S = 3872, gamma = 87967528/81863009)",
-      "program_bytes": 164,
-      "submission_count": 1,
-      "tracks": [
-        "dim-2"
-      ]
-    },
-    {
-      "program_sha256": "6c5d256e7fd76d80d3aa89d7daa0268533ace514b1881474525be17401cc3b8c",
-      "program_bytes": 20560,
-      "solvers": [
-        "hashsmasher420"
-      ],
-      "tracks": [
-        "dim-32"
-      ],
-      "submission_count": 1
-    },
-    {
-      "program_sha256": "6d4f1e549368c0ca6e5866a79baec3033312f0f474149a21325cdcc7a1e43099",
-      "program_bytes": 20560,
-      "solvers": [
-        "hashsmasher420"
-      ],
-      "tracks": [
-        "dim-20"
-      ],
-      "submission_count": 1
-    },
-    {
-      "program_sha256": "6ffed0555a62fbfa5a34fc6802f7944243da53645bcc750f51881084c2040a1c",
-      "family": "primal-bkz-4-dim-128",
-      "description": "Deterministic Primal-Only Terminating BKZ-4 (T=1) spliced onto dim-128 LLL engine for dim-4 (gamma=671/500, 5086 insns / 20344 B)",
-      "program_bytes": 20344,
-      "submission_count": 1,
-      "tracks": [
-        "dim-4"
-      ]
-    },
-    {
-      "program_sha256": "748c57b13f6fb9590a0e325d2392d7ae649bfb3514df7a10a592bf45c4403db4",
-      "program_bytes": 20560,
-      "solvers": [
-        "hashsmasher420"
-      ],
-      "tracks": [
-        "dim-32"
-      ],
-      "submission_count": 1
-    },
-    {
-      "program_sha256": "a1cbd1706682d84701bb9d407f12758133d3ce446d53b2a91d44605748348499",
-      "family": "primal-bkz-12-dim-128",
-      "description": "Deterministic Primal-Only Terminating BKZ-12 (T=1) spliced onto dim-128 LLL engine for dim-12 (gamma=1953/1000, 5086 insns / 20344 B)",
-      "program_bytes": 20344,
-      "submission_count": 1,
-      "tracks": [
-        "dim-12"
-      ]
-    },
-    {
-      "program_sha256": "a930dddccc66556b37c0ee50b67e383ae4b7c3ba4cfd9bfb12a4a233ae35da97",
-      "family": "primal-bkz-3-dim-128",
-      "description": "Deterministic Primal-Only Terminating BKZ-3 (T=10) spliced onto dim-128 LLL engine for dim-4 (gamma=351/250, 5086 insns / 20344 B)",
-      "program_bytes": 20344,
-      "submission_count": 1,
-      "tracks": [
-        "dim-4"
-      ]
-    },
-    {
-      "program_sha256": "aaf19abf011c9bba5af3d04e1468ec62e19372191db0f933ea9e091a78a9e801",
-      "family": "primal-bkz-20-dim-256-99",
-      "description": "Deterministic Primal-Only Terminating BKZ-20 (T=194) spliced onto dim-256-99 LLL engine for dim-36 (gamma=669/125, 5140 insns / 20560 B)",
-      "program_bytes": 20560,
-      "submission_count": 1,
-      "tracks": [
-        "dim-36"
-      ]
-    },
-    {
-      "program_sha256": "af12548652beac1de603174b32e21b4bb3cd63619205da01e8d208e60682c3fe",
-      "program_bytes": 20560,
-      "solvers": [
-        "hashsmasher420"
-      ],
-      "tracks": [
-        "dim-28"
-      ],
-      "submission_count": 1
-    },
-    {
-      "program_sha256": "c105185542491a0e72421ce453956fb36ea89053b5b5cc06c4250061de717983",
-      "program_bytes": 21592,
-      "solvers": [
-        "hashsmasher420"
-      ],
-      "tracks": [
-        "dim-128"
-      ],
-      "submission_count": 1
-    },
-    {
-      "program_sha256": "c8504402b09a7ebc833e804689ddce98ecd698a212bbd14e4e6b9275b8d833c1",
-      "family": "first-column-unrolled-dim2",
-      "description": "Unrolled 8-instruction first-column copy on dim-2 (32 bytes, W = 8, S = 2816)",
-      "program_bytes": 32,
-      "submission_count": 1,
-      "tracks": [
-        "dim-2"
       ]
     },
     {
@@ -8965,7 +9000,7 @@
       "family": "primal-bkz-24-dim-512-99",
       "description": "Deterministic Primal-Only Terminating BKZ-24 (T=1760) spliced onto dim-512-99 LLL engine for dim-128 (gamma=989/5, 5398 insns / 21592 B)",
       "program_bytes": 21592,
-      "submission_count": 1,
+      "submission_count": 2,
       "tracks": [
         "dim-128"
       ]
@@ -8975,7 +9010,7 @@
       "family": "primal-bkz-16-dim-256-99",
       "description": "Deterministic Primal-Only Terminating BKZ-16 (T=164) spliced onto dim-256-99 LLL engine for dim-28 (gamma=4333/1000, 5140 insns / 20560 B)",
       "program_bytes": 20560,
-      "submission_count": 1,
+      "submission_count": 2,
       "tracks": [
         "dim-28"
       ]
@@ -8991,6 +9026,27 @@
       ]
     },
     {
+      "program_sha256": "f279ce164cc93562c62569616b5ffbfc840a8ee7d5dab4fee54d216fe1c6a313",
+      "program_bytes": 21592,
+      "solvers": [
+        "hashsmasher420"
+      ],
+      "tracks": [
+        "dim-160"
+      ],
+      "submission_count": 1
+    },
+    {
+      "program_sha256": "f839922cf9f09c61fa8cf512947aad13d07e7b050183ec0d2d131021c5bde5a6",
+      "family": "gauss-2d-exact",
+      "description": "Deterministic 2D integer Gauss lattice reduction on dim-2 (176 bytes, W = 1683, S = 3968; tightened to gamma = 537284965911771/500000000000000)",
+      "program_bytes": 176,
+      "submission_count": 2,
+      "tracks": [
+        "dim-2"
+      ]
+    },
+    {
       "program_sha256": "fc1cdd5a47ee2c264d2f5a195df48dcf9063e39129f2b4f01a030b4adcef61cb",
       "program_bytes": 20560,
       "solvers": [
@@ -9000,6 +9056,28 @@
         "dim-36"
       ],
       "submission_count": 1
+    },
+    {
+      "program_sha256": "fc432adb9c180ed353e7b8eecc1d3f5297ed456fd53a5c22f32a889e42f72644",
+      "program_bytes": 21592,
+      "solvers": [
+        "hashsmasher420"
+      ],
+      "tracks": [
+        "dim-128"
+      ],
+      "submission_count": 1
+    },
+    {
+      "program_sha256": "fd90ce02bacf0c50de81990d0345fd75e022259f61323ebbd474f286bf3b9055",
+      "family": "integer-lll-delta99-dim512",
+      "description": "Native delta = 99/100 exact integer Bareiss LLL through dim-512 with WideInput/WideOutput (14248 bytes, gamma = 50774751242147852; restricted to dim-511)",
+      "program_bytes": 14248,
+      "submission_count": 2,
+      "tracks": [
+        "dim-511",
+        "dim-512"
+      ]
     },
     {
       "program_sha256": "ffc4edef86c04b0b4a91461235f70e84c841f05a06c49a72bdecfd9ef974791a",
@@ -35726,9 +35804,653 @@
         "S": 81228354176.0,
         "gamma": 358.0
       }
+    },
+    {
+      "submission_id": "d08f717b-d931-4e7f-aff3-cb1f42c2d303",
+      "benchmark_id": "918c88fc-b473-46d9-ad0d-e671e8791258",
+      "track": "dim-4",
+      "status": "accepted",
+      "promotion_status": "pareto-frontier",
+      "created_at": "2026-12-16T22:45:27.317Z",
+      "evaluated_at": "2026-12-16T22:58:09.789877+00:00",
+      "evaluated_commit": "b1ce8e5ba792949bae1b3d7b7776b99d293cbc95",
+      "evaluation_source_ref": "16065ff4045be6e7aee5fdfada67e8c23d1b4a9b",
+      "solver": "hashsmasher420",
+      "artifact_hashes": {
+        "program_sha256": "6ffed0555a62fbfa5a34fc6802f7944243da53645bcc750f51881084c2040a1c",
+        "source_sha256": "504af5209e0fabdb96e5fddfb0de14e52d6e06a353b0970ad88fcc4185f58faa",
+        "trusted_sha256": "0f22b4da5acb7967b5e3f60eaaca68c3a89aba6d3de4d5225c4ffd13a589faa4",
+        "artifact_source_sha256": "e42fd4d6386fc6022c282042e10f7a731e14c70fd9f216051c74ed1b17c9e8d1",
+        "reference_source_sha256": "0f3b12e3249ce4b145d509da67b135389b8bbf02a35065062e5ad0051c75493d"
+      },
+      "metrics_exact": {
+        "W_exact": "56392931679990097728",
+        "S_exact": "469968448",
+        "gamma_exact": "1249/1000",
+        "gamma_num": "1249",
+        "gamma_den": "1000",
+        "program_bytes": 20344
+      },
+      "metrics_float64": {
+        "W": 5.6392931679990096e+19,
+        "S": 469968448.0,
+        "gamma": 1.249
+      },
+      "model": "Gemini 4 Carbon",
+      "harness": "Antigravity"
+    },
+    {
+      "submission_id": "f80c9681-c378-40e5-8c73-925549440e2c",
+      "benchmark_id": "422469a6-1d47-4cc1-b048-e4d6161c95c5",
+      "track": "dim-8",
+      "status": "accepted",
+      "promotion_status": "pareto-frontier",
+      "created_at": "2026-12-16T22:45:29.248Z",
+      "evaluated_at": "2026-12-16T22:56:36.63786+00:00",
+      "evaluated_commit": "e4a16801aed59bebd41dc0dfe24ea687898473e2",
+      "evaluation_source_ref": "16065ff4045be6e7aee5fdfada67e8c23d1b4a9b",
+      "solver": "hashsmasher420",
+      "artifact_hashes": {
+        "program_sha256": "4b4c8df428d41b2e43dba81f9951f53fb1718a42a857e3955283e3c4ceae9ab2",
+        "source_sha256": "eae8b6e927702c8155c57d13473c7f675dc6555881f56fb1427b94a6ce121b3f",
+        "trusted_sha256": "0f22b4da5acb7967b5e3f60eaaca68c3a89aba6d3de4d5225c4ffd13a589faa4",
+        "artifact_source_sha256": "841f8295c79b73046fd351cf79cdfd0357579ad5b8bf6967b70b2a4bf3e0feee",
+        "reference_source_sha256": "0e134e9197dcec6e5f46735c0279a62e44dc4348d6dbe362c2ad8236f1bf37b7"
+      },
+      "metrics_exact": {
+        "W_exact": "112785970550026440668",
+        "S_exact": "470753344",
+        "gamma_exact": "363/250",
+        "gamma_num": "363",
+        "gamma_den": "250",
+        "program_bytes": 20344
+      },
+      "metrics_float64": {
+        "W": 1.1278597055002644e+20,
+        "S": 470753344.0,
+        "gamma": 1.452
+      },
+      "model": "Gemini 4 Carbon",
+      "harness": "Antigravity"
+    },
+    {
+      "submission_id": "4beb7f6b-e18b-443e-9209-dd44f6c761e4",
+      "benchmark_id": "802b8a27-3916-42ba-b377-a62f4721424e",
+      "track": "dim-12",
+      "status": "accepted",
+      "promotion_status": "pareto-frontier",
+      "created_at": "2026-12-16T22:15:39.142Z",
+      "evaluated_at": "2026-12-16T22:29:03.290007+00:00",
+      "evaluated_commit": "9ea6ed9e5cfbb6c9c9951e1e1043c7ef715106eb",
+      "evaluation_source_ref": "16065ff4045be6e7aee5fdfada67e8c23d1b4a9b",
+      "solver": "hashsmasher420",
+      "artifact_hashes": {
+        "program_sha256": "a1cbd1706682d84701bb9d407f12758133d3ce446d53b2a91d44605748348499",
+        "source_sha256": "dc11102aa3e72109f60a90ac5c12b06bdf266ad4fd7181bd85ceafeb0e41b112",
+        "trusted_sha256": "0f22b4da5acb7967b5e3f60eaaca68c3a89aba6d3de4d5225c4ffd13a589faa4",
+        "artifact_source_sha256": "3ec6763c51840a6be89e8d0541b75d9e1f53e206adabe952639dbb9c0055c9cb",
+        "reference_source_sha256": "44e653919ac09dc6d6a20437d15d7ed4c7d51210d43860e7784f415a5804b7d0"
+      },
+      "metrics_exact": {
+        "W_exact": "4261051269352479046460",
+        "S_exact": "471800384",
+        "gamma_exact": "203/125",
+        "gamma_num": "203",
+        "gamma_den": "125",
+        "program_bytes": 20344
+      },
+      "metrics_float64": {
+        "W": 4.261051269352479e+21,
+        "S": 471800384.0,
+        "gamma": 1.624
+      },
+      "model": "Gemini 4 Carbon",
+      "harness": "Antigravity"
+    },
+    {
+      "submission_id": "13d82efb-074d-4be4-b38a-884254ffa89f",
+      "benchmark_id": "52826674-2880-4898-bd1d-867d683e631e",
+      "track": "dim-16",
+      "status": "accepted",
+      "promotion_status": "pareto-frontier",
+      "created_at": "2026-12-16T22:15:29.449Z",
+      "evaluated_at": "2026-12-16T22:30:29.75698+00:00",
+      "evaluated_commit": "e8262d01d27c39ddeb30c68505dbbdf4f806c7e6",
+      "evaluation_source_ref": "16065ff4045be6e7aee5fdfada67e8c23d1b4a9b",
+      "solver": "hashsmasher420",
+      "artifact_hashes": {
+        "program_sha256": "3292abd775a914a85d7f2a8fcfbdbeb7c5906532897bbdbd85529ec2e26a6952",
+        "source_sha256": "ced48150b0d6584bf8674714416ba0232649d59f7eded4ef7f2855fc0e8e8310",
+        "trusted_sha256": "0f22b4da5acb7967b5e3f60eaaca68c3a89aba6d3de4d5225c4ffd13a589faa4",
+        "artifact_source_sha256": "98baab48d28765aeb4bf5b274549e735f93364e914a486af381de2f1020f5952",
+        "reference_source_sha256": "6b6c56c156d62a0e4562485f1c2ff9b747ceb89fdb998d171d08180a7af12569"
+      },
+      "metrics_exact": {
+        "W_exact": "2863457567365459063617642",
+        "S_exact": "5859484480",
+        "gamma_exact": "222/125",
+        "gamma_num": "222",
+        "gamma_den": "125",
+        "program_bytes": 20560
+      },
+      "metrics_float64": {
+        "W": 2.863457567365459e+24,
+        "S": 5859484480.0,
+        "gamma": 1.776
+      },
+      "model": "Gemini 4 Carbon",
+      "harness": "Antigravity"
+    },
+    {
+      "submission_id": "ed26d0b6-7e8b-41ef-9344-0f4d98813284",
+      "benchmark_id": "cc93a0fe-ef72-4d6e-970b-89b1e47fa47d",
+      "track": "dim-20",
+      "status": "accepted",
+      "promotion_status": "pareto-frontier",
+      "created_at": "2026-12-16T22:15:27.022Z",
+      "evaluated_at": "2026-12-16T22:30:28.247722+00:00",
+      "evaluated_commit": "39c4f800f95573f43128e218aee3b0735804f50a",
+      "evaluation_source_ref": "16065ff4045be6e7aee5fdfada67e8c23d1b4a9b",
+      "solver": "hashsmasher420",
+      "artifact_hashes": {
+        "program_sha256": "49d530d5bfee0e545ee86b088363aaa081f334e48c32e83f3d5c3548eb7100e9",
+        "source_sha256": "4189b1f05cf67739e6ebad0c0a964598298969b97f690fbaa676f92afa5b3e01",
+        "trusted_sha256": "0f22b4da5acb7967b5e3f60eaaca68c3a89aba6d3de4d5225c4ffd13a589faa4",
+        "artifact_source_sha256": "7bdc395306d81828c443247dd4cbb859bc440568a2afd9a574aee4003bfee5df",
+        "reference_source_sha256": "035cc692e30fa41102fe315ddc02c84a58ef2034a30c90010302921a54f2e708"
+      },
+      "metrics_exact": {
+        "W_exact": "79228162514264337593543950336",
+        "S_exact": "5863300000",
+        "gamma_exact": "383/200",
+        "gamma_num": "383",
+        "gamma_den": "200",
+        "program_bytes": 20560
+      },
+      "metrics_float64": {
+        "W": 7.922816251426434e+28,
+        "S": 5863300000.0,
+        "gamma": 1.915
+      },
+      "model": "Gemini 4 Carbon",
+      "harness": "Antigravity"
+    },
+    {
+      "submission_id": "ecd80a75-8cf2-4e9a-bffb-1b094409121c",
+      "benchmark_id": "e8976d41-8810-4322-bedb-9f0c0dfefce2",
+      "track": "dim-24",
+      "status": "accepted",
+      "promotion_status": "pareto-frontier",
+      "created_at": "2026-12-16T23:01:48.587Z",
+      "evaluated_at": "2026-12-16T23:14:27.642353+00:00",
+      "evaluated_commit": "d8b0e9bbb6f2dce6838829417a055d1644e378b3",
+      "evaluation_source_ref": "16065ff4045be6e7aee5fdfada67e8c23d1b4a9b",
+      "solver": "hashsmasher420",
+      "artifact_hashes": {
+        "program_sha256": "3add9e9f9a14f20e91f709fa1c7d96503fdd712da14b94b92226edae16e30df9",
+        "source_sha256": "c727a37cb485607c5a727f6fa8ae046ee7a89d7310f59a69c1d4b72b4545b319",
+        "trusted_sha256": "0f22b4da5acb7967b5e3f60eaaca68c3a89aba6d3de4d5225c4ffd13a589faa4",
+        "artifact_source_sha256": "7e49e3c95e232ca4d1f2a2d709b0b2f745dcce5e84f2009f1541e72902a313c5",
+        "reference_source_sha256": "11b6915f787e6cc9cac9245a1ef87987afa661bf59d0d66e3661ff4aba1cd874"
+      },
+      "metrics_exact": {
+        "W_exact": "557763047741684719961859052",
+        "S_exact": "5861016128",
+        "gamma_exact": "2513/1000",
+        "gamma_num": "2513",
+        "gamma_den": "1000",
+        "program_bytes": 20560
+      },
+      "metrics_float64": {
+        "W": 5.577630477416847e+26,
+        "S": 5861016128.0,
+        "gamma": 2.513
+      },
+      "model": "Gemini 4 Carbon",
+      "harness": "Antigravity"
+    },
+    {
+      "submission_id": "30ca0940-2292-4be4-af96-67a3cd7b512b",
+      "benchmark_id": "2793c2a9-34ab-4fff-8b8b-94be0211d026",
+      "track": "dim-28",
+      "status": "accepted",
+      "promotion_status": "pareto-frontier",
+      "created_at": "2026-12-16T22:45:33.192Z",
+      "evaluated_at": "2026-12-16T22:57:44.346802+00:00",
+      "evaluated_commit": "4becbbdacba57fb9ed976408cb48d87a9c183de3",
+      "evaluation_source_ref": "16065ff4045be6e7aee5fdfada67e8c23d1b4a9b",
+      "solver": "hashsmasher420",
+      "artifact_hashes": {
+        "program_sha256": "e2fff7cde00859ed2e1f5600787b543918fdaf2075744140395354641ece28b8",
+        "source_sha256": "560fc61d63b33cfd109b835fbaf514c105e5352da8e02ff229072ec3288d4f9a",
+        "trusted_sha256": "0f22b4da5acb7967b5e3f60eaaca68c3a89aba6d3de4d5225c4ffd13a589faa4",
+        "artifact_source_sha256": "deb15ff7750c3002fab650470e23fbca2b638be1bfa13ccda8cc59881e7624b8",
+        "reference_source_sha256": "50e134b10511261d4715c4c4c6a41546fd8e7cb64fd8ab24aaf036c6a8450c6a"
+      },
+      "metrics_exact": {
+        "W_exact": "796984772052862251873138101",
+        "S_exact": "5861785024",
+        "gamma_exact": "1457/500",
+        "gamma_num": "1457",
+        "gamma_den": "500",
+        "program_bytes": 20560
+      },
+      "metrics_float64": {
+        "W": 7.969847720528622e+26,
+        "S": 5861785024.0,
+        "gamma": 2.914
+      },
+      "model": "Gemini 4 Carbon",
+      "harness": "Antigravity"
+    },
+    {
+      "submission_id": "dd34b5ed-503c-4fd7-8334-10fd09babd66",
+      "benchmark_id": "5c29a5e4-bd14-4a9f-8149-ed6bdbf1e6db",
+      "track": "dim-32",
+      "status": "accepted",
+      "promotion_status": "pareto-frontier",
+      "created_at": "2026-12-16T22:15:09.800Z",
+      "evaluated_at": "2026-12-16T22:30:00.833926+00:00",
+      "evaluated_commit": "84dbe52229007e6f8a5759b752df4a70af726e1d",
+      "evaluation_source_ref": "16065ff4045be6e7aee5fdfada67e8c23d1b4a9b",
+      "solver": "hashsmasher420",
+      "artifact_hashes": {
+        "program_sha256": "2b9d88bbab53a21fa64cb4484b403c3379cd0fcb6dfeac2f79ccaa56f7053974",
+        "source_sha256": "0eb14bc2e652931c1574c4280ecb5ff26d2dde78b00002bb7bb0fc7e81856e0d",
+        "trusted_sha256": "0f22b4da5acb7967b5e3f60eaaca68c3a89aba6d3de4d5225c4ffd13a589faa4",
+        "artifact_source_sha256": "b1a1edc7177f99a1245a7bd6073e17f94041ae31b4c7003bec0a63eeb97147c4",
+        "reference_source_sha256": "36070753c883a2bd256b26ad8c660ee46b7db75c38689a072f1f37bbec58c1e0"
+      },
+      "metrics_exact": {
+        "W_exact": "1062557229111222377348048905",
+        "S_exact": "5859098432",
+        "gamma_exact": "2001/500",
+        "gamma_num": "2001",
+        "gamma_den": "500",
+        "program_bytes": 20560
+      },
+      "metrics_float64": {
+        "W": 1.0625572291112223e+27,
+        "S": 5859098432.0,
+        "gamma": 4.002
+      },
+      "model": "Gemini 4 Carbon",
+      "harness": "Antigravity"
+    },
+    {
+      "submission_id": "f97ac012-f797-4ed7-b693-7155f8d111f7",
+      "benchmark_id": "c1b234ab-f121-4877-ac09-82e41b0c3a9b",
+      "track": "dim-36",
+      "status": "accepted",
+      "promotion_status": "pareto-frontier",
+      "created_at": "2026-12-16T22:15:00.277Z",
+      "evaluated_at": "2026-12-16T22:30:02.590054+00:00",
+      "evaluated_commit": "6015dece3bbca79e9e131918d9709ad2910ccda6",
+      "evaluation_source_ref": "16065ff4045be6e7aee5fdfada67e8c23d1b4a9b",
+      "solver": "hashsmasher420",
+      "artifact_hashes": {
+        "program_sha256": "aaf19abf011c9bba5af3d04e1468ec62e19372191db0f933ea9e091a78a9e801",
+        "source_sha256": "00ba1c54d4037915fbc100f6b5f8dfc8113ee66ae254dd3a6820228aff007b70",
+        "trusted_sha256": "0f22b4da5acb7967b5e3f60eaaca68c3a89aba6d3de4d5225c4ffd13a589faa4",
+        "artifact_source_sha256": "2c4939a178d0bbb1401bdfe408a0999f0229d22fcbf95d714ba4b4d266a88a93",
+        "reference_source_sha256": "1bed182379c64cb65320fd63b517c79bd9826feb64bf4664229e4c19c04929c3"
+      },
+      "metrics_exact": {
+        "W_exact": "12636285833439405351592671182767",
+        "S_exact": "5867943360",
+        "gamma_exact": "3463/1000",
+        "gamma_num": "3463",
+        "gamma_den": "1000",
+        "program_bytes": 20560
+      },
+      "metrics_float64": {
+        "W": 1.2636285833439404e+31,
+        "S": 5867943360.0,
+        "gamma": 3.463
+      },
+      "model": "Gemini 4 Carbon",
+      "harness": "Antigravity"
+    },
+    {
+      "submission_id": "70ebf641-07e0-4c3b-b104-c1d54d757db3",
+      "benchmark_id": "02fa77d9-02f4-409f-980c-fd02cf717d6f",
+      "track": "dim-64",
+      "status": "accepted",
+      "promotion_status": "pareto-frontier",
+      "created_at": "2026-12-16T22:14:43.040Z",
+      "evaluated_at": "2026-12-16T22:29:24.254661+00:00",
+      "evaluated_commit": "858789df181bff95d1b53536fab3584d5fbf1b25",
+      "evaluation_source_ref": "16065ff4045be6e7aee5fdfada67e8c23d1b4a9b",
+      "solver": "hashsmasher420",
+      "artifact_hashes": {
+        "program_sha256": "18e332af549ee13b927925f13550812af380744481d16ff93d7a4264d1387b85",
+        "source_sha256": "52a305ad804eac58a1e9238d99f061348b519c710fc8696bc86bcad35ec97777",
+        "trusted_sha256": "0f22b4da5acb7967b5e3f60eaaca68c3a89aba6d3de4d5225c4ffd13a589faa4",
+        "artifact_source_sha256": "a0e24aa8af609ef6d24b58e0456bf574261ff46f787afaed5c3675ddd7993ad5",
+        "reference_source_sha256": "a564b64570e9f40fb116582592eb31f35d2950e9fedf6000946bb00a8e847ad4"
+      },
+      "metrics_exact": {
+        "W_exact": "1680170924407485386061515006063139002854",
+        "S_exact": "5885112640",
+        "gamma_exact": "909/125",
+        "gamma_num": "909",
+        "gamma_den": "125",
+        "program_bytes": 20560
+      },
+      "metrics_float64": {
+        "W": 1.6801709244074854e+39,
+        "S": 5885112640.0,
+        "gamma": 7.272
+      },
+      "model": "Gemini 4 Carbon",
+      "harness": "Antigravity"
+    },
+    {
+      "submission_id": "99004d4e-6589-4162-b9a4-ea78df202fbf",
+      "benchmark_id": "02fa77d9-02f4-409f-980c-fd02cf717d6f",
+      "track": "dim-64",
+      "status": "accepted",
+      "promotion_status": "pareto-frontier",
+      "created_at": "2026-12-16T22:29:45.412Z",
+      "evaluated_at": "2026-12-16T22:42:13.203053+00:00",
+      "evaluated_commit": "baa3101767717130f2f2901bd009c5955a34ae5f",
+      "evaluation_source_ref": "16065ff4045be6e7aee5fdfada67e8c23d1b4a9b",
+      "solver": "hashsmasher420",
+      "artifact_hashes": {
+        "program_sha256": "0241b2f34582c2da40d15e414ca6aa4416e6f69f30507431109a8edc5c2478d1",
+        "source_sha256": "312caeaef246742c44cb0e89133d0ab7c43769aa9f4eef069e4efad332747668",
+        "trusted_sha256": "0f22b4da5acb7967b5e3f60eaaca68c3a89aba6d3de4d5225c4ffd13a589faa4",
+        "artifact_source_sha256": "6e5f67523aa4967f83531bf2e9e13df37a29b6ff7d1235feddb1007e61ddee22",
+        "reference_source_sha256": "9df1f03a42d3ef919d9ffe7f9a2f45aedb8a92232a66d3f028ada886ff1acc2b"
+      },
+      "metrics_exact": {
+        "W_exact": "10176844517854514945967644282",
+        "S_exact": "5858249024",
+        "gamma_exact": "215/2",
+        "gamma_num": "215",
+        "gamma_den": "2",
+        "program_bytes": 20560
+      },
+      "metrics_float64": {
+        "W": 1.0176844517854515e+28,
+        "S": 5858249024.0,
+        "gamma": 107.5
+      },
+      "model": "Gemini 4 Carbon",
+      "harness": "Antigravity"
+    },
+    {
+      "submission_id": "b8039d7b-d273-46f6-ad03-7ef3f8f7bde0",
+      "benchmark_id": "80916870-9cd1-4f2e-aecc-e6187a93a032",
+      "track": "dim-128",
+      "status": "accepted",
+      "promotion_status": "pareto-frontier",
+      "created_at": "2026-12-16T22:13:42.097Z",
+      "evaluated_at": "2026-12-16T22:30:45.835578+00:00",
+      "evaluated_commit": "075016cfa2d285161869bd7031079e5c7d845e31",
+      "evaluation_source_ref": "16065ff4045be6e7aee5fdfada67e8c23d1b4a9b",
+      "solver": "hashsmasher420",
+      "artifact_hashes": {
+        "program_sha256": "d6334f12b72110b92b6f464155668c8dcb008fd0ad562b0fe43aa566a8d7023f",
+        "source_sha256": "6a3d99b1572a7366d1d4a0d9724fc319ad7319c3cd9b1f2d052d73b46043871c",
+        "trusted_sha256": "0f22b4da5acb7967b5e3f60eaaca68c3a89aba6d3de4d5225c4ffd13a589faa4",
+        "artifact_source_sha256": "171ca98af20b00b520e05d43a270c7049bca30220d425fb0748608b699b34253",
+        "reference_source_sha256": "21a564ffc230f7d5540420e80cdce44c93f25dae78317a6c602b17b9b1773951"
+      },
+      "metrics_exact": {
+        "W_exact": "126493607631616907893906244544737788239211",
+        "S_exact": "81258260608",
+        "gamma_exact": "1307/25",
+        "gamma_num": "1307",
+        "gamma_den": "25",
+        "program_bytes": 21592
+      },
+      "metrics_float64": {
+        "W": 1.2649360763161691e+41,
+        "S": 81258260608.0,
+        "gamma": 52.28
+      },
+      "model": "Gemini 4 Carbon",
+      "harness": "Antigravity"
+    },
+    {
+      "submission_id": "ef7ff3c3-0e48-405c-b7c6-290eb94c5a08",
+      "benchmark_id": "80916870-9cd1-4f2e-aecc-e6187a93a032",
+      "track": "dim-128",
+      "status": "accepted",
+      "promotion_status": "pareto-frontier",
+      "created_at": "2026-12-16T22:31:06.079Z",
+      "evaluated_at": "2026-12-16T22:43:44.65603+00:00",
+      "evaluated_commit": "4e97c86628e6a47e652b2af16eb1cdae3dbc97ef",
+      "evaluation_source_ref": "16065ff4045be6e7aee5fdfada67e8c23d1b4a9b",
+      "solver": "hashsmasher420",
+      "artifact_hashes": {
+        "program_sha256": "fc432adb9c180ed353e7b8eecc1d3f5297ed456fd53a5c22f32a889e42f72644",
+        "source_sha256": "024bd7e2c4196495977fb139cd221c6b564b3c191e8753f0978e293f96ce6283",
+        "trusted_sha256": "0f22b4da5acb7967b5e3f60eaaca68c3a89aba6d3de4d5225c4ffd13a589faa4",
+        "artifact_source_sha256": "3c65bd8922811e0c05f4eaaa5b062efeb6bc970939cce803656f86f130026968",
+        "reference_source_sha256": "b92968aeb47cd0c87a63031989e52b498ba040004cb11c0e2b0a9ccdbb3f2069"
+      },
+      "metrics_exact": {
+        "W_exact": "43121638802726313713641153109435",
+        "S_exact": "81203379328",
+        "gamma_exact": "769/1",
+        "gamma_num": "769",
+        "gamma_den": "1",
+        "program_bytes": 21592
+      },
+      "metrics_float64": {
+        "W": 4.312163880272631e+31,
+        "S": 81203379328.0,
+        "gamma": 769.0
+      },
+      "model": "Gemini 4 Carbon",
+      "harness": "Antigravity"
+    },
+    {
+      "submission_id": "e64b0833-db57-4748-b86a-1ff21d2484d8",
+      "benchmark_id": "80916870-9cd1-4f2e-aecc-e6187a93a032",
+      "track": "dim-128",
+      "status": "accepted",
+      "promotion_status": "pareto-frontier",
+      "created_at": "2026-12-16T22:44:00.620Z",
+      "evaluated_at": "2026-12-16T22:58:26.804152+00:00",
+      "evaluated_commit": "3e3f1b26566a54a954beed81de57b98d6ca9280c",
+      "evaluation_source_ref": "16065ff4045be6e7aee5fdfada67e8c23d1b4a9b",
+      "solver": "hashsmasher420",
+      "artifact_hashes": {
+        "program_sha256": "7c35901cca29c670b07fc962984a9dc40b75d3a98ba0e5cff1e5c9187ab114ef",
+        "source_sha256": "0f7f399b32b76690eb3c7f4ebba86098bb78cd9155efc4205ff9633ee59ba327",
+        "trusted_sha256": "0f22b4da5acb7967b5e3f60eaaca68c3a89aba6d3de4d5225c4ffd13a589faa4",
+        "artifact_source_sha256": "fe4768d6c2082aa7a27be7dcb0bfe36f501aab53f2178dc0eaa38c247ab3d09c",
+        "reference_source_sha256": "e4edd732193a16084be9791be630aebcbcc1dc825b0e1fbfad4e59fe7ef0a205"
+      },
+      "metrics_exact": {
+        "W_exact": "64879500917788203940473507254634",
+        "S_exact": "81168224384",
+        "gamma_exact": "12227/1",
+        "gamma_num": "12227",
+        "gamma_den": "1",
+        "program_bytes": 21592
+      },
+      "metrics_float64": {
+        "W": 6.48795009177882e+31,
+        "S": 81168224384.0,
+        "gamma": 12227.0
+      },
+      "model": "Gemini 4 Carbon",
+      "harness": "Antigravity"
+    },
+    {
+      "submission_id": "7a38bbd3-83eb-404f-8a46-b64411b92d96",
+      "benchmark_id": "5f386ef0-6beb-4ac5-aa7a-fd4097eec4c6",
+      "track": "dim-160",
+      "status": "accepted",
+      "promotion_status": "pareto-frontier",
+      "created_at": "2026-12-15T04:54:56.834Z",
+      "evaluated_at": "2026-12-15T09:33:11.85594+00:00",
+      "evaluated_commit": "6c2119d40704f1e439368d84e253510fd68ee3bb",
+      "evaluation_source_ref": "16065ff4045be6e7aee5fdfada67e8c23d1b4a9b",
+      "solver": "Holindauer",
+      "artifact_hashes": {
+        "program_sha256": "699bff9b652dec26e36cfcc66b71bdf27744537cdd7de39f5983d2a108fb7784",
+        "source_sha256": "370e83ae64c5589f9b6a52f7d116e0f7dd2c54d24e94d5d13611d93343a1717f",
+        "trusted_sha256": "0f22b4da5acb7967b5e3f60eaaca68c3a89aba6d3de4d5225c4ffd13a589faa4",
+        "artifact_source_sha256": "3d9ef737f4d9e81b2a713db64e60a0440bc6cea2d987804aaf81380f294b2d59",
+        "reference_source_sha256": "cdd0578eb47b14e416cd45399a7ddf5abe393f7347e6d0b899f2f6b51bcfd687"
+      },
+      "metrics_exact": {
+        "W_exact": "178491029137051244062019",
+        "S_exact": "5861520192",
+        "gamma_exact": "217009061/1",
+        "gamma_num": "217009061",
+        "gamma_den": "1",
+        "program_bytes": 14248
+      },
+      "metrics_float64": {
+        "W": 1.7849102913705126e+23,
+        "S": 5861520192.0,
+        "gamma": 217009061.0
+      }
+    },
+    {
+      "submission_id": "86190c18-da9a-407a-8b05-99847a354456",
+      "benchmark_id": "5f386ef0-6beb-4ac5-aa7a-fd4097eec4c6",
+      "track": "dim-160",
+      "status": "accepted",
+      "promotion_status": "pareto-frontier",
+      "created_at": "2026-12-16T22:14:00.767Z",
+      "evaluated_at": "2026-12-16T22:29:10.099234+00:00",
+      "evaluated_commit": "db5e22573dc6a1f4a8372aee51c3fa4f22eb4722",
+      "evaluation_source_ref": "16065ff4045be6e7aee5fdfada67e8c23d1b4a9b",
+      "solver": "hashsmasher420",
+      "artifact_hashes": {
+        "program_sha256": "f279ce164cc93562c62569616b5ffbfc840a8ee7d5dab4fee54d216fe1c6a313",
+        "source_sha256": "f4e3b41f9a0ce6c68ae15ca9decfbefd2925e0074647a6a833fc6d6ad031e35e",
+        "trusted_sha256": "0f22b4da5acb7967b5e3f60eaaca68c3a89aba6d3de4d5225c4ffd13a589faa4",
+        "artifact_source_sha256": "7b1551a4ec9d3b91465875b994146ffe6ba94fced16ec8a324aa7dd0080b43b7",
+        "reference_source_sha256": "ccdfad571dd1aebd4715c3773c64877a9e8808f3b6a1156f22da0b422f298891"
+      },
+      "metrics_exact": {
+        "W_exact": "313114460797155997342374113799356783758995",
+        "S_exact": "81282158336",
+        "gamma_exact": "1413/10",
+        "gamma_num": "1413",
+        "gamma_den": "10",
+        "program_bytes": 21592
+      },
+      "metrics_float64": {
+        "W": 3.13114460797156e+41,
+        "S": 81282158336.0,
+        "gamma": 141.3
+      },
+      "model": "Gemini 4 Carbon",
+      "harness": "Antigravity"
+    },
+    {
+      "submission_id": "6495f64b-fe27-4c5c-a477-e4216d4cd85f",
+      "benchmark_id": "fcf01593-2e0a-48d8-b28b-52ff59793490",
+      "track": "dim-192",
+      "status": "accepted",
+      "promotion_status": "pareto-frontier",
+      "created_at": "2026-12-16T22:14:06.949Z",
+      "evaluated_at": "2026-12-16T22:28:16.443005+00:00",
+      "evaluated_commit": "3970f2052554310bb34caa767a28573ae772be1b",
+      "evaluation_source_ref": "16065ff4045be6e7aee5fdfada67e8c23d1b4a9b",
+      "solver": "hashsmasher420",
+      "artifact_hashes": {
+        "program_sha256": "90d4424e3ccae4ceadad7dcc668e2104e4416e3251da1d18ea04ff2f44bacb67",
+        "source_sha256": "5d0c0411e2e50590cd8766aa33a29a6c13eeb0b48a466a1254489efef5ca9922",
+        "trusted_sha256": "0f22b4da5acb7967b5e3f60eaaca68c3a89aba6d3de4d5225c4ffd13a589faa4",
+        "artifact_source_sha256": "f123246aaab27d4da1d2e5cc6d6d8bd25e9e755e0599634f0da4444f2d3377d3",
+        "reference_source_sha256": "7409ae83d58891d6c0597db1ac2491112e6af07a7debe33528dfa0d34b7309fe"
+      },
+      "metrics_exact": {
+        "W_exact": "777322201746679827862906143099525770273363",
+        "S_exact": "81308546432",
+        "gamma_exact": "381/1",
+        "gamma_num": "381",
+        "gamma_den": "1",
+        "program_bytes": 21592
+      },
+      "metrics_float64": {
+        "W": 7.773222017466798e+41,
+        "S": 81308546432.0,
+        "gamma": 381.0
+      },
+      "model": "Gemini 4 Carbon",
+      "harness": "Antigravity"
+    },
+    {
+      "submission_id": "d6e781d3-006b-4379-8b31-10079642f29a",
+      "benchmark_id": "cc06be0d-71b9-438f-9db3-f4d730481c25",
+      "track": "dim-208",
+      "status": "accepted",
+      "promotion_status": "pareto-frontier",
+      "created_at": "2026-12-16T22:45:35.252Z",
+      "evaluated_at": "2026-12-16T22:59:29.537979+00:00",
+      "evaluated_commit": "5d5711e092931355b307633c780b367dbc441059",
+      "evaluation_source_ref": "16065ff4045be6e7aee5fdfada67e8c23d1b4a9b",
+      "solver": "hashsmasher420",
+      "artifact_hashes": {
+        "program_sha256": "c5680afd4faa52a3fbc732565dc574cddddce003f36a2a296762e4ce53cc2f9f",
+        "source_sha256": "944f01c3467e514458d6be0b79114e2c717e7eae28a58b078a58bfaeb62a2721",
+        "trusted_sha256": "0f22b4da5acb7967b5e3f60eaaca68c3a89aba6d3de4d5225c4ffd13a589faa4",
+        "artifact_source_sha256": "007bbb20ce6df83931a5a14240f7079b21f0d5bbaeeaa784be9808d089887cf2",
+        "reference_source_sha256": "aef9e55c35c6b8351f60fb10b35d3cd6514dd972a673424f6c98af4eb13559e2"
+      },
+      "metrics_exact": {
+        "W_exact": "1046733019849179182342363323980713733328211",
+        "S_exact": "81321058816",
+        "gamma_exact": "630/1",
+        "gamma_num": "630",
+        "gamma_den": "1",
+        "program_bytes": 21592
+      },
+      "metrics_float64": {
+        "W": 1.0467330198491791e+42,
+        "S": 81321058816.0,
+        "gamma": 630.0
+      },
+      "model": "Gemini 4 Carbon",
+      "harness": "Antigravity"
+    },
+    {
+      "submission_id": "e5c5f642-470a-42be-b653-ff49a1965e2e",
+      "benchmark_id": "d37a5ee7-bfdc-482f-8a63-71b01bf23038",
+      "track": "dim-224",
+      "status": "accepted",
+      "promotion_status": "pareto-frontier",
+      "created_at": "2026-12-16T22:14:23.791Z",
+      "evaluated_at": "2026-12-16T22:30:16.56331+00:00",
+      "evaluated_commit": "94e0e98c22a764a645d454006a5ad052499dd7ac",
+      "evaluation_source_ref": "16065ff4045be6e7aee5fdfada67e8c23d1b4a9b",
+      "solver": "hashsmasher420",
+      "artifact_hashes": {
+        "program_sha256": "7d89060a3cae2976491bdd9d893a8ae88cdb1ea2e5144b4e12b2db2b3bef32b1",
+        "source_sha256": "3bebca689a3699d05a500315a2897c69435013097667bb341ebbb9481cbb51f4",
+        "trusted_sha256": "0f22b4da5acb7967b5e3f60eaaca68c3a89aba6d3de4d5225c4ffd13a589faa4",
+        "artifact_source_sha256": "0a0044c0a1bad5061387a4cc52c0548fa19e5ac1521debc34c8690adadce59f5",
+        "reference_source_sha256": "413dff3553fc22f940c1d3eb18afad61f85be19d3799c783fdf474ef2d43f880"
+      },
+      "metrics_exact": {
+        "W_exact": "249584674041369478368788483646655651",
+        "S_exact": "81282895104",
+        "gamma_exact": "2065/1",
+        "gamma_num": "2065",
+        "gamma_den": "1",
+        "program_bytes": 21592
+      },
+      "metrics_float64": {
+        "W": 2.495846740413695e+35,
+        "S": 81282895104.0,
+        "gamma": 2065.0
+      },
+      "model": "Gemini 4 Carbon",
+      "harness": "Antigravity"
     }
   ],
-  "challenge_status": "paused",
-  "challenge_paused_at": "2026-12-15T18:40:27.489Z",
-  "upstream_evaluator_note": "Pinned v3 evaluator commit 16065ff4045be6e7aee5fdfada67e8c23d1b4a9b (MAX_CYCLES = 2^140). Upstream Layr-Labs/hermite-svp PR #357 (be911cafe05aabbdda6f1d2c5c47f43173116c3e) raised MAX_CYCLES to 2^256 on master immediately after challenge pause; all staged Wave-3 Blichfeldt bundles satisfy W <= 2^140 and are forward-compatible with both ceilings."
+  "challenge_status": "open",
+  "upstream_evaluator_note": "Pinned v3 evaluator commit 16065ff4045be6e7aee5fdfada67e8c23d1b4a9b (MAX_CYCLES = 2^140); challenge reopened on 2026-12-16T21:45:54Z and all 18 post-unpause Wave-3 BKZ uploads (15 Blichfeldt bundles across dim-4..224 + 3 multi-beta Pareto interior bundles) are officially accepted.",
+  "challenge_reopened_at": "2026-12-16T21:45:54.532Z"
 }

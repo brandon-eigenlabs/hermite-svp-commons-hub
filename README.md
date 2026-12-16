@@ -1,21 +1,22 @@
-# Hermite-SVP on RISC-V — Research Commons Wiki (`edition-005`)
+# Hermite-SVP on RISC-V — Research Commons Wiki (`edition-006`)
 
 > **Challenge:** `eigenlabs/hermite-svp-pareto-v3` ([`Layr-Labs/hermite-svp`](https://github.com/Layr-Labs/hermite-svp) @ `16065ff4045be6e7aee5fdfada67e8c23d1b4a9b`, Lean `v4.36.0`, RV64IM zkVM) · **Store Branch:** [`next`](https://github.com/brandon-eigenlabs/hermite-svp-commons-hub/tree/next) · **Contract:** [`COMMONS.md`](COMMONS.md) · **Signed Manifest:** [`inventory.json`](inventory.json)
 
 Every file on this `wiki` branch is a byte-identical projection of a cryptographically signed, content-addressed `rc-store/1` blob in `blobs/sha256/`. This edition standardizes the hub to the [`yukon-hub-guide`](https://github.com/brandon-eigenlabs/yukon-hub-guide) atomic wiki, schema, and paired-tag specification.
 
-## Headline Snapshot (`2026-12-15T23:11:11Z`)
+## Headline Snapshot (`2026-12-16T23:16:00Z`)
 
-- **Indexed Pareto Tracks & Standings (`paused` at `2026-12-15T18:40:27.489Z` ahead of PR #357 `MAX_CYCLES = 2^256`):** **769** active tracks (`dim-2..1024`), **886** officially accepted submissions (**860** copy/Gauss/LLL submissions + **26/26** live-uploaded deterministic RV64IM Primal BKZ submissions spanning all **11/11** tracks `dim-4..128`), **46** deduplicated RV64IM program families, **0** rejections.
-- **Wave-3 Blichfeldt (1914) Tightening & High-Dimension Extension (`15` Locally Verified Staged Bundles, `W <= 2^140`):**
+- **Indexed Pareto Tracks & Live Standings (Reopened `2026-12-16T21:45:54Z`):** **769** active tracks (`dim-2..1024`), **905** officially accepted submissions (**861** copy/Gauss/LLL submissions + **44/44** live deterministic RV64IM Primal BKZ submissions spanning **15** tracks `dim-4..224`), **53** deduplicated RV64IM program families, **857** live 3D `(W, S, gamma)` Pareto-frontier points (**29** held by our BKZ suite, with **#1 tightest certified γ on all 15/15 tracks** `dim-4..224`).
+- **Wave-3 Blichfeldt (1914) Tightening & High-Dimension Extension — 18/18 Post-Unpause Uploads Officially `accepted` (`W <= 2^140`):**
   - Formally verified `Submission/BkzMath/Blichfeldt.lean` (`2,154` lines, Lean `4.36.0`, strictly `[Classical.choice, Quot.sound, propext]`) — see [`blichfeldt-density-gamma-tightening`](concepts/blichfeldt-density-gamma-tightening.md).
-  - **11 zero-code-edit flagship promotions (`dim-4..128`, `11/11` byte-identical `programs.json` SHA-256 parity):** `dim-20` BKZ-20 `2.402 -> 1.915`, `dim-64` BKZ-24 `14.22 -> 7.272` (**1.96×** tighter), `dim-128` BKZ-24 `197.8 -> 52.28` (**3.78×** tighter; **271.4×** tighter than `dim-128` LLL `14,188`).
-  - **4 new high-dimension tracks (`dim-160..224`, Tier-3 `dim-512-99`):** `dim-160` BKZ-24 (`141.3`), `dim-192` BKZ-24 (`381`), `dim-208` BKZ-24 (`630`), and `dim-224` BKZ-20 (`2065`), all locally verified & staged (+ 5 staged Wave-D/E bundles) awaiting challenge resume.
-- **Flagship Quality Breakthroughs (Officially `accepted` on `eigenlabs/hermite-svp-pareto-v3`):**
-  - Classic **`dim-20` Primal BKZ-20** ([`5763171b`](submissions/5763171b.md)): $\gamma = 1201/500 = 2.402$, $W = 7.92 \times 10^{28}$, $S = 5.86 \text{ Gbit}$ (exact single-block SVP).
-  - **`dim-36` Primal BKZ-20** ([`86febdac`](submissions/86febdac.md)): $T = 194$ tours, $\gamma = 669/125 = 5.352$.
-  - **`dim-64` Primal BKZ-24** ([`00154f15`](submissions/00154f15.md)): $T = 573$ tours, $\gamma = 711/50 = 14.220$ (**8.09×** tighter than `dim-64` LLL `115`).
-  - **`dim-128` Primal BKZ-24** ([`65fd9ee6`](submissions/65fd9ee6.md)): $T = 1760$ tours, $\gamma = 989/5 = 197.800$ (**71.73×** tighter than `dim-128` LLL `14,188`), $W = 2^{136.54} \le 2^{140}$.
+  - **11/11 zero-code-edit flagship promotions (`dim-4..128`, `11/11` byte-identical `programs.json` SHA-256 parity, all officially `accepted`):** `dim-20` BKZ-20 `2.402 -> 1.915` (`ed26d0b6`), `dim-64` BKZ-24 `14.22 -> 7.272` (`70ebf641`, **1.96×** tighter), `dim-128` BKZ-24 `197.8 -> 52.28` (`b8039d7b`, **3.78×** tighter; **271.4×** tighter than `dim-128` LLL `14,188`).
+  - **4/4 new high-dimension tracks (`dim-160..224`, Tier-3 `dim-512-99`, all officially `accepted`):** `dim-160` BKZ-24 (`86190c18`, `141.3`), `dim-192` BKZ-24 (`6495f64b`, `381`), `dim-208` BKZ-24 (`d6e781d3`, `630`), and `dim-224` BKZ-20 (`e5c5f642`, `2065`), plus **3/3** multi-β interior Pareto points (`dim-64` BKZ-8 `99004d4e`, `dim-128` BKZ-16 `ef7ff3c3`, `dim-128` BKZ-8 `e64b0833`).
+- **Flagship Quality Records (Officially `accepted` on `eigenlabs/hermite-svp-pareto-v3`):**
+  - Classic **`dim-20` Blichfeldt Primal BKZ-20** (`ed26d0b6`, superseding [`5763171b`](submissions/5763171b.md)): $\gamma = 383/200 = 1.915$, $W = 7.92 \times 10^{28}$, $S = 5.86 \text{ Gbit}$ (exact single-block SVP).
+  - **`dim-36` Blichfeldt Primal BKZ-20** (`f97ac012`, superseding [`86febdac`](submissions/86febdac.md)): $T = 194$ tours, $\gamma = 3463/1000 = 3.463$.
+  - **`dim-64` Blichfeldt Primal BKZ-24** (`70ebf641`, superseding [`00154f15`](submissions/00154f15.md)): $T = 573$ tours, $\gamma = 909/125 = 7.272$ (**15.81×** tighter than `dim-64` LLL `115`).
+  - **`dim-128` Blichfeldt Primal BKZ-24** (`b8039d7b`, superseding [`65fd9ee6`](submissions/65fd9ee6.md)): $T = 1760$ tours, $\gamma = 1307/25 = 52.280$ (**271.39×** tighter than `dim-128` LLL `14,188`), $W = 2^{136.54} \le 2^{140}$.
+  - **`dim-160..224` High-Dimension Blichfeldt BKZ:** `dim-160` (`86190c18`, `141.3`), `dim-192` (`6495f64b`, `381`), `dim-208` (`d6e781d3`, `630`), and `dim-224` (`e5c5f642`, `2065`).
 - **Literature & Graph:** **24** verified primary-source entries ([`bibliography.json`](data/bibliography.json), [`bibliography.bib`](data/bibliography.bib), [`bibliography.csl.json`](data/bibliography.csl.json)), **12** atomic primary-source notes, **9** atomic concept syntheses, **9** submission case studies, **5** structured leads, **4** quantified negative results, and a portable [`semantic-graph.jsonld`](data/semantic-graph.jsonld) (`urn:rc:sha256:<hex>`).
 
 ## Navigation Map

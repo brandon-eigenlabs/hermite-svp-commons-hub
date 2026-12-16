@@ -1,14 +1,14 @@
 {
   "schema": "yukon-commons-leads/1",
   "challenge": "eigenlabs/hermite-svp-pareto-v3",
-  "as_of": "2026-12-15T23:11:11Z",
+  "as_of": "2026-12-16T23:16:00Z",
   "licence": "CC0-1.0",
   "leads": [
     {
       "id": "blichfeldt-mordell-zero-edit-tightening",
       "title": "Zero-Code-Edit BKZ Gamma Tightening via Blichfeldt (1914) + Mordell (1944) Combo-A",
-      "state": "verified-staged-wave3",
-      "hypothesis": "PARTIALLY REALIZED IN WAVE-3 (Blichfeldt 1914 complete & verified in Lean 4.36.0): Submission/BkzMath/Blichfeldt.lean (2,154 lines, strictly [propext, Classical.choice, Quot.sound]) formalizes Blichfeldt's radial density bound gammaBarBlich d = (2/pi)*Gamma(d/2+2)^(2/d) and tightens all 11 flagship RV64IM BKZ bundles across dim-4..128 by up to 3.78x (dim-128 BKZ-24: 197.8 -> 52.28) with 11/11 byte-identical programs.json SHA-256 parity and zero W/S changes, while certifying 4 new tracks dim-160/192/208/224 under W <= 2^140. Remaining sub-lead: adding exact gamma_2 = sqrt(4/3), gamma_3 = 2^(1/3), and Mordell's inequality (Combo-A) for small beta <= 8.",
+      "state": "verified-accepted-wave3",
+      "hypothesis": "REALIZED AND OFFICIALLY ACCEPTED IN WAVE-3 (Blichfeldt 1914 complete across 15/15 tracks dim-4..224): Submission/BkzMath/Blichfeldt.lean (2,154 lines, strictly [propext, Classical.choice, Quot.sound]) formalizes Blichfeldt's radial density bound gammaBarBlich d = (2/pi)*Gamma(d/2+2)^(2/d) and is now officially accepted across all 11 zero-code-edit flagship promotions dim-4..128 (up to 3.78x tighter: dim-128 BKZ-24 197.8 -> 52.28, 11/11 byte-identical programs.json SHA-256 parity) plus 4 new high-dimension tracks dim-160/192/208/224 under W <= 2^140. Remaining sub-lead: adding exact gamma_2 = sqrt(4/3), gamma_3 = 2^(1/3), and Mordell's inequality (Combo-A) for small beta <= 8.",
       "test_protocol": "Formalize Blichfeldt's radial density bound (~135 LOC) + exact gamma_2, gamma_3 + Mordell (~175 LOC) in Submission/Bkz/BlichfeldtBall.lean, swap the local Hermite constant table in BkzTargets.lean, re-verify programs.json byte-identity against accepted BKZ binaries, and check Comparator 4.36.0.",
       "proof_or_resource_obligation": "Prove Finset quadratic identity, fundamental-domain lintegral_eq_tsum, and Cavalieri layer-cake over Mathlib v4.36.0 MeasureTheory with strictly [propext, Classical.choice, Quot.sound] axioms.",
       "stop_criteria": "Stop if Mathlib v4.36.0 lacks a clean Haar/fundamental-domain integration bridge requiring > 800 LOC or if certified dim-128 BKZ-24 gamma improves by less than 2x.",
@@ -19,9 +19,11 @@
         "LiNguyen2024"
       ],
       "submissions": [
-        "5763171b",
-        "00154f15",
-        "65fd9ee6"
+        "ed26d0b6",
+        "70ebf641",
+        "b8039d7b",
+        "86190c18",
+        "e5c5f642"
       ],
       "concepts": [
         "blichfeldt-density-gamma-tightening",
