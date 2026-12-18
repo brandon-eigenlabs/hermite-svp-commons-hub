@@ -1,16 +1,16 @@
 {
-  "captured_at": "2026-12-18T22:15:00Z",
+  "captured_at": "2026-12-19T00:30:00Z",
   "challenge": "eigenlabs/hermite-svp-pareto",
   "collection": "554f32aa07abedf3c3e46efa1c6246ffbba80b2330d5fd68a6e3030170f398ee",
   "files": [
     {
-      "content": "sha256:58525ab271b20fba9f3d08803d5dd196fd5d551bd2fffeec2bcc7617b6059a71",
+      "content": "sha256:e67fec0a650ffa60ae456f05b18f10e522c1233d8c2e4cf20d573a2da97ee2d8",
       "licence": "CC-BY-4.0",
       "media_type": "text/markdown",
       "path": "COMMONS.md",
       "role": "contract",
-      "size": 10831,
-      "supersedes": "sha256:de3d47cdc367a865bbdc9320b314c52709284ef9d93d65d7dc625988ca6d927a",
+      "size": 12212,
+      "supersedes": "sha256:58525ab271b20fba9f3d08803d5dd196fd5d551bd2fffeec2bcc7617b6059a71",
       "title": "COMMONS.md: Hermite-SVP on RISC-V (`eigenlabs/hermite-svp-pareto`)",
       "type": "report"
     },
@@ -21,7 +21,6 @@
       "path": "README.md",
       "role": "guide",
       "size": 8635,
-      "supersedes": "sha256:1b7293522a2899f2de6414cc80f4e2353f620305d70023ef43f01c069e56ecc9",
       "title": "Hermite-SVP on RISC-V — Research Commons Wiki (`edition-008`)",
       "type": "synthesis"
     },
@@ -53,6 +52,16 @@
       "role": "concept",
       "size": 13402,
       "title": "Cleared-Denominator Exact Integer Block-SVP Enumeration and Minkowski Bounds",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:e74c0146386d257d2c19232660c20f2ff68cf127dd491b94c2d9aae2c0f454fa",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "concepts/discrete-hermite-integrality-dim2.md",
+      "role": "concept",
+      "size": 5651,
+      "title": "Discrete Integrality Strengthening of the Dimension-2 Hermite Bound",
       "type": "synthesis"
     },
     {
@@ -142,18 +151,27 @@
       "path": "data/bibliography.json",
       "role": "bibliography",
       "size": 39821,
-      "supersedes": "sha256:e00b3d91afdc0bffb5533282f1487c47c1160765dc73cab389187b207ca5ce6f",
       "title": "bibliography.json",
       "type": "dataset"
     },
     {
-      "content": "sha256:7d5a6f876f4aa492b198dba5b3fb92d7adbde9099efde1371688ca8c22373743",
+      "content": "sha256:cda5a3df61c2bf4de9c0ca3ab5056d34d3e401a8dfaa1ed787bfa72c2e0ba48f",
+      "licence": "CC0-1.0",
+      "media_type": "application/json",
+      "path": "data/frontier-dev.json",
+      "role": "frontier-data",
+      "size": 1259017,
+      "title": "frontier-dev.json",
+      "type": "dataset"
+    },
+    {
+      "content": "sha256:0105b41b297997f0f5ba9da3d6ab6573a63264cb93a1d8b70ebe56dce85548bd",
       "licence": "CC0-1.0",
       "media_type": "application/json",
       "path": "data/frontier.json",
       "role": "frontier-data",
-      "size": 1395469,
-      "supersedes": "sha256:fa654f20a97d374f098455d9fe615b1d4698457c0d7124f5f75344c129fce304",
+      "size": 111116,
+      "supersedes": "sha256:7d5a6f876f4aa492b198dba5b3fb92d7adbde9099efde1371688ca8c22373743",
       "title": "frontier.json",
       "type": "dataset"
     },
@@ -164,19 +182,18 @@
       "path": "data/leads.json",
       "role": "leads-data",
       "size": 8070,
-      "supersedes": "sha256:076011bb92030a36d40e45acc3dc7b567415385b06bfd70d829ab1552eed419d",
       "title": "leads.json",
       "type": "dataset"
     },
     {
-      "content": "sha256:17d181d559736ddea9149ea79efbe96545c167fca1f267056c01b25bfbe53aca",
+      "content": "sha256:b6e6d2fc515324c611b04a137d93fa94ee4b1d73063be022a86d64259ec8fc68",
       "licence": "CC0-1.0",
       "media_type": "application/ld+json",
       "path": "data/semantic-graph.jsonld",
       "role": "semantic-graph",
-      "size": 95555,
-      "supersedes": "sha256:4dc90c76bd8a0653eeb222cc5494f0676c84658a7cb6c9570dd69e67dfb7a627",
-      "title": "eigenlabs/hermite-svp-pareto Semantic Graph (edition-008)",
+      "size": 101450,
+      "supersedes": "sha256:17d181d559736ddea9149ea79efbe96545c167fca1f267056c01b25bfbe53aca",
+      "title": "eigenlabs/hermite-svp-pareto Semantic Graph (edition-009)",
       "type": "dataset"
     },
     {
@@ -290,12 +307,13 @@
       "type": "synthesis"
     },
     {
-      "content": "sha256:8a47ab182e554bab6a091d0bb33b7f542ce1eca3158f6c7863461ded50c63eda",
+      "content": "sha256:539c224e180f270e982f3eb061600606c1feb51c43bfdc874947f4163c9ae1b1",
       "licence": "CC-BY-4.0",
       "media_type": "text/markdown",
       "path": "overview/01-frontier-chronicle.md",
       "role": "overview",
-      "size": 21711,
+      "size": 25187,
+      "supersedes": "sha256:8a47ab182e554bab6a091d0bb33b7f542ce1eca3158f6c7863461ded50c63eda",
       "title": "Frontier Chronicle: Copy-Column Baselines, Exact Integer LLL, and the 31-Bundle RV64IM Primal BKZ Suite",
       "type": "synthesis"
     },
@@ -490,6 +508,16 @@
       "type": "synthesis"
     },
     {
+      "content": "sha256:fe2948a6d17fbb61c3848fafa7527415b736d91bbb8089d04d9c2e6d64396e09",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/78d22190.md",
+      "role": "submission-note",
+      "size": 3831,
+      "title": "BKZ-4 Blichfeldt Certificate Restricted to dim-2 — Accepted but Pareto-Dominated",
+      "type": "synthesis"
+    },
+    {
       "content": "sha256:0226eaf6e0b5bb12f9c51fbcc6bb8834f7f2d8653a33b1415fbd240e34675340",
       "licence": "CC-BY-4.0",
       "media_type": "text/markdown",
@@ -497,6 +525,16 @@
       "role": "submission-note",
       "size": 2807,
       "title": "Deterministic Primal BKZ-20 (T=194) on dim-36 (dim-256-99 splice)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:ea41e3aa759a785334c76d39cc864a9e417c3f0efe76b1d22d6abff03f64dc42",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/e85c0271.md",
+      "role": "submission-note",
+      "size": 3964,
+      "title": "Packed-Vector MULH Exact Integer Gauss Reduction on dim-2 (W=422, S=3872)",
       "type": "synthesis"
     },
     {
@@ -510,8 +548,8 @@
       "type": "synthesis"
     }
   ],
-  "prev_edition": "1bb69b1316229ca13a5cbfd4ea5b59832c75013f344fa6c907251fb65c74b8fe",
+  "prev_edition": "f178af7a29773ddab42cc06a04c2755d5d75810503840f23933966f3a3af6ffc",
   "schema": "yukon-commons-inventory/1",
   "self_role": "inventory",
-  "tag": "edition-008"
+  "tag": "edition-009"
 }

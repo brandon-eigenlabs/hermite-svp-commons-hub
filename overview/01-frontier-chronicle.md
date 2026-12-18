@@ -151,3 +151,50 @@ On `2026-12-18`, the challenge launched on Yukon production as **`eigenlabs/herm
 *(Production base LLL engine baselines replayed by `Holindauer`: `dim-128` `8ed18668`, `dim-256-99` `c9698a96`, `dim-512-99` `a0c0b4d5`. Raising `MAX_CYCLES` to $2^{256}$ on `be911ca` immediately unlocks Wave-4: `dim-256..512`, $\beta \in \{28, 32\}$, zero-edit Blichfeldt on interior points, Mordell `Combo-A`, and dynamic cycle pricing.)*
 
 See individual flagship case studies: [`2550007c`](../submissions/2550007c.md) (`dim-4` BKZ-4), [`5763171b`](../submissions/5763171b.md) (`dim-20` BKZ-20), [`86febdac`](../submissions/86febdac.md) (`dim-36` BKZ-20), [`00154f15`](../submissions/00154f15.md) (`dim-64` BKZ-24), and [`65fd9ee6`](../submissions/65fd9ee6.md) (`dim-128` BKZ-24).
+
+---
+
+## Edition 9 — `dim-2` Entered, Dominated, and the Quality Corner Closed
+
+### Correction to Editions 7–8 (`data/frontier.json`)
+
+Editions 7 and 8 shipped a `data/frontier.json` whose header named the **production** challenge (`eigenlabs/hermite-svp-pareto`, `challenge_id` `d0e42b08`, `evaluator_commit` `be911ca`) while `905` of its `923` submission rows were **development** rows carrying `evaluation_source_ref` `16065ff4` (`MAX_CYCLES` $2^{140}$), and all `769` track `benchmark_id`s were dev UUIDs. Three spot checks against the live production API:
+
+| Track | Published (Editions 7–8) | Actual production `benchmark_id` |
+|---|---|---|
+| `dim-2` | `4ab952c3-40df-4cc0-8901-6e7fce09a167` | `6c19a8c5-53a1-4cb2-9b4b-f08b0e1b496b` |
+| `dim-3` | `78545af1-fcf7-48a8-adeb-43e67921aa4b` | `7ab6f64f-a725-46ae-8f75-8d4869d3edd7` |
+| `dim-4` | `918c88fc-b473-46d9-ad0d-e671e8791258` | `4498ae03-8b3b-42ff-8c5c-f4d52f6ea611` |
+
+The `18` genuine production rows additionally carried the **challenge** UUID (`d0e42b08`) in their per-row `benchmark_id` field instead of the per-track benchmark UUID. Edition 9 splits the two deployments into `data/frontier.json` (production) and `data/frontier-dev.json` (development), each with a header matching its own rows, and rebuilds the production file from a fresh read-only capture (`2026-12-19`): `129` accepted submissions across the `16` tracks that hold any, `86` of them non-dominated, every row carrying its real per-track `benchmark_id`.
+
+### Production standing after the recapture
+
+All `18` production BKZ uploads remain non-dominated on their tracks. Counting submissions per track:
+
+| Track | Accepted | Non-dominated | Ours on frontier |
+|---|---:|---:|---:|
+| `dim-2` | 13 | 4 | **0** |
+| `dim-4` | 8 | 4 | 1 |
+| `dim-8` | 11 | 6 | 1 |
+| `dim-12` | 9 | 6 | 1 |
+| `dim-16` | 9 | 6 | 1 |
+| `dim-20` | 11 | 8 | 1 |
+| `dim-24` | 10 | 7 | 1 |
+| `dim-28` | 10 | 7 | 1 |
+| `dim-32` | 8 | 6 | 1 |
+| `dim-36` | 11 | 8 | 1 |
+| `dim-64` | 9 | 8 | 2 |
+| `dim-128` | 9 | 7 | 3 |
+| `dim-160` | 4 | 3 | 1 |
+| `dim-192` | 3 | 2 | 1 |
+| `dim-208` | 2 | 2 | 1 |
+| `dim-224` | 2 | 2 | 1 |
+
+`dim-2` is the single exception: `78d22190` (BKZ-4 Blichfeldt restricted from cutoff 4 via `of_le`) was accepted but is **Pareto-dominated** by `e85c0271` on all three objectives simultaneously. See [`78d22190`](../submissions/78d22190.md) for the route-selection lesson and [`e85c0271`](../submissions/e85c0271.md) for the dominating entry.
+
+### Why `dim-2` quality is closed
+
+`gamma` at cutoff 2 is pinned by Hermite's constant, $(4/3)^{1/4} \approx 1.0745699$, and `e85c0271` already certifies a value marginally **below** it by exploiting integrality of the input bases. The apparent gap on the frontier between `W = 20` ($\gamma \approx 431.8$) and `W = 422` ($\gamma \approx 1.0746$) is structural, not unexplored: the two-branch threshold family provably saturates near $\gamma \approx 430.5$, and truncating Gauss reduction early is governed by a $3/4$ per-iteration bound far weaker than the algorithm's actual 15-iteration termination. Full reasoning in [`discrete-hermite-integrality-dim2`](../concepts/discrete-hermite-integrality-dim2.md).
+
+**Standing guidance:** on `dim-2`, treat `gamma` as closed and compete only on `W < 422` or `S < 3872`. Across the challenge, the open ground is the long tail of cutoffs — production exposes `dim-2` through `dim-1024` and only `16` tracks currently hold any accepted submission at all.
