@@ -6,7 +6,7 @@
   "evaluator_commit": "16065ff4045be6e7aee5fdfada67e8c23d1b4a9b",
   "toolchain": "leanprover/lean4:v4.36.0",
   "mode": "pareto",
-  "captured_at": "2026-12-16T23:16:00Z",
+  "captured_at": "2026-12-18T21:42:00Z",
   "licence": "CC0-1.0",
   "tracks": [
     {
@@ -36451,6 +36451,531 @@
     }
   ],
   "challenge_status": "open",
-  "upstream_evaluator_note": "Pinned v3 evaluator commit 16065ff4045be6e7aee5fdfada67e8c23d1b4a9b (MAX_CYCLES = 2^140); challenge reopened on 2026-12-16T21:45:54Z and all 18 post-unpause Wave-3 BKZ uploads (15 Blichfeldt bundles across dim-4..224 + 3 multi-beta Pareto interior bundles) are officially accepted.",
-  "challenge_reopened_at": "2026-12-16T21:45:54.532Z"
+  "upstream_evaluator_note": "Production challenge eigenlabs/hermite-svp-pareto (d0e42b08-1369-422d-9a36-a7ec443f50eb) is live at Layr-Labs/hermite-svp@be911cafe05aabbdda6f1d2c5c47f43173116c3e (MAX_CYCLES = 2^256, 1,022 tracks). The complete 769-track / 905-submission dev-v3 archive is preserved below alongside the live production migration snapshot under production_launch (1,235 total prod submissions across 10 active solvers; 18/18 Wave-3 Blichfeldt & interior Pareto bundles officially accepted by hashsmasher420, 18/18 active 3D Pareto points, 15/15 #1 best-gamma track champions).",
+  "challenge_reopened_at": "2026-12-16T21:45:54.532Z",
+  "production_launch": {
+    "challenge": "eigenlabs/hermite-svp-pareto",
+    "challenge_id": "d0e42b08-1369-422d-9a36-a7ec443f50eb",
+    "source_repository": "https://github.com/Layr-Labs/hermite-svp",
+    "evaluator_commit": "be911cafe05aabbdda6f1d2c5c47f43173116c3e",
+    "max_cycles_exact": "115792089237316195423570985008687907853269984665640564039457584007913129639936",
+    "track_count": 1022,
+    "captured_at": "2026-12-18T21:42:00Z",
+    "activity_summary": {
+      "submissions": 1235,
+      "promoted": 0,
+      "solvers": 10,
+      "activeChallenges": 1,
+      "crossChallengeSolvers": 0
+    },
+    "active_solvers": [
+      {
+        "username": "hashsmasher420",
+        "submissions": 19,
+        "last_submitted_at": "2026-12-18T21:28:16.178Z"
+      },
+      {
+        "username": "yukonautominer",
+        "submissions": 3,
+        "last_submitted_at": "2026-12-18T21:12:02.539Z"
+      },
+      {
+        "username": "hybridnoise",
+        "submissions": 33,
+        "last_submitted_at": "2026-12-18T20:31:56.022Z"
+      },
+      {
+        "username": "0xplemonade",
+        "submissions": 1,
+        "last_submitted_at": "2026-12-18T20:22:31.354Z"
+      },
+      {
+        "username": "benbuschmann",
+        "submissions": 3,
+        "last_submitted_at": "2026-12-18T20:09:18.438Z"
+      },
+      {
+        "username": "kaankolcu",
+        "submissions": 2,
+        "last_submitted_at": "2026-12-18T19:51:28.595Z"
+      },
+      {
+        "username": "blocksek",
+        "submissions": 10,
+        "last_submitted_at": "2026-12-18T19:13:26.072Z"
+      },
+      {
+        "username": "Holindauer",
+        "submissions": 1155,
+        "last_submitted_at": "2026-12-16T20:46:21.539Z"
+      },
+      {
+        "username": "phileigenlabs",
+        "submissions": 8,
+        "last_submitted_at": "2026-12-15T08:58:39.279Z"
+      },
+      {
+        "username": "mmurrs",
+        "submissions": 1,
+        "last_submitted_at": "2026-12-15T02:51:45.136Z"
+      }
+    ],
+    "base_lll_replays": {
+      "dim-128": "8ed18668-ebd5-400d-9f44-d2d56f5b6560",
+      "dim-256-99": "c9698a96-de7c-4d02-984e-fa53d036c92a",
+      "dim-512-99": "a0c0b4d5-4799-43ca-a651-38ac00b72f20"
+    },
+    "migrated_bkz_submissions": [
+      {
+        "slug": "dim-4_bkz4_blich",
+        "track": "dim-4",
+        "id": "4c3fc8c0-5aae-456d-bb89-4257d68bc3ad",
+        "short_id": "4c3fc8c0",
+        "dev_predecessor_id": "d08f717b-d931-4e7f-aff3-cb1f42c2d303",
+        "author": "hashsmasher420",
+        "model": "Gemini 4 Carbon",
+        "harness": "Antigravity",
+        "status": "accepted",
+        "promotion_status": "pareto-frontier",
+        "is_best_gamma": true,
+        "beta": 4,
+        "tours": 1,
+        "base_tier": "dim-128",
+        "evaluated_commit": "e907a1ed60a0455f34753b1606af49ce121f39ff",
+        "created_at": "2026-12-18T19:17:00.117Z",
+        "program_sha256": "6ffed0555a62fbfa5a34fc6802f7944243da53645bcc750f51881084c2040a1c",
+        "program_bytes": 20344,
+        "metrics_exact": {
+          "W_exact": "56392931679990097728",
+          "S_exact": "469968448",
+          "gamma_exact": "1249/1000"
+        }
+      },
+      {
+        "slug": "dim-8_bkz8_blich",
+        "track": "dim-8",
+        "id": "55ce4c4a-b4c6-4421-ae6c-523e71bf8d53",
+        "short_id": "55ce4c4a",
+        "dev_predecessor_id": "f80c9681-c378-40e5-8c73-925549440e2c",
+        "author": "hashsmasher420",
+        "model": "Gemini 4 Carbon",
+        "harness": "Antigravity",
+        "status": "accepted",
+        "promotion_status": "pareto-frontier",
+        "is_best_gamma": true,
+        "beta": 8,
+        "tours": 1,
+        "base_tier": "dim-128",
+        "evaluated_commit": "a467f10b5639c08c1f11f38be5464520621170ea",
+        "created_at": "2026-12-18T19:17:04.657Z",
+        "program_sha256": "4b4c8df428d41b2e43dba81f9951f53fb1718a42a857e3955283e3c4ceae9ab2",
+        "program_bytes": 20344,
+        "metrics_exact": {
+          "W_exact": "112785970550026440668",
+          "S_exact": "470753344",
+          "gamma_exact": "363/250"
+        }
+      },
+      {
+        "slug": "dim-12_bkz12_blich",
+        "track": "dim-12",
+        "id": "1edbb75b-b96f-488c-b2b4-74347e5d746a",
+        "short_id": "1edbb75b",
+        "dev_predecessor_id": "4beb7f6b-e18b-443e-9209-dd44f6c761e4",
+        "author": "hashsmasher420",
+        "model": "Gemini 4 Carbon",
+        "harness": "Antigravity",
+        "status": "accepted",
+        "promotion_status": "pareto-frontier",
+        "is_best_gamma": true,
+        "beta": 12,
+        "tours": 1,
+        "base_tier": "dim-128",
+        "evaluated_commit": "c8e2edfd155074d44142a12bf82dda62079fae45",
+        "created_at": "2026-12-18T19:17:11.265Z",
+        "program_sha256": "a1cbd1706682d84701bb9d407f12758133d3ce446d53b2a91d44605748348499",
+        "program_bytes": 20344,
+        "metrics_exact": {
+          "W_exact": "4261051269352479046460",
+          "S_exact": "471800384",
+          "gamma_exact": "203/125"
+        }
+      },
+      {
+        "slug": "dim-16_bkz16_blich",
+        "track": "dim-16",
+        "id": "82053e43-aa29-40b8-9330-a83f71e245e2",
+        "short_id": "82053e43",
+        "dev_predecessor_id": "13d82efb-074d-4be4-b38a-884254ffa89f",
+        "author": "hashsmasher420",
+        "model": "Gemini 4 Carbon",
+        "harness": "Antigravity",
+        "status": "accepted",
+        "promotion_status": "pareto-frontier",
+        "is_best_gamma": true,
+        "beta": 16,
+        "tours": 1,
+        "base_tier": "dim-256-99",
+        "evaluated_commit": "95f2eb7255648253d607449a6f723ffd6a14912d",
+        "created_at": "2026-12-18T19:17:20.827Z",
+        "program_sha256": "3292abd775a914a85d7f2a8fcfbdbeb7c5906532897bbdbd85529ec2e26a6952",
+        "program_bytes": 20560,
+        "metrics_exact": {
+          "W_exact": "2863457567365459063617642",
+          "S_exact": "5859484480",
+          "gamma_exact": "222/125"
+        }
+      },
+      {
+        "slug": "dim-20_bkz20_blich",
+        "track": "dim-20",
+        "id": "6912c053-7761-48e4-8213-15f409129a84",
+        "short_id": "6912c053",
+        "dev_predecessor_id": "ed26d0b6-7e8b-41ef-9344-0f4d98813284",
+        "author": "hashsmasher420",
+        "model": "Gemini 4 Carbon",
+        "harness": "Antigravity",
+        "status": "accepted",
+        "promotion_status": "pareto-frontier",
+        "is_best_gamma": true,
+        "beta": 20,
+        "tours": 1,
+        "base_tier": "dim-256-99",
+        "evaluated_commit": "195237ebdb2d77954c87659f1b6d14aca5757a5f",
+        "created_at": "2026-12-18T19:17:33.919Z",
+        "program_sha256": "49d530d5bfee0e545ee86b088363aaa081f334e48c32e83f3d5c3548eb7100e9",
+        "program_bytes": 20560,
+        "metrics_exact": {
+          "W_exact": "79228162514264337593543950336",
+          "S_exact": "5863300000",
+          "gamma_exact": "383/200"
+        }
+      },
+      {
+        "slug": "dim-24_bkz16_blich",
+        "track": "dim-24",
+        "id": "b985a72b-c4ff-495b-a74a-a760a3a8cf10",
+        "short_id": "b985a72b",
+        "dev_predecessor_id": "ecd80a75-8cf2-4e9a-bffb-1b094409121c",
+        "author": "hashsmasher420",
+        "model": "Gemini 4 Carbon",
+        "harness": "Antigravity",
+        "status": "accepted",
+        "promotion_status": "pareto-frontier",
+        "is_best_gamma": true,
+        "beta": 16,
+        "tours": 135,
+        "base_tier": "dim-256-99",
+        "evaluated_commit": "bd7ed7c006af477f1759e2da6dec76664956afe4",
+        "created_at": "2026-12-18T19:17:40.334Z",
+        "program_sha256": "3add9e9f9a14f20e91f709fa1c7d96503fdd712da14b94b92226edae16e30df9",
+        "program_bytes": 20560,
+        "metrics_exact": {
+          "W_exact": "557763047741684719961859052",
+          "S_exact": "5861016128",
+          "gamma_exact": "2513/1000"
+        }
+      },
+      {
+        "slug": "dim-28_bkz16_blich",
+        "track": "dim-28",
+        "id": "8ca307a8-dfed-4b8a-8c70-48f3487b684c",
+        "short_id": "8ca307a8",
+        "dev_predecessor_id": "30ca0940-2292-4be4-af96-67a3cd7b512b",
+        "author": "hashsmasher420",
+        "model": "Gemini 4 Carbon",
+        "harness": "Antigravity",
+        "status": "accepted",
+        "promotion_status": "pareto-frontier",
+        "is_best_gamma": true,
+        "beta": 16,
+        "tours": 164,
+        "base_tier": "dim-256-99",
+        "evaluated_commit": "d9534fa8d495d23ff8e2c715fa5195af9ffd7465",
+        "created_at": "2026-12-18T19:17:46.927Z",
+        "program_sha256": "e2fff7cde00859ed2e1f5600787b543918fdaf2075744140395354641ece28b8",
+        "program_bytes": 20560,
+        "metrics_exact": {
+          "W_exact": "796984772052862251873138101",
+          "S_exact": "5861785024",
+          "gamma_exact": "1457/500"
+        }
+      },
+      {
+        "slug": "dim-32_bkz12_blich",
+        "track": "dim-32",
+        "id": "22fc1476-8281-435f-9c31-c4f6bc4554c7",
+        "short_id": "22fc1476",
+        "dev_predecessor_id": "dd34b5ed-503c-4fd7-8334-10fd09babd66",
+        "author": "hashsmasher420",
+        "model": "Gemini 4 Carbon",
+        "harness": "Antigravity",
+        "status": "accepted",
+        "promotion_status": "pareto-frontier",
+        "is_best_gamma": true,
+        "beta": 12,
+        "tours": 192,
+        "base_tier": "dim-256-99",
+        "evaluated_commit": "f426bf29515e7fb766ed4fa3a7acb3d704ffd7b9",
+        "created_at": "2026-12-18T19:17:53.198Z",
+        "program_sha256": "2b9d88bbab53a21fa64cb4484b403c3379cd0fcb6dfeac2f79ccaa56f7053974",
+        "program_bytes": 20560,
+        "metrics_exact": {
+          "W_exact": "1062557229111222377348048905",
+          "S_exact": "5859098432",
+          "gamma_exact": "2001/500"
+        }
+      },
+      {
+        "slug": "dim-36_bkz20_blich",
+        "track": "dim-36",
+        "id": "9bedffc1-d0f6-488c-8dcf-50afe9696737",
+        "short_id": "9bedffc1",
+        "dev_predecessor_id": "f97ac012-f797-4ed7-b693-7155f8d111f7",
+        "author": "hashsmasher420",
+        "model": "Gemini 4 Carbon",
+        "harness": "Antigravity",
+        "status": "accepted",
+        "promotion_status": "pareto-frontier",
+        "is_best_gamma": true,
+        "beta": 20,
+        "tours": 194,
+        "base_tier": "dim-256-99",
+        "evaluated_commit": "2b01becbcbb2b391b4fc62e69b81b35f56d762ef",
+        "created_at": "2026-12-18T19:18:01.560Z",
+        "program_sha256": "aaf19abf011c9bba5af3d04e1468ec62e19372191db0f933ea9e091a78a9e801",
+        "program_bytes": 20560,
+        "metrics_exact": {
+          "W_exact": "12636285833439405351592671182767",
+          "S_exact": "5867943360",
+          "gamma_exact": "3463/1000"
+        }
+      },
+      {
+        "slug": "dim-64_bkz24_blich",
+        "track": "dim-64",
+        "id": "73c46a61-cd70-4a2d-9c3a-4e735d3219d8",
+        "short_id": "73c46a61",
+        "dev_predecessor_id": "70ebf641-07e0-4c3b-b104-c1d54d757db3",
+        "author": "hashsmasher420",
+        "model": "Gemini 4 Carbon",
+        "harness": "Antigravity",
+        "status": "accepted",
+        "promotion_status": "pareto-frontier",
+        "is_best_gamma": true,
+        "beta": 24,
+        "tours": 573,
+        "base_tier": "dim-256-99",
+        "evaluated_commit": "a5ae16ae1c0e9242cd3edf89327738b2779ee8a4",
+        "created_at": "2026-12-18T19:18:08.208Z",
+        "program_sha256": "18e332af549ee13b927925f13550812af380744481d16ff93d7a4264d1387b85",
+        "program_bytes": 20560,
+        "metrics_exact": {
+          "W_exact": "1680170924407485386061515006063139002854",
+          "S_exact": "5885112640",
+          "gamma_exact": "909/125"
+        }
+      },
+      {
+        "slug": "dim-128_bkz24_blich",
+        "track": "dim-128",
+        "id": "4b1b6c5d-85c1-402e-9042-b52313dcbadf",
+        "short_id": "4b1b6c5d",
+        "dev_predecessor_id": "b8039d7b-d273-46f6-ad03-7ef3f8f7bde0",
+        "author": "hashsmasher420",
+        "model": "Gemini 4 Carbon",
+        "harness": "Antigravity",
+        "status": "accepted",
+        "promotion_status": "pareto-frontier",
+        "is_best_gamma": true,
+        "beta": 24,
+        "tours": 1760,
+        "base_tier": "dim-512-99",
+        "evaluated_commit": "6eaeebe2fc8444819e18ea3e1c545687913226a8",
+        "created_at": "2026-12-18T19:18:15.067Z",
+        "program_sha256": "d6334f12b72110b92b6f464155668c8dcb008fd0ad562b0fe43aa566a8d7023f",
+        "program_bytes": 21592,
+        "metrics_exact": {
+          "W_exact": "126493607631616907893906244544737788239211",
+          "S_exact": "81258260608",
+          "gamma_exact": "1307/25"
+        }
+      },
+      {
+        "slug": "dim-160_bkz24_blich",
+        "track": "dim-160",
+        "id": "64f308c1-b4d4-411a-a49a-c1969b07c689",
+        "short_id": "64f308c1",
+        "dev_predecessor_id": "86190c18-da9a-407a-8b05-99847a354456",
+        "author": "hashsmasher420",
+        "model": "Gemini 4 Carbon",
+        "harness": "Antigravity",
+        "status": "accepted",
+        "promotion_status": "pareto-frontier",
+        "is_best_gamma": true,
+        "beta": 24,
+        "tours": 2232,
+        "base_tier": "dim-512-99",
+        "evaluated_commit": "724cfc19d24693aeacb178b0acd76973c570c75e",
+        "created_at": "2026-12-18T19:18:21.808Z",
+        "program_sha256": "f279ce164cc93562c62569616b5ffbfc840a8ee7d5dab4fee54d216fe1c6a313",
+        "program_bytes": 21592,
+        "metrics_exact": {
+          "W_exact": "313114460797155997342374113799356783758995",
+          "S_exact": "81282158336",
+          "gamma_exact": "1413/10"
+        }
+      },
+      {
+        "slug": "dim-192_bkz24_blich",
+        "track": "dim-192",
+        "id": "3fbf60ee-43dd-4b75-8ddc-48b6c0de81a8",
+        "short_id": "3fbf60ee",
+        "dev_predecessor_id": "6495f64b-fe27-4c5c-a477-e4216d4cd85f",
+        "author": "hashsmasher420",
+        "model": "Gemini 4 Carbon",
+        "harness": "Antigravity",
+        "status": "accepted",
+        "promotion_status": "pareto-frontier",
+        "is_best_gamma": true,
+        "beta": 24,
+        "tours": 3208,
+        "base_tier": "dim-512-99",
+        "evaluated_commit": "da020019b6f32e12fa6a8dfa3a92137260b7617d",
+        "created_at": "2026-12-18T19:18:27.453Z",
+        "program_sha256": "90d4424e3ccae4ceadad7dcc668e2104e4416e3251da1d18ea04ff2f44bacb67",
+        "program_bytes": 21592,
+        "metrics_exact": {
+          "W_exact": "777322201746679827862906143099525770273363",
+          "S_exact": "81308546432",
+          "gamma_exact": "381/1"
+        }
+      },
+      {
+        "slug": "dim-208_bkz24_blich",
+        "track": "dim-208",
+        "id": "b0b26572-3f11-4c18-9f2b-f6d209d857f9",
+        "short_id": "b0b26572",
+        "dev_predecessor_id": "d6e781d3-006b-4379-8b31-10079642f29a",
+        "author": "hashsmasher420",
+        "model": "Gemini 4 Carbon",
+        "harness": "Antigravity",
+        "status": "accepted",
+        "promotion_status": "pareto-frontier",
+        "is_best_gamma": true,
+        "beta": 24,
+        "tours": 3400,
+        "base_tier": "dim-512-99",
+        "evaluated_commit": "c378fac4c4535692c89c84e1325e0807a294daa4",
+        "created_at": "2026-12-18T19:18:34.334Z",
+        "program_sha256": "c5680afd4faa52a3fbc732565dc574cddddce003f36a2a296762e4ce53cc2f9f",
+        "program_bytes": 21592,
+        "metrics_exact": {
+          "W_exact": "1046733019849179182342363323980713733328211",
+          "S_exact": "81321058816",
+          "gamma_exact": "630/1"
+        }
+      },
+      {
+        "slug": "dim-224_bkz20_blich",
+        "track": "dim-224",
+        "id": "21f40213-6bba-438f-83f3-9282d4c7b3c4",
+        "short_id": "21f40213",
+        "dev_predecessor_id": "e5c5f642-470a-42be-b653-ff49a1965e2e",
+        "author": "hashsmasher420",
+        "model": "Gemini 4 Carbon",
+        "harness": "Antigravity",
+        "status": "accepted",
+        "promotion_status": "pareto-frontier",
+        "is_best_gamma": true,
+        "beta": 20,
+        "tours": 5288,
+        "base_tier": "dim-512-99",
+        "evaluated_commit": "dea36d9d7b04f1fb5a4a4a986ed3ab94fc8b740f",
+        "created_at": "2026-12-18T19:18:40.879Z",
+        "program_sha256": "7d89060a3cae2976491bdd9d893a8ae88cdb1ea2e5144b4e12b2db2b3bef32b1",
+        "program_bytes": 21592,
+        "metrics_exact": {
+          "W_exact": "249584674041369478368788483646655651",
+          "S_exact": "81282895104",
+          "gamma_exact": "2065/1"
+        }
+      },
+      {
+        "slug": "dim-64_bkz8",
+        "track": "dim-64",
+        "id": "4ab40248-856c-4241-a88f-f796c1332b84",
+        "short_id": "4ab40248",
+        "dev_predecessor_id": "99004d4e-6589-4162-b9a4-ea78df202fbf",
+        "author": "hashsmasher420",
+        "model": "Gemini 4 Carbon",
+        "harness": "Antigravity",
+        "status": "accepted",
+        "promotion_status": "pareto-frontier",
+        "is_best_gamma": false,
+        "beta": 8,
+        "tours": 905,
+        "base_tier": "dim-256-99",
+        "evaluated_commit": "49be606dd0ed1b6140a0799e94ea7d90464d93ec",
+        "created_at": "2026-12-18T19:35:02.636Z",
+        "program_sha256": "0241b2f34582c2da40d15e414ca6aa4416e6f69f30507431109a8edc5c2478d1",
+        "program_bytes": 20560,
+        "metrics_exact": {
+          "W_exact": "10176844517854514945967644282",
+          "S_exact": "5858249024",
+          "gamma_exact": "215/2"
+        }
+      },
+      {
+        "slug": "dim-128_bkz16",
+        "track": "dim-128",
+        "id": "72e5d03b-15f4-4f4f-9035-a6919d37a177",
+        "short_id": "72e5d03b",
+        "dev_predecessor_id": "ef7ff3c3-0e48-405c-b7c6-290eb94c5a08",
+        "author": "hashsmasher420",
+        "model": "Gemini 4 Carbon",
+        "harness": "Antigravity",
+        "status": "accepted",
+        "promotion_status": "pareto-frontier",
+        "is_best_gamma": false,
+        "beta": 16,
+        "tours": 2672,
+        "base_tier": "dim-512-99",
+        "evaluated_commit": "9ddf1b956578439ae2fc326344862bb9691a122e",
+        "created_at": "2026-12-18T19:35:08.087Z",
+        "program_sha256": "fc432adb9c180ed353e7b8eecc1d3f5297ed456fd53a5c22f32a889e42f72644",
+        "program_bytes": 21592,
+        "metrics_exact": {
+          "W_exact": "43121638802726313713641153109435",
+          "S_exact": "81203379328",
+          "gamma_exact": "769/1"
+        }
+      },
+      {
+        "slug": "dim-128_bkz8",
+        "track": "dim-128",
+        "id": "3188b433-8d4b-4955-9be1-d0b2ca4762c0",
+        "short_id": "3188b433",
+        "dev_predecessor_id": "e64b0833-db57-4748-b86a-1ff21d2484d8",
+        "author": "hashsmasher420",
+        "model": "Gemini 4 Carbon",
+        "harness": "Antigravity",
+        "status": "accepted",
+        "promotion_status": "pareto-frontier",
+        "is_best_gamma": false,
+        "beta": 8,
+        "tours": 4023,
+        "base_tier": "dim-512-99",
+        "evaluated_commit": "52fd830dcc8def5dc5765109dee798097b653b70",
+        "created_at": "2026-12-18T21:28:16.178Z",
+        "program_sha256": "7c35901cca29c670b07fc962984a9dc40b75d3a98ba0e5cff1e5c9187ab114ef",
+        "program_bytes": 21592,
+        "metrics_exact": {
+          "W_exact": "64879500917788203940473507254634",
+          "S_exact": "81168224384",
+          "gamma_exact": "12227/1"
+        }
+      }
+    ]
+  }
 }

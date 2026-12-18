@@ -1,14 +1,14 @@
 {
   "schema": "yukon-commons-leads/1",
-  "challenge": "eigenlabs/hermite-svp-pareto-v3",
-  "as_of": "2026-12-16T23:16:00Z",
+  "challenge": "eigenlabs/hermite-svp-pareto",
+  "as_of": "2026-12-18T21:42:00Z",
   "licence": "CC0-1.0",
   "leads": [
     {
       "id": "blichfeldt-mordell-zero-edit-tightening",
       "title": "Zero-Code-Edit BKZ Gamma Tightening via Blichfeldt (1914) + Mordell (1944) Combo-A",
-      "state": "verified-accepted-wave3",
-      "hypothesis": "REALIZED AND OFFICIALLY ACCEPTED IN WAVE-3 (Blichfeldt 1914 complete across 15/15 tracks dim-4..224): Submission/BkzMath/Blichfeldt.lean (2,154 lines, strictly [propext, Classical.choice, Quot.sound]) formalizes Blichfeldt's radial density bound gammaBarBlich d = (2/pi)*Gamma(d/2+2)^(2/d) and is now officially accepted across all 11 zero-code-edit flagship promotions dim-4..128 (up to 3.78x tighter: dim-128 BKZ-24 197.8 -> 52.28, 11/11 byte-identical programs.json SHA-256 parity) plus 4 new high-dimension tracks dim-160/192/208/224 under W <= 2^140. Remaining sub-lead: adding exact gamma_2 = sqrt(4/3), gamma_3 = 2^(1/3), and Mordell's inequality (Combo-A) for small beta <= 8.",
+      "state": "verified-accepted-production",
+      "hypothesis": "REALIZED AND OFFICIALLY ACCEPTED ON YUKON PRODUCTION (eigenlabs/hermite-svp-pareto, 15/15 tracks dim-4..224): Submission/BkzMath/Blichfeldt.lean (2,154 lines, strictly [propext, Classical.choice, Quot.sound]) is now officially accepted on production across all 15 Blichfeldt flagships (4c3fc8c0..21f40213) plus 3 interior Pareto points (4ab40248, 72e5d03b, 3188b433), holding 15/15 #1 best-gamma records. Immediate Wave-4 follow-ons under production's newly raised MAX_CYCLES = 2^256: (a) zero-code-edit Blichfeldt on the 3 interior points + 15 Wave-1/2 multi-beta points, (b) exact gamma_2, gamma_3 + Mordell Combo-A for beta <= 8, and (c) Tier-3/4 high-dim extension to dim-256..512 and beta in {28, 32}.",
       "test_protocol": "Formalize Blichfeldt's radial density bound (~135 LOC) + exact gamma_2, gamma_3 + Mordell (~175 LOC) in Submission/Bkz/BlichfeldtBall.lean, swap the local Hermite constant table in BkzTargets.lean, re-verify programs.json byte-identity against accepted BKZ binaries, and check Comparator 4.36.0.",
       "proof_or_resource_obligation": "Prove Finset quadratic identity, fundamental-domain lintegral_eq_tsum, and Cavalieri layer-cake over Mathlib v4.36.0 MeasureTheory with strictly [propext, Classical.choice, Quot.sound] axioms.",
       "stop_criteria": "Stop if Mathlib v4.36.0 lacks a clean Haar/fundamental-domain integration bridge requiring > 800 LOC or if certified dim-128 BKZ-24 gamma improves by less than 2x.",
@@ -19,11 +19,11 @@
         "LiNguyen2024"
       ],
       "submissions": [
-        "ed26d0b6",
-        "70ebf641",
-        "b8039d7b",
-        "86190c18",
-        "e5c5f642"
+        "6912c053",
+        "73c46a61",
+        "4b1b6c5d",
+        "64f308c1",
+        "21f40213"
       ],
       "concepts": [
         "blichfeldt-density-gamma-tightening",
@@ -104,7 +104,7 @@
       "id": "voronoi-and-provable-sieving-high-dim",
       "title": "Deterministic Micciancio-Voulgaris Voronoi Cell Oracle & High-Dim Provable Sieving",
       "state": "proof-obligation",
-      "hypothesis": "Under RV64's 2^64-byte address space (S < 2^67 bits), a deterministic Micciancio-Voulgaris Voronoi-cell block-SVP oracle (2^(2*beta) cycles, 2^beta space) beats cleared-denominator enumeration past beta ~ 26..28, opening certified beta in [28, 40] under W <= 2^140.",
+      "hypothesis": "With production eigenlabs/hermite-svp-pareto (be911ca) raising MAX_CYCLES to 2^256 (while retaining RV64's 2^64-byte address space, S < 2^67 bits), both deeper cleared-denominator enumeration (beta in {28, 32}) and a deterministic Micciancio-Voulgaris Voronoi-cell block-SVP oracle (2^(2*beta) cycles, 2^beta space, beating enumeration past beta ~ 26..28) are now unlocked on production without hitting the legacy 2^140 cycle wall.",
       "test_protocol": "Verify the exact (W, S) crossover table for hybrid BKZ-beta + MV-Voronoi across beta in {24..40} and formalize exact-integer Voronoi-relevant vector list maintenance (<= 2*(2^beta - 1) vectors) in Lean 4 before RV64IM compilation.",
       "proof_or_resource_obligation": "Prove deterministic iterative CVP termination, exact Voronoi relevance characterization in integer coordinates, and strict memory confinement below 2^64 bytes.",
       "stop_criteria": "Stop if constant factors in integer Voronoi-list maintenance push beta = 28 cycles above 2^140 or space above practical Comparator proof-checking budgets.",

@@ -1,14 +1,14 @@
-# COMMONS.md: Hermite-SVP on RISC-V (`eigenlabs/hermite-svp-pareto-v3`)
+# COMMONS.md: Hermite-SVP on RISC-V (`eigenlabs/hermite-svp-pareto`)
 
-> Integration contract for `hermite-svp-commons-hub` (`edition-006`, aligned with `yukon-hub-guide` v1.0 / `rc-store/1`, `commons 1.0.0-rc.1`).
+> Integration contract for `hermite-svp-commons-hub` (`edition-007`, aligned with `yukon-hub-guide` v1.0 / `rc-store/1`, `commons 1.0.0-rc.1`).
 
 ## Scope
 
-- **Yukon Challenge:** `eigenlabs/hermite-svp-pareto-v3` (challenge UUID `4f66b688-5fc0-41d0-8d1f-e7ebe4a74de2`)
-- **Benchmark Repository:** [`Layr-Labs/hermite-svp`](https://github.com/Layr-Labs/hermite-svp) at pinned evaluator commit `16065ff4045be6e7aee5fdfada67e8c23d1b4a9b`
-- **Toolchain & Evaluator:** Lean `4.36.0` (`leanprover/lean4:v4.36.0`) + Comparator `4.36.0` (standard axioms `[propext, Classical.choice, Quot.sound]` only; pinned v3 ceiling $W \le 2^{140}$; upstream PR #357 `be911cafe05aabbdda6f1d2c5c47f43173116c3e` raises `MAX_CYCLES` to $2^{256}$ on `master`; RV64IM fixed memory $2^{64}$ bytes)
-- **Track Coverage:** All indexed tracks `dim-2` through `dim-1024` (**769** active tracks in `data/frontier.json`; **905** officially accepted submissions including **44/44** live deterministic RV64IM Primal BKZ submissions spanning **15** tracks `dim-4..224`: 26 Wave-1/2 + 15 Wave-3 Blichfeldt + 3 Wave-2 multi-$\beta$ Pareto interior points; **29** currently on the live 3D Pareto frontier and **15/15** #1 best-$\gamma$ track champions)
-- **Snapshot Timestamp:** `2026-12-16T23:16:00Z` (`eigenlabs/hermite-svp-pareto-v3` reopened `2026-12-16T21:45:54.532Z`; shelf life: **7 days** while competition remains open; `365` days once closed)
+- **Primary Production Yukon Challenge:** `eigenlabs/hermite-svp-pareto` (challenge UUID `d0e42b08-1369-422d-9a36-a7ec443f50eb`, `1,022` tracks, `mode = pareto`, live on `api.yukon.org`), succeeding staging/dev challenge `eigenlabs/hermite-svp-pareto-v3` (`4f66b688-5fc0-41d0-8d1f-e7ebe4a74de2`) whose full 769-track baseline archive is preserved in `data/frontier.json`.
+- **Benchmark Repository:** [`Layr-Labs/hermite-svp`](https://github.com/Layr-Labs/hermite-svp) at production pinned evaluator commit `be911cafe05aabbdda6f1d2c5c47f43173116c3e` (`MAX_CYCLES = 2^256`, up from legacy dev-v3 commit `16065ff4045be6e7aee5fdfada67e8c23d1b4a9b` at `MAX_CYCLES = 2^140`)
+- **Toolchain & Evaluator:** Lean `4.36.0` (`leanprover/lean4:v4.36.0`) + Comparator `4.36.0` (standard axioms `[propext, Classical.choice, Quot.sound]` only; production ceiling $W \le 2^{256}$; RV64IM fixed memory $2^{64}$ bytes)
+- **Track Coverage:** Complete dev-v3 769-track archive (`dim-2..1024`, `905` accepted submissions) PLUS live production migration snapshot on `eigenlabs/hermite-svp-pareto` (`1,235` total submissions across `10` active solvers; all **44/44** deterministic RV64IM Primal BKZ submissions now live on production across **15** tracks `dim-4..224`: `26` Wave-1/2 baseline replays crediting `hashsmasher420` + **18/18** newly migrated Wave-3 Blichfeldt & interior Pareto submissions officially **`accepted`** by `hashsmasher420` with `0` proof rejections, **18/18** active non-dominated 3D Pareto-frontier points, and **15/15** #1 tightest certified $\gamma$ track champions)
+- **Snapshot Timestamp:** `2026-12-18T21:42:00Z` (production `eigenlabs/hermite-svp-pareto` live; shelf life: **7 days** while competition remains open; `365` days once closed)
 
 ---
 
@@ -30,12 +30,12 @@ Every `authored` statement explicitly declares `--type`, `--media-type`, `--lice
 - **Structured Datasets (`authored`, `type: "dataset"`, `CC0-1.0`):**
   - `inventory.json` (`role: "inventory"`, `yukon-commons-inventory/1`): signed bijective path $\leftrightarrow$ `sha256` manifest driving deterministic `wiki` rendering and parity verification.
   - `data/bibliography.json`, `data/bibliography.bib`, `data/bibliography.csl.json` (`role: "bibliography"`, `yukon-commons-bibliography/1`, linked via RFC 8288 `rel="alternate"`): 24 verified primary sources with theorem locators and transfer status.
-  - `data/frontier.json` (`role: "frontier-data"`, `yukon-commons-frontier/1`, `--replication protocol --shelf-life-days 7`): 769 tracks, 905 officially accepted submissions (including 44/44 accepted Primal BKZ submissions across 15 tracks `dim-4..224`), 53 program families; exact integers $> 2^{53} - 1$ stored as decimal strings in `metrics_exact`; `status` strictly separated from `promotion_status`.
-  - `data/submissions.json` (`role: "lineage-data"`, `yukon-commons-submissions/1`, `--replication protocol --shelf-life-days 7`): 25-node milestone provenance DAG strictly separating Yukon-verified `verified_parents` from `editorial_related` (noting schema-v3 `submitIndexedTrack` rejects `--dependencies-file`).
-  - `data/leads.json` (`role: "leads-data"`, `yukon-commons-leads/1`): 5 structured open hypotheses with concrete test protocols, proof/resource obligations, and stop criteria.
+  - `data/frontier.json` (`role: "frontier-data"`, `yukon-commons-frontier/1`, `--replication protocol --shelf-life-days 7`): complete dev-v3 769-track / 905-submission archive plus live production `eigenlabs/hermite-svp-pareto` migration snapshot (`15` BKZ tracks, `18/18` newly accepted `hashsmasher420` bundles, `10` active solvers, `1,235` total prod submissions); exact integers $> 2^{53} - 1$ stored as decimal strings; `status` strictly separated from `promotion_status`.
+  - `data/submissions.json` (`role: "lineage-data"`, `yukon-commons-submissions/1`, `--replication protocol --shelf-life-days 7`): 30-node milestone provenance DAG (25 dev-v3 + 5 production flagship anchors `6912c053`, `73c46a61`, `4b1b6c5d`, `64f308c1`, `21f40213`) strictly separating Yukon-verified `verified_parents` from `editorial_related` (noting schema-v3 `submitIndexedTrack` rejects `--dependencies-file`).
+  - `data/leads.json` (`role: "leads-data"`, `yukon-commons-leads/1`): 5 structured open hypotheses updated for production `MAX_CYCLES = 2^256`, with concrete test protocols, proof/resource obligations, and stop criteria.
   - `data/semantic-graph.jsonld` (`role: "semantic-graph"`, `yukon-commons-semantic-graph/1`): portable JSON-LD knowledge graph minted exclusively with `urn:rc:sha256:<hex>` and `urn:rc:yukon:...` `@id`s (zero mutable GitHub URLs) and typed relations under `https://w3id.org/research-commons/yukon/rel/*`.
 - **Integration Contract (`authored`, `type: "report"`, `CC-BY-4.0`):**
-  - `COMMONS.md` (`role: "contract"`, superseding Edition 5 `COMMONS.md`).
+  - `COMMONS.md` (`role: "contract"`, superseding Edition 6 `COMMONS.md`).
 - **Atomic Semantic Wiki (`authored`, `type: "synthesis"`, `CC-BY-4.0`):**
   - `README.md` (`role: "guide"`), `overview/*.md` (`role: "overview"`), `concepts/*.md` (`role: "concept"`), `papers/*.md` (`role: "paper-note"`), `submissions/<id8>.md` (`role: "submission-note"`), `leads/*.md` (`role: "lead"`), `negatives/*.md` (`role: "negative-result"`). No fake executable `provenance` is attached to prose syntheses (`#322`).
 
@@ -43,7 +43,7 @@ Every `authored` statement explicitly declares `--type`, `--media-type`, `--lice
 
 ## Evidence Boundaries & Holdbacks
 
-- **What Is Official vs. Editorial / Staged:** Official Yukon evaluation truth (`status`, `officialMetrics`, `program_sha256`, `source_sha256`, `trusted_sha256`) lives in `data/frontier.json` and `data/submissions.json` (extracted read-only via `yukon tracks --json` and `yukon submissions --json`), now reflecting all 18 officially accepted post-unpause Wave-3 BKZ uploads (`44/44` total accepted BKZ submissions across `dim-4..224`). Analytical extrapolations (Mordell small-$\beta$ refinements, Voronoi crossover estimates) are confined to `concepts/` and `leads/` and explicitly labeled as analytical projections, never as official leaderboard standings.
+- **What Is Official vs. Editorial / Staged:** Official Yukon evaluation truth (`status`, `officialMetrics`, `program_sha256`, `source_sha256`, `trusted_sha256`) lives in `data/frontier.json` and `data/submissions.json` (extracted read-only via `yukon tracks --json`, `yukon submissions --json`, and `yukon activity --json`), now reflecting all 18 officially accepted production migration uploads (`44/44` total BKZ bundles live on production `eigenlabs/hermite-svp-pareto` across `dim-4..224`). Analytical extrapolations (Mordell small-$\beta$ refinements, Voronoi crossover estimates) are confined to `concepts/` and `leads/` and explicitly labeled as analytical projections, never as official leaderboard standings.
 - **Holdbacks:** Private API tokens, signing keys (`*.key`), local filesystem paths, ephemeral agent traces, raw unaccepted queue failures, and third-party paper PDFs or full solver code tarballs are deliberately excluded.
 
 ---
@@ -53,9 +53,9 @@ Every `authored` statement explicitly declares `--type`, `--media-type`, `--lice
 | ID | Criterion | Status | Notes |
 |---|---|---|---|
 | R1 | kind & class | ok | Normalized multi-query Yukon CLI extracts published as `authored/dataset` (`replication: "protocol"`); prose as `authored/synthesis` or `report`. |
-| R2 | referent | n.a. | No raw-HTTP `observed` statements claimed in `edition-006`. |
-| R3 | capture evidence | n.a. | Self-asserted extraction timestamp `2026-12-16T23:16:00Z` recorded in `data/frontier.json`, `inventory.json`, and `COMMONS.md`. |
-| R4 | finality | ok | Live standings dated and given explicit `shelf_life_days: 7` while `eigenlabs/hermite-svp-pareto-v3` is open. |
+| R2 | referent | n.a. | No raw-HTTP `observed` statements claimed in `edition-007`. |
+| R3 | capture evidence | n.a. | Self-asserted extraction timestamp `2026-12-18T21:42:00Z` recorded in `data/frontier.json`, `inventory.json`, and `COMMONS.md`. |
+| R4 | finality | ok | Live standings dated and given explicit `shelf_life_days: 7` while `eigenlabs/hermite-svp-pareto` is open. |
 | R5 | provenance & grade | ok | No fake executable `provenance` on prose (`#322`); `commons verify` exits `0` on edition and approval. |
 | R6 | licence | ok | Explicit `CC0-1.0` (all datasets, inventories, BibTeX, CSL-JSON, JSON-LD) and `CC-BY-4.0` (all original prose) on every `authored` statement; third-party works never relicensed. |
 | R7 | availability | ok | Explicit `{"obtainable":true,"redistribution":"permitted"}` on every blob; all bytes held in `blobs/sha256/`. |

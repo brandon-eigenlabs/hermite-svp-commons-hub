@@ -121,4 +121,33 @@ After `eigenlabs/hermite-svp-pareto-v3` reopened at `2026-12-16T21:45:54Z` (at p
 - **11/11 zero-code-edit flagship promotions (`dim-4..128`, all `accepted`):** Byte-identical `programs.json` (`11/11` SHA-256 parity) and identical `(W, S)` with strictly tighter $\gamma$ — reaching **`1.915`** on `dim-20` BKZ-20 (`ed26d0b6`), **`7.272`** on `dim-64` BKZ-24 (`70ebf641`, **1.96×** tighter), and **`52.28`** on `dim-128` BKZ-24 (`b8039d7b`, **3.78×** tighter than `197.8` and **271.4×** tighter than `dim-128` LLL `14,188`).
 - **4/4 new high-dimension tracks (`dim-160..224`, Tier-3 `dim-512-99`, all `accepted`):** `dim-160` BKZ-24 (`86190c18`, $\gamma = 1413/10 = 141.3$), `dim-192` BKZ-24 (`6495f64b`, $\gamma = 381$), `dim-208` BKZ-24 (`d6e781d3`, $\gamma = 630`), and `dim-224` BKZ-20 (`e5c5f642`, $\gamma = 2065$).
 
+---
+
+## 5. Production Launch & Migration (`eigenlabs/hermite-svp-pareto`, `be911ca`, `MAX_CYCLES = 2^256`)
+
+On `2026-12-18`, the challenge launched on Yukon production as **`eigenlabs/hermite-svp-pareto`** (`challengeId = d0e42b08-1369-422d-9a36-a7ec443f50eb`, `sourceRef = be911cafe05aabbdda6f1d2c5c47f43173116c3e`, `MAX_CYCLES = 2^256`, `1,022` tracks; live snapshot `2026-12-18T21:42:00Z`: `1,235` total submissions across `10` active solvers). All `26` Wave-1/2 Minkowski BKZ bundles were replayed onto production by `Holindauer` as baselines crediting `hashsmasher420`, and all **18/18** remaining bundles (**15** Wave-3 Blichfeldt flagships `dim-4..224` + **3** Wave-2 interior Pareto points) were migrated verbatim and officially **`accepted`** under `hashsmasher420` (`0` proof rejections, **18/18** active non-dominated 3D Pareto points, and **15/15** #1 tightest certified $\gamma$ track champions):
+
+| Track | Bundle | Prod UUID (prefix) | Dev v3 UUID (prefix) | Prod Eval Commit | $\beta$ | $T$ | Exact $\gamma$ | `programs.json` SHA-256 | Prod Standing |
+|---|---|---|---|---|---:|---:|---:|---|---|
+| `dim-4` | `dim-4_bkz4_blich` | `4c3fc8c0` | `d08f717b` | `e907a1ed60` | `4` | `1` | `1249/1000` (`1.249`) | `6ffed0555a62` | **#1 $\gamma$ + Pareto** |
+| `dim-8` | `dim-8_bkz8_blich` | `55ce4c4a` | `f80c9681` | `a467f10b56` | `8` | `1` | `363/250` (`1.452`) | `4b4c8df428d4` | **#1 $\gamma$ + Pareto** |
+| `dim-12` | `dim-12_bkz12_blich` | `1edbb75b` | `4beb7f6b` | `c8e2edfd15` | `12` | `1` | `203/125` (`1.624`) | `a1cbd1706682` | **#1 $\gamma$ + Pareto** |
+| `dim-16` | `dim-16_bkz16_blich` | `82053e43` | `13d82efb` | `95f2eb7255` | `16` | `1` | `222/125` (`1.776`) | `3292abd775a9` | **#1 $\gamma$ + Pareto** |
+| `dim-20` | `dim-20_bkz20_blich` | `6912c053` | `ed26d0b6` | `195237ebdb` | `20` | `1` | `383/200` (`1.915`) | `49d530d5bfee` | **#1 $\gamma$ + Pareto** |
+| `dim-24` | `dim-24_bkz16_blich` | `b985a72b` | `ecd80a75` | `bd7ed7c006` | `16` | `135` | `2513/1000` (`2.513`) | `3add9e9f9a14` | **#1 $\gamma$ + Pareto** |
+| `dim-28` | `dim-28_bkz16_blich` | `8ca307a8` | `30ca0940` | `d9534fa8d4` | `16` | `164` | `1457/500` (`2.914`) | `e2fff7cde008` | **#1 $\gamma$ + Pareto** |
+| `dim-32` | `dim-32_bkz12_blich` | `22fc1476` | `dd34b5ed` | `f426bf2951` | `12` | `192` | `2001/500` (`4.002`) | `2b9d88bbab53` | **#1 $\gamma$ + Pareto** |
+| `dim-36` | `dim-36_bkz20_blich` | `9bedffc1` | `f97ac012` | `2b01becbcb` | `20` | `194` | `3463/1000` (`3.463`) | `aaf19abf011c` | **#1 $\gamma$ + Pareto** |
+| `dim-64` | `dim-64_bkz24_blich` | `73c46a61` | `70ebf641` | `a5ae16ae1c` | `24` | `573` | `909/125` (`7.272`) | `18e332af549e` | **#1 $\gamma$ + Pareto** |
+| `dim-64` | `dim-64_bkz8` | `4ab40248` | `99004d4e` | `49be606dd0` | `8` | `905` | `215/2` (`107.500`) | `0241b2f34582` | **Pareto interior** |
+| `dim-128` | `dim-128_bkz24_blich` | `4b1b6c5d` | `b8039d7b` | `6eaeebe2fc` | `24` | `1760` | `1307/25` (`52.280`) | `d6334f12b721` | **#1 $\gamma$ + Pareto** |
+| `dim-128` | `dim-128_bkz16` | `72e5d03b` | `ef7ff3c3` | `9ddf1b9565` | `16` | `2672` | `769/1` (`769.000`) | `fc432adb9c18` | **Pareto interior** |
+| `dim-128` | `dim-128_bkz8` | `3188b433` | `e64b0833` | `52fd830dcc` | `8` | `4023` | `12227/1` (`12227.0`) | `7c35901cca29` | **Pareto interior** |
+| `dim-160` | `dim-160_bkz24_blich` | `64f308c1` | `86190c18` | `724cfc19d2` | `24` | `2232` | `1413/10` (`141.300`) | `f279ce164cc9` | **#1 $\gamma$ + Pareto** |
+| `dim-192` | `dim-192_bkz24_blich` | `3fbf60ee` | `6495f64b` | `da020019b6` | `24` | `3481` | `381/1` (`381.000`) | `90d4424e3cca` | **#1 $\gamma$ + Pareto** |
+| `dim-208` | `dim-208_bkz24_blich` | `b0b26572` | `d6e781d3` | `c378fac4c4` | `24` | `4087` | `630/1` (`630.000`) | `c5680afd4faa` | **#1 $\gamma$ + Pareto** |
+| `dim-224` | `dim-224_bkz20_blich` | `21f40213` | `e5c5f642` | `dea36d9d7b` | `20` | `5288` | `2065/1` (`2065.000`) | `7d89060a3cae` | **#1 $\gamma$ + Pareto** |
+
+*(Production base LLL engine baselines replayed by `Holindauer`: `dim-128` `8ed18668`, `dim-256-99` `c9698a96`, `dim-512-99` `a0c0b4d5`. Raising `MAX_CYCLES` to $2^{256}$ on `be911ca` immediately unlocks Wave-4: `dim-256..512`, $\beta \in \{28, 32\}$, zero-edit Blichfeldt on interior points, Mordell `Combo-A`, and dynamic cycle pricing.)*
+
 See individual flagship case studies: [`2550007c`](../submissions/2550007c.md) (`dim-4` BKZ-4), [`5763171b`](../submissions/5763171b.md) (`dim-20` BKZ-20), [`86febdac`](../submissions/86febdac.md) (`dim-36` BKZ-20), [`00154f15`](../submissions/00154f15.md) (`dim-64` BKZ-24), and [`65fd9ee6`](../submissions/65fd9ee6.md) (`dim-128` BKZ-24).
