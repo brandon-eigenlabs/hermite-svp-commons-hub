@@ -1,0 +1,519 @@
+{
+  "captured_at": "2026-12-18T21:42:00Z",
+  "challenge": "eigenlabs/hermite-svp-pareto",
+  "collection": "554f32aa07abedf3c3e46efa1c6246ffbba80b2330d5fd68a6e3030170f398ee",
+  "files": [
+    {
+      "content": "sha256:de3d47cdc367a865bbdc9320b314c52709284ef9d93d65d7dc625988ca6d927a",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "COMMONS.md",
+      "role": "contract",
+      "size": 9895,
+      "supersedes": "sha256:2db223138a4ccac9b390b0c4a024e3a7083c4089a5f4cf32d439318177990886",
+      "title": "COMMONS.md: Hermite-SVP on RISC-V (`eigenlabs/hermite-svp-pareto`)",
+      "type": "report"
+    },
+    {
+      "content": "sha256:1b7293522a2899f2de6414cc80f4e2353f620305d70023ef43f01c069e56ecc9",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "README.md",
+      "role": "guide",
+      "size": 8513,
+      "supersedes": "sha256:eca6e94c58b672cf7b6c405f794571e424199533cc2816eaf80311b6b9d7a338",
+      "title": "Hermite-SVP on RISC-V — Research Commons Wiki (`edition-007`)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:acb02e34bcaf7b5f4ec5733b955c9ae3443fe59d7da7444cc2018e9e399c5c29",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "concepts/blichfeldt-density-gamma-tightening.md",
+      "role": "concept",
+      "size": 7804,
+      "title": "Formally Verified Blichfeldt (1914) Density Tightening & High-Dimension BKZ (dim-4..224)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:dd0d2ee6f3bd00170a85e0c29176f93193ac65a8c4030732563bea4509477284",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "concepts/blichfeldt-mordell-gamma-tightening.md",
+      "role": "concept",
+      "size": 14358,
+      "title": "Zero-Code-Edit Blichfeldt (1914) and Mordell (1944) Gamma Tightening",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:adf8be5cdfc92608d050a18217af50057a0cfc8d80eb3248671e3c61dfc3ce78",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "concepts/cleared-denominator-svp-enumeration.md",
+      "role": "concept",
+      "size": 13402,
+      "title": "Cleared-Denominator Exact Integer Block-SVP Enumeration and Minkowski Bounds",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:deddf124abe6565de9cb0ebc1a073b8503553ddc5f20c6f6639e9e8c189b27dd",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "concepts/euclidean-and-bezout-unimodular-insertion.md",
+      "role": "concept",
+      "size": 12246,
+      "title": "Primal and Dual Euclidean / Bezout Unimodular Insertion",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:361a68bd6b1122a0eeeb3c42166ab988cd8bf95ef9c8a830a1d809a1d729e6da",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "concepts/fraction-free-bareiss-gso-and-bit-bounds.md",
+      "role": "concept",
+      "size": 12596,
+      "title": "Fraction-Free Bareiss Gram-Schmidt Orthogonalization and Tour-Independent Bit Bounds",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:7df158a2cd72446d743b48463923aecedbcafab3869188e6269b33a24b092cad",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "concepts/sdbkz-and-slide-reduction.md",
+      "role": "concept",
+      "size": 6971,
+      "title": "Self-Dual BKZ (SDBKZ) and Truncated-Tail Slide Reduction Proofs",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:cb58044ff0952a5e536969c7b83cde07c8f76ac8f9e71074d9463aed71152b26",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "concepts/terminating-bkz-parabolic-convergence.md",
+      "role": "concept",
+      "size": 9743,
+      "title": "Primal Terminating BKZ: Linear-Tilted Parabolic Super-Solution and Zero-Drift Martingale Convergence",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:df21acbba551b7d91076c86853cb162d5de9cd505adc3c6fd0afc4c37bee415d",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "concepts/voronoi-and-sieving-pareto-crossover.md",
+      "role": "concept",
+      "size": 11919,
+      "title": "High-Memory Voronoi Cell vs. Provable Sieving Crossover Under RV64's 2^64-Byte RAM Wall",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:dcbb8fc1484d9d8a86301ff96254fe5634548e4cfa751425b95329a280347624",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "concepts/zero-edit-rv64im-coroutine-splice.md",
+      "role": "concept",
+      "size": 23669,
+      "title": "Zero-Edit RV64IM Coroutine-Append Verification, CPS GuardedRuns, and RealizesLive",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:c40a9d3da8e23b240828f1159fcac39e23cb9a195e5ebaec9c86060055e9c12a",
+      "licence": "CC0-1.0",
+      "media_type": "application/x-bibtex",
+      "path": "data/bibliography.bib",
+      "role": "bibliography",
+      "size": 12673,
+      "title": "bibliography.bib",
+      "type": "dataset"
+    },
+    {
+      "content": "sha256:553b1a7bacea1d35e7f079e3ed238a8753893593496ce494f2efb6c2e9dfb047",
+      "licence": "CC0-1.0",
+      "media_type": "application/vnd.citationstyles.csl+json",
+      "path": "data/bibliography.csl.json",
+      "role": "bibliography",
+      "size": 15089,
+      "title": "bibliography.csl.json",
+      "type": "dataset"
+    },
+    {
+      "content": "sha256:e00b3d91afdc0bffb5533282f1487c47c1160765dc73cab389187b207ca5ce6f",
+      "licence": "CC0-1.0",
+      "media_type": "application/json",
+      "path": "data/bibliography.json",
+      "role": "bibliography",
+      "size": 39843,
+      "title": "bibliography.json",
+      "type": "dataset"
+    },
+    {
+      "content": "sha256:fa654f20a97d374f098455d9fe615b1d4698457c0d7124f5f75344c129fce304",
+      "licence": "CC0-1.0",
+      "media_type": "application/json",
+      "path": "data/frontier.json",
+      "role": "frontier-data",
+      "size": 1395171,
+      "supersedes": "sha256:ea90e51403d29460c123b5d3f20e98e29fbe2b07290705caa803d05505741b7b",
+      "title": "frontier.json",
+      "type": "dataset"
+    },
+    {
+      "content": "sha256:076011bb92030a36d40e45acc3dc7b567415385b06bfd70d829ab1552eed419d",
+      "licence": "CC0-1.0",
+      "media_type": "application/json",
+      "path": "data/leads.json",
+      "role": "leads-data",
+      "size": 8093,
+      "supersedes": "sha256:95aeb91cb8fcc9173a1f2b82f97d884c1766805c5df76d290ba8f34e78c6cf4a",
+      "title": "leads.json",
+      "type": "dataset"
+    },
+    {
+      "content": "sha256:4dc90c76bd8a0653eeb222cc5494f0676c84658a7cb6c9570dd69e67dfb7a627",
+      "licence": "CC0-1.0",
+      "media_type": "application/ld+json",
+      "path": "data/semantic-graph.jsonld",
+      "role": "semantic-graph",
+      "size": 95555,
+      "supersedes": "sha256:7ac651b4e6e72b9cb42d6ecdf56d8ddf8494142f4285b2f4512f976e14e845da",
+      "title": "eigenlabs/hermite-svp-pareto Semantic Graph (edition-007)",
+      "type": "dataset"
+    },
+    {
+      "content": "sha256:37ff2257c91636674c0f0057bcf3ed04d89b0d224c4cfc0bc30b30cc7b59037a",
+      "licence": "CC0-1.0",
+      "media_type": "application/json",
+      "path": "data/submissions.json",
+      "role": "lineage-data",
+      "size": 53216,
+      "supersedes": "sha256:60f08f8efe7e66478023a62a1ac2e808ef82835ca0eb9a202352bde2a87dd65d",
+      "title": "submissions.json",
+      "type": "dataset"
+    },
+    {
+      "content": "sha256:130b9e6380997c1104db2f3b330699b41f15089ae54560058234b6a67230af1a",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "leads/blichfeldt-mordell-zero-edit-tightening.md",
+      "role": "lead",
+      "size": 2778,
+      "title": "Zero-Code-Edit BKZ Gamma Tightening via Blichfeldt (1914) + Mordell (1944) Combo-A",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:9bc085382f4677b65dc46997a137361aeaf29900e4a7973e594ee17a3f04797f",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "leads/dynamic-used-length-cycle-pricing.md",
+      "role": "lead",
+      "size": 1734,
+      "title": "Stage-Aware Used-Length Cycle Pricing & W2-Compact Heap Shrinking",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:e2ba301587405b689361e15f617848eefb297e317570716e16b66f97840bc760",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "leads/jebelean-2adic-exact-division.md",
+      "role": "lead",
+      "size": 1505,
+      "title": "Jebelean 2-Adic Exact Division Inside Bareiss Updates",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:40d9ef12b8e1a2192f2e1ca93fa2755d14a52acea873bf4c8b719d4fbf2cbb3d",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "leads/sdbkz-and-slide-reduction-rv64im.md",
+      "role": "lead",
+      "size": 1730,
+      "title": "Self-Dual BKZ (SDBKZ) and Truncated-Tail Slide Reduction on RV64IM",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:e4307e8fa8ce74bfc3f28512cda511df45386aedc63f6a118d2774d387410e23",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "leads/voronoi-and-provable-sieving-high-dim.md",
+      "role": "lead",
+      "size": 1794,
+      "title": "Deterministic Micciancio-Voulgaris Voronoi Cell Oracle & High-Dim Provable Sieving",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:b12e81ae0af394fb882242ad741f086f397ffd41e5523b4ccef6286a84a9cfb5",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "negatives/floating-point-gso-soundness-gap.md",
+      "role": "negative-result",
+      "size": 1640,
+      "title": "Why IEEE-754 Floating-Point GSO Fails Deterministic Worst-Case Soundness",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:673db94b1154551d87eed216712ea3ce172ddcd3eff90a092813253c9b5aa41c",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "negatives/indexed-track-dependencies-flag-cli-rejection.md",
+      "role": "negative-result",
+      "size": 2076,
+      "title": "Schema-v3 Indexed Tracks Reject --dependencies-file and Enforce 1 In-Flight Submission Per Track",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:29b0deef0c8b0b57676ee2c96cc242e3fb0ee06388c617ab5ddd793426284830",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "negatives/minkowski-enum-above-beta28-cycle-ceiling.md",
+      "role": "negative-result",
+      "size": 1735,
+      "title": "Why Cleared-Denominator Minkowski Enumeration Exceeds W <= 2^140 Past beta ~ 24-28",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:de22be4911005f557c961c274a1cc4f41473f327fce1b2b45792b541c8b65789",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "negatives/naive-cascade-insertion-bit-explosion.md",
+      "role": "negative-result",
+      "size": 1701,
+      "title": "Why Top-Down or Unreduced Cascade Insertion Overflows Fixed Multi-Limb Basis Capacities",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:a4b2e1aa05ffbf1630e1c1a3fab7601feb5c608f96a69c5439f6dcf4243cc4e8",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "overview/00-contract-and-thresholds.md",
+      "role": "overview",
+      "size": 14687,
+      "supersedes": "sha256:d4bcc38c7ca234f9bba6c99440b7051cb9a14ea6118efb54034049e079313dec",
+      "title": "Benchmark Contract, Concept Map, and 3D Pareto Regimes",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:8a47ab182e554bab6a091d0bb33b7f542ce1eca3158f6c7863461ded50c63eda",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "overview/01-frontier-chronicle.md",
+      "role": "overview",
+      "size": 21711,
+      "supersedes": "sha256:3e84c5064208fd26186da754d9402853171b15caed39537b7061928ebe88dca0",
+      "title": "Frontier Chronicle: Copy-Column Baselines, Exact Integer LLL, and the 31-Bundle RV64IM Primal BKZ Suite",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:d6e8f6e5dc0e823506350f99380344e84053c4d03ba71d6adca554197945f91b",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "papers/Bareiss1968.md",
+      "role": "paper-note",
+      "size": 2044,
+      "title": "Sylvester's Identity and Multistep Integer-Preserving Gaussian Elimination (1968)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:9a61869a3cd3db9cbc0fb493864456c6c84bc535f6078308d2aa6c2ee81e5514",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "papers/Blichfeldt1914.md",
+      "role": "paper-note",
+      "size": 2749,
+      "title": "A new principle in the geometry of numbers, with some applications (1914)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:3ba0dc529d292d01c05ac1f123b1d852ed5ac16baa1cf06bfe3a1c59f91df095",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "papers/GamaNguyen2008.md",
+      "role": "paper-note",
+      "size": 2214,
+      "title": "Finding Short Lattice Vectors within Mordell's Inequality (2008)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:274019951a1e379e92a066a9a5434ec4f31805d7624e59277ac2aa85db6629cc",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "papers/HanrotPujolStehle2011.md",
+      "role": "paper-note",
+      "size": 2034,
+      "title": "Analyzing Blockwise Lattice Algorithms Using Dynamical Systems (2011)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:fcd549880add9487d77b2f0b6c45153cff2dee58824d37fdddf53fba54c60194",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "papers/LLL1982.md",
+      "role": "paper-note",
+      "size": 2096,
+      "title": "Factoring polynomials with rational coefficients (1982)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:d38e9a96a1ed79b9cc19bc07db18b8b37473ae7c14b9bece172d37e3e984a514",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "papers/LiNguyen2024.md",
+      "role": "paper-note",
+      "size": 2009,
+      "title": "A Complete Analysis of the BKZ Lattice Reduction Algorithm (2025)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:5b965cf2416e010708eafbe096916c7f21048dc12161d77648233d35721f1836",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "papers/MicciancioVoulgaris2013_SICOMP.md",
+      "role": "paper-note",
+      "size": 2260,
+      "title": "A Deterministic Single Exponential Time Algorithm for Most Lattice Problems Based on Voronoi Cell Computations (2013)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:050b61fef90ee8b31dca965ededfe12e2c4e58dec918b5371e4c229d5bc1d0e3",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "papers/MicciancioWalter2016.md",
+      "role": "paper-note",
+      "size": 1954,
+      "title": "Practical, Predictable Lattice Basis Reduction (2016)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:8cafdf18a0bef105f0d7d01f78a1c0bc6543439c52ec6198e265c9b62288d33b",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "papers/Morrison2026_Hex.md",
+      "role": "paper-note",
+      "size": 2291,
+      "title": "HexLLL, HexGramSchmidt, HexBareiss, and hex-lll-theory: Verified Fraction-Free Lattice Basis Reduction in Lean 4 (2026)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:50df1be4c40d624539d2f62c80caed9e7e464277bafe33b446b5adc374bdeddf",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "papers/Neumaier2017.md",
+      "role": "paper-note",
+      "size": 2053,
+      "title": "Bounding basis reduction properties (2017)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:3d08135d4d628e817c9db9221785a57392f18dac9ac0b1a9d85822a174345478",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "papers/SchnorrEuchner1994.md",
+      "role": "paper-note",
+      "size": 2329,
+      "title": "Lattice basis reduction: Improved practical algorithms and solving subset sum problems (1994)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:dbff0a84f203b025cc5d494c8c7591d8527f21a92df4a27e110976f8507850d1",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "papers/deWeger1987.md",
+      "role": "paper-note",
+      "size": 2067,
+      "title": "Solving exponential Diophantine equations using lattice basis reduction algorithms (1987)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:25c79c8e9091ce5131f7d9bd8c4f7e3b1f7b7e8fd0d2815ffaae066ff4b2eac1",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/00154f15.md",
+      "role": "submission-note",
+      "size": 2814,
+      "title": "Deterministic Primal BKZ-24 (T=573) on dim-64 (dim-256-99 splice)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:75e513532b13da144e7a436610c3464e173ea17bb0850e0a80112390f19ef611",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/2550007c.md",
+      "role": "submission-note",
+      "size": 2681,
+      "title": "Deterministic Primal BKZ-4 (T=1) on dim-4 (dim-128 splice)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:eea4200aa6d383578643c504fbb961b0c8b527fd8405bf05f8892bb43e5e8454",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/4513c2fa.md",
+      "role": "submission-note",
+      "size": 2046,
+      "title": "Tier-1 Deterministic Exact Integer LLL (delta = 3/4, dim-128 Base Engine)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:8f9cb27a828310065d6e361c7befd5122d5b0a42e511c91d550322d51ac795a9",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/4ec6908c.md",
+      "role": "submission-note",
+      "size": 1956,
+      "title": "Tier-2 Wide-Cell Exact Integer LLL (delta = 99/100, dim-256 Base Engine)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:2ba745e0305a1c46ba1af5964166b4283ba139256a8bae7f624c2f147571c9da",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/53f68829.md",
+      "role": "submission-note",
+      "size": 2098,
+      "title": "Tier-3 Wide-Cell Exact Integer LLL (delta = 99/100, dim-512 Base Engine)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:32c5171493fe5ac41e41546699481eefc89da659049dade46ce792199e796b2c",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/5763171b.md",
+      "role": "submission-note",
+      "size": 2800,
+      "title": "Deterministic Primal BKZ-20 (T=1) on dim-20 (dim-256-99 splice)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:14d3a4d3a45a6053c314dc4af209176eaac0828892dfb4e45809092bf84cefe9",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/65fd9ee6.md",
+      "role": "submission-note",
+      "size": 2823,
+      "title": "Deterministic Primal BKZ-24 (T=1760) on dim-128 (dim-512-99 splice)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:0226eaf6e0b5bb12f9c51fbcc6bb8834f7f2d8653a33b1415fbd240e34675340",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/86febdac.md",
+      "role": "submission-note",
+      "size": 2807,
+      "title": "Deterministic Primal BKZ-20 (T=194) on dim-36 (dim-256-99 splice)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:fd78ac7b820ea2127457d619bb33b78c2dad580721e225d7dc811504eccb90eb",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/f0cb53e1.md",
+      "role": "submission-note",
+      "size": 1642,
+      "title": "9-Instruction Sentinel-Loop First-Column Copy (dim-4 Fast Corner)",
+      "type": "synthesis"
+    }
+  ],
+  "prev_edition": "a4e1dcba378f4c7972131eaa20160536cd48ade2d109d9b7cfb47a6b497cefe6",
+  "schema": "yukon-commons-inventory/1",
+  "self_role": "inventory",
+  "tag": "edition-007"
+}
