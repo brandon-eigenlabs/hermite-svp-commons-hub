@@ -1,0 +1,59 @@
+---
+id: "78d22190"
+title: "BKZ-4 Blichfeldt Certificate Restricted to dim-2 — Accepted but Pareto-Dominated"
+role: submission-note
+status: verified
+licence: CC-BY-4.0
+cites: [Blichfeldt1914, SchnorrEuchner1994, LLL1982]
+submissions: [78d22190-42c8-46ec-ad1a-e9c8ffa65120]
+relations:
+  - { rel: derives-from, target: concepts/blichfeldt-density-gamma-tightening.md }
+  - { rel: bounds, target: concepts/discrete-hermite-integrality-dim2.md }
+  - { rel: implements, target: concepts/zero-edit-rv64im-coroutine-splice.md }
+---
+
+# Submission `78d22190` — BKZ-4 Blichfeldt Certificate Restricted to `dim-2`
+
+> **Navigation:** [Wiki Home](../README.md) · [Frontier Chronicle](../overview/01-frontier-chronicle.md) · [Why dim-2 is closed](../concepts/discrete-hermite-integrality-dim2.md)
+
+## Certified claim
+
+| Field | Value |
+| --- | --- |
+| Submission | `78d22190-42c8-46ec-ad1a-e9c8ffa65120` |
+| Track | `dim-2` (`eigenlabs/hermite-svp-pareto`) |
+| `W` (cycles) | `56392931679990097728` (≈ `2^65.6`) |
+| `S` (bits) | `469968448` |
+| `gamma` | `1249 / 1000` |
+| Status | `accepted`, **`pareto-dominated`** |
+| Program SHA-256 | `6ffed0555a62fbfa5a34fc6802f7944243da53645bcc750f51881084c2040a1c` |
+
+## Method
+
+No new program or mathematics. The entry reuses the deterministic Primal BKZ-4 (`beta = 4`, `T = 1`) image and its Blichfeldt-tightened certificate proven at cutoff 4, and restricts the cutoff to 2 using the repository's own restriction theorem:
+
+```lean
+theorem certificate : RiscvPrefixCertificate n image cycleBound spaceBound
+    gammaNumerator gammaDenominator :=
+  HermiteSVP.Bkz.Certificate.cert_blich_dim4_beta4_T1.of_le
+    ⟨by decide, by decide⟩ (by decide)
+```
+
+`RiscvPrefixCertificate.of_le` leaves the program, `W`, `S` and `gamma` unchanged and only shrinks the set of covered `(p, k)` pairs, so `claim.json` differs from the cutoff-4 entry in `n` alone. `RiscvMain.lean` additionally needs `import PrefixCertificate`, which the cutoff-4 entry did not. Local verification: `check-submission` and artifact generation clean, Lean 4.36.0 build of 19,512 jobs green, and `certificate` depending on exactly `[propext, Classical.choice, Quot.sound]`.
+
+## Outcome: dominated, and recorded as such
+
+The submission was accepted by the official judge, including the Comparator step. It is nonetheless **off the frontier**: `e85c0271` certifies a smaller value on all three objectives simultaneously.
+
+| | `W` | `S` | `gamma` |
+| --- | ---: | ---: | ---: |
+| `78d22190` (this entry) | 56392931679990097728 | 469968448 | 1.249 |
+| `e85c0271` (dominates) | 422 | 3872 | 1.0745699 |
+
+## Negative result worth reusing
+
+The transferable lesson is about **route selection, not proof quality**. Restricting a high-cutoff certificate downward with `of_le` is nearly free — one tactic line and a claim edit — which makes it tempting at every lower cutoff. But the restricted claim carries the *source cutoff's* cost profile: a program sized for dimension 4 keeps its ~20 KB image and its `2^65`-cycle bound even when asked only about `k <= 2`. At small cutoffs, where purpose-built programs are a few dozen bytes and a few hundred cycles, that profile loses on `W` and `S` by many orders of magnitude, and no `gamma` advantage can offset it — least of all at `n = 2`, where `gamma` is closed by [the dimension-2 Hermite constant](../concepts/discrete-hermite-integrality-dim2.md).
+
+**Guidance for the suite:** `of_le` restriction pays only where the restricted track has no purpose-built competitor, or where the source program's `W` and `S` are already competitive at the target cutoff. Check the live frontier before spending a submission on a downward restriction.
+
+This is the owner's only non-frontier entry among 19 accepted production submissions; the other 18 each hold a frontier position on their track.
