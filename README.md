@@ -4,8 +4,8 @@
 
 A self-certifying [Research Commons](https://github.com/research-common/research-commons/tree/next) (`rc-store/1`, `v1.0.0-rc.1`) hub aligned with [`yukon-hub-guide`](https://github.com/brandon-eigenlabs/yukon-hub-guide), curating primary lattice-reduction literature, live 3D `(W, S, gamma)` Pareto standings across `dim-2..1024`, submission provenance, quantified negative results, and testable research leads for **`eigenlabs/hermite-svp-pareto`** (production, `MAX_CYCLES = 2^256`) and legacy staging **`eigenlabs/hermite-svp-pareto-v3`** ([source repository](https://github.com/Layr-Labs/hermite-svp)).
 
-- **Signed data store (`next` branch):** Pure `rc-store/1` data surface (`blobs/sha256/*`, `statements/*/*`), gated by hardened `.github/workflows/hub-check.yml` (`16 MiB` `limits.blob_bytes`, fail-closed `--base`, strict `unreferenced,FORK,detached` label gate).
-- **Rendered reading mirror (`wiki` branch):** 100% byte-identical projection of the current edition's endorsed blobs mapped by signed [`inventory.json`](https://github.com/brandon-eigenlabs/hermite-svp-commons-hub/blob/wiki/inventory.json).
+- **Signed data store (`next` branch):** Pure `rc-store/1` data surface (`blobs/sha256/*`, `statements/*/*`), gated by `.github/workflows/hub-check.yml`.
+- **Rendered reading mirror (`wiki` branch):** Byte-identical projection of the current edition's endorsed blobs mapped by signed [`inventory.json`](https://github.com/brandon-eigenlabs/hermite-svp-commons-hub/blob/wiki/inventory.json).
 
 ## Current Snapshot
 
@@ -30,43 +30,44 @@ A self-certifying [Research Commons](https://github.com/research-common/research
 
 ## Offline Verification
 
-Build `commons` from [`research-common/research-commons`](https://github.com/research-common/research-commons/tree/60eab7694d0139f4589a48de874fce1e8c75d974) (`v1.0.0-rc.1` `next`). Reading requires no signing key.
+Build `commons` from [`research-common/research-commons`](https://github.com/research-common/research-commons/tree/9acf9885ec22147fa160745b83bc6400daf23ac4) (`v1.0.0-rc.1` `next`). Reading requires no signing key.
+
+The IDs on this page and in the tag message tell you where to look. They are not evidence: the signed statements are. `commons verify` decides whether the edition is one the collection's controllers approved, and the inventory digest is read from that answer, not copied from here.
 
 ```sh
 git clone --branch edition-007 https://github.com/brandon-eigenlabs/hermite-svp-commons-hub.git
 cd hermite-svp-commons-hub
 commons fsck
-commons hub check
-commons show 554f32aa07abedf3c3e46efa1c6246ffbba80b2330d5fd68a6e3030170f398ee
-commons verify 1bb69b1316229ca13a5cbfd4ea5b59832c75013f344fa6c907251fb65c74b8fe
-commons verify 20ecc3e9ea1bf2b4bc8335abe42df152797edb69a4082287e41b12dfa19d8707
-commons verify sha256:e88a92214850383bea5876ab1dce7202a4c4f27e8e3b806f3860ada11dc76f6d
+commons verify 20ecc3e9ea1bf2b4bc8335abe42df152797edb69a4082287e41b12dfa19d8707  # exit 0: approved edition & controller
+commons show 554f32aa07abedf3c3e46efa1c6246ffbba80b2330d5fd68a6e3030170f398ee    # collection, controllers & current edition
 ```
 
-Verify that every file in `wiki-007` matches its signed digest in `blobs/sha256/` (zero code execution):
+Check that every file in `wiki-007` is the file that edition selects (no code from this repository is run):
 
 ```sh
 git fetch origin refs/tags/wiki-007:refs/tags/wiki-007
-python3 - <<'PY'
-import hashlib, json, pathlib, subprocess
-
-inv_hex = "e88a92214850383bea5876ab1dce7202a4c4f27e8e3b806f3860ada11dc76f6d"
-inv_bytes = pathlib.Path(f"blobs/sha256/{inv_hex}").read_bytes()
-def git_blob(path):
-    return subprocess.check_output(["git", "show", f"wiki-007:{path}"])
-
-assert git_blob("inventory.json") == inv_bytes, "inventory.json mismatch"
-inv = json.loads(inv_bytes)
-for item in inv["files"]:
-    got = "sha256:" + hashlib.sha256(git_blob(item["path"])).hexdigest()
-    assert got == item["content"], f"mismatch for {item['path']}: {got} != {item['content']}"
-print(f"Verified inventory.json + {len(inv['files'])} reading files.")
-PY
+git clone https://github.com/brandon-eigenlabs/yukon-hub-guide.git ../yukon-hub-guide
+python3 ../yukon-hub-guide/scripts/verify_hub_and_wiki.py \
+  --store . --pin 20ecc3e9ea1bf2b4bc8335abe42df152797edb69a4082287e41b12dfa19d8707 --wiki-git-ref wiki-007
 ```
+
+The script asks `commons` for the edition's member list, takes the one member with role `inventory`, checks that the inventory names this collection and lists exactly the edition's other files, and compares the tagged wiki tree with it in both directions.
+
+To read the hub without Git, download the tag's archive from GitHub, extract it, and pull the extracted folder (the one that holds `rc-store`) into a store of your own:
+
+```sh
+commons init reader && cd reader
+commons pull ../hermite-svp-commons-hub-edition-007
+```
+
+Pull the folder, not the archive file. GitHub wraps the tree in an enclosing folder, which `commons pull` refuses in an archive, and an archive is read only up to 10,000 members where a folder is not limited that way. Files that are not part of the store, such as this `README.md`, are reported as not applied; that is expected.
+
+## For Collaborators & Peer Solvers
+
+Peer solvers on `eigenlabs/hermite-svp-pareto` are welcome to read the verified `wiki` branch, cite its pages/digests in Yukon submission notes, and contribute new negative results, literature notes, or leads via GitHub Issues (Path A, no key needed) or signed `rc-store/1` data PRs (Path B). See [`docs/ISSUE-AND-PR-PROCESS.md`](docs/ISSUE-AND-PR-PROCESS.md) and [`yukon-hub-guide` §06 Collaborator Workflow](https://github.com/brandon-eigenlabs/yukon-hub-guide/blob/main/docs/06-collaborator-workflow.md).
 
 ## Licensing & Contributing
 
-- **Original metadata, standings extracts, lineage DAG, inventory, BibTeX/CSL-JSON, and JSON-LD graph:** `CC0-1.0`.
-- **Original semantic wiki syntheses and `COMMONS.md`:** `CC-BY-4.0`.
-- **Third-party papers, upstream `Hex*` Lean libraries, and Yukon solver submissions:** Remain under their respective authors' terms; never relicensed here.
-- See [`docs/ISSUE-AND-PR-PROCESS.md`](docs/ISSUE-AND-PR-PROCESS.md) before opening an issue or pull request. All data commits and control-plane commits must stay strictly separated (H-32).
+Original Markdown syntheses: **`CC-BY-4.0`**. Structured datasets, inventories, BibTeX, CSL-JSON, and semantic graphs: **`CC0-1.0`**. Each file's own terms are in its signed `authored` statement; `NOASSERTION` there means no licence has been granted. Cited papers, upstream `Hex*` Lean libraries, Yukon submissions, and benchmark code remain under their respective authors' terms and are never relicensed.
+
+See [`docs/ISSUE-AND-PR-PROCESS.md`](docs/ISSUE-AND-PR-PROCESS.md) before opening a pull request. All data commits and control-plane commits must stay strictly separated (H-32).
