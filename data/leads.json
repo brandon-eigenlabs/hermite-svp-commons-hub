@@ -1,13 +1,13 @@
 {
   "schema": "yukon-commons-leads/1",
   "challenge": "eigenlabs/hermite-svp-pareto",
-  "as_of": "2026-12-18T21:42:00Z",
+  "as_of": "2026-12-18",
   "licence": "CC0-1.0",
   "leads": [
     {
       "id": "blichfeldt-mordell-zero-edit-tightening",
       "title": "Zero-Code-Edit BKZ Gamma Tightening via Blichfeldt (1914) + Mordell (1944) Combo-A",
-      "state": "verified-accepted-production",
+      "state": "benchmark-ready",
       "hypothesis": "REALIZED AND OFFICIALLY ACCEPTED ON YUKON PRODUCTION (eigenlabs/hermite-svp-pareto, 15/15 tracks dim-4..224): Submission/BkzMath/Blichfeldt.lean (2,154 lines, strictly [propext, Classical.choice, Quot.sound]) is now officially accepted on production across all 15 Blichfeldt flagships (4c3fc8c0..21f40213) plus 3 interior Pareto points (4ab40248, 72e5d03b, 3188b433), holding 15/15 #1 best-gamma records. Immediate Wave-4 follow-ons under production's newly raised MAX_CYCLES = 2^256: (a) zero-code-edit Blichfeldt on the 3 interior points + 15 Wave-1/2 multi-beta points, (b) exact gamma_2, gamma_3 + Mordell Combo-A for beta <= 8, and (c) Tier-3/4 high-dim extension to dim-256..512 and beta in {28, 32}.",
       "test_protocol": "Formalize Blichfeldt's radial density bound (~135 LOC) + exact gamma_2, gamma_3 + Mordell (~175 LOC) in Submission/Bkz/BlichfeldtBall.lean, swap the local Hermite constant table in BkzTargets.lean, re-verify programs.json byte-identity against accepted BKZ binaries, and check Comparator 4.36.0.",
       "proof_or_resource_obligation": "Prove Finset quadratic identity, fundamental-domain lintegral_eq_tsum, and Cavalieri layer-cake over Mathlib v4.36.0 MeasureTheory with strictly [propext, Classical.choice, Quot.sound] axioms.",

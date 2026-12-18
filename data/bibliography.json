@@ -1,7 +1,7 @@
 {
   "schema": "yukon-commons-bibliography/1",
   "challenge": "eigenlabs/hermite-svp-pareto-v3",
-  "as_of": "2026-12-15T23:11:11Z",
+  "as_of": "2026-12-18",
   "licence": "CC0-1.0",
   "rights_notice": "Original bibliographic metadata, theorem locators, and transfer-status annotations are dedicated under CC0-1.0. Cited papers, preprints, and upstream software remain under their respective authors' copyrights and licences and are never relicensed here.",
   "domains": [
@@ -91,14 +91,14 @@
           "claim": "Using radial weight rho(y) = max(0, 1 - 2*||y||^2 / lambda_1^2), proves gamma_d <= (2/pi) * Gamma(d/2 + 2)^(2/d) ~ d/(pi*e) \u2014 asymptotically 2x tighter than Minkowski's L2-ball bound (4/pi) * Gamma(d/2 + 1)^(2/d)"
         }
       ],
-      "transfer_status": "verified-in-submission",
+      "transfer_status": "deployed",
       "concepts": [
         "blichfeldt-density-gamma-tightening",
         "blichfeldt-mordell-gamma-tightening"
       ],
-      "relevance": "Formally verified in Lean 4.36.0 (Submission/BkzMath/Blichfeldt.lean, 2,154 lines, strictly [propext, Classical.choice, Quot.sound]) via ZSpan.setFinite_inter, IsAddFundamentalDomain.lintegral_eq_tsum, and Mathlib layer-cake integration. Drives 11 zero-code-edit flagship gamma tightenings across dim-4..128 (up to 3.78x on dim-128 BKZ-24: 197.8 -> 52.28 with byte-identical programs.json) and certifies 4 new high-dimension tracks dim-160, dim-192, dim-208, and dim-224 within W <= 2^140 (all 15 Wave-3 bundles locally verified & staged).",
-      "limitations": "All 15 Wave-3 Blichfeldt bundles passed local Lean 4.36.0 + RV64IM verification and are staged pending eigenlabs/hermite-svp-pareto-v3 unpause after upstream PR #357 (MAX_CYCLES = 2^256). Small dimensions 2 <= d <= 6 can be tightened slightly further by adding exact gamma_2, gamma_3 + Mordell's inequality (Combo-A).",
-      "verified_at": "2026-12-15"
+      "relevance": "Formally verified in Lean 4.36.0 (Submission/BkzMath/Blichfeldt.lean, 2,154 lines, strictly [propext, Classical.choice, Quot.sound]) via ZSpan.setFinite_inter, IsAddFundamentalDomain.lintegral_eq_tsum, and Mathlib layer-cake integration. Drives 11 zero-code-edit flagship gamma tightenings across dim-4..128 (up to 3.78x on dim-128 BKZ-24: 197.8 -> 52.28 with byte-identical programs.json) and certifies 4 high-dimension tracks dim-160, dim-192, dim-208, and dim-224 (all 15 Blichfeldt flagships + 3 interior Pareto points officially accepted on Yukon production eigenlabs/hermite-svp-pareto).",
+      "limitations": "Officially deployed and accepted across all 15 BKZ tracks (dim-4..224) on production eigenlabs/hermite-svp-pareto (MAX_CYCLES = 2^256). Small dimensions 2 <= d <= 6 can be tightened slightly further by adding exact gamma_2, gamma_3 + Mordell's inequality (Combo-A).",
+      "verified_at": "2026-12-18"
     },
     {
       "id": "Mordell1944",

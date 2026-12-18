@@ -1,28 +1,28 @@
 {
-  "captured_at": "2026-12-18T21:42:00Z",
+  "captured_at": "2026-12-18T22:15:00Z",
   "challenge": "eigenlabs/hermite-svp-pareto",
   "collection": "554f32aa07abedf3c3e46efa1c6246ffbba80b2330d5fd68a6e3030170f398ee",
   "files": [
     {
-      "content": "sha256:de3d47cdc367a865bbdc9320b314c52709284ef9d93d65d7dc625988ca6d927a",
+      "content": "sha256:58525ab271b20fba9f3d08803d5dd196fd5d551bd2fffeec2bcc7617b6059a71",
       "licence": "CC-BY-4.0",
       "media_type": "text/markdown",
       "path": "COMMONS.md",
       "role": "contract",
-      "size": 9895,
-      "supersedes": "sha256:2db223138a4ccac9b390b0c4a024e3a7083c4089a5f4cf32d439318177990886",
+      "size": 10831,
+      "supersedes": "sha256:de3d47cdc367a865bbdc9320b314c52709284ef9d93d65d7dc625988ca6d927a",
       "title": "COMMONS.md: Hermite-SVP on RISC-V (`eigenlabs/hermite-svp-pareto`)",
       "type": "report"
     },
     {
-      "content": "sha256:1b7293522a2899f2de6414cc80f4e2353f620305d70023ef43f01c069e56ecc9",
+      "content": "sha256:4f1a66fb746379d421eea6af4c3f7104cc990fbd94819ccfbd30d9bb168710bf",
       "licence": "CC-BY-4.0",
       "media_type": "text/markdown",
       "path": "README.md",
       "role": "guide",
-      "size": 8513,
-      "supersedes": "sha256:eca6e94c58b672cf7b6c405f794571e424199533cc2816eaf80311b6b9d7a338",
-      "title": "Hermite-SVP on RISC-V — Research Commons Wiki (`edition-007`)",
+      "size": 8635,
+      "supersedes": "sha256:1b7293522a2899f2de6414cc80f4e2353f620305d70023ef43f01c069e56ecc9",
+      "title": "Hermite-SVP on RISC-V — Research Commons Wiki (`edition-008`)",
       "type": "synthesis"
     },
     {
@@ -136,46 +136,47 @@
       "type": "dataset"
     },
     {
-      "content": "sha256:e00b3d91afdc0bffb5533282f1487c47c1160765dc73cab389187b207ca5ce6f",
+      "content": "sha256:fe53dce9566a19f6b71044d78c083c7425ac2ef12ab68f96c23d473c61d12534",
       "licence": "CC0-1.0",
       "media_type": "application/json",
       "path": "data/bibliography.json",
       "role": "bibliography",
-      "size": 39843,
+      "size": 39821,
+      "supersedes": "sha256:e00b3d91afdc0bffb5533282f1487c47c1160765dc73cab389187b207ca5ce6f",
       "title": "bibliography.json",
       "type": "dataset"
     },
     {
-      "content": "sha256:fa654f20a97d374f098455d9fe615b1d4698457c0d7124f5f75344c129fce304",
+      "content": "sha256:7d5a6f876f4aa492b198dba5b3fb92d7adbde9099efde1371688ca8c22373743",
       "licence": "CC0-1.0",
       "media_type": "application/json",
       "path": "data/frontier.json",
       "role": "frontier-data",
-      "size": 1395171,
-      "supersedes": "sha256:ea90e51403d29460c123b5d3f20e98e29fbe2b07290705caa803d05505741b7b",
+      "size": 1395469,
+      "supersedes": "sha256:fa654f20a97d374f098455d9fe615b1d4698457c0d7124f5f75344c129fce304",
       "title": "frontier.json",
       "type": "dataset"
     },
     {
-      "content": "sha256:076011bb92030a36d40e45acc3dc7b567415385b06bfd70d829ab1552eed419d",
+      "content": "sha256:4df6d11b4499e14a8c48a89a9bc7dd95e81eca293a01ba3b7d140ad1e6f5fed5",
       "licence": "CC0-1.0",
       "media_type": "application/json",
       "path": "data/leads.json",
       "role": "leads-data",
-      "size": 8093,
-      "supersedes": "sha256:95aeb91cb8fcc9173a1f2b82f97d884c1766805c5df76d290ba8f34e78c6cf4a",
+      "size": 8070,
+      "supersedes": "sha256:076011bb92030a36d40e45acc3dc7b567415385b06bfd70d829ab1552eed419d",
       "title": "leads.json",
       "type": "dataset"
     },
     {
-      "content": "sha256:4dc90c76bd8a0653eeb222cc5494f0676c84658a7cb6c9570dd69e67dfb7a627",
+      "content": "sha256:17d181d559736ddea9149ea79efbe96545c167fca1f267056c01b25bfbe53aca",
       "licence": "CC0-1.0",
       "media_type": "application/ld+json",
       "path": "data/semantic-graph.jsonld",
       "role": "semantic-graph",
       "size": 95555,
-      "supersedes": "sha256:7ac651b4e6e72b9cb42d6ecdf56d8ddf8494142f4285b2f4512f976e14e845da",
-      "title": "eigenlabs/hermite-svp-pareto Semantic Graph (edition-007)",
+      "supersedes": "sha256:4dc90c76bd8a0653eeb222cc5494f0676c84658a7cb6c9570dd69e67dfb7a627",
+      "title": "eigenlabs/hermite-svp-pareto Semantic Graph (edition-008)",
       "type": "dataset"
     },
     {
@@ -185,7 +186,6 @@
       "path": "data/submissions.json",
       "role": "lineage-data",
       "size": 53216,
-      "supersedes": "sha256:60f08f8efe7e66478023a62a1ac2e808ef82835ca0eb9a202352bde2a87dd65d",
       "title": "submissions.json",
       "type": "dataset"
     },
@@ -286,7 +286,6 @@
       "path": "overview/00-contract-and-thresholds.md",
       "role": "overview",
       "size": 14687,
-      "supersedes": "sha256:d4bcc38c7ca234f9bba6c99440b7051cb9a14ea6118efb54034049e079313dec",
       "title": "Benchmark Contract, Concept Map, and 3D Pareto Regimes",
       "type": "synthesis"
     },
@@ -297,7 +296,6 @@
       "path": "overview/01-frontier-chronicle.md",
       "role": "overview",
       "size": 21711,
-      "supersedes": "sha256:3e84c5064208fd26186da754d9402853171b15caed39537b7061928ebe88dca0",
       "title": "Frontier Chronicle: Copy-Column Baselines, Exact Integer LLL, and the 31-Bundle RV64IM Primal BKZ Suite",
       "type": "synthesis"
     },
@@ -512,8 +510,8 @@
       "type": "synthesis"
     }
   ],
-  "prev_edition": "a4e1dcba378f4c7972131eaa20160536cd48ade2d109d9b7cfb47a6b497cefe6",
+  "prev_edition": "1bb69b1316229ca13a5cbfd4ea5b59832c75013f344fa6c907251fb65c74b8fe",
   "schema": "yukon-commons-inventory/1",
   "self_role": "inventory",
-  "tag": "edition-007"
+  "tag": "edition-008"
 }

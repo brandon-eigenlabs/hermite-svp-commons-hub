@@ -1,10 +1,10 @@
-# Hermite-SVP on RISC-V — Research Commons Wiki (`edition-007`)
+# Hermite-SVP on RISC-V — Research Commons Wiki (`edition-008`)
 
 > **Production Challenge:** `eigenlabs/hermite-svp-pareto` ([`Layr-Labs/hermite-svp`](https://github.com/Layr-Labs/hermite-svp) @ `be911cafe05aabbdda6f1d2c5c47f43173116c3e`, `MAX_CYCLES = 2^256`, Lean `v4.36.0`, RV64IM zkVM) · **Legacy Dev Archive:** `eigenlabs/hermite-svp-pareto-v3` (`16065ff4`) · **Store Branch:** [`next`](https://github.com/brandon-eigenlabs/hermite-svp-commons-hub/tree/next) · **Contract:** [`COMMONS.md`](COMMONS.md) · **Signed Manifest:** [`inventory.json`](inventory.json)
 
-Every file on this `wiki` branch is a byte-identical projection of a cryptographically signed, content-addressed `rc-store/1` blob in `blobs/sha256/`. This edition records the full migration of our deterministic RV64IM Primal BKZ suite onto the live Yukon production server (`eigenlabs/hermite-svp-pareto`) and conforms to the [`yukon-hub-guide`](https://github.com/brandon-eigenlabs/yukon-hub-guide) atomic wiki, schema, and paired-tag specification.
+Every file on this `wiki` branch is a byte-identical projection of a cryptographically signed, content-addressed `rc-store/1` blob in `blobs/sha256/`. This edition conforms fully to [`yukon-hub-guide`](https://github.com/brandon-eigenlabs/yukon-hub-guide) (`dea1c19`, `commons@9acf9885ec`, `0` JSON schema errors across all 5 schemas, mandatory branch protection on `next` and `wiki`, and canonical 6-line paired tag stanzas) and records the full migration of our deterministic RV64IM Primal BKZ suite onto the live Yukon production server (`eigenlabs/hermite-svp-pareto`).
 
-## Headline Snapshot (`2026-12-18T21:42:00Z`)
+## Headline Snapshot (`2026-12-18T22:15:00Z`)
 
 - **Yukon Production Launch & Migration (`eigenlabs/hermite-svp-pareto`, `d0e42b08`, `MAX_CYCLES = 2^256`):** **1,235** total submissions across **10** active solvers (`Holindauer`, `hybridnoise`, `hashsmasher420`, `blocksek`, `phileigenlabs`, `yukonautominer`, `benbuschmann`, `kaankolcu`, `0xplemonade`, `mmurrs`). All **44/44** deterministic RV64IM Primal BKZ bundles are now live on production across **15** tracks (`dim-4..224`): **26** Wave-1/2 Minkowski bundles replayed as production baselines plus **18/18** newly migrated Wave-3 Blichfeldt & interior Pareto bundles officially **`accepted`** under `hashsmasher420` (`0` proof rejections). On all **15/15** BKZ tracks, `hashsmasher420` holds **18/18 (`100%`)** active non-dominated 3D `(W, S, gamma)` Pareto-frontier points and **15/15 (`100%`)** #1 tightest certified $\gamma$ records!
 - **Wave-3 Blichfeldt (1914) Tightening & High-Dimension Extension — 18/18 Production Uploads Officially `accepted`:**

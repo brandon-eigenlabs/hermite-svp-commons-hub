@@ -1,6 +1,6 @@
 # COMMONS.md: Hermite-SVP on RISC-V (`eigenlabs/hermite-svp-pareto`)
 
-> Integration contract for `hermite-svp-commons-hub` (`edition-007`, aligned with `yukon-hub-guide` v1.0 / `rc-store/1`, `commons 1.0.0-rc.1`).
+> Integration contract for `hermite-svp-commons-hub` (`edition-008`, aligned with `yukon-hub-guide` @ `dea1c19` / `rc-store/1`, `commons 1.0.0-rc.1` @ `9acf9885ec22147fa160745b83bc6400daf23ac4`).
 
 ## Scope
 
@@ -8,7 +8,7 @@
 - **Benchmark Repository:** [`Layr-Labs/hermite-svp`](https://github.com/Layr-Labs/hermite-svp) at production pinned evaluator commit `be911cafe05aabbdda6f1d2c5c47f43173116c3e` (`MAX_CYCLES = 2^256`, up from legacy dev-v3 commit `16065ff4045be6e7aee5fdfada67e8c23d1b4a9b` at `MAX_CYCLES = 2^140`)
 - **Toolchain & Evaluator:** Lean `4.36.0` (`leanprover/lean4:v4.36.0`) + Comparator `4.36.0` (standard axioms `[propext, Classical.choice, Quot.sound]` only; production ceiling $W \le 2^{256}$; RV64IM fixed memory $2^{64}$ bytes)
 - **Track Coverage:** Complete dev-v3 769-track archive (`dim-2..1024`, `905` accepted submissions) PLUS live production migration snapshot on `eigenlabs/hermite-svp-pareto` (`1,235` total submissions across `10` active solvers; all **44/44** deterministic RV64IM Primal BKZ submissions now live on production across **15** tracks `dim-4..224`: `26` Wave-1/2 baseline replays crediting `hashsmasher420` + **18/18** newly migrated Wave-3 Blichfeldt & interior Pareto submissions officially **`accepted`** by `hashsmasher420` with `0` proof rejections, **18/18** active non-dominated 3D Pareto-frontier points, and **15/15** #1 tightest certified $\gamma$ track champions)
-- **Snapshot Timestamp:** `2026-12-18T21:42:00Z` (production `eigenlabs/hermite-svp-pareto` live; shelf life: **7 days** while competition remains open; `365` days once closed)
+- **Snapshot Timestamp:** `2026-12-18T22:15:00Z` (production `eigenlabs/hermite-svp-pareto` live; shelf life: **7 days** while competition remains open; `365` days once closed)
 
 ---
 
@@ -16,7 +16,9 @@
 
 - **Signing Tier:** **Tier 1 (Isolated Per-Hub Bare Key, `rc/1`)**.
   - Operational signer: `ed25519:5aab9d16504b9e5214adc659d868fefd70eeaefb557a59fa58dcd2ab24de71f2`, generated and stored strictly outside all Git repositories (`0600` inside `0700` key directory) and never shared with any other Research Commons hub (preventing cross-clone `FORK`s `H-25`, sibling-rule revocations, and `detached`/`unavailable` cross-hub contamination).
-  - Per `KNOWN-LIMITS L-21`, collection `554f32aa07abedf3c3e46efa1c6246ffbba80b2330d5fd68a6e3030170f398ee` (created at `seq: 29` with bare-key `rc/1` control) cannot be migrated in-place to `rc/2` typed-controller delegation via the CLI; therefore `edition-004` maintains cryptographic continuity on `554f32aa07abedf3c3e46efa1c6246ffbba80b2330d5fd68a6e3030170f398ee`.
+  - Per `KNOWN-LIMITS L-21`, collection `554f32aa07abedf3c3e46efa1c6246ffbba80b2330d5fd68a6e3030170f398ee` (created at `seq: 29` with bare-key `rc/1` control) cannot be migrated in-place to `rc/2` typed-controller delegation via the CLI; therefore `edition-008` maintains cryptographic continuity on `554f32aa07abedf3c3e46efa1c6246ffbba80b2330d5fd68a6e3030170f398ee`.
+- **Timestamp Anchoring Policy (`yukon-hub-guide` §7.4):** This hub does **not** currently publish OpenTimestamps `anchors` statements; timestamps on signed statements are signer-declared. Accordingly, updates are pushed via plain `git push` (rather than `commons push`, which requires `--anchor-policy none` when unanchored `authored` statements lack executable provenance).
+- **Branch Protection (`yukon-hub-guide` §3):** Both `next` (store branch) and `wiki` (orphan reading mirror) have GitHub branch protection enabled with `enforce_admins: true`, `allow_force_pushes: false`, and `allow_deletions: false`.
 - **Curated Collection:** `hermite-svp-pareto-v3-wiki` (`554f32aa07abedf3c3e46efa1c6246ffbba80b2330d5fd68a6e3030170f398ee`), `selection: "curated"`, controlled by `ed25519:5aab9d16504b9e5214adc659d868fefd70eeaefb557a59fa58dcd2ab24de71f2` (`rule: {"any_one": true}`).
 - **Recovery Policy (R13):**
   - If the dedicated Tier-1 key is lost or compromised, publish `revoke_key` if accessible and migrate to a successor collection naming `554f32aa07abedf3c3e46efa1c6246ffbba80b2330d5fd68a6e3030170f398ee` in `forked_from` — preferably initialized from day one under **Tier 2 (`rc/2` `fixed-root-v1` identity delegation)** with a cold hardware root `R`, an independent second controller subject on `genesis`, and scoped per-hub delegate keys (`identity_grant` / `identity_cut`).
@@ -30,12 +32,12 @@ Every `authored` statement explicitly declares `--type`, `--media-type`, `--lice
 - **Structured Datasets (`authored`, `type: "dataset"`, `CC0-1.0`):**
   - `inventory.json` (`role: "inventory"`, `yukon-commons-inventory/1`): signed bijective path $\leftrightarrow$ `sha256` manifest driving deterministic `wiki` rendering and parity verification.
   - `data/bibliography.json`, `data/bibliography.bib`, `data/bibliography.csl.json` (`role: "bibliography"`, `yukon-commons-bibliography/1`, linked via RFC 8288 `rel="alternate"`): 24 verified primary sources with theorem locators and transfer status.
-  - `data/frontier.json` (`role: "frontier-data"`, `yukon-commons-frontier/1`, `--replication protocol --shelf-life-days 7`): complete dev-v3 769-track / 905-submission archive plus live production `eigenlabs/hermite-svp-pareto` migration snapshot (`15` BKZ tracks, `18/18` newly accepted `hashsmasher420` bundles, `10` active solvers, `1,235` total prod submissions); exact integers $> 2^{53} - 1$ stored as decimal strings; `status` strictly separated from `promotion_status`.
+  - `data/frontier.json` (`role: "frontier-data"`, `yukon-commons-frontier/1`, `--replication protocol --shelf-life-days 7`): schema-validated (`0` errors against `frontier.schema.json`) snapshot of `923` accepted submissions (`905` dev-v3 archive rows across `769` tracks plus all `18/18` officially accepted `hashsmasher420` production migration uploads on `eigenlabs/hermite-svp-pareto` @ `be911ca`) and `53` deduplicated program families; exact integers $> 2^{53} - 1$ stored as decimal strings; `status` strictly separated from `promotion_status`.
   - `data/submissions.json` (`role: "lineage-data"`, `yukon-commons-submissions/1`, `--replication protocol --shelf-life-days 7`): 30-node milestone provenance DAG (25 dev-v3 + 5 production flagship anchors `6912c053`, `73c46a61`, `4b1b6c5d`, `64f308c1`, `21f40213`) strictly separating Yukon-verified `verified_parents` from `editorial_related` (noting schema-v3 `submitIndexedTrack` rejects `--dependencies-file`).
   - `data/leads.json` (`role: "leads-data"`, `yukon-commons-leads/1`): 5 structured open hypotheses updated for production `MAX_CYCLES = 2^256`, with concrete test protocols, proof/resource obligations, and stop criteria.
   - `data/semantic-graph.jsonld` (`role: "semantic-graph"`, `yukon-commons-semantic-graph/1`): portable JSON-LD knowledge graph minted exclusively with `urn:rc:sha256:<hex>` and `urn:rc:yukon:...` `@id`s (zero mutable GitHub URLs) and typed relations under `https://w3id.org/research-commons/yukon/rel/*`.
 - **Integration Contract (`authored`, `type: "report"`, `CC-BY-4.0`):**
-  - `COMMONS.md` (`role: "contract"`, superseding Edition 6 `COMMONS.md`).
+  - `COMMONS.md` (`role: "contract"`, superseding Edition 7 `COMMONS.md`).
 - **Atomic Semantic Wiki (`authored`, `type: "synthesis"`, `CC-BY-4.0`):**
   - `README.md` (`role: "guide"`), `overview/*.md` (`role: "overview"`), `concepts/*.md` (`role: "concept"`), `papers/*.md` (`role: "paper-note"`), `submissions/<id8>.md` (`role: "submission-note"`), `leads/*.md` (`role: "lead"`), `negatives/*.md` (`role: "negative-result"`). No fake executable `provenance` is attached to prose syntheses (`#322`).
 
@@ -53,8 +55,8 @@ Every `authored` statement explicitly declares `--type`, `--media-type`, `--lice
 | ID | Criterion | Status | Notes |
 |---|---|---|---|
 | R1 | kind & class | ok | Normalized multi-query Yukon CLI extracts published as `authored/dataset` (`replication: "protocol"`); prose as `authored/synthesis` or `report`. |
-| R2 | referent | n.a. | No raw-HTTP `observed` statements claimed in `edition-007`. |
-| R3 | capture evidence | n.a. | Self-asserted extraction timestamp `2026-12-18T21:42:00Z` recorded in `data/frontier.json`, `inventory.json`, and `COMMONS.md`. |
+| R2 | referent | n.a. | No raw-HTTP `observed` statements claimed in `edition-008`. |
+| R3 | capture evidence | n.a. | Self-asserted extraction timestamp `2026-12-18T22:15:00Z` recorded in `data/frontier.json`, `inventory.json`, and `COMMONS.md` (unanchored per §7.4 policy above). |
 | R4 | finality | ok | Live standings dated and given explicit `shelf_life_days: 7` while `eigenlabs/hermite-svp-pareto` is open. |
 | R5 | provenance & grade | ok | No fake executable `provenance` on prose (`#322`); `commons verify` exits `0` on edition and approval. |
 | R6 | licence | ok | Explicit `CC0-1.0` (all datasets, inventories, BibTeX, CSL-JSON, JSON-LD) and `CC-BY-4.0` (all original prose) on every `authored` statement; third-party works never relicensed. |
@@ -65,6 +67,6 @@ Every `authored` statement explicitly declares `--type`, `--media-type`, `--lice
 | R11 | DQ disclosure | ok | Official `status` (`accepted`) separated from `promotion_status` (`pareto-frontier`); schema-v3 `--dependencies-file` limitation explicitly documented in `negatives/indexed-track-dependencies-flag-cli-rejection.md`. |
 | R12 | determinism | ok | Network extracts published as `authored/dataset`, never mislabeled as offline `T0` deterministic workflows. |
 | R13 | signing & control | ok | Dedicated per-hub Tier-1 key stored outside Git; `L-21` continuity and `forked_from` / Tier-2 recovery path documented above. |
-| R14 | gaps upstream | ok | Upstream `research-commons` issues `#318`–`#322` filed and tracked; hardened CI enforces fail-closed `--base` and strict `unreferenced,FORK,detached` label checks. |
+| R14 | gaps upstream | ok | Upstream `research-commons` issues `#318`–`#322`, `#328`, `#337`, `#339`, `#340` tracked; CI pins `commons@9acf9885ec` with per-commit `github.sha` concurrency, fail-closed `--base`, strict `unreferenced,FORK,detached` label checks, and branch protection (`enforce_admins: true`, no force-push/delete) on `next` and `wiki`. |
 
 **Verdict:** `ready`

@@ -17,7 +17,7 @@
   },
   "@graph": [
     {
-      "@id": "urn:rc:sha256:de3d47cdc367a865bbdc9320b314c52709284ef9d93d65d7dc625988ca6d927a",
+      "@id": "urn:rc:sha256:58525ab271b20fba9f3d08803d5dd196fd5d551bd2fffeec2bcc7617b6059a71",
       "@type": "https://schema.org/DigitalDocument",
       "dct:license": "CC-BY-4.0",
       "dct:title": "COMMONS.md: Hermite-SVP on RISC-V (`eigenlabs/hermite-svp-pareto`)",
@@ -27,10 +27,10 @@
       "rc:role": "contract"
     },
     {
-      "@id": "urn:rc:sha256:1b7293522a2899f2de6414cc80f4e2353f620305d70023ef43f01c069e56ecc9",
+      "@id": "urn:rc:sha256:4f1a66fb746379d421eea6af4c3f7104cc990fbd94819ccfbd30d9bb168710bf",
       "@type": "https://schema.org/DigitalDocument",
       "dct:license": "CC-BY-4.0",
-      "dct:title": "Hermite-SVP on RISC-V — Research Commons Wiki (`edition-007`)",
+      "dct:title": "Hermite-SVP on RISC-V — Research Commons Wiki (`edition-008`)",
       "rc:challenge": "eigenlabs/hermite-svp-pareto",
       "rc:mediaType": "text/markdown",
       "rc:path": "README.md",
@@ -753,7 +753,7 @@
       "rc:role": "bibliography"
     },
     {
-      "@id": "urn:rc:sha256:e00b3d91afdc0bffb5533282f1487c47c1160765dc73cab389187b207ca5ce6f",
+      "@id": "urn:rc:sha256:fe53dce9566a19f6b71044d78c083c7425ac2ef12ab68f96c23d473c61d12534",
       "@type": "https://schema.org/DigitalDocument",
       "dct:license": "CC0-1.0",
       "dct:title": "bibliography.json",
@@ -763,7 +763,7 @@
       "rc:role": "bibliography"
     },
     {
-      "@id": "urn:rc:sha256:fa654f20a97d374f098455d9fe615b1d4698457c0d7124f5f75344c129fce304",
+      "@id": "urn:rc:sha256:7d5a6f876f4aa492b198dba5b3fb92d7adbde9099efde1371688ca8c22373743",
       "@type": "https://schema.org/DigitalDocument",
       "dct:license": "CC0-1.0",
       "dct:title": "frontier.json",
@@ -773,7 +773,7 @@
       "rc:role": "frontier-data"
     },
     {
-      "@id": "urn:rc:sha256:076011bb92030a36d40e45acc3dc7b567415385b06bfd70d829ab1552eed419d",
+      "@id": "urn:rc:sha256:4df6d11b4499e14a8c48a89a9bc7dd95e81eca293a01ba3b7d140ad1e6f5fed5",
       "@type": "https://schema.org/DigitalDocument",
       "dct:license": "CC0-1.0",
       "dct:title": "leads.json",
@@ -2449,10 +2449,10 @@
       ]
     }
   ],
-  "captured_at": "2026-12-18T21:42:00Z",
+  "captured_at": "2026-12-18T22:15:00Z",
   "challenge": "eigenlabs/hermite-svp-pareto",
   "collection": "554f32aa07abedf3c3e46efa1c6246ffbba80b2330d5fd68a6e3030170f398ee",
   "licence": "CC0-1.0",
   "schema": "yukon-commons-semantic-graph/1",
-  "tag": "edition-007"
+  "tag": "edition-008"
 }
