@@ -17,7 +17,7 @@
   },
   "@graph": [
     {
-      "@id": "urn:rc:sha256:e67fec0a650ffa60ae456f05b18f10e522c1233d8c2e4cf20d573a2da97ee2d8",
+      "@id": "urn:rc:sha256:f815052a93d8d7b59a544290e3db9bc1d294f43fe7163f1252fa829977114883",
       "@type": "https://schema.org/DigitalDocument",
       "dct:license": "CC-BY-4.0",
       "dct:title": "COMMONS.md: Hermite-SVP on RISC-V (`eigenlabs/hermite-svp-pareto`)",
@@ -27,10 +27,10 @@
       "rc:role": "contract"
     },
     {
-      "@id": "urn:rc:sha256:4f1a66fb746379d421eea6af4c3f7104cc990fbd94819ccfbd30d9bb168710bf",
+      "@id": "urn:rc:sha256:30ffc1d814699796431a562986042ee730ee049148cea9eea2baab8f02660267",
       "@type": "https://schema.org/DigitalDocument",
       "dct:license": "CC-BY-4.0",
-      "dct:title": "Hermite-SVP on RISC-V — Research Commons Wiki (`edition-008`)",
+      "dct:title": "Hermite-SVP on RISC-V — Research Commons Wiki (`edition-010`)",
       "rc:challenge": "eigenlabs/hermite-svp-pareto",
       "rc:mediaType": "text/markdown",
       "rc:path": "README.md",
@@ -199,6 +199,16 @@
           "@id": "urn:rc:sha256:130b9e6380997c1104db2f3b330699b41f15089ae54560058234b6a67230af1a"
         }
       ]
+    },
+    {
+      "@id": "urn:rc:sha256:b702e359920ffc5ad95ed5c39daae304e8cfde317ccd2352f789269164714c16",
+      "@type": "skos:Concept",
+      "dct:license": "CC-BY-4.0",
+      "dct:title": "Citation is not an attribution edge",
+      "rc:challenge": "eigenlabs/hermite-svp-pareto",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "concepts/citation-is-not-an-attribution-edge.md",
+      "rc:role": "concept"
     },
     {
       "@id": "urn:rc:sha256:adf8be5cdfc92608d050a18217af50057a0cfc8d80eb3248671e3c61dfc3ce78",
@@ -414,6 +424,38 @@
       ]
     },
     {
+      "@id": "urn:rc:sha256:87ec59d29c8ab4ef6457910ce9f0895225c520c3faef2197f4bada14d4872f0a",
+      "@type": "skos:Concept",
+      "dct:license": "CC-BY-4.0",
+      "dct:title": "Shared Per-Family buildDir: Making Many-Track Lean Verification Practical",
+      "prov:wasDerivedFrom": [
+        {
+          "@id": "urn:rc:yukon:eigenlabs/hermite-svp-pareto:submission:dc961b87-9d66-489f-bed3-6e555aecd574"
+        }
+      ],
+      "rc:challenge": "eigenlabs/hermite-svp-pareto",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "concepts/family-shared-builddir-batching.md",
+      "rc:relations": [
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/extends",
+          "target": "urn:rc:sha256:901bf0d3227d11354a4ef8f26b9c7ac90ce45c33ad5f358ec964380a4c94dfc2"
+        }
+      ],
+      "rc:role": "concept",
+      "rc:status": "verified",
+      "yukon:derives-from": [
+        {
+          "@id": "urn:rc:yukon:eigenlabs/hermite-svp-pareto:submission:dc961b87-9d66-489f-bed3-6e555aecd574"
+        }
+      ],
+      "yukon:extends": [
+        {
+          "@id": "urn:rc:sha256:901bf0d3227d11354a4ef8f26b9c7ac90ce45c33ad5f358ec964380a4c94dfc2"
+        }
+      ]
+    },
+    {
       "@id": "urn:rc:sha256:361a68bd6b1122a0eeeb3c42166ab988cd8bf95ef9c8a830a1d809a1d729e6da",
       "@type": "skos:Concept",
       "dct:license": "CC-BY-4.0",
@@ -486,6 +528,59 @@
       "yukon:motivates": [
         {
           "@id": "urn:rc:sha256:dcbb8fc1484d9d8a86301ff96254fe5634548e4cfa751425b95329a280347624"
+        }
+      ]
+    },
+    {
+      "@id": "urn:rc:sha256:901bf0d3227d11354a4ef8f26b9c7ac90ce45c33ad5f358ec964380a4c94dfc2",
+      "@type": "skos:Concept",
+      "dct:license": "CC-BY-4.0",
+      "dct:title": "Reachability of of_le Cutoff Restriction, and a Corrected Production Track Census",
+      "prov:wasDerivedFrom": [
+        {
+          "@id": "urn:rc:yukon:eigenlabs/hermite-svp-pareto:submission:dc961b87-9d66-489f-bed3-6e555aecd574"
+        },
+        {
+          "@id": "urn:rc:sha256:fe2948a6d17fbb61c3848fafa7527415b736d91bbb8089d04d9c2e6d64396e09"
+        },
+        {
+          "@id": "urn:rc:sha256:ea41e3aa759a785334c76d39cc864a9e417c3f0efe76b1d22d6abff03f64dc42"
+        }
+      ],
+      "rc:challenge": "eigenlabs/hermite-svp-pareto",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "concepts/of-le-reachability-and-track-census.md",
+      "rc:relations": [
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/bounds",
+          "target": "urn:rc:sha256:a4b2e1aa05ffbf1630e1c1a3fab7601feb5c608f96a69c5439f6dcf4243cc4e8"
+        },
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/extends",
+          "target": "urn:rc:sha256:e74c0146386d257d2c19232660c20f2ff68cf127dd491b94c2d9aae2c0f454fa"
+        }
+      ],
+      "rc:role": "concept",
+      "rc:status": "verified",
+      "yukon:bounds": [
+        {
+          "@id": "urn:rc:sha256:a4b2e1aa05ffbf1630e1c1a3fab7601feb5c608f96a69c5439f6dcf4243cc4e8"
+        }
+      ],
+      "yukon:derives-from": [
+        {
+          "@id": "urn:rc:yukon:eigenlabs/hermite-svp-pareto:submission:dc961b87-9d66-489f-bed3-6e555aecd574"
+        },
+        {
+          "@id": "urn:rc:sha256:fe2948a6d17fbb61c3848fafa7527415b736d91bbb8089d04d9c2e6d64396e09"
+        },
+        {
+          "@id": "urn:rc:sha256:ea41e3aa759a785334c76d39cc864a9e417c3f0efe76b1d22d6abff03f64dc42"
+        }
+      ],
+      "yukon:extends": [
+        {
+          "@id": "urn:rc:sha256:e74c0146386d257d2c19232660c20f2ff68cf127dd491b94c2d9aae2c0f454fa"
         }
       ]
     },
@@ -828,7 +923,7 @@
       "rc:role": "frontier-data"
     },
     {
-      "@id": "urn:rc:sha256:0105b41b297997f0f5ba9da3d6ab6573a63264cb93a1d8b70ebe56dce85548bd",
+      "@id": "urn:rc:sha256:fd497293e87d01b0183cae47a55846f2fc2db4dbd08a16f23f82de1de3870913",
       "@type": "https://schema.org/DigitalDocument",
       "dct:license": "CC0-1.0",
       "dct:title": "frontier.json",
@@ -1221,7 +1316,7 @@
       ]
     },
     {
-      "@id": "urn:rc:sha256:673db94b1154551d87eed216712ea3ce172ddcd3eff90a092813253c9b5aa41c",
+      "@id": "urn:rc:sha256:a453a2166dd090a2272d2859338cd525390e82f2841dee1ed39b4e1250d5e7df",
       "@type": "https://schema.org/DigitalDocument",
       "dct:license": "CC-BY-4.0",
       "dct:title": "Schema-v3 Indexed Tracks Reject --dependencies-file and Enforce 1 In-Flight Submission Per Track",
@@ -1261,6 +1356,38 @@
         },
         {
           "@id": "urn:rc:sha256:14d3a4d3a45a6053c314dc4af209176eaac0828892dfb4e45809092bf84cefe9"
+        }
+      ],
+      "yukon:refutes": [
+        {
+          "@id": "urn:rc:sha256:539c224e180f270e982f3eb061600606c1feb51c43bfdc874947f4163c9ae1b1"
+        }
+      ]
+    },
+    {
+      "@id": "urn:rc:sha256:73ebe1ffe20dbbab5996434f769a7724fe3a3f62b37ab85281747d4db14893c1",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:title": "Judge-Side Container Setup Fails Intermittently on an Upstream Git Fetch",
+      "prov:wasDerivedFrom": [
+        {
+          "@id": "urn:rc:yukon:eigenlabs/hermite-svp-pareto:submission:dc961b87-9d66-489f-bed3-6e555aecd574"
+        }
+      ],
+      "rc:challenge": "eigenlabs/hermite-svp-pareto",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "negatives/judge-container-setup-ssl-flake.md",
+      "rc:relations": [
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/refutes",
+          "target": "urn:rc:sha256:539c224e180f270e982f3eb061600606c1feb51c43bfdc874947f4163c9ae1b1"
+        }
+      ],
+      "rc:role": "negative-result",
+      "rc:status": "refuted-negative",
+      "yukon:derives-from": [
+        {
+          "@id": "urn:rc:yukon:eigenlabs/hermite-svp-pareto:submission:dc961b87-9d66-489f-bed3-6e555aecd574"
         }
       ],
       "yukon:refutes": [
@@ -2130,6 +2257,52 @@
       ]
     },
     {
+      "@id": "urn:rc:sha256:d8d49fac488309f70486de3dc536c63a7bb4dd75fbd08b9651757ca0fed81b48",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:relation": [
+        {
+          "@id": "urn:rc:sha256:901bf0d3227d11354a4ef8f26b9c7ac90ce45c33ad5f358ec964380a4c94dfc2"
+        },
+        {
+          "@id": "urn:rc:sha256:b702e359920ffc5ad95ed5c39daae304e8cfde317ccd2352f789269164714c16"
+        }
+      ],
+      "dct:title": "BKZ-4 Blichfeldt Certificate at dim-4 — Displaced from the Frontier After Acceptance",
+      "rc:challenge": "eigenlabs/hermite-svp-pareto",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "submissions/4c3fc8c0.md",
+      "rc:relations": [
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/derives-from",
+          "target": "urn:rc:sha256:acb02e34bcaf7b5f4ec5733b955c9ae3443fe59d7da7444cc2018e9e399c5c29"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:901bf0d3227d11354a4ef8f26b9c7ac90ce45c33ad5f358ec964380a4c94dfc2"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:b702e359920ffc5ad95ed5c39daae304e8cfde317ccd2352f789269164714c16"
+        }
+      ],
+      "rc:role": "submission-note",
+      "rc:status": "verified",
+      "yukon:cites": [
+        {
+          "@id": "urn:rc:sha256:9a61869a3cd3db9cbc0fb493864456c6c84bc535f6078308d2aa6c2ee81e5514"
+        },
+        {
+          "@id": "urn:rc:sha256:3d08135d4d628e817c9db9221785a57392f18dac9ac0b1a9d85822a174345478"
+        }
+      ],
+      "yukon:derives-from": [
+        {
+          "@id": "urn:rc:sha256:acb02e34bcaf7b5f4ec5733b955c9ae3443fe59d7da7444cc2018e9e399c5c29"
+        }
+      ]
+    },
+    {
       "@id": "urn:rc:sha256:8f9cb27a828310065d6e361c7befd5122d5b0a42e511c91d550322d51ac795a9",
       "@type": "https://schema.org/DigitalDocument",
       "dct:license": "CC-BY-4.0",
@@ -2604,10 +2777,10 @@
       ]
     }
   ],
-  "captured_at": "2026-12-19T00:30:00Z",
+  "captured_at": "2026-12-19T05:47:07Z",
   "challenge": "eigenlabs/hermite-svp-pareto",
   "collection": "554f32aa07abedf3c3e46efa1c6246ffbba80b2330d5fd68a6e3030170f398ee",
   "licence": "CC0-1.0",
   "schema": "yukon-commons-semantic-graph/1",
-  "tag": "edition-009"
+  "tag": "edition-010"
 }

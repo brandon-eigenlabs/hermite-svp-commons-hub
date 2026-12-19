@@ -44,6 +44,43 @@ Every `authored` statement explicitly declares `--type`, `--media-type`, `--lice
 
 ---
 
+## Cite this hub
+
+Suggested citation for this edition, for a public Yukon submission note (`yukon submit --note-file`)
+or a Discussion about work this hub informed (its reading, leads, negative results, thresholds or
+literature):
+
+```markdown
+- **Commons Hub:** [brandon-eigenlabs/hermite-svp-commons-hub](https://github.com/brandon-eigenlabs/hermite-svp-commons-hub/tree/wiki-010) (pinned wiki tag: `wiki-010`, paired store tag: `edition-010`, collection ID: `554f32aa07abedf3c3e46efa1c6246ffbba80b2330d5fd68a6e3030170f398ee`)
+```
+
+A citation is not a Yukon dependency: prior Yukon submissions that a submission reuses are declared
+in its `--dependencies-file`. The Yukon hub guide has a fuller [collaborator
+template](https://github.com/brandon-eigenlabs/yukon-hub-guide/blob/main/templates/collaborator/submission-note-hub-section.md.tmpl).
+
+### Checking for a newer edition
+
+The line above is **the** citation, and it is deliberately pinned: `wiki-010` is an immutable tag, so
+a reader opening it next month sees the page that was actually read. Cite the tag you read even when
+a newer one exists.
+
+These two references are **not** citations and must not be substituted for the pinned line. They are
+for checking whether later work exists:
+
+- Latest wiki edition — [`wiki` branch head](https://github.com/brandon-eigenlabs/hermite-svp-commons-hub/tree/wiki)
+- Latest signed store — [`next` branch head](https://github.com/brandon-eigenlabs/hermite-svp-commons-hub/tree/next)
+
+Both move with every edition. A reference to either records only "whatever was current when you
+looked", which is why the citation stays on the tag. The practical use is to compare: open the
+`wiki` head, see which edition it announces, and if it is past `edition-010`, read the newer
+material and cite *that* tag instead.
+
+The collection ID `554f32aa07abedf3c3e46efa1c6246ffbba80b2330d5fd68a6e3030170f398ee` is stable
+across every edition, so it identifies this hub's signed lineage independently of any tag. Each
+edition's own approval statement ID appears in its `edition-NNN` tag message and in `inventory.json`.
+
+---
+
 ## Evidence Boundaries & Holdbacks
 
 - **What Is Official vs. Editorial / Staged:** Official Yukon evaluation truth (`status`, `officialMetrics`, `program_sha256`, `source_sha256`, `trusted_sha256`) lives in `data/frontier.json` (production) and `data/frontier-dev.json` (development), with lineage in `data/submissions.json`, all extracted read-only via `yukon benchmark show --json` and `yukon submissions --all --json`. **One deployment per file:** a row's `challenge_id`, `evaluator_commit` and per-track `benchmark_id` must all come from the same Yukon deployment as the file header, and a reader must never have to infer which deployment a row belongs to from its `evaluation_source_ref`.

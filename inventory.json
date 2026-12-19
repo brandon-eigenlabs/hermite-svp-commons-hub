@@ -1,27 +1,28 @@
 {
-  "captured_at": "2026-12-19T00:30:00Z",
+  "captured_at": "2026-12-19T05:47:07Z",
   "challenge": "eigenlabs/hermite-svp-pareto",
   "collection": "554f32aa07abedf3c3e46efa1c6246ffbba80b2330d5fd68a6e3030170f398ee",
   "files": [
     {
-      "content": "sha256:e67fec0a650ffa60ae456f05b18f10e522c1233d8c2e4cf20d573a2da97ee2d8",
+      "content": "sha256:f815052a93d8d7b59a544290e3db9bc1d294f43fe7163f1252fa829977114883",
       "licence": "CC-BY-4.0",
       "media_type": "text/markdown",
       "path": "COMMONS.md",
       "role": "contract",
-      "size": 12212,
-      "supersedes": "sha256:58525ab271b20fba9f3d08803d5dd196fd5d551bd2fffeec2bcc7617b6059a71",
+      "size": 14318,
+      "supersedes": "sha256:e67fec0a650ffa60ae456f05b18f10e522c1233d8c2e4cf20d573a2da97ee2d8",
       "title": "COMMONS.md: Hermite-SVP on RISC-V (`eigenlabs/hermite-svp-pareto`)",
       "type": "report"
     },
     {
-      "content": "sha256:4f1a66fb746379d421eea6af4c3f7104cc990fbd94819ccfbd30d9bb168710bf",
+      "content": "sha256:30ffc1d814699796431a562986042ee730ee049148cea9eea2baab8f02660267",
       "licence": "CC-BY-4.0",
       "media_type": "text/markdown",
       "path": "README.md",
       "role": "guide",
-      "size": 8635,
-      "title": "Hermite-SVP on RISC-V — Research Commons Wiki (`edition-008`)",
+      "size": 9357,
+      "supersedes": "sha256:4f1a66fb746379d421eea6af4c3f7104cc990fbd94819ccfbd30d9bb168710bf",
+      "title": "Hermite-SVP on RISC-V — Research Commons Wiki (`edition-010`)",
       "type": "synthesis"
     },
     {
@@ -42,6 +43,16 @@
       "role": "concept",
       "size": 14358,
       "title": "Zero-Code-Edit Blichfeldt (1914) and Mordell (1944) Gamma Tightening",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:b702e359920ffc5ad95ed5c39daae304e8cfde317ccd2352f789269164714c16",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "concepts/citation-is-not-an-attribution-edge.md",
+      "role": "concept",
+      "size": 5244,
+      "title": "Citation is not an attribution edge",
       "type": "synthesis"
     },
     {
@@ -75,6 +86,16 @@
       "type": "synthesis"
     },
     {
+      "content": "sha256:87ec59d29c8ab4ef6457910ce9f0895225c520c3faef2197f4bada14d4872f0a",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "concepts/family-shared-builddir-batching.md",
+      "role": "concept",
+      "size": 3899,
+      "title": "Shared Per-Family buildDir: Making Many-Track Lean Verification Practical",
+      "type": "synthesis"
+    },
+    {
       "content": "sha256:361a68bd6b1122a0eeeb3c42166ab988cd8bf95ef9c8a830a1d809a1d729e6da",
       "licence": "CC-BY-4.0",
       "media_type": "text/markdown",
@@ -82,6 +103,16 @@
       "role": "concept",
       "size": 12596,
       "title": "Fraction-Free Bareiss Gram-Schmidt Orthogonalization and Tour-Independent Bit Bounds",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:901bf0d3227d11354a4ef8f26b9c7ac90ce45c33ad5f358ec964380a4c94dfc2",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "concepts/of-le-reachability-and-track-census.md",
+      "role": "concept",
+      "size": 4848,
+      "title": "Reachability of of_le Cutoff Restriction, and a Corrected Production Track Census",
       "type": "synthesis"
     },
     {
@@ -165,13 +196,13 @@
       "type": "dataset"
     },
     {
-      "content": "sha256:0105b41b297997f0f5ba9da3d6ab6573a63264cb93a1d8b70ebe56dce85548bd",
+      "content": "sha256:fd497293e87d01b0183cae47a55846f2fc2db4dbd08a16f23f82de1de3870913",
       "licence": "CC0-1.0",
       "media_type": "application/json",
       "path": "data/frontier.json",
       "role": "frontier-data",
-      "size": 111116,
-      "supersedes": "sha256:7d5a6f876f4aa492b198dba5b3fb92d7adbde9099efde1371688ca8c22373743",
+      "size": 746618,
+      "supersedes": "sha256:0105b41b297997f0f5ba9da3d6ab6573a63264cb93a1d8b70ebe56dce85548bd",
       "title": "frontier.json",
       "type": "dataset"
     },
@@ -186,14 +217,14 @@
       "type": "dataset"
     },
     {
-      "content": "sha256:b6e6d2fc515324c611b04a137d93fa94ee4b1d73063be022a86d64259ec8fc68",
+      "content": "sha256:d842c3d957782deab4d1040810e75cc86ff7869051ef7b68c3d6194d1c11bf17",
       "licence": "CC0-1.0",
       "media_type": "application/ld+json",
       "path": "data/semantic-graph.jsonld",
       "role": "semantic-graph",
-      "size": 101450,
-      "supersedes": "sha256:17d181d559736ddea9149ea79efbe96545c167fca1f267056c01b25bfbe53aca",
-      "title": "eigenlabs/hermite-svp-pareto Semantic Graph (edition-009)",
+      "size": 108070,
+      "supersedes": "sha256:b6e6d2fc515324c611b04a137d93fa94ee4b1d73063be022a86d64259ec8fc68",
+      "title": "eigenlabs/hermite-svp-pareto Semantic Graph (edition-010)",
       "type": "dataset"
     },
     {
@@ -267,13 +298,24 @@
       "type": "synthesis"
     },
     {
-      "content": "sha256:673db94b1154551d87eed216712ea3ce172ddcd3eff90a092813253c9b5aa41c",
+      "content": "sha256:a453a2166dd090a2272d2859338cd525390e82f2841dee1ed39b4e1250d5e7df",
       "licence": "CC-BY-4.0",
       "media_type": "text/markdown",
       "path": "negatives/indexed-track-dependencies-flag-cli-rejection.md",
       "role": "negative-result",
-      "size": 2076,
+      "size": 5273,
+      "supersedes": "sha256:673db94b1154551d87eed216712ea3ce172ddcd3eff90a092813253c9b5aa41c",
       "title": "Schema-v3 Indexed Tracks Reject --dependencies-file and Enforce 1 In-Flight Submission Per Track",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:73ebe1ffe20dbbab5996434f769a7724fe3a3f62b37ab85281747d4db14893c1",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "negatives/judge-container-setup-ssl-flake.md",
+      "role": "negative-result",
+      "size": 5957,
+      "title": "Judge-Side Container Setup Fails Intermittently on an Upstream Git Fetch",
       "type": "synthesis"
     },
     {
@@ -313,7 +355,6 @@
       "path": "overview/01-frontier-chronicle.md",
       "role": "overview",
       "size": 25187,
-      "supersedes": "sha256:8a47ab182e554bab6a091d0bb33b7f542ce1eca3158f6c7863461ded50c63eda",
       "title": "Frontier Chronicle: Copy-Column Baselines, Exact Integer LLL, and the 31-Bundle RV64IM Primal BKZ Suite",
       "type": "synthesis"
     },
@@ -468,6 +509,16 @@
       "type": "synthesis"
     },
     {
+      "content": "sha256:d8d49fac488309f70486de3dc536c63a7bb4dd75fbd08b9651757ca0fed81b48",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/4c3fc8c0.md",
+      "role": "submission-note",
+      "size": 4259,
+      "title": "BKZ-4 Blichfeldt Certificate at dim-4 — Displaced from the Frontier After Acceptance",
+      "type": "synthesis"
+    },
+    {
       "content": "sha256:8f9cb27a828310065d6e361c7befd5122d5b0a42e511c91d550322d51ac795a9",
       "licence": "CC-BY-4.0",
       "media_type": "text/markdown",
@@ -548,8 +599,8 @@
       "type": "synthesis"
     }
   ],
-  "prev_edition": "f178af7a29773ddab42cc06a04c2755d5d75810503840f23933966f3a3af6ffc",
+  "prev_edition": "9f037478c37ce77dc2805a2c81b0cb178f16d0609ede18fca9276cfd2607d9bc",
   "schema": "yukon-commons-inventory/1",
   "self_role": "inventory",
-  "tag": "edition-009"
+  "tag": "edition-010"
 }
