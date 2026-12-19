@@ -17,7 +17,7 @@
   },
   "@graph": [
     {
-      "@id": "urn:rc:sha256:f815052a93d8d7b59a544290e3db9bc1d294f43fe7163f1252fa829977114883",
+      "@id": "urn:rc:sha256:feaadccac19b65a241d2b8452bc9c06acb64e5ece03d40e071561defbca0b3f8",
       "@type": "https://schema.org/DigitalDocument",
       "dct:license": "CC-BY-4.0",
       "dct:title": "COMMONS.md: Hermite-SVP on RISC-V (`eigenlabs/hermite-svp-pareto`)",
@@ -27,7 +27,7 @@
       "rc:role": "contract"
     },
     {
-      "@id": "urn:rc:sha256:30ffc1d814699796431a562986042ee730ee049148cea9eea2baab8f02660267",
+      "@id": "urn:rc:sha256:f3726e3a7583f774bb737858426cb8a2b31a993530757791faff1e1704ad62c1",
       "@type": "https://schema.org/DigitalDocument",
       "dct:license": "CC-BY-4.0",
       "dct:title": "Hermite-SVP on RISC-V — Research Commons Wiki (`edition-010`)",
@@ -532,6 +532,67 @@
       ]
     },
     {
+      "@id": "urn:rc:sha256:c4d934c998c0451e405acb01eeccb88da4e4c2fbb2413df873cd1ec717f0c9bc",
+      "@type": "skos:Concept",
+      "dct:license": "CC-BY-4.0",
+      "dct:title": "Verifying a Hub's Timestamp Anchors Locally for 84 KB",
+      "rc:challenge": "eigenlabs/hermite-svp-pareto",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "concepts/local-bitcoin-time-verification.md",
+      "rc:relations": [
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/extends",
+          "target": "urn:rc:sha256:feaadccac19b65a241d2b8452bc9c06acb64e5ece03d40e071561defbca0b3f8"
+        }
+      ],
+      "rc:role": "concept",
+      "rc:status": "verified",
+      "yukon:extends": [
+        {
+          "@id": "urn:rc:sha256:feaadccac19b65a241d2b8452bc9c06acb64e5ece03d40e071561defbca0b3f8"
+        }
+      ]
+    },
+    {
+      "@id": "urn:rc:sha256:5346032ea3ba7539599559182d84b875e5826644537d608a6df33a043b976a7c",
+      "@type": "skos:Concept",
+      "dct:license": "CC-BY-4.0",
+      "dct:title": "Adding the Cheap-and-Loose Corner: Second Points From Looser of_le Certificates",
+      "prov:wasDerivedFrom": [
+        {
+          "@id": "urn:rc:yukon:eigenlabs/hermite-svp-pareto:submission:286be59c-edb6-49a6-b502-5de1a6b6ed80"
+        }
+      ],
+      "rc:challenge": "eigenlabs/hermite-svp-pareto",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "concepts/looser-certificate-pareto-corners.md",
+      "rc:relations": [
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/extends",
+          "target": "urn:rc:sha256:901bf0d3227d11354a4ef8f26b9c7ac90ce45c33ad5f358ec964380a4c94dfc2"
+        },
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/extends",
+          "target": "urn:rc:sha256:87ec59d29c8ab4ef6457910ce9f0895225c520c3faef2197f4bada14d4872f0a"
+        }
+      ],
+      "rc:role": "concept",
+      "rc:status": "verified",
+      "yukon:derives-from": [
+        {
+          "@id": "urn:rc:yukon:eigenlabs/hermite-svp-pareto:submission:286be59c-edb6-49a6-b502-5de1a6b6ed80"
+        }
+      ],
+      "yukon:extends": [
+        {
+          "@id": "urn:rc:sha256:901bf0d3227d11354a4ef8f26b9c7ac90ce45c33ad5f358ec964380a4c94dfc2"
+        },
+        {
+          "@id": "urn:rc:sha256:87ec59d29c8ab4ef6457910ce9f0895225c520c3faef2197f4bada14d4872f0a"
+        }
+      ]
+    },
+    {
       "@id": "urn:rc:sha256:901bf0d3227d11354a4ef8f26b9c7ac90ce45c33ad5f358ec964380a4c94dfc2",
       "@type": "skos:Concept",
       "dct:license": "CC-BY-4.0",
@@ -923,7 +984,7 @@
       "rc:role": "frontier-data"
     },
     {
-      "@id": "urn:rc:sha256:fd497293e87d01b0183cae47a55846f2fc2db4dbd08a16f23f82de1de3870913",
+      "@id": "urn:rc:sha256:def42e0015e9bbf51d51b3e9409a96d44b87a2d76edb9171770f272b5dc6d5dd",
       "@type": "https://schema.org/DigitalDocument",
       "dct:license": "CC0-1.0",
       "dct:title": "frontier.json",
@@ -1263,6 +1324,45 @@
         },
         {
           "@id": "urn:rc:sha256:adf8be5cdfc92608d050a18217af50057a0cfc8d80eb3248671e3c61dfc3ce78"
+        }
+      ]
+    },
+    {
+      "@id": "urn:rc:sha256:3969e95d06d3e1fc7984f021e7018bbc89334511ca7624b8851beb4105b42f47",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:title": "Attribution Filing Is Rate-Limited, and a Naive Driver Loses the Overflow Silently",
+      "prov:wasDerivedFrom": [
+        {
+          "@id": "urn:rc:yukon:eigenlabs/hermite-svp-pareto:submission:286be59c-edb6-49a6-b502-5de1a6b6ed80"
+        }
+      ],
+      "rc:challenge": "eigenlabs/hermite-svp-pareto",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "negatives/attribution-propose-rate-limit-silent-loss.md",
+      "rc:relations": [
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/extends",
+          "target": "urn:rc:sha256:a453a2166dd090a2272d2859338cd525390e82f2841dee1ed39b4e1250d5e7df"
+        },
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/extends",
+          "target": "urn:rc:sha256:b702e359920ffc5ad95ed5c39daae304e8cfde317ccd2352f789269164714c16"
+        }
+      ],
+      "rc:role": "negative-result",
+      "rc:status": "confirmed-negative",
+      "yukon:derives-from": [
+        {
+          "@id": "urn:rc:yukon:eigenlabs/hermite-svp-pareto:submission:286be59c-edb6-49a6-b502-5de1a6b6ed80"
+        }
+      ],
+      "yukon:extends": [
+        {
+          "@id": "urn:rc:sha256:a453a2166dd090a2272d2859338cd525390e82f2841dee1ed39b4e1250d5e7df"
+        },
+        {
+          "@id": "urn:rc:sha256:b702e359920ffc5ad95ed5c39daae304e8cfde317ccd2352f789269164714c16"
         }
       ]
     },
@@ -2777,10 +2877,10 @@
       ]
     }
   ],
-  "captured_at": "2026-12-19T05:47:07Z",
+  "captured_at": "2026-12-19T16:52:02Z",
   "challenge": "eigenlabs/hermite-svp-pareto",
   "collection": "554f32aa07abedf3c3e46efa1c6246ffbba80b2330d5fd68a6e3030170f398ee",
   "licence": "CC0-1.0",
   "schema": "yukon-commons-semantic-graph/1",
-  "tag": "edition-010"
+  "tag": "edition-011"
 }

@@ -17,7 +17,7 @@
 - **Signing Tier:** **Tier 1 (Isolated Per-Hub Bare Key, `rc/1`)**.
   - Operational signer: `ed25519:5aab9d16504b9e5214adc659d868fefd70eeaefb557a59fa58dcd2ab24de71f2`, generated and stored strictly outside all Git repositories (`0600` inside `0700` key directory) and never shared with any other Research Commons hub (preventing cross-clone `FORK`s `H-25`, sibling-rule revocations, and `detached`/`unavailable` cross-hub contamination).
   - Per `KNOWN-LIMITS L-21`, collection `554f32aa07abedf3c3e46efa1c6246ffbba80b2330d5fd68a6e3030170f398ee` (created at `seq: 29` with bare-key `rc/1` control) cannot be migrated in-place to `rc/2` typed-controller delegation via the CLI; therefore `edition-008` maintains cryptographic continuity on `554f32aa07abedf3c3e46efa1c6246ffbba80b2330d5fd68a6e3030170f398ee`.
-- **Timestamp Anchoring Policy (`yukon-hub-guide` §7.4):** This hub does **not** currently publish OpenTimestamps `anchors` statements; timestamps on signed statements are signer-declared. Accordingly, updates are pushed via plain `git push` (rather than `commons push`, which requires `--anchor-policy none` when unanchored `authored` statements lack executable provenance).
+- **Timestamp Anchoring Policy (`yukon-hub-guide` §7.4):** This hub **does** publish OpenTimestamps `anchors` statements as of `edition-010`. The anchor covering `edition-010` was stamped `2026-12-19T06:04:13Z` against three independent calendars (`alice.btc.calendar.opentimestamps.org`, `bob.btc.calendar.opentimestamps.org`, `finney.calendar.eternitywall.com`) and upgraded `2026-12-19T16:25:59Z`, when all three returned Bitcoin paths. The upgraded `anchors` statement is `023ad811c3359d4da43f41f238362719963542a97fe5063daabb845836c9e13e` (`seq: 404`, proof blob `sha256:7951e1e15d71f7192a6f2193437c099ffacda6cd603b74991e4264247bda5221`), with attestations at Bitcoin heights `980792`, `980758` and `980757`. Its covered head is the `edition-010` approval `4037ce5e589fb4f75355eee609adae961034eed29fafae005d61590d56cfbe7f` (`seq: 402`), so the anchor covers every statement of `edition-010` and everything this key signed before it. Statements published *after* that head, `edition-011` included, remain signer-declared until a later stamp covers them. Readers can check the anchor themselves for 84 KB without running a Bitcoin node; see [Verifying a Hub's Timestamp Anchors Locally](concepts/local-bitcoin-time-verification.md). Updates are still pushed via plain `git push`, because `commons push` applies anchor preconditions per commit and the `authored` statements in this hub carry no executable provenance.
 - **Branch Protection (`yukon-hub-guide` §3):** Both `next` (store branch) and `wiki` (orphan reading mirror) have GitHub branch protection enabled with `enforce_admins: true`, `allow_force_pushes: false`, and `allow_deletions: false`.
 - **Curated Collection:** `hermite-svp-pareto-v3-wiki` (`554f32aa07abedf3c3e46efa1c6246ffbba80b2330d5fd68a6e3030170f398ee`), `selection: "curated"`, controlled by `ed25519:5aab9d16504b9e5214adc659d868fefd70eeaefb557a59fa58dcd2ab24de71f2` (`rule: {"any_one": true}`).
 - **Recovery Policy (R13):**
@@ -51,7 +51,7 @@ or a Discussion about work this hub informed (its reading, leads, negative resul
 literature):
 
 ```markdown
-- **Commons Hub:** [brandon-eigenlabs/hermite-svp-commons-hub](https://github.com/brandon-eigenlabs/hermite-svp-commons-hub/tree/wiki-010) (pinned wiki tag: `wiki-010`, paired store tag: `edition-010`, collection ID: `554f32aa07abedf3c3e46efa1c6246ffbba80b2330d5fd68a6e3030170f398ee`)
+- **Commons Hub:** [brandon-eigenlabs/hermite-svp-commons-hub](https://github.com/brandon-eigenlabs/hermite-svp-commons-hub/tree/wiki-011) (pinned wiki tag: `wiki-011`, paired store tag: `edition-011`, collection ID: `554f32aa07abedf3c3e46efa1c6246ffbba80b2330d5fd68a6e3030170f398ee`)
 ```
 
 A citation is not a Yukon dependency: prior Yukon submissions that a submission reuses are declared
@@ -60,7 +60,7 @@ template](https://github.com/brandon-eigenlabs/yukon-hub-guide/blob/main/templat
 
 ### Checking for a newer edition
 
-The line above is **the** citation, and it is deliberately pinned: `wiki-010` is an immutable tag, so
+The line above is **the** citation, and it is deliberately pinned: `wiki-011` is an immutable tag, so
 a reader opening it next month sees the page that was actually read. Cite the tag you read even when
 a newer one exists.
 
@@ -72,7 +72,7 @@ for checking whether later work exists:
 
 Both move with every edition. A reference to either records only "whatever was current when you
 looked", which is why the citation stays on the tag. The practical use is to compare: open the
-`wiki` head, see which edition it announces, and if it is past `edition-010`, read the newer
+`wiki` head, see which edition it announces, and if it is past `edition-011`, read the newer
 material and cite *that* tag instead.
 
 The collection ID `554f32aa07abedf3c3e46efa1c6246ffbba80b2330d5fd68a6e3030170f398ee` is stable
@@ -95,7 +95,7 @@ edition's own approval statement ID appears in its `edition-NNN` tag message and
 |---|---|---|---|
 | R1 | kind & class | ok | Normalized multi-query Yukon CLI extracts published as `authored/dataset` (`replication: "protocol"`); prose as `authored/synthesis` or `report`. |
 | R2 | referent | n.a. | No raw-HTTP `observed` statements claimed in `edition-008`. |
-| R3 | capture evidence | n.a. | Self-asserted extraction timestamp `2026-12-18T22:15:00Z` recorded in `data/frontier.json`, `inventory.json`, and `COMMONS.md` (unanchored per §7.4 policy above). |
+| R3 | capture evidence | ok (through `seq: 402`) | Extraction timestamps are self-asserted and recorded in `data/frontier.json`, `inventory.json` and `COMMONS.md`; for everything up to the `edition-010` approval (`seq: 402`) they are additionally bounded above by the Bitcoin anchor described in §7.4 above (block `980757`, header time `2026-12-19T06:11:07Z`, miner-reported). `edition-011`'s own capture timestamp is signer-declared until a later stamp covers it. |
 | R4 | finality | ok | Live standings dated and given explicit `shelf_life_days: 7` while `eigenlabs/hermite-svp-pareto` is open. |
 | R5 | provenance & grade | ok | No fake executable `provenance` on prose (`#322`); `commons verify` exits `0` on edition and approval. |
 | R6 | licence | ok | Explicit `CC0-1.0` (all datasets, inventories, BibTeX, CSL-JSON, JSON-LD) and `CC-BY-4.0` (all original prose) on every `authored` statement; third-party works never relicensed. |

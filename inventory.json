@@ -1,27 +1,27 @@
 {
-  "captured_at": "2026-12-19T05:47:07Z",
+  "captured_at": "2026-12-19T16:52:02Z",
   "challenge": "eigenlabs/hermite-svp-pareto",
   "collection": "554f32aa07abedf3c3e46efa1c6246ffbba80b2330d5fd68a6e3030170f398ee",
   "files": [
     {
-      "content": "sha256:f815052a93d8d7b59a544290e3db9bc1d294f43fe7163f1252fa829977114883",
+      "content": "sha256:feaadccac19b65a241d2b8452bc9c06acb64e5ece03d40e071561defbca0b3f8",
       "licence": "CC-BY-4.0",
       "media_type": "text/markdown",
       "path": "COMMONS.md",
       "role": "contract",
-      "size": 14318,
-      "supersedes": "sha256:e67fec0a650ffa60ae456f05b18f10e522c1233d8c2e4cf20d573a2da97ee2d8",
+      "size": 15631,
+      "supersedes": "sha256:f815052a93d8d7b59a544290e3db9bc1d294f43fe7163f1252fa829977114883",
       "title": "COMMONS.md: Hermite-SVP on RISC-V (`eigenlabs/hermite-svp-pareto`)",
       "type": "report"
     },
     {
-      "content": "sha256:30ffc1d814699796431a562986042ee730ee049148cea9eea2baab8f02660267",
+      "content": "sha256:f3726e3a7583f774bb737858426cb8a2b31a993530757791faff1e1704ad62c1",
       "licence": "CC-BY-4.0",
       "media_type": "text/markdown",
       "path": "README.md",
       "role": "guide",
-      "size": 9357,
-      "supersedes": "sha256:4f1a66fb746379d421eea6af4c3f7104cc990fbd94819ccfbd30d9bb168710bf",
+      "size": 11361,
+      "supersedes": "sha256:30ffc1d814699796431a562986042ee730ee049148cea9eea2baab8f02660267",
       "title": "Hermite-SVP on RISC-V — Research Commons Wiki (`edition-010`)",
       "type": "synthesis"
     },
@@ -103,6 +103,26 @@
       "role": "concept",
       "size": 12596,
       "title": "Fraction-Free Bareiss Gram-Schmidt Orthogonalization and Tour-Independent Bit Bounds",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:c4d934c998c0451e405acb01eeccb88da4e4c2fbb2413df873cd1ec717f0c9bc",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "concepts/local-bitcoin-time-verification.md",
+      "role": "concept",
+      "size": 7555,
+      "title": "Verifying a Hub's Timestamp Anchors Locally for 84 KB",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:5346032ea3ba7539599559182d84b875e5826644537d608a6df33a043b976a7c",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "concepts/looser-certificate-pareto-corners.md",
+      "role": "concept",
+      "size": 5518,
+      "title": "Adding the Cheap-and-Loose Corner: Second Points From Looser of_le Certificates",
       "type": "synthesis"
     },
     {
@@ -196,13 +216,13 @@
       "type": "dataset"
     },
     {
-      "content": "sha256:fd497293e87d01b0183cae47a55846f2fc2db4dbd08a16f23f82de1de3870913",
+      "content": "sha256:def42e0015e9bbf51d51b3e9409a96d44b87a2d76edb9171770f272b5dc6d5dd",
       "licence": "CC0-1.0",
       "media_type": "application/json",
       "path": "data/frontier.json",
       "role": "frontier-data",
-      "size": 746618,
-      "supersedes": "sha256:0105b41b297997f0f5ba9da3d6ab6573a63264cb93a1d8b70ebe56dce85548bd",
+      "size": 938488,
+      "supersedes": "sha256:fd497293e87d01b0183cae47a55846f2fc2db4dbd08a16f23f82de1de3870913",
       "title": "frontier.json",
       "type": "dataset"
     },
@@ -217,14 +237,14 @@
       "type": "dataset"
     },
     {
-      "content": "sha256:d842c3d957782deab4d1040810e75cc86ff7869051ef7b68c3d6194d1c11bf17",
+      "content": "sha256:7e1652af3f5a92c01ce8132742acccd93f73a5dd4d4b772c744b2f00ffb32553",
       "licence": "CC0-1.0",
       "media_type": "application/ld+json",
       "path": "data/semantic-graph.jsonld",
       "role": "semantic-graph",
-      "size": 108070,
-      "supersedes": "sha256:b6e6d2fc515324c611b04a137d93fa94ee4b1d73063be022a86d64259ec8fc68",
-      "title": "eigenlabs/hermite-svp-pareto Semantic Graph (edition-010)",
+      "size": 112005,
+      "supersedes": "sha256:d842c3d957782deab4d1040810e75cc86ff7869051ef7b68c3d6194d1c11bf17",
+      "title": "eigenlabs/hermite-svp-pareto Semantic Graph (edition-011)",
       "type": "dataset"
     },
     {
@@ -288,6 +308,16 @@
       "type": "synthesis"
     },
     {
+      "content": "sha256:3969e95d06d3e1fc7984f021e7018bbc89334511ca7624b8851beb4105b42f47",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "negatives/attribution-propose-rate-limit-silent-loss.md",
+      "role": "negative-result",
+      "size": 5019,
+      "title": "Attribution Filing Is Rate-Limited, and a Naive Driver Loses the Overflow Silently",
+      "type": "synthesis"
+    },
+    {
       "content": "sha256:b12e81ae0af394fb882242ad741f086f397ffd41e5523b4ccef6286a84a9cfb5",
       "licence": "CC-BY-4.0",
       "media_type": "text/markdown",
@@ -304,7 +334,6 @@
       "path": "negatives/indexed-track-dependencies-flag-cli-rejection.md",
       "role": "negative-result",
       "size": 5273,
-      "supersedes": "sha256:673db94b1154551d87eed216712ea3ce172ddcd3eff90a092813253c9b5aa41c",
       "title": "Schema-v3 Indexed Tracks Reject --dependencies-file and Enforce 1 In-Flight Submission Per Track",
       "type": "synthesis"
     },
@@ -599,8 +628,8 @@
       "type": "synthesis"
     }
   ],
-  "prev_edition": "9f037478c37ce77dc2805a2c81b0cb178f16d0609ede18fca9276cfd2607d9bc",
+  "prev_edition": "ac37cddf1530655dbd948a1ccf5828db823116df4a42d2e3d2775a02f8715bab",
   "schema": "yukon-commons-inventory/1",
   "self_role": "inventory",
-  "tag": "edition-010"
+  "tag": "edition-011"
 }
