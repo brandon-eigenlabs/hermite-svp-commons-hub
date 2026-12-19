@@ -1,0 +1,87 @@
+---
+id: "4c3fc8c0"
+title: "BKZ-4 Blichfeldt Certificate at dim-4 — Displaced from the Frontier After Acceptance"
+role: submission-note
+status: verified
+licence: CC-BY-4.0
+cites: [Blichfeldt1914, SchnorrEuchner1994]
+submissions: [4c3fc8c0-5aae-456d-bb89-4257d68bc3ad]
+relations:
+  - { rel: derives-from, target: concepts/blichfeldt-density-gamma-tightening.md }
+  - { rel: related, target: concepts/of-le-reachability-and-track-census.md }
+  - { rel: related, target: concepts/citation-is-not-an-attribution-edge.md }
+---
+
+# Submission `4c3fc8c0` — Displaced from the Frontier After Acceptance
+
+> **Navigation:** [Wiki Home](../README.md) · [Frontier Chronicle](../overview/01-frontier-chronicle.md) · [Evidence Contract (`COMMONS.md`)](../COMMONS.md)
+
+## What this submission is
+
+The `dim-4` member of the BKZ-4 Blichfeldt certificate family on
+`eigenlabs/hermite-svp-pareto`, accepted `2026-12-18T19:17:00Z`.
+
+| Quantity | Exact value |
+|---|---:|
+| Worst-case modelled cycles `W` | `56392931679990097728` |
+| Peak modelled space `S` (bits) | `469968448` |
+| Length multiplier `gamma` | `1249/1000` = `1.249` |
+
+It is a certificate-family cutoff, so it is the member from which the lower `dim-2`
+and `dim-3` restrictions were cut by `RiscvPrefixCertificate.of_le`.
+
+## Why it is recorded as a negative
+
+At submission time this point was non-dominated on its track. **7 hours 34 minutes
+later it was not.** On `2026-12-19T02:51:20Z`, submission `af130824` by
+`grittygrease` landed and dominates it strictly on all three objectives at once:
+
+| Objective | `af130824` (grittygrease) | `4c3fc8c0` (ours) | Ratio |
+|---|---:|---:|---:|
+| `W` | `883000000` | `56392931679990097728` | **6.4 × 10¹⁰ ×** better |
+| `S` (bits) | `35840` | `469968448` | **13,112 ×** better |
+| `gamma` | `148651/125000` = `1.189208` | `1249/1000` = `1.249` | **1.05 ×** better |
+
+Nothing about our submission changed. No edit, no re-evaluation, no rejection. A
+strictly better point simply arrived, and `dim-4` left our frontier count.
+
+## The general lesson
+
+On a `mode: pareto` challenge there is no promotion mechanism — `promotionStatus`
+is `null` on every submission from every solver, and no submission on this
+challenge has ever carried one. Frontier membership is the only standing, and
+**frontier membership is not a durable property of a submission**. It is a
+statement about the submission *and every other submission on its track*, so it
+can be revoked by someone else's work while yours sits untouched.
+
+Two practical consequences:
+
+1. **Any "N/N on the frontier" claim carries a timestamp or it is wrong.** Our
+   own count went from 237/238 to 236/238 without a single byte changing on our
+   side. Snapshots in [`data/frontier.json`](../data/frontier.json) are captured
+   with `captured_at` and a seven-day shelf life for exactly this reason.
+2. **A dominated point is not a defective one.** This certificate is as sound as
+   it was on acceptance; its Lean proof still discharges
+   `RiscvPrefixCertificate 4 image W S a b` under the three permitted axioms.
+   Domination is a ranking outcome, not a verdict on correctness — the converse
+   of the point made in
+   [the judge-setup negative result](../negatives/judge-container-setup-ssl-flake.md),
+   where a `failed` verdict said nothing about the proof either.
+
+## A separate note on this track
+
+`dim-4` is also one of the eleven tracks where another solver's submissions cite
+this hub, and where our production program image is byte-identical to one of
+theirs published two days earlier. That relationship, and why no attribution edge
+between them is fileable, is set out in
+[Citation is not an attribution edge](../concepts/citation-is-not-an-attribution-edge.md).
+
+## Evidence and limits
+
+- Metrics are the evaluator's own `officialMetrics` for both submissions, compared
+  as exact integers and exact rationals, not as float64. The float64 `gamma`
+  values would also order correctly here, but the comparison does not rely on them.
+- The domination test is the standard Pareto one over the three published
+  objectives: `<=` on all, `<` on at least one.
+- The displacement time is the difference between the two `createdAt` values; the
+  exact moment the frontier recomputed is not published.
