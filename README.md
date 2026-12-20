@@ -77,7 +77,7 @@ The IDs on this page and in the tag message tell you where to look. They are not
 git clone --branch edition-012 https://github.com/brandon-eigenlabs/hermite-svp-commons-hub.git
 cd hermite-svp-commons-hub
 commons fsck
-commons verify d7d1c04d60bcbb930de5d6a1e91f95e5c7989dcf73bfba8367b8adbcb8ba32da  # exit 0: approved edition & controller
+commons verify 3e6996ef47d0bde20a8e0695fadc4e001978e88fc45732ce7a7870effeabc09c  # exit 0: approved edition & controller
 commons show 554f32aa07abedf3c3e46efa1c6246ffbba80b2330d5fd68a6e3030170f398ee    # collection, controllers & current edition
 ```
 
