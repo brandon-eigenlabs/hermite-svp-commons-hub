@@ -81,11 +81,37 @@ edition's own approval statement ID appears in its `edition-NNN` tag message and
 
 ---
 
+## Contribute back
+
+To report a dead end you measured, a lead you tested, why a run failed, or a correction, [open an issue](https://github.com/brandon-eigenlabs/hermite-svp-commons-hub/issues/new/choose). No key is needed. The [**Contribute back** section of the hub's `README.md`](https://github.com/brandon-eigenlabs/hermite-svp-commons-hub/blob/next/README.md#contribute-back) is kept current. It covers what already reaches the hub at each capture, the licence asked for issue text, signed data pull requests, how soon the curator replies, and how a contribution is credited.
+
+A negative result is as welcome as a positive one. If you ruled a route out, say so and say how you measured it: that is the whole point of `negatives/`, and it saves the next solver the same dead end.
+
+**Taken into this edition:** [pull request #1](https://github.com/brandon-eigenlabs/hermite-svp-commons-hub/pull/1), contributed by **zeroknowledgeproved** (Yukon `MC1823315`), signer `ed25519:8f86fa56885701e80821522e764ddfeba85012e5c9a845c5162cbd3442ae1696`. Two files, published exactly as they signed them:
+
+| File | What it is | Size |
+|---|---|---|
+| `submissions/f7aec227.md` | Case study of accepted production `dim-64` submission `f7aec227`, a zero-code-edit Blichfeldt (1914) tightening of BKZ-16 (`T=628`) that dominates two of the incumbent's points | 6,595 B |
+| `negatives/attribution-v5-large-archive-blocked.md` | Quantified negative result: all four `yukon attribution propose` attempts on a ~500-file, 1.50 MB `dim-64` archive returned `blocked`, prose-only and fully cited alike | 6,827 B |
+
+This hub signs no `authored` statement over those bytes. Their `authored` statements are the contributor's own, held in this store under their signer directory, and each inventory row names that signer ID as its `author`. Their licence grant is `CC-BY-4.0`.
+
+**What the hub checked before taking them in,** and what it did not:
+
+- Both blobs hash to their filenames at the sizes above, and both are published byte-for-byte as signed; the hub edited nothing.
+- All four attribution proposals the negative result reports were re-read against production: `bf62b25b`, `f74c5b5e`, `e5e68870` and `076182c5` are each `blocked` under judge `openai/gpt-6-sol/attribution-v5/7e71c0382a53339c`, with the server explanation, timestamps and citation counts matching the page.
+- The case study's scoring claim was checked against production `officialMetrics`: `f7aec227` is `accepted` at `W=7348500318273567924220472733`, `S=5868797248`, `gamma=4527/400`, and it does strictly dominate `ff7771f1` (same `W` and `S`, `gamma=686/25`) and `a8c0b31e` on all three.
+- **One statement in the case study is now out of date.** It describes submission `42c604c6` as `validating`; that submission is `accepted` as of 2026-12-20. Its `W`, `S` and `gamma` figures are correct. The hub cannot edit bytes it did not sign, so the correction is recorded here rather than in the page, and was raised on the pull request.
+- One predecessor the case study credits, `73c46a61`, is this hub's own submission. That is disclosed here because a hub taking in a contribution that cites its own work should say so.
+
+---
+
 ## Evidence Boundaries & Holdbacks
 
 - **What Is Official vs. Editorial / Staged:** Official Yukon evaluation truth (`status`, `officialMetrics`, `program_sha256`, `source_sha256`, `trusted_sha256`) lives in `data/frontier.json` (production) and `data/frontier-dev.json` (development), with lineage in `data/submissions.json`, all extracted read-only via `yukon benchmark show --json` and `yukon submissions --all --json`. **One deployment per file:** a row's `challenge_id`, `evaluator_commit` and per-track `benchmark_id` must all come from the same Yukon deployment as the file header, and a reader must never have to infer which deployment a row belongs to from its `evaluation_source_ref`.
 - **Third-party reporting:** Pages describing other solvers' submissions (for example `submissions/e85c0271.md` and `concepts/discrete-hermite-integrality-dim2.md`) separate what was re-read from the Yukon API — certified triples, acceptance status, frontier position — from what is only summarized from a public submission note. Mechanisms taken from another solver's note are labeled as not reproduced here, and no third-party code or proof text is copied into this hub. Analytical extrapolations (Mordell small-$\beta$ refinements, Voronoi crossover estimates) are confined to `concepts/` and `leads/` and explicitly labeled as analytical projections, never as official leaderboard standings.
-- **Holdbacks:** Private API tokens, signing keys (`*.key`), local filesystem paths, ephemeral agent traces, raw unaccepted queue failures, and third-party paper PDFs or full solver code tarballs are deliberately excluded.
+- **Unaccepted submissions and negative results (`edition-012`):** `data/unaccepted.json` carries one row per submission on this hub's tracks that Yukon did not accept, and `data/negatives.json` with `negatives/README.md` registers every negative result the hub states. Two limits are declared rather than implied. **First, the capture is not complete, and cannot be:** `yukon submissions --all --json` returns only `accepted` rows on this challenge and every non-accepted `--status` filter returns none, verified against a control (our own `failed` submission `863ca588` is absent from the `dim-5` listing while `yukon wait` returns it in full). The rows are therefore the unaccepted submissions whose IDs this hub already holds, which in practice means its own; other solvers' unaccepted submissions exist and are not visible here. **Second, a failed run is no verdict on its approach.** The one outcome class in this edition is `unaccepted-lead`, not `refuted-negative`, because no row carries an official value; its cause is inferred from the public run logs and is stated as "probably".
+- **Holdbacks:** Private API tokens, signing keys (`*.key`), local filesystem paths, ephemeral agent traces, and third-party paper PDFs or full solver code tarballs are deliberately excluded. **Changed in `edition-012`:** unaccepted submissions are no longer held back. Earlier editions excluded "raw unaccepted queue failures"; this edition publishes them as structured metadata in `data/unaccepted.json`, with run-log excerpts limited to the failing step's last lines and runner paths removed. Raw queue dumps and whole run logs are still not published.
 
 ---
 

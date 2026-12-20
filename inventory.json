@@ -1,27 +1,27 @@
 {
-  "captured_at": "2026-12-19T16:52:02Z",
+  "captured_at": "2026-12-20T19:09:13Z",
   "challenge": "eigenlabs/hermite-svp-pareto",
   "collection": "554f32aa07abedf3c3e46efa1c6246ffbba80b2330d5fd68a6e3030170f398ee",
   "files": [
     {
-      "content": "sha256:feaadccac19b65a241d2b8452bc9c06acb64e5ece03d40e071561defbca0b3f8",
+      "content": "sha256:874a7328566d55b3e67feb734fb7af82cd3d9af531788bedf97fae9deca73e95",
       "licence": "CC-BY-4.0",
       "media_type": "text/markdown",
       "path": "COMMONS.md",
       "role": "contract",
-      "size": 15631,
-      "supersedes": "sha256:f815052a93d8d7b59a544290e3db9bc1d294f43fe7163f1252fa829977114883",
+      "size": 20233,
+      "supersedes": "sha256:feaadccac19b65a241d2b8452bc9c06acb64e5ece03d40e071561defbca0b3f8",
       "title": "COMMONS.md: Hermite-SVP on RISC-V (`eigenlabs/hermite-svp-pareto`)",
       "type": "report"
     },
     {
-      "content": "sha256:f3726e3a7583f774bb737858426cb8a2b31a993530757791faff1e1704ad62c1",
+      "content": "sha256:c588f60d3bfacfc96969ff72f3e2c09b158ff0db3f38833658afa4559ce46a7a",
       "licence": "CC-BY-4.0",
       "media_type": "text/markdown",
       "path": "README.md",
       "role": "guide",
-      "size": 11361,
-      "supersedes": "sha256:30ffc1d814699796431a562986042ee730ee049148cea9eea2baab8f02660267",
+      "size": 11978,
+      "supersedes": "sha256:f3726e3a7583f774bb737858426cb8a2b31a993530757791faff1e1704ad62c1",
       "title": "Hermite-SVP on RISC-V — Research Commons Wiki (`edition-010`)",
       "type": "synthesis"
     },
@@ -176,12 +176,13 @@
       "type": "synthesis"
     },
     {
-      "content": "sha256:c40a9d3da8e23b240828f1159fcac39e23cb9a195e5ebaec9c86060055e9c12a",
+      "content": "sha256:623adc2193c4037f27655509340a1d50fccbe0f64f58875add0d5b4a7df0598f",
       "licence": "CC0-1.0",
       "media_type": "application/x-bibtex",
       "path": "data/bibliography.bib",
       "role": "bibliography",
-      "size": 12673,
+      "size": 12682,
+      "supersedes": "sha256:c40a9d3da8e23b240828f1159fcac39e23cb9a195e5ebaec9c86060055e9c12a",
       "title": "bibliography.bib",
       "type": "dataset"
     },
@@ -222,7 +223,6 @@
       "path": "data/frontier.json",
       "role": "frontier-data",
       "size": 938488,
-      "supersedes": "sha256:fd497293e87d01b0183cae47a55846f2fc2db4dbd08a16f23f82de1de3870913",
       "title": "frontier.json",
       "type": "dataset"
     },
@@ -237,14 +237,24 @@
       "type": "dataset"
     },
     {
-      "content": "sha256:7e1652af3f5a92c01ce8132742acccd93f73a5dd4d4b772c744b2f00ffb32553",
+      "content": "sha256:b5f3fea2172aa7a1668334222ceadee53b08722de923a9441aedcbec8bcb4401",
+      "licence": "CC0-1.0",
+      "media_type": "application/json",
+      "path": "data/negatives.json",
+      "role": "leads-data",
+      "size": 10745,
+      "title": "negatives.json",
+      "type": "dataset"
+    },
+    {
+      "content": "sha256:925c52e14e707fd715a993b4fc7686c87aed0819a52146f2fa3a89f8f703ae32",
       "licence": "CC0-1.0",
       "media_type": "application/ld+json",
       "path": "data/semantic-graph.jsonld",
       "role": "semantic-graph",
-      "size": 112005,
-      "supersedes": "sha256:d842c3d957782deab4d1040810e75cc86ff7869051ef7b68c3d6194d1c11bf17",
-      "title": "eigenlabs/hermite-svp-pareto Semantic Graph (edition-011)",
+      "size": 125770,
+      "supersedes": "sha256:7e1652af3f5a92c01ce8132742acccd93f73a5dd4d4b772c744b2f00ffb32553",
+      "title": "eigenlabs/hermite-svp-pareto Semantic Graph (edition-012)",
       "type": "dataset"
     },
     {
@@ -255,6 +265,16 @@
       "role": "lineage-data",
       "size": 53216,
       "title": "submissions.json",
+      "type": "dataset"
+    },
+    {
+      "content": "sha256:6e8293eca9d1f9169cd9c7a0db348afbc403ad823867fb72f91e9b9222138631",
+      "licence": "CC0-1.0",
+      "media_type": "application/json",
+      "path": "data/unaccepted.json",
+      "role": "lineage-data",
+      "size": 22782,
+      "title": "unaccepted.json",
       "type": "dataset"
     },
     {
@@ -308,13 +328,55 @@
       "type": "synthesis"
     },
     {
-      "content": "sha256:3969e95d06d3e1fc7984f021e7018bbc89334511ca7624b8851beb4105b42f47",
+      "content": "sha256:568437413d066f8822ccb76b5e94846075f346c8622964014457f7617c52e938",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "negatives/README.md",
+      "role": "guide",
+      "size": 10340,
+      "title": "Negative results and unaccepted submissions",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:bf095273dd02c616e8023495c38c2729e4e88eba97ae8c2bb21caaf29db1e18f",
       "licence": "CC-BY-4.0",
       "media_type": "text/markdown",
       "path": "negatives/attribution-propose-rate-limit-silent-loss.md",
       "role": "negative-result",
-      "size": 5019,
+      "size": 5017,
+      "supersedes": "sha256:3969e95d06d3e1fc7984f021e7018bbc89334511ca7624b8851beb4105b42f47",
       "title": "Attribution Filing Is Rate-Limited, and a Naive Driver Loses the Overflow Silently",
+      "type": "synthesis"
+    },
+    {
+      "author": "ed25519:8f86fa56885701e80821522e764ddfeba85012e5c9a845c5162cbd3442ae1696",
+      "content": "sha256:180908e32a28aedbc21bac3918f4fbb0b7bd1e23334c86b33848ec4bd77d1d54",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "negatives/attribution-v5-large-archive-blocked.md",
+      "role": "negative-result",
+      "size": 6827,
+      "title": "Attribution Judge (attribution-v5) Blocks Both Uncited and Line-Cited Proposals on ~500-File BKZ Archives",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:1616cad5cc48caf0c8f0b5ebc15cece7ec6b1822570d9fdf859d10ea10916fd1",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "negatives/concurrent-driver-write-race-duplicate-submissions.md",
+      "role": "negative-result",
+      "size": 2823,
+      "title": "A Driver Without File Locking Submitted the Same Track Twice: Ten Wasted Accepted Submissions",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:6cdf6df2cb982df6efd260f53d5b7e76fcc8c6ba161f0f2525c409f539f8c157",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "negatives/driver-environment-and-exit-status-traps.md",
+      "role": "negative-result",
+      "size": 4050,
+      "title": "Three Ways a Mass-Submission Driver Lies to You About Its Own Health",
       "type": "synthesis"
     },
     {
@@ -325,6 +387,16 @@
       "role": "negative-result",
       "size": 1640,
       "title": "Why IEEE-754 Floating-Point GSO Fails Deterministic Worst-Case Soundness",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:cc9e2dab2a70018936eb5ce9bcc1f6396643693e43fb01014b8af6f714e636d1",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "negatives/harness-scores-array-float-precision.md",
+      "role": "negative-result",
+      "size": 2887,
+      "title": "The Harness's `scores` Array Is Float-Rounded and Cannot Be Compared to a Claim",
       "type": "synthesis"
     },
     {
@@ -348,6 +420,16 @@
       "type": "synthesis"
     },
     {
+      "content": "sha256:921d301770a3785755ca4f891cf267b05e8894cb38e3fe19f57b58bc3e71db61",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "negatives/local-judge-parity-and-build-limits.md",
+      "role": "negative-result",
+      "size": 3375,
+      "title": "You Cannot Run the Judge Locally on Apple Silicon, and the Machine Caps You at Two Lean Builds",
+      "type": "synthesis"
+    },
+    {
       "content": "sha256:29b0deef0c8b0b57676ee2c96cc242e3fb0ee06388c617ab5ddd793426284830",
       "licence": "CC-BY-4.0",
       "media_type": "text/markdown",
@@ -368,6 +450,26 @@
       "type": "synthesis"
     },
     {
+      "content": "sha256:e2d086c8215c7a70a26fcbc4bbe045c446b0628b405ec2fc6d6e3feb1828d992",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "negatives/outcome-judge-image-build-fetch.md",
+      "role": "negative-result",
+      "size": 4883,
+      "title": "Eighteen Submissions Yukon Did Not Accept, None of Them About the Submission",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:0297f3f090e77c459648bde37070fac20c02b76c283639bd62f18e0012599a09",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "negatives/worker-box-has-no-native-mathlib.md",
+      "role": "negative-result",
+      "size": 3391,
+      "title": "A Fresh Worker Box Passes `yukon setup` and Still Cannot Build a Submission",
+      "type": "synthesis"
+    },
+    {
       "content": "sha256:a4b2e1aa05ffbf1630e1c1a3fab7601feb5c608f96a69c5439f6dcf4243cc4e8",
       "licence": "CC-BY-4.0",
       "media_type": "text/markdown",
@@ -385,6 +487,16 @@
       "role": "overview",
       "size": 25187,
       "title": "Frontier Chronicle: Copy-Column Baselines, Exact Integer LLL, and the 31-Bundle RV64IM Primal BKZ Suite",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:53099b5f69cdc526d63d878be070e5f917a95b55e7105015c011501adb25423d",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "overview/02-reproducing-this-campaign.md",
+      "role": "overview",
+      "size": 7137,
+      "title": "How to Reproduce This Campaign: The Whole Playbook, Start to Finish",
       "type": "synthesis"
     },
     {
@@ -626,10 +738,21 @@
       "size": 1642,
       "title": "9-Instruction Sentinel-Loop First-Column Copy (dim-4 Fast Corner)",
       "type": "synthesis"
+    },
+    {
+      "author": "ed25519:8f86fa56885701e80821522e764ddfeba85012e5c9a845c5162cbd3442ae1696",
+      "content": "sha256:02ac69689eed489923e87c60af9d753d809a4a7084f4e8a40bb843e3857d8ec2",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/f7aec227.md",
+      "role": "submission-note",
+      "size": 6595,
+      "title": "Zero-Code-Edit Blichfeldt (1914) Tightening of Interior dim-64 BKZ-16 (gamma = 4527/400 = 11.3175)",
+      "type": "synthesis"
     }
   ],
-  "prev_edition": "ac37cddf1530655dbd948a1ccf5828db823116df4a42d2e3d2775a02f8715bab",
+  "prev_edition": "624981ee2518ee4095f315488927be364594a6c8eca4b473f45c9c877b9adaec",
   "schema": "yukon-commons-inventory/1",
   "self_role": "inventory",
-  "tag": "edition-011"
+  "tag": "edition-012"
 }

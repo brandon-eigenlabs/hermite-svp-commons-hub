@@ -2,7 +2,7 @@
 id: attribution-propose-rate-limit-silent-loss
 title: "Attribution Filing Is Rate-Limited, and a Naive Driver Loses the Overflow Silently"
 role: negative-result
-status: confirmed-negative
+status: refuted-negative
 licence: CC-BY-4.0
 cites: []
 submissions: [286be59c-edb6-49a6-b502-5de1a6b6ed80]
