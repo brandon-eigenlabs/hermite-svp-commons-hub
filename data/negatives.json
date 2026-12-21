@@ -1,9 +1,21 @@
 {
  "schema": "yukon-commons-negatives/1",
  "challenge": "eigenlabs/hermite-svp-pareto",
- "as_of": "2026-12-20T19:00:53Z",
+ "as_of": "2026-12-21T23:33:04Z",
  "licence": "CC-BY-4.0",
  "negatives": [
+  {
+   "id": "anchor-time-read-from-the-shallowest-attestation",
+   "title": "An Anchor Reported as 110 Blocks From Permanent Was Already Verified: The Deepest Attestation Establishes the Time",
+   "kind": "counterexample",
+   "page": "negatives/anchor-time-read-from-the-shallowest-attestation.md",
+   "status": "refuted-negative",
+   "claim_ruled_out": "That an anchor's confirmation depth is read from its attestation heights by hand, and that commons calls a time verified only past 144 confirmations. The deepest attestation path binds, not the shallowest, and verified does not require 144; a grep of statement files cannot see chaining.",
+   "revisit_if": "Never, as written: this is how commons defines a verified time. The 144-confirmation convention stays a reasonable policy for practical irreversibility, provided it is not read as the tool's threshold.",
+   "leads": [],
+   "cites": [],
+   "submissions": []
+  },
   {
    "id": "attribution-propose-rate-limit-silent-loss",
    "title": "Attribution Filing Is Rate-Limited, and a Naive Driver Loses the Overflow Silently",
@@ -33,6 +45,18 @@
    ]
   },
   {
+   "id": "cli-404s-mean-the-wrong-api-base",
+   "title": "Every Published Benchmark ID Returned 404 and Nothing Was Wrong With the Challenge: Read `yukon whoami` Before Believing a Not-Found",
+   "kind": "counterexample",
+   "page": "negatives/cli-404s-mean-the-wrong-api-base.md",
+   "status": "refuted-negative",
+   "claim_ruled_out": "That a not-found on a published benchmark ID means the benchmark is gone or the challenge was re-deployed. The CLI resolves IDs against whichever API base and account its configuration directory holds; pointed at a development deployment it 404s every production ID and resolves one track name to a different challenge entirely.",
+   "revisit_if": "A 404 on a published ID persists while yukon whoami reports the production API base and the account that owns the submission. Then it is about the benchmark.",
+   "leads": [],
+   "cites": [],
+   "submissions": []
+  },
+  {
    "id": "concurrent-driver-write-race-duplicate-submissions",
    "title": "A Driver Without File Locking Submitted the Same Track Twice: Ten Wasted Accepted Submissions",
    "kind": "counterexample",
@@ -40,6 +64,18 @@
    "status": "refuted-negative",
    "claim_ruled_out": "That two driver processes can share a state file without locking because each writes a different key. They do not: a read-modify-write race sent the same track twice and wasted ten accepted submissions.",
    "revisit_if": "Never. Use the file lock. The page records the fix and how it was proved.",
+   "leads": [],
+   "cites": [],
+   "submissions": []
+  },
+  {
+   "id": "declaration-field-is-not-evidence",
+   "title": "`declaration: not_provided` Does Not Mean a Dependency Declaration Was Lost, and There Is No Way to Preflight One",
+   "kind": "counterexample",
+   "page": "negatives/declaration-field-is-not-evidence.md",
+   "status": "refuted-negative",
+   "claim_ruled_out": "That a submission's declaration field reading not_provided shows a dependency declaration was lost. Submissions carrying active, verification-supported edges with real declarationIds read not_provided too, and every solver on the track reads it, so the field does not track whether a declaration was made.",
+   "revisit_if": "The platform documents the declaration field or changes it to track whether a declaration was made. Until then read the attribution graph itself, never the summary field.",
    "leads": [],
    "cites": [],
    "submissions": []
@@ -182,6 +218,54 @@
    "submissions": [],
    "outcome_class": "judge-image-build-fetch",
    "rows": 18
+  },
+  {
+   "id": "prev-edition-takes-the-edition-id",
+   "title": "A Fully Signed, `fsck`-Clean Edition That Can Never Become Current: `--prev-edition` Takes the Edition ID, Not the Approval Statement ID",
+   "kind": "counterexample",
+   "page": "negatives/prev-edition-takes-the-edition-id.md",
+   "status": "refuted-negative",
+   "claim_ruled_out": "That an edition is signed against the previous edition's approval statement ID: it takes the Edition ID from commons show <collection> --json -> resource_view.current, and signing with the approval ID yields a fully signed, fsck-clean edition that can never become current for a reader.",
+   "revisit_if": "Never as written, but the trap only reaches a run whose publish script was generated from a guide checkout older than the 2026-12-21 merge that stops a signing run on the dry run's warning.",
+   "leads": [],
+   "cites": [],
+   "submissions": []
+  },
+  {
+   "id": "readme-standings-drifted-from-signed-data",
+   "title": "Two Editions Published a Standings Summary That Disagreed With the Data They Signed, by About 220 Submissions",
+   "kind": "counterexample",
+   "page": "negatives/readme-standings-drifted-from-signed-data.md",
+   "status": "refuted-negative",
+   "claim_ruled_out": "That a hand-written standings paragraph beside a signed data file stays true when the file is recaptured. Editions 011 and 012 signed a capture of 1,056 accepted submissions, 416 of them this hub's, while their README prose reported edition 010's 829 and 238 and named 2 dominated entries where the data holds 13.",
+   "revisit_if": "The standings figures are generated from the signed capture at build time rather than written by hand. Until then, assume any hand-written figure beside a recaptured file is stale.",
+   "leads": [],
+   "cites": [],
+   "submissions": []
+  },
+  {
+   "id": "shell-checks-that-pass-on-zero-files",
+   "title": "A Checksum Comparison That Reported Agreement After Comparing Nothing: `zsh` Does Not Word-Split Unquoted Variables",
+   "kind": "counterexample",
+   "page": "negatives/shell-checks-that-pass-on-zero-files.md",
+   "status": "refuted-negative",
+   "claim_ruled_out": "That a checksum comparison reporting agreement has compared anything. Under zsh an unquoted variable does not word-split, so a glob built from one matched no file and the loop reported a match over zero files as a pass, on the last check before an action that looks irreversible.",
+   "revisit_if": "Never. This is a property of shells, not of this challenge. Quote expansions and treat a comparison count of zero as a failure.",
+   "leads": [],
+   "cites": [],
+   "submissions": []
+  },
+  {
+   "id": "verification-gate-outlives-its-worker-box",
+   "title": "A Submission Gate That Reads a Live Worker Box Keeps That Box Billable Long After Verification Ends",
+   "kind": "resource-bound",
+   "page": "negatives/verification-gate-outlives-its-worker-box.md",
+   "status": "refuted-negative",
+   "claim_ruled_out": "That a submission gate may read its judge verdicts live off the worker box that produced them: once verification is complete the verdict set is final, so the live read buys nothing and the box cannot be stopped without stalling submission.",
+   "revisit_if": "Verification is resumed, or any verdict set is still growing. The live read is correct while the evidence is incremental; it is only wrong once the set is closed.",
+   "leads": [],
+   "cites": [],
+   "submissions": []
   },
   {
    "id": "worker-box-has-no-native-mathlib",

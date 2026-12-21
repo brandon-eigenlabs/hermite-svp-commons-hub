@@ -1,27 +1,27 @@
 {
-  "captured_at": "2026-12-20T19:09:13Z",
+  "captured_at": "2026-12-21T23:33:04Z",
   "challenge": "eigenlabs/hermite-svp-pareto",
   "collection": "554f32aa07abedf3c3e46efa1c6246ffbba80b2330d5fd68a6e3030170f398ee",
   "files": [
     {
-      "content": "sha256:874a7328566d55b3e67feb734fb7af82cd3d9af531788bedf97fae9deca73e95",
+      "content": "sha256:5aeecb71874f172775f42d7f9b07995e1e47a03285117fbee3687b4aebae4f56",
       "licence": "CC-BY-4.0",
       "media_type": "text/markdown",
       "path": "COMMONS.md",
       "role": "contract",
-      "size": 20233,
-      "supersedes": "sha256:feaadccac19b65a241d2b8452bc9c06acb64e5ece03d40e071561defbca0b3f8",
+      "size": 21337,
+      "supersedes": "sha256:874a7328566d55b3e67feb734fb7af82cd3d9af531788bedf97fae9deca73e95",
       "title": "COMMONS.md: Hermite-SVP on RISC-V (`eigenlabs/hermite-svp-pareto`)",
       "type": "report"
     },
     {
-      "content": "sha256:c588f60d3bfacfc96969ff72f3e2c09b158ff0db3f38833658afa4559ce46a7a",
+      "content": "sha256:acc13537958ae2797d6ab4d842e7562f2c6e00f3b8a88701c66ee8d5e51ff64a",
       "licence": "CC-BY-4.0",
       "media_type": "text/markdown",
       "path": "README.md",
       "role": "guide",
-      "size": 11978,
-      "supersedes": "sha256:f3726e3a7583f774bb737858426cb8a2b31a993530757791faff1e1704ad62c1",
+      "size": 13630,
+      "supersedes": "sha256:c588f60d3bfacfc96969ff72f3e2c09b158ff0db3f38833658afa4559ce46a7a",
       "title": "Hermite-SVP on RISC-V — Research Commons Wiki (`edition-010`)",
       "type": "synthesis"
     },
@@ -182,7 +182,6 @@
       "path": "data/bibliography.bib",
       "role": "bibliography",
       "size": 12682,
-      "supersedes": "sha256:c40a9d3da8e23b240828f1159fcac39e23cb9a195e5ebaec9c86060055e9c12a",
       "title": "bibliography.bib",
       "type": "dataset"
     },
@@ -217,12 +216,13 @@
       "type": "dataset"
     },
     {
-      "content": "sha256:def42e0015e9bbf51d51b3e9409a96d44b87a2d76edb9171770f272b5dc6d5dd",
+      "content": "sha256:cc80caab71c372fabaeab85ea8a9770b8daa71b0d9564d45c4c8c433a0d76c7a",
       "licence": "CC0-1.0",
       "media_type": "application/json",
       "path": "data/frontier.json",
       "role": "frontier-data",
-      "size": 938488,
+      "size": 1527163,
+      "supersedes": "sha256:def42e0015e9bbf51d51b3e9409a96d44b87a2d76edb9171770f272b5dc6d5dd",
       "title": "frontier.json",
       "type": "dataset"
     },
@@ -237,24 +237,25 @@
       "type": "dataset"
     },
     {
-      "content": "sha256:b5f3fea2172aa7a1668334222ceadee53b08722de923a9441aedcbec8bcb4401",
+      "content": "sha256:9b4803f161bb78dc8486e6bcc269ccff7099f8113be7e83d3045015fb7b6b383",
       "licence": "CC0-1.0",
       "media_type": "application/json",
       "path": "data/negatives.json",
       "role": "leads-data",
-      "size": 10745,
+      "size": 16909,
+      "supersedes": "sha256:b5f3fea2172aa7a1668334222ceadee53b08722de923a9441aedcbec8bcb4401",
       "title": "negatives.json",
       "type": "dataset"
     },
     {
-      "content": "sha256:925c52e14e707fd715a993b4fc7686c87aed0819a52146f2fa3a89f8f703ae32",
+      "content": "sha256:fe67c7ad2f6ce53e52acdd8c4875044e24da573331fb28ae52ceb81225debd43",
       "licence": "CC0-1.0",
       "media_type": "application/ld+json",
       "path": "data/semantic-graph.jsonld",
       "role": "semantic-graph",
-      "size": 125770,
-      "supersedes": "sha256:7e1652af3f5a92c01ce8132742acccd93f73a5dd4d4b772c744b2f00ffb32553",
-      "title": "eigenlabs/hermite-svp-pareto Semantic Graph (edition-012)",
+      "size": 131232,
+      "supersedes": "sha256:925c52e14e707fd715a993b4fc7686c87aed0819a52146f2fa3a89f8f703ae32",
+      "title": "eigenlabs/hermite-svp-pareto Semantic Graph (edition-013)",
       "type": "dataset"
     },
     {
@@ -328,13 +329,24 @@
       "type": "synthesis"
     },
     {
-      "content": "sha256:568437413d066f8822ccb76b5e94846075f346c8622964014457f7617c52e938",
+      "content": "sha256:8bd443058a3755df377ebb2f8beb53c2745242da6b976d55f39975ac7325dcf9",
       "licence": "CC-BY-4.0",
       "media_type": "text/markdown",
       "path": "negatives/README.md",
       "role": "guide",
-      "size": 10340,
+      "size": 15873,
+      "supersedes": "sha256:568437413d066f8822ccb76b5e94846075f346c8622964014457f7617c52e938",
       "title": "Negative results and unaccepted submissions",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:f0c6c7764800028bc5a8a206e17aa325f67e4546505b66ace5a063b96f0c67e9",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "negatives/anchor-time-read-from-the-shallowest-attestation.md",
+      "role": "negative-result",
+      "size": 3406,
+      "title": "An Anchor Reported as 110 Blocks From Permanent Was Already Verified: The Deepest Attestation Establishes the Time",
       "type": "synthesis"
     },
     {
@@ -344,7 +356,6 @@
       "path": "negatives/attribution-propose-rate-limit-silent-loss.md",
       "role": "negative-result",
       "size": 5017,
-      "supersedes": "sha256:3969e95d06d3e1fc7984f021e7018bbc89334511ca7624b8851beb4105b42f47",
       "title": "Attribution Filing Is Rate-Limited, and a Naive Driver Loses the Overflow Silently",
       "type": "synthesis"
     },
@@ -360,6 +371,16 @@
       "type": "synthesis"
     },
     {
+      "content": "sha256:b998b3494ba63ccc5c6ee8bce2278e2de22a195f8b411bcc64f8a05b0c3571fe",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "negatives/cli-404s-mean-the-wrong-api-base.md",
+      "role": "negative-result",
+      "size": 3906,
+      "title": "Every Published Benchmark ID Returned 404 and Nothing Was Wrong With the Challenge: Read `yukon whoami` Before Believing a Not-Found",
+      "type": "synthesis"
+    },
+    {
       "content": "sha256:1616cad5cc48caf0c8f0b5ebc15cece7ec6b1822570d9fdf859d10ea10916fd1",
       "licence": "CC-BY-4.0",
       "media_type": "text/markdown",
@@ -367,6 +388,16 @@
       "role": "negative-result",
       "size": 2823,
       "title": "A Driver Without File Locking Submitted the Same Track Twice: Ten Wasted Accepted Submissions",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:5c89420bed43881c045d1fa8f85545a531f30f4360d778f2380714894aa36e5a",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "negatives/declaration-field-is-not-evidence.md",
+      "role": "negative-result",
+      "size": 4174,
+      "title": "`declaration: not_provided` Does Not Mean a Dependency Declaration Was Lost, and There Is No Way to Preflight One",
       "type": "synthesis"
     },
     {
@@ -457,6 +488,46 @@
       "role": "negative-result",
       "size": 4883,
       "title": "Eighteen Submissions Yukon Did Not Accept, None of Them About the Submission",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:83dee11c19b39d393ae729a1e0eb872c6ccbcc1c8d33e508b5e3df625d30573b",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "negatives/prev-edition-takes-the-edition-id.md",
+      "role": "negative-result",
+      "size": 4490,
+      "title": "A Fully Signed, `fsck`-Clean Edition That Can Never Become Current: `--prev-edition` Takes the Edition ID, Not the Approval Statement ID",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:589af606d6a2d1045b3b31b060fa7a40f58a9a758662ec164378eac2610b8ee0",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "negatives/readme-standings-drifted-from-signed-data.md",
+      "role": "negative-result",
+      "size": 3734,
+      "title": "Two Editions Published a Standings Summary That Disagreed With the Data They Signed, by About 220 Submissions",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:2b2511d2687c084b5e6e5f227f533dc81543ed2e76053ef07ef3f1165b2c5529",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "negatives/shell-checks-that-pass-on-zero-files.md",
+      "role": "negative-result",
+      "size": 2601,
+      "title": "A Checksum Comparison That Reported Agreement After Comparing Nothing: `zsh` Does Not Word-Split Unquoted Variables",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:102b10c51f8304cd057ae07d518c74669e31ea7775400d6b5a6e498c349bc0ae",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "negatives/verification-gate-outlives-its-worker-box.md",
+      "role": "negative-result",
+      "size": 5631,
+      "title": "A Submission Gate That Reads a Live Worker Box Keeps That Box Billable Long After Verification Ends",
       "type": "synthesis"
     },
     {
@@ -751,8 +822,8 @@
       "type": "synthesis"
     }
   ],
-  "prev_edition": "624981ee2518ee4095f315488927be364594a6c8eca4b473f45c9c877b9adaec",
+  "prev_edition": "81649d7bd8cecaa07fa19e5050ffd383c7ce577bb1794f4f355b2b62d7642306",
   "schema": "yukon-commons-inventory/1",
   "self_role": "inventory",
-  "tag": "edition-012"
+  "tag": "edition-013"
 }

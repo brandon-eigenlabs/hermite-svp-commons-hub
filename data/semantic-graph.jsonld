@@ -17,7 +17,7 @@
   },
   "@graph": [
     {
-      "@id": "urn:rc:sha256:874a7328566d55b3e67feb734fb7af82cd3d9af531788bedf97fae9deca73e95",
+      "@id": "urn:rc:sha256:5aeecb71874f172775f42d7f9b07995e1e47a03285117fbee3687b4aebae4f56",
       "@type": "https://schema.org/DigitalDocument",
       "dct:license": "CC-BY-4.0",
       "dct:title": "COMMONS.md: Hermite-SVP on RISC-V (`eigenlabs/hermite-svp-pareto`)",
@@ -27,7 +27,7 @@
       "rc:role": "contract"
     },
     {
-      "@id": "urn:rc:sha256:c588f60d3bfacfc96969ff72f3e2c09b158ff0db3f38833658afa4559ce46a7a",
+      "@id": "urn:rc:sha256:acc13537958ae2797d6ab4d842e7562f2c6e00f3b8a88701c66ee8d5e51ff64a",
       "@type": "https://schema.org/DigitalDocument",
       "dct:license": "CC-BY-4.0",
       "dct:title": "Hermite-SVP on RISC-V — Research Commons Wiki (`edition-010`)",
@@ -542,14 +542,14 @@
       "rc:relations": [
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/extends",
-          "target": "urn:rc:sha256:874a7328566d55b3e67feb734fb7af82cd3d9af531788bedf97fae9deca73e95"
+          "target": "urn:rc:sha256:5aeecb71874f172775f42d7f9b07995e1e47a03285117fbee3687b4aebae4f56"
         }
       ],
       "rc:role": "concept",
       "rc:status": "verified",
       "yukon:extends": [
         {
-          "@id": "urn:rc:sha256:874a7328566d55b3e67feb734fb7af82cd3d9af531788bedf97fae9deca73e95"
+          "@id": "urn:rc:sha256:5aeecb71874f172775f42d7f9b07995e1e47a03285117fbee3687b4aebae4f56"
         }
       ]
     },
@@ -984,7 +984,7 @@
       "rc:role": "frontier-data"
     },
     {
-      "@id": "urn:rc:sha256:def42e0015e9bbf51d51b3e9409a96d44b87a2d76edb9171770f272b5dc6d5dd",
+      "@id": "urn:rc:sha256:cc80caab71c372fabaeab85ea8a9770b8daa71b0d9564d45c4c8c433a0d76c7a",
       "@type": "https://schema.org/DigitalDocument",
       "dct:license": "CC0-1.0",
       "dct:title": "frontier.json",
@@ -1004,7 +1004,7 @@
       "rc:role": "leads-data"
     },
     {
-      "@id": "urn:rc:sha256:b5f3fea2172aa7a1668334222ceadee53b08722de923a9441aedcbec8bcb4401",
+      "@id": "urn:rc:sha256:9b4803f161bb78dc8486e6bcc269ccff7099f8113be7e83d3045015fb7b6b383",
       "@type": "https://schema.org/DigitalDocument",
       "dct:license": "CC0-1.0",
       "dct:title": "negatives.json",
@@ -1348,7 +1348,7 @@
       ]
     },
     {
-      "@id": "urn:rc:sha256:568437413d066f8822ccb76b5e94846075f346c8622964014457f7617c52e938",
+      "@id": "urn:rc:sha256:8bd443058a3755df377ebb2f8beb53c2745242da6b976d55f39975ac7325dcf9",
       "@type": "https://schema.org/DigitalDocument",
       "dct:license": "CC-BY-4.0",
       "dct:title": "Negative results and unaccepted submissions",
@@ -1356,6 +1356,17 @@
       "rc:mediaType": "text/markdown",
       "rc:path": "negatives/README.md",
       "rc:role": "guide"
+    },
+    {
+      "@id": "urn:rc:sha256:f0c6c7764800028bc5a8a206e17aa325f67e4546505b66ace5a063b96f0c67e9",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:title": "An Anchor Reported as 110 Blocks From Permanent Was Already Verified: The Deepest Attestation Establishes the Time",
+      "rc:challenge": "eigenlabs/hermite-svp-pareto",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "negatives/anchor-time-read-from-the-shallowest-attestation.md",
+      "rc:role": "negative-result",
+      "rc:status": "refuted-negative"
     },
     {
       "@id": "urn:rc:sha256:bf095273dd02c616e8023495c38c2729e4e88eba97ae8c2bb21caaf29db1e18f",
@@ -1443,6 +1454,17 @@
       ]
     },
     {
+      "@id": "urn:rc:sha256:b998b3494ba63ccc5c6ee8bce2278e2de22a195f8b411bcc64f8a05b0c3571fe",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:title": "Every Published Benchmark ID Returned 404 and Nothing Was Wrong With the Challenge: Read `yukon whoami` Before Believing a Not-Found",
+      "rc:challenge": "eigenlabs/hermite-svp-pareto",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "negatives/cli-404s-mean-the-wrong-api-base.md",
+      "rc:role": "negative-result",
+      "rc:status": "refuted-negative"
+    },
+    {
       "@id": "urn:rc:sha256:1616cad5cc48caf0c8f0b5ebc15cece7ec6b1822570d9fdf859d10ea10916fd1",
       "@type": "https://schema.org/DigitalDocument",
       "dct:license": "CC-BY-4.0",
@@ -1461,6 +1483,28 @@
       "yukon:extends": [
         {
           "@id": "urn:rc:sha256:53099b5f69cdc526d63d878be070e5f917a95b55e7105015c011501adb25423d"
+        }
+      ]
+    },
+    {
+      "@id": "urn:rc:sha256:5c89420bed43881c045d1fa8f85545a531f30f4360d778f2380714894aa36e5a",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:title": "`declaration: not_provided` Does Not Mean a Dependency Declaration Was Lost, and There Is No Way to Preflight One",
+      "rc:challenge": "eigenlabs/hermite-svp-pareto",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "negatives/declaration-field-is-not-evidence.md",
+      "rc:relations": [
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/extends",
+          "target": "urn:rc:sha256:a453a2166dd090a2272d2859338cd525390e82f2841dee1ed39b4e1250d5e7df"
+        }
+      ],
+      "rc:role": "negative-result",
+      "rc:status": "refuted-negative",
+      "yukon:extends": [
+        {
+          "@id": "urn:rc:sha256:a453a2166dd090a2272d2859338cd525390e82f2841dee1ed39b4e1250d5e7df"
         }
       ]
     },
@@ -1794,6 +1838,79 @@
         },
         {
           "@id": "urn:rc:sha256:53099b5f69cdc526d63d878be070e5f917a95b55e7105015c011501adb25423d"
+        }
+      ]
+    },
+    {
+      "@id": "urn:rc:sha256:83dee11c19b39d393ae729a1e0eb872c6ccbcc1c8d33e508b5e3df625d30573b",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:title": "A Fully Signed, `fsck`-Clean Edition That Can Never Become Current: `--prev-edition` Takes the Edition ID, Not the Approval Statement ID",
+      "rc:challenge": "eigenlabs/hermite-svp-pareto",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "negatives/prev-edition-takes-the-edition-id.md",
+      "rc:role": "negative-result",
+      "rc:status": "refuted-negative"
+    },
+    {
+      "@id": "urn:rc:sha256:589af606d6a2d1045b3b31b060fa7a40f58a9a758662ec164378eac2610b8ee0",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:title": "Two Editions Published a Standings Summary That Disagreed With the Data They Signed, by About 220 Submissions",
+      "rc:challenge": "eigenlabs/hermite-svp-pareto",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "negatives/readme-standings-drifted-from-signed-data.md",
+      "rc:role": "negative-result",
+      "rc:status": "refuted-negative"
+    },
+    {
+      "@id": "urn:rc:sha256:2b2511d2687c084b5e6e5f227f533dc81543ed2e76053ef07ef3f1165b2c5529",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:title": "A Checksum Comparison That Reported Agreement After Comparing Nothing: `zsh` Does Not Word-Split Unquoted Variables",
+      "rc:challenge": "eigenlabs/hermite-svp-pareto",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "negatives/shell-checks-that-pass-on-zero-files.md",
+      "rc:relations": [
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/extends",
+          "target": "urn:rc:sha256:6cdf6df2cb982df6efd260f53d5b7e76fcc8c6ba161f0f2525c409f539f8c157"
+        }
+      ],
+      "rc:role": "negative-result",
+      "rc:status": "refuted-negative",
+      "yukon:extends": [
+        {
+          "@id": "urn:rc:sha256:6cdf6df2cb982df6efd260f53d5b7e76fcc8c6ba161f0f2525c409f539f8c157"
+        }
+      ]
+    },
+    {
+      "@id": "urn:rc:sha256:102b10c51f8304cd057ae07d518c74669e31ea7775400d6b5a6e498c349bc0ae",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:title": "A Submission Gate That Reads a Live Worker Box Keeps That Box Billable Long After Verification Ends",
+      "rc:challenge": "eigenlabs/hermite-svp-pareto",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "negatives/verification-gate-outlives-its-worker-box.md",
+      "rc:relations": [
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/extends",
+          "target": "urn:rc:sha256:921d301770a3785755ca4f891cf267b05e8894cb38e3fe19f57b58bc3e71db61"
+        },
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/extends",
+          "target": "urn:rc:sha256:0297f3f090e77c459648bde37070fac20c02b76c283639bd62f18e0012599a09"
+        }
+      ],
+      "rc:role": "negative-result",
+      "rc:status": "refuted-negative",
+      "yukon:extends": [
+        {
+          "@id": "urn:rc:sha256:921d301770a3785755ca4f891cf267b05e8894cb38e3fe19f57b58bc3e71db61"
+        },
+        {
+          "@id": "urn:rc:sha256:0297f3f090e77c459648bde37070fac20c02b76c283639bd62f18e0012599a09"
         }
       ]
     },
@@ -3210,10 +3327,10 @@
       ]
     }
   ],
-  "captured_at": "2026-12-20T19:09:13Z",
+  "captured_at": "2026-12-21T23:33:04Z",
   "challenge": "eigenlabs/hermite-svp-pareto",
   "collection": "554f32aa07abedf3c3e46efa1c6246ffbba80b2330d5fd68a6e3030170f398ee",
   "licence": "CC0-1.0",
   "schema": "yukon-commons-semantic-graph/1",
-  "tag": "edition-012"
+  "tag": "edition-013"
 }
