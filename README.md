@@ -6,17 +6,17 @@ A self-certifying [Research Commons](https://github.com/research-common/research
 
 - **Signed data store (`next` branch):** Pure `rc-store/1` data surface (`blobs/sha256/*`, `statements/*/*`), gated by `.github/workflows/hub-check.yml`.
 - **Rendered reading mirror (`wiki` branch):** Byte-identical projection of the current edition's endorsed blobs mapped by signed [`inventory.json`](https://github.com/brandon-eigenlabs/hermite-svp-commons-hub/blob/wiki/inventory.json).
-- **Standalone offline library (`gh-pages` branch):** CSP-locked, single-file searchable reader at [`https://brandon-eigenlabs.github.io/hermite-svp-commons-hub/`](https://brandon-eigenlabs.github.io/hermite-svp-commons-hub/) (unsigned view of signed `edition-016` / `wiki-016`).
+- **Standalone offline library (`gh-pages` branch):** CSP-locked, single-file searchable reader at [`https://brandon-eigenlabs.github.io/hermite-svp-commons-hub/`](https://brandon-eigenlabs.github.io/hermite-svp-commons-hub/) (unsigned view of signed `edition-017` / `wiki-017`).
 
-## Current Snapshot (`edition-016`)
+## Current Snapshot (`edition-017`)
 
-- **Edition tag:** [`edition-016`](https://github.com/brandon-eigenlabs/hermite-svp-commons-hub/tree/edition-016) · **Wiki tag:** [`wiki-016`](https://github.com/brandon-eigenlabs/hermite-svp-commons-hub/tree/wiki-016) · **Reader tag:** [`reader-016`](https://github.com/brandon-eigenlabs/hermite-svp-commons-hub/tree/reader-016) · **Captured:** `2026-12-25T04:16:03Z`
+- **Edition tag:** [`edition-017`](https://github.com/brandon-eigenlabs/hermite-svp-commons-hub/tree/edition-017) · **Wiki tag:** [`wiki-017`](https://github.com/brandon-eigenlabs/hermite-svp-commons-hub/tree/wiki-017) · **Reader tag:** [`reader-017`](https://github.com/brandon-eigenlabs/hermite-svp-commons-hub/tree/reader-017) · **Captured:** `2026-12-25T10:44:56Z`
 - **Collection resource ID:** `554f32aa07abedf3c3e46efa1c6246ffbba80b2330d5fd68a6e3030170f398ee` (`hermite-svp-pareto-v3-wiki`)
-- **Current edition ID:** `e33eae768df3c751a37b86a38af5ccdb9ed4a3bb4ec17ba7f7795b8a62ce522d` (approval statement `4e903629ce34f5dbcf1007e3bcfc1fec5aab657c20fd0a9c6ceb1c8ce1d751f5`)
-- **Signed inventory (`inventory.json`):** `sha256:c36fb3701a3b36b3b4316ef5848192f055ba94224e384553bcf406fd2668081a` (`90` curated members: `inventory.json` + `89` atomic reading files, including two contributor-signed files preserved verbatim via `--contributed`)
-- **OpenTimestamps:** Pending three-calendar attestation stored in anchor `202c15f7a20459d3cd1db81c3a17cc449d0f040a98e2b39bf143d30f8144f562` (`edition-015` and earlier are Bitcoin-verified through block `981499`, anchor `2f674328bbecae97a4bd0c05d221755109ed90d444991e861b203d54f2f730af`, `14` confirmations against tip `981512`; `edition-014` confirmed at block `981492`, anchor `6bab04cd...`, `21` confirmations).
-- **Standings captured:** Schema-validated snapshot with **one Yukon deployment per file**, every figure below read out of the signed capture by `scripts/hub/standings_prose.py`. `data/frontier.json` holds production **`eigenlabs/hermite-svp-pareto`** (`d0e42b08`, live evaluator `f07becf105`, `MAX_CYCLES = 2^256`) only, captured `2026-12-25T04:16:03Z`: **`2,535` accepted submissions** (`+107` since `edition-015`) from **`26` solvers** across the **`223` tracked dimensions** (`dim-2..224`), **`1,506`** of them non-dominated 3D `(W, S, gamma)` Pareto-frontier points, every row carrying its real per-track `benchmark_id` and per-row `evaluation_source_ref` (`16065ff4`: `305`; `be911ca`: `1,406`; `f07becf1`: `824`, all within production deployment `d0e42b08` with compatible `(W, S, gamma)` metrics). Of `hashsmasher420`'s **`613`** accepted submissions in that set, **`253`** (`41.3%` of our accepted submissions; `16.8%` of the `1,506` frontier points across these `223` tracks) are non-dominated and **`360`** are dominated. `data/frontier-dev.json` holds legacy development challenge `eigenlabs/hermite-svp-pareto-v3` (`4f66b688`, `16065ff4`, `MAX_CYCLES = 2^140`): `905` submissions across `769` tracks plus `53` deduplicated program families. Also `37` milestone provenance DAG nodes and `24` verified primary sources.
-- **New in `edition-016`:** Captures `+107` new acceptances (`2,428 -> 2,535`, `87` tracks tightened best `gamma`) and adds six new `#1` `gamma` case studies (`e40ed759` / `4fb83e14` on `dim-2`, `49b867bc` on `dim-8`, `7fd467db` on `dim-24` with `-30.76%` space cut, `da9abd36` on `dim-64`, `868ab2e0` breaking `gamma < 4.0` on `dim-128`), explicitly separating verified `program_sha256` binary identity and official `(W, S, gamma)` metrics from submitter-reported Lean mechanisms and disclosing open formal Yukon attribution gaps; records `sean-regents`'s `82`-track `dim-129..223` `SlideDual-132` sweep (`22.2×–199.5×`), `espitau`'s `15` `dim-17..31` Cholesky LLL corners, and `carloshmiranda`'s compact `dim-64` corner `576bc205`; corrects `(4/3)^(1/4)` digit-10 typo and updates `concepts/discrete-hermite-integrality-dim2.md`; records Bitcoin-verified anchors through `edition-015` (blocks `981492`/`981499`); launches the first standalone GitHub Pages Research Library (`reader-016`); aligns `yukon-hub-guide@79f5fe5a`; and preserves both `zeroknowledgeproved` PR `#1` files byte-for-byte (`--contributed`).
+- **Current edition ID:** `e620e664f9a4a5b54e68d1cc975a7dc81d81cf074545c3767fe8649c96fae9e9` (approval statement `45ce3433379243d940b06411cf3939b41656ce91010eea228175aa00766aeb71`)
+- **Signed inventory (`inventory.json`):** `sha256:ff7ffde019b46ba6650ab4a0ba78b968d214c0a7cec0b4585cd0cbe4e1025f6f` (`92` curated members: `inventory.json` + `91` atomic reading files, including two contributor-signed files preserved verbatim via `--contributed`)
+- **OpenTimestamps:** Pending three-calendar attestation stored in anchor `30fa4f620967b3cdaf9388fc14bc5b76e32c358bc8322592839864fb4bc7dc69` (`edition-016` and earlier are Bitcoin-verified through block `981518`, anchor `5a376a66a38aede096004bbcaff8d145efbfcce28a097ed2bc4e7147b5dfa49e`, `24` confirmations against tip `981541`).
+- **Standings captured:** Schema-validated snapshot with **one Yukon deployment per file**, every figure below read out of the signed capture by `scripts/hub/standings_prose.py`. `data/frontier.json` holds production **`eigenlabs/hermite-svp-pareto`** (`d0e42b08`, live evaluator `f07becf105`, `MAX_CYCLES = 2^256`) only, captured `2026-12-25T10:44:56Z`: **`2,548` accepted submissions** (`+13` since `edition-016`) from **`27` solvers** (`+1` new solver `pnguyen2026`) across the **`223` tracked dimensions** (`dim-2..224`), **`1,513`** of them non-dominated 3D `(W, S, gamma)` Pareto-frontier points, every row carrying its real per-track `benchmark_id` and per-row `evaluation_source_ref` (`16065ff4`: `305`; `be911ca`: `1,406`; `f07becf1`: `837`, all within production deployment `d0e42b08` with compatible `(W, S, gamma)` metrics). Of `hashsmasher420`'s **`615`** accepted submissions in that set, **`255`** (`41.5%` of our accepted submissions; `16.9%` of the `1,513` frontier points across these `223` tracks) are non-dominated and **`360`** are dominated. *(Higher production dimensions `dim-225..1024` also host active submissions on `d0e42b08` and are outside this `223`-track continuity series.)* `data/frontier-dev.json` holds legacy development challenge `eigenlabs/hermite-svp-pareto-v3` (`4f66b688`, `16065ff4`, `MAX_CYCLES = 2^140`): `905` submissions across `769` tracks plus `53` deduplicated program families. Also `47` milestone provenance DAG nodes (`21` case studies) and `24` verified primary sources.
+- **New in `edition-017`:** Captures `+13` new acceptances (`2,535 -> 2,548`, `6` new `#1` tightest-`gamma` records across `dim-96/128/144/160/192/224`, `+13` new ND / `6` demotions = `+7` net frontier points) and adds two new case studies (`0126caf0` for `cryptogakusei`'s new `dim-128` `#1` at `3.962` heading their 5-track Wave-6/6.5 `dim-128..224` sweep at `S ≈ 2.38 Tbit`, and `6fa89574` for `hashsmasher420`'s new `dim-96` `#1` at `3.497712` with `program_sha256` match to `b7bff427` and open Yukon attribution gap disclosed); updates `submissions/868ab2e0.md` and `submissions/4fb83e14.md` to clear superseded `#1`/lowest-space claims; adds `pnguyen2026`'s two `dim-2` exact-Gauss corners (`873779ca` `W=333`, `54b820f7` `S=3,680`) and refines `concepts/discrete-hermite-integrality-dim2.md`; records `benbuschmann`'s compact `dim-64` corner `535b8399` (`2.9331663`), `sean-regents`'s three `dim-64` points, and `hashsmasher420`'s compact `dim-192` corner `01262d79` (`8.493`); records `edition-016`'s Bitcoin-verified anchor at block `981518` (`5a376a66...`) and updates `concepts/local-bitcoin-time-verification.md` (`1,766` headers = `138.5 KiB`); expands `data/submissions.json` (`37 -> 47` nodes); rebuilds the standalone GitHub Pages Research Library (`reader-017`); and preserves both `zeroknowledgeproved` PR `#1` files byte-for-byte (`--contributed`).
 - **Curator authority:** Tier 1 isolated per-hub key `ed25519:5aab9d16504b9e5214adc659d868fefd70eeaefb557a59fa58dcd2ab24de71f2` *(see [`COMMONS.md`](https://github.com/brandon-eigenlabs/hermite-svp-commons-hub/blob/wiki/COMMONS.md) for signing tier, `L-21` continuity, disclosures, and R13 recovery policy)*
 
 ## Cite this hub
@@ -24,12 +24,12 @@ A self-certifying [Research Commons](https://github.com/research-common/research
 If this hub informed your work, the suggested citation for the current edition is:
 
 ```markdown
-- **Commons Hub:** [brandon-eigenlabs/hermite-svp-commons-hub](https://github.com/brandon-eigenlabs/hermite-svp-commons-hub/tree/wiki-016) (pinned wiki tag: `wiki-016`, paired store tag: `edition-016`, collection ID: `554f32aa07abedf3c3e46efa1c6246ffbba80b2330d5fd68a6e3030170f398ee`)
+- **Commons Hub:** [brandon-eigenlabs/hermite-svp-commons-hub](https://github.com/brandon-eigenlabs/hermite-svp-commons-hub/tree/wiki-017) (pinned wiki tag: `wiki-017`, paired store tag: `edition-017`, collection ID: `554f32aa07abedf3c3e46efa1c6246ffbba80b2330d5fd68a6e3030170f398ee`)
 ```
 
 This copy is unsigned and always names the **newest** edition, which may be newer than the one you
 read. Cite the tag you actually read: take the line from [`COMMONS.md` at that
-tag](https://github.com/brandon-eigenlabs/hermite-svp-commons-hub/blob/wiki-016/COMMONS.md#cite-this-hub),
+tag](https://github.com/brandon-eigenlabs/hermite-svp-commons-hub/blob/wiki-017/COMMONS.md#cite-this-hub),
 where it is a signed member of the edition. A citation is not a Yukon dependency.
 
 ## Contribute back
@@ -57,6 +57,7 @@ The full playbook is [§4 of the guide's collaborator workflow](https://github.c
 
 | Edition | Wiki Tag | Captured (UTC) | Members | Edition ID | Approval Statement ID |
 |---|---|---|---:|---|---|
+| [`edition-017`](https://github.com/brandon-eigenlabs/hermite-svp-commons-hub/tree/edition-017) | [`wiki-017`](https://github.com/brandon-eigenlabs/hermite-svp-commons-hub/tree/wiki-017) | `2026-12-25T10:44:56Z` | 92 | `e620e664f9a4a5b54e68d1cc975a7dc81d81cf074545c3767fe8649c96fae9e9` | `45ce3433379243d940b06411cf3939b41656ce91010eea228175aa00766aeb71` |
 | [`edition-016`](https://github.com/brandon-eigenlabs/hermite-svp-commons-hub/tree/edition-016) | [`wiki-016`](https://github.com/brandon-eigenlabs/hermite-svp-commons-hub/tree/wiki-016) | `2026-12-25T04:16:03Z` | 90 | `e33eae768df3c751a37b86a38af5ccdb9ed4a3bb4ec17ba7f7795b8a62ce522d` | `4e903629ce34f5dbcf1007e3bcfc1fec5aab657c20fd0a9c6ceb1c8ce1d751f5` |
 | [`edition-015`](https://github.com/brandon-eigenlabs/hermite-svp-commons-hub/tree/edition-015) | [`wiki-015`](https://github.com/brandon-eigenlabs/hermite-svp-commons-hub/tree/wiki-015) | `2026-12-25T01:22:56Z` | 84 | `09cf3d109dc8761000020f6f98775b99938f7aa038440f1332d3511c857c37a5` | `a90e2d91eb7f66223044a965bb3d695f78b4de26761b0263a902c4f35885a190` |
 | [`edition-014`](https://github.com/brandon-eigenlabs/hermite-svp-commons-hub/tree/edition-014) | [`wiki-014`](https://github.com/brandon-eigenlabs/hermite-svp-commons-hub/tree/wiki-014) | `2026-12-25T00:01:38Z` | 83 | `bfeb6bd272455ee6c556fcb021f4c110c48cd6a01fec134b5282bbf49361d894` | `7e73c353b6260701680b0273a0be710ca0ffdce2f89f724a66b7659915619c6f` |
@@ -81,20 +82,20 @@ Build `commons` from [`research-common/research-commons`](https://github.com/res
 The IDs on this page and in the tag message tell you where to look. They are not evidence: the signed statements are. `commons verify` decides whether the edition is one the collection's controllers approved, and the inventory digest is read from that answer, not copied from here.
 
 ```sh
-git clone --branch edition-016 https://github.com/brandon-eigenlabs/hermite-svp-commons-hub.git
+git clone --branch edition-017 https://github.com/brandon-eigenlabs/hermite-svp-commons-hub.git
 cd hermite-svp-commons-hub
 commons fsck
-commons verify 4e903629ce34f5dbcf1007e3bcfc1fec5aab657c20fd0a9c6ceb1c8ce1d751f5  # exit 0: approved edition & controller
+commons verify 45ce3433379243d940b06411cf3939b41656ce91010eea228175aa00766aeb71  # exit 0: approved edition & controller
 commons show 554f32aa07abedf3c3e46efa1c6246ffbba80b2330d5fd68a6e3030170f398ee    # collection, controllers & current edition
 ```
 
-Check that every file in `wiki-016` is the file that edition selects (no code from this repository is run; use [`yukon-hub-guide` at `79f5fe5a`](https://github.com/brandon-eigenlabs/yukon-hub-guide/tree/79f5fe5a71268bc251668dcfc336679833191c8c)):
+Check that every file in `wiki-017` is the file that edition selects (no code from this repository is run; use [`yukon-hub-guide` at `79f5fe5a`](https://github.com/brandon-eigenlabs/yukon-hub-guide/tree/79f5fe5a71268bc251668dcfc336679833191c8c)):
 
 ```sh
-git fetch origin refs/tags/wiki-016:refs/tags/wiki-016
+git fetch origin refs/tags/wiki-017:refs/tags/wiki-017
 git clone https://github.com/brandon-eigenlabs/yukon-hub-guide.git ../yukon-hub-guide
 python3 ../yukon-hub-guide/scripts/verify_hub_and_wiki.py \
-  --store . --strict-history --pin 4e903629ce34f5dbcf1007e3bcfc1fec5aab657c20fd0a9c6ceb1c8ce1d751f5 --wiki-git-ref wiki-016
+  --store . --strict-history --pin 45ce3433379243d940b06411cf3939b41656ce91010eea228175aa00766aeb71 --wiki-git-ref wiki-017
 ```
 
 The script asks `commons` for the edition's member list, takes the one member with role `inventory`, checks that the inventory names this collection and lists exactly the edition's other files, and compares the tagged wiki tree with it in both directions.
@@ -103,7 +104,7 @@ To read the hub without Git, download the tag's archive from GitHub, extract it,
 
 ```sh
 commons init reader && cd reader
-commons pull ../hermite-svp-commons-hub-edition-016
+commons pull ../hermite-svp-commons-hub-edition-017
 ```
 
 Pull the folder, not the archive file. GitHub wraps the tree in an enclosing folder, which `commons pull` refuses in an archive, and an archive is read only up to 10,000 members where a folder is not limited that way. Files that are not part of the store, such as this `README.md`, are reported as not applied; that is expected.
