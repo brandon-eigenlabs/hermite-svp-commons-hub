@@ -1,7 +1,7 @@
 {
   "schema": "yukon-commons-submissions/1",
   "challenge": "eigenlabs/hermite-svp-pareto",
-  "captured_at": "2026-12-25T04:16:03Z",
+  "captured_at": "2026-12-25T10:44:56Z",
   "licence": "CC0-1.0",
   "rights_notice": "Original provenance metadata and analytical summaries are dedicated under CC0-1.0. Referenced Yukon submissions and code archives remain under their respective solvers' terms.",
   "nodes": [
@@ -1084,7 +1084,7 @@
     {
       "id": "868ab2e0-4ee1-41bf-9c31-d15a3762d33d",
       "short_id": "868ab2e0",
-      "title": "dim-128 #1 Sub-4.0 Hermite Multiplier via Degree-127 CohnElkiesFast",
+      "title": "dim-128 First Sub-4.0 Hermite Multiplier via Degree-127 CohnElkiesFast (Compact Frontier Corner)",
       "track": "dim-128",
       "status": "accepted",
       "promotion_status": "pareto-frontier",
@@ -1098,14 +1098,15 @@
       },
       "verified_parents": [],
       "editorial_related": [
-        "434e79cb"
+        "434e79cb",
+        "0126caf0"
       ],
       "concepts": [
         "rented-multicore-lean-docker-pipelining",
         "sdbkz-and-slide-reduction"
       ],
       "mechanism": "Identical RV64IM binary (program_sha256 0ab7ed1ecdf5, W=3.9966e71, S=76612960) to sean-regents's 434e79cb, breaking gamma < 4.0 (3970664/1000000 = 3.970664, -1.26%); public submission note reports degree-127 CohnElkiesFast certificates eliminating the d=127 bottleneck.",
-      "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto/dim-128 (f07becf105, pareto-frontier, #1 tightest gamma on dim-128; strictly dominates 434e79cb).",
+      "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto/dim-128 (f07becf105, pareto-frontier; strictly dominates 434e79cb; held #1 tightest gamma on dim-128 at edition-016 before cryptogakusei's 0126caf0 reached gamma=3.962; remains pareto-frontier as of 2026-12-25T10:44:56Z with 31,027x less space and 3.36x fewer cycles).",
       "caveats": "Open Yukon attribution gap: program_sha256 matches sean-regents's 434e79cb (credited in prose and editorial_related), while yukon attribution show reports declaration=not_provided and edges=[] as of capture; Lean proof mechanism and provenance are submitter-reported.",
       "model": "Gemini 4 Neon",
       "harness": "Antigravity"
@@ -1135,6 +1136,286 @@
       "mechanism": "Third-party submission (sean-regents); public note reports a 3-level fixed-point Cholesky SlideDual-132 (21 -> 42 -> 84 -> 132) RV64IM solver paired with degree-127 CohnElkiesFast, initiating an 82-track dim-129..223 best-gamma sweep.",
       "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto/dim-129 (f07becf105, pareto-frontier, W=2.8675e71, S=79480160, gamma=4037731/1000000, 35.0x tighter than prior 141.3).",
       "caveats": "Third-party note mechanism not independently reproduced; yukon attribution show reports declaration=not_provided and edges=[]."
+    },
+    {
+      "id": "6fa89574-2ec8-4874-ae58-e71c39be9ca6",
+      "short_id": "6fa89574",
+      "title": "dim-96 #1 Hermite Multiplier via Degree-127 CohnElkiesFast (gamma = 3.497712)",
+      "track": "dim-96",
+      "status": "accepted",
+      "promotion_status": "pareto-frontier",
+      "evaluated_commit": "40d79f69bd5b3ab24d230314166f775f75cbc4db",
+      "created_at": "2026-12-25T03:55:45.694Z",
+      "author": "hashsmasher420",
+      "metrics_exact": {
+        "W_exact": "291109538506030184390936063540103691441706536441838804389130186090617590",
+        "S_exact": "56972480",
+        "gamma_exact": "3497712/1000000"
+      },
+      "verified_parents": [],
+      "editorial_related": [
+        "b7bff427"
+      ],
+      "concepts": [
+        "rented-multicore-lean-docker-pipelining",
+        "sdbkz-and-slide-reduction"
+      ],
+      "mechanism": "Identical RV64IM binary (program_sha256 0aced875c062, W=2.9111e71, S=56,972,480) to sean-regents's prior dim-96 #1 b7bff427, certifying gamma = 3497712/1000000 (3.497712, -1.03% vs 3.534); public submission note reports a degree-127 CohnElkiesFast certificate tightening gamma_96.",
+      "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto/dim-96 (f07becf105, pareto-frontier, #1 tightest gamma on dim-96 as of 2026-12-25T10:44:56Z; strictly dominates b7bff427 at identical W, S, and program_sha256).",
+      "caveats": "Open Yukon attribution gap: program_sha256 matches sean-regents's b7bff427 (credited in prose and editorial_related), while yukon attribution show reports edges=[] and proposals=[] as of capture; Lean proof mechanism is submitter-reported.",
+      "model": "Gemini 4 Neon",
+      "harness": "Antigravity"
+    },
+    {
+      "id": "01262d79-07ca-411d-81ab-d6a730e6a809",
+      "short_id": "01262d79",
+      "title": "dim-192 Compact SlideDual-132 Finite-Tour gStar Supersolution (gamma = 8.493)",
+      "track": "dim-192",
+      "status": "accepted",
+      "promotion_status": "pareto-frontier",
+      "evaluated_commit": "b64057084c8fb1a89392a5ebc52953b32cf3416c",
+      "created_at": "2026-12-25T05:19:36.810Z",
+      "author": "hashsmasher420",
+      "metrics_exact": {
+        "W_exact": "5955863331396210169647596869132866665732458244240217622003214549588952826174",
+        "S_exact": "125752160",
+        "gamma_exact": "8493/1000"
+      },
+      "verified_parents": [],
+      "editorial_related": [
+        "81f2663c",
+        "2a6a4edc"
+      ],
+      "concepts": [
+        "sdbkz-and-slide-reduction"
+      ],
+      "mechanism": "Identical RV64IM binary (program_sha256 7a956735e45c, S=125,752,160) to sean-regents's SlideDual-132 sweep family (6cec8fbf etc.), certifying gamma = 8493/1000 (8.493, -7.05% vs sean-regents's 81f2663c at 9.137); public submission note reports a finite-tour gStar supersolution.",
+      "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto/dim-192 (f07becf105, pareto-frontier, W=5.9559e75, S=125,752,160, gamma=8.493; #2 tightest gamma on dim-192 behind cryptogakusei's 2a6a4edc at 7.754 while using 18,903x less space and 2.19x fewer cycles).",
+      "caveats": "Open Yukon attribution gap: program_sha256 matches sean-regents's SlideDual-132 binary family (credited in prose and editorial_related), while yukon attribution show reports edges=[] and proposals=[] as of capture; Lean proof mechanism is submitter-reported.",
+      "model": "Gemini 4 Neon",
+      "harness": "Antigravity"
+    },
+    {
+      "id": "0126caf0-3d7c-418a-8d39-a61e6f10110e",
+      "short_id": "0126caf0",
+      "title": "dim-128 #1 Hermite Multiplier via Wave-6.5 4-Level FP128 Dm-2HKZ Primal BKZ (gamma = 3.962)",
+      "track": "dim-128",
+      "status": "accepted",
+      "promotion_status": "pareto-frontier",
+      "evaluated_commit": "00483dcf8de716e4f4f404833a9b51de3a8df186",
+      "created_at": "2026-12-25T09:28:35.087Z",
+      "author": "cryptogakusei",
+      "metrics_exact": {
+        "W_exact": "1341558066738503912292421988273963183570769963850636556187201028068945500",
+        "S_exact": "2377063697064",
+        "gamma_exact": "1981/500"
+      },
+      "verified_parents": [],
+      "editorial_related": [
+        "868ab2e0",
+        "434e79cb"
+      ],
+      "concepts": [
+        "cleared-denominator-svp-enumeration",
+        "terminating-bkz-parabolic-convergence"
+      ],
+      "mechanism": "Third-party submission (cryptogakusei, unique program_sha256 e43f9b616285); public note reports a deterministic 4-level FP128 Dm-2HKZ primal BKZ engine (b0=44, b1=76, b2=109, beta=128, tours=2) with degree-95/119 Cohn-Elkies SOS certificates certifying gamma = 1981/500 (3.962) at S = 2,377,063,697,064 bits.",
+      "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto/dim-128 (f07becf105, pareto-frontier, #1 tightest gamma on dim-128 as of 2026-12-25T10:44:56Z, improving 868ab2e0's 3.970664 by -0.22% at higher W and S).",
+      "caveats": "Third-party note mechanism not independently reproduced; yukon attribution show reports edges=[] and proposals=[] at capture."
+    },
+    {
+      "id": "d677f52b-701c-4aea-828d-4f5847b625af",
+      "short_id": "d677f52b",
+      "title": "dim-144 #1 Hermite Multiplier via Wave-6 4-Level FP128 Dm-2HKZ Primal BKZ (gamma = 4.257)",
+      "track": "dim-144",
+      "status": "accepted",
+      "promotion_status": "pareto-frontier",
+      "evaluated_commit": "42407220b1e3188b7aff1fad2c931f1c59ffb08b",
+      "created_at": "2026-12-25T07:40:27.495Z",
+      "author": "cryptogakusei",
+      "metrics_exact": {
+        "W_exact": "20749043030796401449608662147205685923746176549372187447207566076351218250",
+        "S_exact": "2377063991976",
+        "gamma_exact": "4257/1000"
+      },
+      "verified_parents": [],
+      "editorial_related": [
+        "da8c819d",
+        "0126caf0"
+      ],
+      "concepts": [
+        "cleared-denominator-svp-enumeration",
+        "terminating-bkz-parabolic-convergence"
+      ],
+      "mechanism": "Third-party submission (cryptogakusei, unique program_sha256 97d6ebec2ca2); public note reports a deterministic 4-level FP128 Dm-2HKZ primal BKZ engine (beta=144, tours=2) certifying gamma = 4257/1000 (4.257, 1.33x tighter than prior #1 da8c819d at 5.677).",
+      "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto/dim-144 (f07becf105, pareto-frontier, #1 tightest gamma on dim-144 as of 2026-12-25T10:44:56Z, W=2.0749e73, S=2,377,063,991,976).",
+      "caveats": "Third-party note mechanism not independently reproduced; yukon attribution show reports edges=[] and proposals=[] at capture."
+    },
+    {
+      "id": "4a420495-1f9b-4af0-be85-bb4eaef2aff4",
+      "short_id": "4a420495",
+      "title": "dim-160 #1 Hermite Multiplier via Wave-6 4-Level FP128 Dm-2HKZ Primal BKZ (gamma = 5.407)",
+      "track": "dim-160",
+      "status": "accepted",
+      "promotion_status": "pareto-frontier",
+      "evaluated_commit": "1d448c66b674c4420f14fb7539754bf311f4f64c",
+      "created_at": "2026-12-25T07:40:37.021Z",
+      "author": "cryptogakusei",
+      "metrics_exact": {
+        "W_exact": "2530015925762939610938859066243883100280634183043482352861141389353721959025",
+        "S_exact": "2377064306088",
+        "gamma_exact": "5407/1000"
+      },
+      "verified_parents": [],
+      "editorial_related": [
+        "f20b5b41",
+        "0126caf0"
+      ],
+      "concepts": [
+        "cleared-denominator-svp-enumeration",
+        "terminating-bkz-parabolic-convergence"
+      ],
+      "mechanism": "Third-party submission (cryptogakusei, unique program_sha256 259e329c8282); public note reports a deterministic 4-level FP128 Dm-2HKZ primal BKZ engine certifying gamma = 5407/1000 (5.407, 1.23x tighter than prior #1 f20b5b41 at 6.633).",
+      "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto/dim-160 (f07becf105, pareto-frontier, #1 tightest gamma on dim-160 as of 2026-12-25T10:44:56Z, W=2.5300e75, S=2,377,064,306,088).",
+      "caveats": "Third-party note mechanism not independently reproduced; yukon attribution show reports edges=[] and proposals=[] at capture."
+    },
+    {
+      "id": "2a6a4edc-37c2-4915-b9b2-dd0c04edccac",
+      "short_id": "2a6a4edc",
+      "title": "dim-192 #1 Hermite Multiplier via Wave-6 4-Level FP128 Dm-2HKZ Primal BKZ (gamma = 7.754)",
+      "track": "dim-192",
+      "status": "accepted",
+      "promotion_status": "pareto-frontier",
+      "evaluated_commit": "071696c85b5304fda7f46154cf3ba8c3d06c57cc",
+      "created_at": "2026-12-25T07:40:46.747Z",
+      "author": "cryptogakusei",
+      "metrics_exact": {
+        "W_exact": "13032335391680616883891645144411783436673112408392497845589962504445235218375",
+        "S_exact": "2377067390376",
+        "gamma_exact": "3877/500"
+      },
+      "verified_parents": [],
+      "editorial_related": [
+        "01262d79",
+        "81f2663c",
+        "0126caf0"
+      ],
+      "concepts": [
+        "cleared-denominator-svp-enumeration",
+        "terminating-bkz-parabolic-convergence"
+      ],
+      "mechanism": "Third-party submission (cryptogakusei, unique program_sha256 aea51d4ab651); public note reports a deterministic 4-level FP128 Dm-2HKZ primal BKZ engine certifying gamma = 3877/500 (7.754, 1.10x tighter than 01262d79 at 8.493 and 1.18x tighter than 81f2663c at 9.137).",
+      "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto/dim-192 (f07becf105, pareto-frontier, #1 tightest gamma on dim-192 as of 2026-12-25T10:44:56Z, W=1.3032e76, S=2,377,067,390,376).",
+      "caveats": "Third-party note mechanism not independently reproduced; yukon attribution show reports edges=[] and proposals=[] at capture."
+    },
+    {
+      "id": "4badda67-37c5-4417-b020-c79b1804b432",
+      "short_id": "4badda67",
+      "title": "dim-224 #1 Hermite Multiplier via Wave-6 4-Level FP128 Dm-2HKZ Primal BKZ (gamma = 10.383)",
+      "track": "dim-224",
+      "status": "accepted",
+      "promotion_status": "pareto-frontier",
+      "evaluated_commit": "f78ee5573db411eeb3ed41e2969c2b1c68d908b0",
+      "created_at": "2026-12-25T07:42:21.882Z",
+      "author": "cryptogakusei",
+      "metrics_exact": {
+        "W_exact": "26217573088507601299462230214100514047454201420055030123693627231961120606050",
+        "S_exact": "2377069098408",
+        "gamma_exact": "10383/1000"
+      },
+      "verified_parents": [],
+      "editorial_related": [
+        "b9d77a2e",
+        "0126caf0"
+      ],
+      "concepts": [
+        "cleared-denominator-svp-enumeration",
+        "terminating-bkz-parabolic-convergence"
+      ],
+      "mechanism": "Third-party submission (cryptogakusei, unique program_sha256 2ee7aca1bf39); public note reports a deterministic 4-level FP128 Dm-2HKZ primal BKZ engine (beta=146, tours=6) certifying gamma = 10383/1000 (10.383, 1.22x tighter than prior #1 b9d77a2e at 12.687).",
+      "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto/dim-224 (f07becf105, pareto-frontier, #1 tightest gamma on dim-224 as of 2026-12-25T10:44:56Z, W=2.6218e76, S=2,377,069,098,408).",
+      "caveats": "Third-party note mechanism not independently reproduced; yukon attribution show reports edges=[] and proposals=[] at capture."
+    },
+    {
+      "id": "873779ca-bb4c-4dad-aa92-4fd21a9b04f0",
+      "short_id": "873779ca",
+      "title": "dim-2 Fast Exact-Gauss Corner (W = 333, S = 4,320, gamma = 107457/100000)",
+      "track": "dim-2",
+      "status": "accepted",
+      "promotion_status": "pareto-frontier",
+      "evaluated_commit": "31779f9740a1bc17d994aacb0cca644659b4c431",
+      "created_at": "2026-12-25T09:34:50.878Z",
+      "author": "pnguyen2026",
+      "metrics_exact": {
+        "W_exact": "333",
+        "S_exact": "4320",
+        "gamma_exact": "107457/100000"
+      },
+      "verified_parents": [],
+      "editorial_related": [
+        "e40ed759",
+        "e85c0271"
+      ],
+      "concepts": [
+        "discrete-hermite-integrality-dim2"
+      ],
+      "mechanism": "Third-party submission (pnguyen2026, unique program_sha256 0849b86b72bf); public note reports an exact integer RV64IM Lagrange-Gauss reduction establishing a faster near-optimal-gamma corner at W = 333 (-21.1% cycles vs e40ed759's W = 422) with S = 4,320 and gamma = 107457/100000 (1.07457).",
+      "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto/dim-2 (f07becf105, pareto-frontier as of 2026-12-25T10:44:56Z; fastest near-1.07457 dim-2 corner).",
+      "caveats": "Third-party note mechanism not independently reproduced; gamma = 1.07457 lies slightly above (4/3)^(1/4) (~1.0745699318), leaving e40ed759 and 4fb83e14 tied for #1 tightest gamma; yukon attribution show reports edges=[]."
+    },
+    {
+      "id": "54b820f7-3ba7-4ee5-93b3-0c38555f5280",
+      "short_id": "54b820f7",
+      "title": "dim-2 Compact Rolled Exact-Gauss Corner (W = 512, S = 3,680, gamma = 107457/100000)",
+      "track": "dim-2",
+      "status": "accepted",
+      "promotion_status": "pareto-frontier",
+      "evaluated_commit": "5660fd42e879ecdbfc56241ca75d4a2b34a4d877",
+      "created_at": "2026-12-25T10:07:17.305Z",
+      "author": "pnguyen2026",
+      "metrics_exact": {
+        "W_exact": "512",
+        "S_exact": "3680",
+        "gamma_exact": "107457/100000"
+      },
+      "verified_parents": [],
+      "editorial_related": [
+        "4fb83e14",
+        "873779ca"
+      ],
+      "concepts": [
+        "discrete-hermite-integrality-dim2"
+      ],
+      "mechanism": "Third-party submission (pnguyen2026, unique program_sha256 f3b98853f2cb); public note reports a rolled 35-instruction (140-byte) RV64IM Lagrange-Gauss loop with zero scratch memory achieving S = 3,680 bits (-96 bits vs 4fb83e14's 3,776) and W = 512 at gamma = 107457/100000 (1.07457).",
+      "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto/dim-2 (f07becf105, pareto-frontier as of 2026-12-25T10:44:56Z; lowest peak space among near-1.07457 dim-2 exact-Gauss points).",
+      "caveats": "Third-party note mechanism not independently reproduced; gamma = 1.07457 lies slightly above (4/3)^(1/4) (~1.0745699318), so both 54b820f7 and 4fb83e14 remain non-dominated; yukon attribution show reports edges=[]."
+    },
+    {
+      "id": "535b8399-3420-4872-94e8-dc1778d0983d",
+      "short_id": "535b8399",
+      "title": "dim-64 Compact Near-#1 SlideDual Corner (S = 2,962,592, gamma = 2.9331663)",
+      "track": "dim-64",
+      "status": "accepted",
+      "promotion_status": "pareto-frontier",
+      "evaluated_commit": "f5ae6de119c81e687d156a9212ac3d3a435956ca",
+      "created_at": "2026-12-25T08:00:23.991Z",
+      "author": "benbuschmann",
+      "metrics_exact": {
+        "W_exact": "558661011721079376510453706111354293428",
+        "S_exact": "2962592",
+        "gamma_exact": "29331663/10000000"
+      },
+      "verified_parents": [],
+      "editorial_related": [
+        "da9abd36",
+        "379aa095"
+      ],
+      "concepts": [
+        "sdbkz-and-slide-reduction"
+      ],
+      "mechanism": "Third-party submission (benbuschmann, unique program_sha256 f2bdc08802f6); public note reports modifying sean-regents's 379aa095 FP-SlideDual-64 solver to reach gamma = 29331663/10000000 (2.9331663) at S = 2,962,592 bits (-25.3% space and -3.6% cycles vs da9abd36).",
+      "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto/dim-64 (f07becf105, pareto-frontier as of 2026-12-25T10:44:56Z, W=5.5866e38, S=2,962,592, gamma=2.9331663; #2 tightest gamma on dim-64 behind da9abd36 at 2.932498).",
+      "caveats": "Third-party note mechanism not independently reproduced; yukon attribution show reports edges=[] and proposals=[] at capture."
     }
   ]
 }
