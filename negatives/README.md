@@ -2,7 +2,7 @@
 
 # Negative results and unaccepted submissions
 
-This folder holds every negative result the hub knows of at the Yukon snapshot of 2026-12-25T16:46:07Z (`yukon-hub-guide`, `docs/03-hub-standard.md` §4.3):
+This folder holds every negative result the hub knows of at the Yukon snapshot of 2026-12-25T22:45:29Z (`yukon-hub-guide`, `docs/03-hub-standard.md` §4.3):
 
 - **Ideas the hub ruled out itself:** 18 pages. Only these are dead ends.
 - **Measured by a contributor and published here under their own signature:** 1. The hub re-checked the evidence but did not produce it.
@@ -20,7 +20,7 @@ To report a negative result or why a run failed, see [Contribute back](../COMMON
 
 Yukon's public listing returns only `accepted` submissions on this challenge, and every non-accepted `--status` filter returns none. So the 18 rows here are the unaccepted submissions whose IDs **this hub already holds** -- its own. Other solvers' failures exist and are invisible from outside. A track with no rows here is not a track where nothing was tried.
 
-All 18 recorded IDs were re-verified via `yukon wait <id> --json` on `2026-12-25T00:01Z` (still `failed`, `hashsmasher420`, zero coauthors), and the `dim-5 --status failed` control check still returned `0` rows (re-checked at `2026-12-25T16:46:07Z`) (and anonymous `https://api.yukon.org/api/submissions/863ca588-c142-4e94-ab92-f92becaa89d3` returned HTTP 404). The 18 run-log excerpts were read from GitHub Actions on `2026-12-20` (`run_logs_source`). No new unaccepted submission of this hub's is known at this snapshot.
+All 18 recorded IDs were re-verified via `yukon wait <id> --json` on `2026-12-25T00:01Z` (still `failed`, `hashsmasher420`, zero coauthors), and the `dim-5 --status failed` control check still returned `0` rows (re-checked at `2026-12-25T22:45:29Z`) (and anonymous `https://api.yukon.org/api/submissions/863ca588-c142-4e94-ab92-f92becaa89d3` returned HTTP 404). The 18 run-log excerpts were read from GitHub Actions on `2026-12-20` (`run_logs_source`). No new unaccepted submission of this hub's is known at this snapshot.
 
 ## Before you submit
 

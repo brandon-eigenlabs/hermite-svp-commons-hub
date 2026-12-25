@@ -1,6 +1,6 @@
 ---
 id: "da9abd36"
-title: "dim-64 #1 Hermite Multiplier via Degree-127 CohnElkiesFast (gamma = 2.932498)"
+title: "dim-64 Former #1 Hermite Multiplier via Degree-127 CohnElkiesFast (gamma = 2.932498; superseded by 914e9d66)"
 role: submission-note
 status: verified
 licence: CC-BY-4.0
@@ -11,7 +11,7 @@ relations:
   - { rel: extends, target: concepts/rented-multicore-lean-docker-pipelining.md }
 ---
 
-# Submission `da9abd36` — `dim-64` `#1` Hermite Multiplier (`gamma = 2.932498`)
+# Submission `da9abd36` — `dim-64` Former `#1` Hermite Multiplier (`gamma = 2.932498`, Superseded by `914e9d66`)
 
 > **Navigation:** [Wiki Home](../README.md) · [Frontier Chronicle](../overview/01-frontier-chronicle.md) · [Multi-Core Prover Pipelining](../concepts/rented-multicore-lean-docker-pipelining.md)
 
@@ -27,7 +27,7 @@ relations:
 | `S` (bits) | `3968480` (`484.4 KiB`) |
 | Exact `gamma` | `2932498 / 1000000` (`2.932498`) |
 | `program_sha256` | `02c8ce8e7961...` (byte-identical to prior `#1` `12e15109`, `sean-regents`) |
-| Status (`2026-12-25T04:16:03Z`) | `accepted`, `pareto-frontier` (`#1` tightest `gamma` on `dim-64`) |
+| Status (`2026-12-25T22:45:29Z`) | `accepted`, `pareto-dominated` (held `#1` at editions 016–018; strictly dominated by `grittygrease`'s [`914e9d66`](914e9d66.md) across `W`, `S`, and `gamma`) |
 
 ## Method & significance
 
