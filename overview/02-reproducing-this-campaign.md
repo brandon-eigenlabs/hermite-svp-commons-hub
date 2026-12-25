@@ -10,6 +10,7 @@ relations:
   - { rel: extends, target: concepts/of-le-reachability-and-track-census.md }
   - { rel: extends, target: concepts/family-shared-builddir-batching.md }
   - { rel: extends, target: concepts/looser-certificate-pareto-corners.md }
+  - { rel: extends, target: concepts/rented-multicore-lean-docker-pipelining.md }
 ---
 
 # How to Reproduce This Campaign: The Whole Playbook, Start to Finish
@@ -44,7 +45,7 @@ The generated lakefile gives every track a **private** `buildDir`, so each track
 Mathlib: about 9 minutes and 2 GB per track. Point every member of a certificate family at one
 shared `buildDir` and the first member pays that cost while the rest take 12–16 seconds — measured
 38×. Without this the campaign is not feasible on one machine; with it, 189 bundles took 71
-minutes. [Shared per-family `buildDir`](../concepts/family-shared-builddir-batching.md).
+minutes. [Shared per-family `buildDir`](../concepts/family-shared-builddir-batching.md). When renting a multi-core Linux `x86_64` prover host for non-`of_le` proof iteration, multi-slot Docker verification, and parallel LP/certificate synthesis, see [Saturating a rented multi-core Linux prover host](../concepts/rented-multicore-lean-docker-pipelining.md).
 
 ### 3. A track with one of your points on it is not finished
 

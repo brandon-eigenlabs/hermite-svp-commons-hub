@@ -1,28 +1,28 @@
 {
-  "captured_at": "2026-12-25T00:01:38Z",
+  "captured_at": "2026-12-25T01:22:56Z",
   "challenge": "eigenlabs/hermite-svp-pareto",
   "collection": "554f32aa07abedf3c3e46efa1c6246ffbba80b2330d5fd68a6e3030170f398ee",
   "files": [
     {
-      "content": "sha256:6f555e9bf71b9ac4d2a27130ceedfdcdb3ec601798f2d51fe8ab9375108fe78e",
+      "content": "sha256:06c210681391779332aead6291c1883f5da218a98225f4ea042c62da3daf0b2a",
       "licence": "CC-BY-4.0",
       "media_type": "text/markdown",
       "path": "COMMONS.md",
       "role": "contract",
-      "size": 20445,
-      "supersedes": "sha256:5aeecb71874f172775f42d7f9b07995e1e47a03285117fbee3687b4aebae4f56",
+      "size": 20754,
+      "supersedes": "sha256:6f555e9bf71b9ac4d2a27130ceedfdcdb3ec601798f2d51fe8ab9375108fe78e",
       "title": "COMMONS.md: Hermite-SVP on RISC-V (`eigenlabs/hermite-svp-pareto`)",
       "type": "report"
     },
     {
-      "content": "sha256:5ade725ed5b1f94b23a7395dad020e009f0e427d4a9f6f70dbadc4f0fd44e892",
+      "content": "sha256:7ca6e9691080fad24f4007a500794da6fcf7d78d337f9a0a1f45c424f1f801c3",
       "licence": "CC-BY-4.0",
       "media_type": "text/markdown",
       "path": "README.md",
       "role": "guide",
-      "size": 10363,
-      "supersedes": "sha256:acc13537958ae2797d6ab4d842e7562f2c6e00f3b8a88701c66ee8d5e51ff64a",
-      "title": "Hermite-SVP on RISC-V — Research Commons Wiki (`edition-014`)",
+      "size": 9744,
+      "supersedes": "sha256:5ade725ed5b1f94b23a7395dad020e009f0e427d4a9f6f70dbadc4f0fd44e892",
+      "title": "Hermite-SVP on RISC-V — Research Commons Wiki (`edition-015`)",
       "type": "synthesis"
     },
     {
@@ -112,7 +112,6 @@
       "path": "concepts/local-bitcoin-time-verification.md",
       "role": "concept",
       "size": 10628,
-      "supersedes": "sha256:c4d934c998c0451e405acb01eeccb88da4e4c2fbb2413df873cd1ec717f0c9bc",
       "title": "Verifying a Hub's Timestamp Anchors Locally (Headers-SPV, ~82–134 KiB)",
       "type": "synthesis"
     },
@@ -134,6 +133,16 @@
       "role": "concept",
       "size": 4848,
       "title": "Reachability of of_le Cutoff Restriction, and a Corrected Production Track Census",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:dd5ddf84bf093e23fb64bbd13b33f81ca930799dd8d825785822337dbf330faa",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "concepts/rented-multicore-lean-docker-pipelining.md",
+      "role": "concept",
+      "size": 14430,
+      "title": "Saturating a Rented Multi-Core Linux Prover Host: Incremental Host Builds, Concurrent Docker Slots, and Parallel Synthesis",
       "type": "synthesis"
     },
     {
@@ -217,13 +226,13 @@
       "type": "dataset"
     },
     {
-      "content": "sha256:a6845dbf0b0a8e23a4ce5a89a7d84fb9f2a444bd1703868637369cee893f6838",
+      "content": "sha256:dc41f78415f93ecc40a480bb7c45620ffdc4eedcd78d4d088469b2f278e08229",
       "licence": "CC0-1.0",
       "media_type": "application/json",
       "path": "data/frontier.json",
       "role": "frontier-data",
-      "size": 2080211,
-      "supersedes": "sha256:cc80caab71c372fabaeab85ea8a9770b8daa71b0d9564d45c4c8c433a0d76c7a",
+      "size": 2099438,
+      "supersedes": "sha256:a6845dbf0b0a8e23a4ce5a89a7d84fb9f2a444bd1703868637369cee893f6838",
       "title": "frontier.json",
       "type": "dataset"
     },
@@ -238,34 +247,35 @@
       "type": "dataset"
     },
     {
-      "content": "sha256:9696c64ccf0d0a9b4455b00f781b68013900d9f6a193cfb5942a7e0098ce828b",
+      "content": "sha256:77c2510a49481cc01b70c3d8c47c79bff416d2a77d67af82f86a4e5cb208ca11",
       "licence": "CC0-1.0",
       "media_type": "application/json",
       "path": "data/negatives.json",
       "role": "leads-data",
       "size": 17721,
-      "supersedes": "sha256:9b4803f161bb78dc8486e6bcc269ccff7099f8113be7e83d3045015fb7b6b383",
+      "supersedes": "sha256:9696c64ccf0d0a9b4455b00f781b68013900d9f6a193cfb5942a7e0098ce828b",
       "title": "negatives.json",
       "type": "dataset"
     },
     {
-      "content": "sha256:890c64ae26814b8971babeb2ed103a503dda6dbb09c7e5b8cf4483500e64e188",
+      "content": "sha256:f1be937ad9dd847db3cc02b409bfed1cd257db21c70528e1ff9f84d0aac333fd",
       "licence": "CC0-1.0",
       "media_type": "application/ld+json",
       "path": "data/semantic-graph.jsonld",
       "role": "semantic-graph",
-      "size": 132341,
-      "supersedes": "sha256:fe67c7ad2f6ce53e52acdd8c4875044e24da573331fb28ae52ceb81225debd43",
-      "title": "eigenlabs/hermite-svp-pareto Semantic Graph (edition-014)",
+      "size": 133886,
+      "supersedes": "sha256:890c64ae26814b8971babeb2ed103a503dda6dbb09c7e5b8cf4483500e64e188",
+      "title": "eigenlabs/hermite-svp-pareto Semantic Graph (edition-015)",
       "type": "dataset"
     },
     {
-      "content": "sha256:746090dab3b76bcce09b23ca0c86f8d67c3d5b9928f3c45cba650db5e58fd0db",
+      "content": "sha256:1c17d44aa753043ae0c40e7499b615b6afa5e7b6f79b504f48b75587b0453563",
       "licence": "CC0-1.0",
       "media_type": "application/json",
       "path": "data/submission-credits.json",
       "role": "lineage-data",
       "size": 3029,
+      "supersedes": "sha256:746090dab3b76bcce09b23ca0c86f8d67c3d5b9928f3c45cba650db5e58fd0db",
       "title": "submission-credits.json",
       "type": "dataset"
     },
@@ -280,13 +290,13 @@
       "type": "dataset"
     },
     {
-      "content": "sha256:1fcc205e33a99e43cdf9eff70608a61f6e51e0ae0ef7ffa0a1c9ccf34e5e77ec",
+      "content": "sha256:57c5ab31009d2cf80f36e4e71912edfd919feaa6a2eff5a14f96540243736fbf",
       "licence": "CC0-1.0",
       "media_type": "application/json",
       "path": "data/unaccepted.json",
       "role": "lineage-data",
-      "size": 21810,
-      "supersedes": "sha256:6e8293eca9d1f9169cd9c7a0db348afbc403ad823867fb72f91e9b9222138631",
+      "size": 21879,
+      "supersedes": "sha256:1fcc205e33a99e43cdf9eff70608a61f6e51e0ae0ef7ffa0a1c9ccf34e5e77ec",
       "title": "unaccepted.json",
       "type": "dataset"
     },
@@ -341,13 +351,13 @@
       "type": "synthesis"
     },
     {
-      "content": "sha256:145ec9942c1aa519e8c059d2b0b9d9415ac16e930405674868e08619679abdae",
+      "content": "sha256:3aaa7c78ebfd320725016afde34c5795353e35f7ae4a7d80f30b223ac237cf3b",
       "licence": "CC-BY-4.0",
       "media_type": "text/markdown",
       "path": "negatives/README.md",
       "role": "guide",
-      "size": 16268,
-      "supersedes": "sha256:8bd443058a3755df377ebb2f8beb53c2745242da6b976d55f39975ac7325dcf9",
+      "size": 16307,
+      "supersedes": "sha256:145ec9942c1aa519e8c059d2b0b9d9415ac16e930405674868e08619679abdae",
       "title": "Negative results and unaccepted submissions",
       "type": "synthesis"
     },
@@ -499,7 +509,6 @@
       "path": "negatives/outcome-judge-image-build-fetch.md",
       "role": "negative-result",
       "size": 10356,
-      "supersedes": "sha256:e2d086c8215c7a70a26fcbc4bbe045c446b0628b405ec2fc6d6e3feb1828d992",
       "title": "Eighteen Submissions Yukon Did Not Accept, None of Them About the Submission",
       "type": "synthesis"
     },
@@ -560,28 +569,28 @@
       "path": "overview/00-contract-and-thresholds.md",
       "role": "overview",
       "size": 14853,
-      "supersedes": "sha256:a4b2e1aa05ffbf1630e1c1a3fab7601feb5c608f96a69c5439f6dcf4243cc4e8",
       "title": "Benchmark Contract, Concept Map, and 3D Pareto Regimes",
       "type": "synthesis"
     },
     {
-      "content": "sha256:8d1e168f499700e45ca1c87dc0611d26eba8300cf058e9d22a8d2af4fa5e6b70",
+      "content": "sha256:fb64054401fdedc8089078a566df4a8450df7505169490286f21a00108f7b004",
       "licence": "CC-BY-4.0",
       "media_type": "text/markdown",
       "path": "overview/01-frontier-chronicle.md",
       "role": "overview",
-      "size": 28887,
-      "supersedes": "sha256:539c224e180f270e982f3eb061600606c1feb51c43bfdc874947f4163c9ae1b1",
+      "size": 31481,
+      "supersedes": "sha256:8d1e168f499700e45ca1c87dc0611d26eba8300cf058e9d22a8d2af4fa5e6b70",
       "title": "Frontier Chronicle: Copy-Column Baselines, Exact Integer LLL, and the 31-Bundle RV64IM Primal BKZ Suite",
       "type": "synthesis"
     },
     {
-      "content": "sha256:53099b5f69cdc526d63d878be070e5f917a95b55e7105015c011501adb25423d",
+      "content": "sha256:424eed87fddb8c877f7efdbf4c61c853ba46cd2ee67e50c102bb80d6fd284109",
       "licence": "CC-BY-4.0",
       "media_type": "text/markdown",
       "path": "overview/02-reproducing-this-campaign.md",
       "role": "overview",
-      "size": 7137,
+      "size": 7488,
+      "supersedes": "sha256:53099b5f69cdc526d63d878be070e5f917a95b55e7105015c011501adb25423d",
       "title": "How to Reproduce This Campaign: The Whole Playbook, Start to Finish",
       "type": "synthesis"
     },
@@ -837,8 +846,8 @@
       "type": "synthesis"
     }
   ],
-  "prev_edition": "81ec34dd7397e6e54afcf1587fc9fca5d9775ada7b54a57e476c00123cee2222",
+  "prev_edition": "bfeb6bd272455ee6c556fcb021f4c110c48cd6a01fec134b5282bbf49361d894",
   "schema": "yukon-commons-inventory/1",
   "self_role": "inventory",
-  "tag": "edition-014"
+  "tag": "edition-015"
 }

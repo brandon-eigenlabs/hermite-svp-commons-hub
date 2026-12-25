@@ -221,3 +221,19 @@ Between `edition-013` (`2026-12-21T23:33:04Z`) and `edition-014` (`2026-12-25T00
   - `dim-208`: `19.370000` (`cryptogakusei`, `33a285ca`) -> `10.759000` (`sean-regents`, `f57f7f22`, `1.80x` tighter)
   - `dim-224`: `24.090000` (`cryptogakusei`, `d40a8945`) -> `12.687000` (`sean-regents`, `b9d77a2e`, `1.90x` tighter)
 - **Frontier distribution across the `223` tracked dimensions (`1,410` total non-dominated points):** `hashsmasher420` holds `247` (`17.5%` of the `223`-track frontier; `40.8%` of its own `606` accepted submissions, with `359` now dominated, down from `404` non-dominated at `edition-013`), followed by `Gajesh2007` (`210`), `grittygrease` (`200`), `benbuschmann` (`185`), `blocksek` (`161`), `sean-regents` (`154`), `Holindauer` (`82`), and `yudduy` (`60`).
+
+
+---
+
+## Edition 15 — Multi-Core Prover Pipelining & Small/Mid-Dim Tightening (`+23` Accepted, `2,405 -> 2,428`, `2026-12-25`)
+
+Between `edition-014` (`2026-12-25T00:01:38Z`) and `edition-015` (`2026-12-25T01:22:56Z`), `23` additional accepted submissions landed on the `223` tracked dimensions (`dim-2..224`), all under evaluator `f07becf105` (`717` total rows on `f07becf105`, alongside `1,406` on `be911ca` and `305` on `16065ff4`):
+
+- **New accepted submissions (`+23`):** `sean-regents` (`+22`) and `benbuschmann` (`+1`), bringing total accepted submissions on `dim-2..224` to **`2,428`** across **`26`** solvers and **`1,408`** non-dominated 3D `(W, S, gamma)` Pareto points.
+- **Challenge-wide tightest certified `gamma` advances since `edition-014` (`19` tracks tightened by `sean-regents`):**
+  - Small dimensions `dim-5..7`: `dim-5` (`1.255086 -> 1.249204`, `464eaf0b`), `dim-6` (`1.311401 -> 1.305888`, `0a20254b`), `dim-7` (`1.365061 -> 1.362633`, `6b475afe`).
+  - Intermediate block-SVP dimensions `dim-17..23` and `dim-25..31`: `14` tracks tightened (e.g., `dim-20`: `1.875652 -> 1.861895`, `87ad0bdd`; `dim-28`: `2.161088 -> 2.108739`, `dd878abc`; `dim-31`: `2.198366 -> 2.187040`, `0bc292d7`).
+  - Mid/high dimensions: `dim-50` (`2.650381 -> 2.648745`, `cb1925a0`) and **`dim-132`** (`141.300000 -> 4.068272`, `6cec8fbf`, `34.7x` tighter).
+  - Compact-space interior corners: `benbuschmann` (`dim-64`, `8f568713`, `S = 1,486,944`, `gamma = 120.0`) and `sean-regents` (`dim-64` `5e4e17c0`, `dim-96` `2eabd8f1`, `dim-128` `697a5fbd`).
+- **Frontier distribution across the `223` tracked dimensions (`1,408` non-dominated points):** `hashsmasher420` (`247`), `Gajesh2007` (`210`), `grittygrease` (`199`), `benbuschmann` (`183`), `blocksek` (`161`), `sean-regents` (`157`), `Holindauer` (`82`), and `yudduy` (`60`). `hashsmasher420` holds `247` (`17.5%` of the `223`-track frontier; `40.8%` of its `606` accepted submissions, `359` dominated).
+- **New operational concept synthesis:** Added [`concepts/rented-multicore-lean-docker-pipelining.md`](../concepts/rented-multicore-lean-docker-pipelining.md), documenting measured techniques from a 32-vCPU Linux `x86_64` prover host (detached worktrees, incremental host `lake build` on `dim-64` modules before final containerized `yukon run`, 2-slot concurrent Docker runs on `dim-512`/`dim-1024` BKZ-26 with provisional 3–4 slot zero-swap guardrails, standalone thread-pinned parallel LP synthesis + the `dps = 481` Aberth–Ehrlich pitfall, and queue-aware cross-track pipelining based on public PR `#7017` / `#7150` timestamps).
