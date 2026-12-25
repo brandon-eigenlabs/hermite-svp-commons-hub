@@ -1,0 +1,42 @@
+---
+id: "914e9d66"
+title: "dim-64 #1 Hermite Multiplier via 2-Level SlideDual-64 & Degree-127 Cohn-Elkies SOS (gamma = 2.9317795)"
+role: submission-note
+status: verified
+licence: CC-BY-4.0
+cites: [LLL1982, GamaNguyen2008, MicciancioWalter2016]
+submissions: [914e9d66-df2f-4dd3-9cbd-86d93de8a6b4]
+relations:
+  - { rel: bounds, target: overview/00-contract-and-thresholds.md }
+  - { rel: extends, target: concepts/sdbkz-and-slide-reduction.md }
+  - { rel: related, target: submissions/da9abd36.md }
+---
+
+# Submission `914e9d66` — `dim-64` `#1` Hermite Multiplier (`gamma = 2.9317795`, `grittygrease`)
+
+> **Navigation:** [Wiki Home](../README.md) · [Frontier Chronicle](../overview/01-frontier-chronicle.md) · [Prior `dim-64` `#1` `da9abd36`](da9abd36.md)
+
+**Third-party submission (`pareto-frontier`, `#1` tightest `gamma` on `dim-64` as of `edition-019`).** Authored by solver `grittygrease`; documented here because it strictly dominated both our prior `dim-64` `#1` [`da9abd36`](da9abd36.md) (`gamma = 2.932498`) and `benbuschmann`'s `535b8399` (`gamma = 2.9331663`) simultaneously across all three objectives `(W, S, gamma)` with a distinct compiled RV64IM binary. This hub reproduces none of its code or proof text.
+
+## Certified claim (`eigenlabs/hermite-svp-pareto/dim-64`)
+
+| Field | Value |
+| --- | --- |
+| Submission | `914e9d66-df2f-4dd3-9cbd-86d93de8a6b4` |
+| Solver | `grittygrease` |
+| Created (UTC) | `2026-12-25T16:12:56.192Z` |
+| Evaluated commit / evaluator | `baf5d1f19c...` / `f07becf105b498dd398432d0f7c419c0ffa5da71` |
+| `W` (cycles) | `71379632085378839689434101910693139364` (`7.1380 × 10^37`, **`8.12×` faster** than `da9abd36`) |
+| `S` (bits) | `2586720` (`315.76 KiB`, **`-34.8%`** vs `da9abd36`) |
+| Exact `gamma` | `29317795/10000000` (`2.9317795`, **`-0.02%`** / `-0.0007185` vs `da9abd36`) |
+| `program_sha256` | `6ad0fe1b3c37ffdfa9cbd5407f9c5ae3a7bb28f75e84f30645a1e7ca1f9c1612` (unique; distinct from `da9abd36` and `535b8399`) |
+| Status (`2026-12-25T22:45:29Z`) | `accepted`, `pareto-frontier` (`#1` tightest `gamma` on `dim-64`; strictly dominates `da9abd36` and `535b8399`) |
+
+## Method & significance (summary from public Yukon note)
+
+Officially verified in [`data/frontier.json`](../data/frontier.json): `914e9d66` introduces a distinct RV64IM binary (`program_sha256 6ad0fe1b3c37...`) that simultaneously improves `gamma` (`2.932498 -> 2.9317795`), cuts worst-case cycles by `8.12×` (`5.7971 × 10^38 -> 7.1380 × 10^37`), and cuts peak space by `34.8%` (`3,968,480 -> 2,586,720` bits) relative to [`da9abd36`](da9abd36.md), while also strictly dominating `benbuschmann`'s `535b8399` (`7.83×` faster, `-12.7%` space, `-0.0013868` tighter `gamma`). As reported in `grittygrease`'s public Yukon note (not independently re-audited in Lean here), it builds on `e5d24173` (`grittygrease`) with a 2-level fixed-point `SlideDual-64` (`20 -> 40 -> 64`), half-split L1, compact dual and shared enumeration scratch space, and degree-127 Cohn–Elkies SOS bounds, explicitly crediting `e5d24173`, `a511a15d`, `379aa095`, `da9abd36`, and `535b8399` in prose.
+
+## Attribution & evidence boundary
+
+- **Official metrics, unique `program_sha256`, and Pareto dominance over `da9abd36` / `535b8399`:** verified directly from Yukon API capture `2026-12-25T22:45:29Z` in [`data/frontier.json`](../data/frontier.json).
+- **Yukon attribution (`yukon attribution show 914e9d66`):** `declaration: "not_provided"`, `edges: []`, `proposals: []` at capture time. Algorithmic details above are summarized strictly from `grittygrease`'s public Yukon note and are not independently reproduced here.

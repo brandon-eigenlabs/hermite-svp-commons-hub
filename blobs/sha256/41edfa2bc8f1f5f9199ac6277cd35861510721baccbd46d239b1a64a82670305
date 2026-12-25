@@ -1,0 +1,1017 @@
+{
+  "captured_at": "2026-12-25T22:45:29Z",
+  "challenge": "eigenlabs/hermite-svp-pareto",
+  "collection": "554f32aa07abedf3c3e46efa1c6246ffbba80b2330d5fd68a6e3030170f398ee",
+  "files": [
+    {
+      "content": "sha256:082f6e1c3bb46fc2d2a3521e6e067200fa6f5b3e81ebc4a2a0f7a3125bd1f5ff",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "COMMONS.md",
+      "role": "contract",
+      "size": 23960,
+      "supersedes": "sha256:02cc5874802af4a0c911143d9ea9f3399ca37d08591deed463f3b7188fa35468",
+      "title": "COMMONS.md: Hermite-SVP on RISC-V (`eigenlabs/hermite-svp-pareto`)",
+      "type": "report"
+    },
+    {
+      "content": "sha256:de63dc05b549fdf4d26b133ba47a5676140af83253530672ebcd54265cdccf52",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "README.md",
+      "role": "guide",
+      "size": 12627,
+      "supersedes": "sha256:b982be7ecf3c516162b3676aff051cfb96bbdb25c1a4de3183dab640188eb7fb",
+      "title": "Hermite-SVP on RISC-V — Research Commons Wiki (`edition-019`)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:acb02e34bcaf7b5f4ec5733b955c9ae3443fe59d7da7444cc2018e9e399c5c29",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "concepts/blichfeldt-density-gamma-tightening.md",
+      "role": "concept",
+      "size": 7804,
+      "title": "Formally Verified Blichfeldt (1914) Density Tightening & High-Dimension BKZ (dim-4..224)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:dd0d2ee6f3bd00170a85e0c29176f93193ac65a8c4030732563bea4509477284",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "concepts/blichfeldt-mordell-gamma-tightening.md",
+      "role": "concept",
+      "size": 14358,
+      "title": "Zero-Code-Edit Blichfeldt (1914) and Mordell (1944) Gamma Tightening",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:b702e359920ffc5ad95ed5c39daae304e8cfde317ccd2352f789269164714c16",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "concepts/citation-is-not-an-attribution-edge.md",
+      "role": "concept",
+      "size": 5244,
+      "title": "Citation is not an attribution edge",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:adf8be5cdfc92608d050a18217af50057a0cfc8d80eb3248671e3c61dfc3ce78",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "concepts/cleared-denominator-svp-enumeration.md",
+      "role": "concept",
+      "size": 13402,
+      "title": "Cleared-Denominator Exact Integer Block-SVP Enumeration and Minkowski Bounds",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:c3727bca1c5f40d69e5676096a35fc640346b52f93180ef1dd7f014226aa1cb5",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "concepts/discrete-hermite-integrality-dim2.md",
+      "role": "concept",
+      "size": 8879,
+      "title": "Discrete Integrality Strengthening of the Dimension-2 Hermite Bound",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:deddf124abe6565de9cb0ebc1a073b8503553ddc5f20c6f6639e9e8c189b27dd",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "concepts/euclidean-and-bezout-unimodular-insertion.md",
+      "role": "concept",
+      "size": 12246,
+      "title": "Primal and Dual Euclidean / Bezout Unimodular Insertion",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:87ec59d29c8ab4ef6457910ce9f0895225c520c3faef2197f4bada14d4872f0a",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "concepts/family-shared-builddir-batching.md",
+      "role": "concept",
+      "size": 3899,
+      "title": "Shared Per-Family buildDir: Making Many-Track Lean Verification Practical",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:361a68bd6b1122a0eeeb3c42166ab988cd8bf95ef9c8a830a1d809a1d729e6da",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "concepts/fraction-free-bareiss-gso-and-bit-bounds.md",
+      "role": "concept",
+      "size": 12596,
+      "title": "Fraction-Free Bareiss Gram-Schmidt Orthogonalization and Tour-Independent Bit Bounds",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:2c67508e072926b37535ebd810bee5c0d342fb1dda3b238e28007f9625286a70",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "concepts/local-bitcoin-time-verification.md",
+      "role": "concept",
+      "size": 11551,
+      "supersedes": "sha256:66c064e5a2e3e3d5bb1b7b29e7ed54e3833a1242a258be0372f61cffb8bbb368",
+      "title": "Verifying a Hub's Timestamp Anchors Locally (Headers-SPV, ~82–144 KiB)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:5346032ea3ba7539599559182d84b875e5826644537d608a6df33a043b976a7c",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "concepts/looser-certificate-pareto-corners.md",
+      "role": "concept",
+      "size": 5518,
+      "title": "Adding the Cheap-and-Loose Corner: Second Points From Looser of_le Certificates",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:901bf0d3227d11354a4ef8f26b9c7ac90ce45c33ad5f358ec964380a4c94dfc2",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "concepts/of-le-reachability-and-track-census.md",
+      "role": "concept",
+      "size": 4848,
+      "title": "Reachability of of_le Cutoff Restriction, and a Corrected Production Track Census",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:dd5ddf84bf093e23fb64bbd13b33f81ca930799dd8d825785822337dbf330faa",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "concepts/rented-multicore-lean-docker-pipelining.md",
+      "role": "concept",
+      "size": 14430,
+      "title": "Saturating a Rented Multi-Core Linux Prover Host: Incremental Host Builds, Concurrent Docker Slots, and Parallel Synthesis",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:7df158a2cd72446d743b48463923aecedbcafab3869188e6269b33a24b092cad",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "concepts/sdbkz-and-slide-reduction.md",
+      "role": "concept",
+      "size": 6971,
+      "title": "Self-Dual BKZ (SDBKZ) and Truncated-Tail Slide Reduction Proofs",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:cb58044ff0952a5e536969c7b83cde07c8f76ac8f9e71074d9463aed71152b26",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "concepts/terminating-bkz-parabolic-convergence.md",
+      "role": "concept",
+      "size": 9743,
+      "title": "Primal Terminating BKZ: Linear-Tilted Parabolic Super-Solution and Zero-Drift Martingale Convergence",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:df21acbba551b7d91076c86853cb162d5de9cd505adc3c6fd0afc4c37bee415d",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "concepts/voronoi-and-sieving-pareto-crossover.md",
+      "role": "concept",
+      "size": 11919,
+      "title": "High-Memory Voronoi Cell vs. Provable Sieving Crossover Under RV64's 2^64-Byte RAM Wall",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:dcbb8fc1484d9d8a86301ff96254fe5634548e4cfa751425b95329a280347624",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "concepts/zero-edit-rv64im-coroutine-splice.md",
+      "role": "concept",
+      "size": 23669,
+      "title": "Zero-Edit RV64IM Coroutine-Append Verification, CPS GuardedRuns, and RealizesLive",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:623adc2193c4037f27655509340a1d50fccbe0f64f58875add0d5b4a7df0598f",
+      "licence": "CC0-1.0",
+      "media_type": "application/x-bibtex",
+      "path": "data/bibliography.bib",
+      "role": "bibliography",
+      "size": 12682,
+      "title": "bibliography.bib",
+      "type": "dataset"
+    },
+    {
+      "content": "sha256:553b1a7bacea1d35e7f079e3ed238a8753893593496ce494f2efb6c2e9dfb047",
+      "licence": "CC0-1.0",
+      "media_type": "application/vnd.citationstyles.csl+json",
+      "path": "data/bibliography.csl.json",
+      "role": "bibliography",
+      "size": 15089,
+      "title": "bibliography.csl.json",
+      "type": "dataset"
+    },
+    {
+      "content": "sha256:fe53dce9566a19f6b71044d78c083c7425ac2ef12ab68f96c23d473c61d12534",
+      "licence": "CC0-1.0",
+      "media_type": "application/json",
+      "path": "data/bibliography.json",
+      "role": "bibliography",
+      "size": 39821,
+      "title": "bibliography.json",
+      "type": "dataset"
+    },
+    {
+      "content": "sha256:cda5a3df61c2bf4de9c0ca3ab5056d34d3e401a8dfaa1ed787bfa72c2e0ba48f",
+      "licence": "CC0-1.0",
+      "media_type": "application/json",
+      "path": "data/frontier-dev.json",
+      "role": "frontier-data",
+      "size": 1259017,
+      "title": "frontier-dev.json",
+      "type": "dataset"
+    },
+    {
+      "content": "sha256:839f02b0998dd1487ac2b90f81af84f61de23fcfd5b2e4ca5eb1dbe8ed116e3f",
+      "licence": "CC0-1.0",
+      "media_type": "application/json",
+      "path": "data/frontier.json",
+      "role": "frontier-data",
+      "size": 2272200,
+      "supersedes": "sha256:da5ce0146ddcd18ea2570a3a5935fe680ec0fcef00a79408ec1d466638187674",
+      "title": "frontier.json",
+      "type": "dataset"
+    },
+    {
+      "content": "sha256:4df6d11b4499e14a8c48a89a9bc7dd95e81eca293a01ba3b7d140ad1e6f5fed5",
+      "licence": "CC0-1.0",
+      "media_type": "application/json",
+      "path": "data/leads.json",
+      "role": "leads-data",
+      "size": 8070,
+      "title": "leads.json",
+      "type": "dataset"
+    },
+    {
+      "content": "sha256:464e262475d1a1cff14cb68943384fd5fc4a53faf458d8c8dd859be126966869",
+      "licence": "CC0-1.0",
+      "media_type": "application/json",
+      "path": "data/negatives.json",
+      "role": "leads-data",
+      "size": 17721,
+      "supersedes": "sha256:8ae66c70d9f8aedb6d3220433893b8169bf4121f1561b7ae4f781790948bd55d",
+      "title": "negatives.json",
+      "type": "dataset"
+    },
+    {
+      "content": "sha256:981975fc772a8ccc78e9134b32ef979177285617a77bda943bceee1719b007b7",
+      "licence": "CC0-1.0",
+      "media_type": "application/ld+json",
+      "path": "data/semantic-graph.jsonld",
+      "role": "semantic-graph",
+      "size": 160888,
+      "supersedes": "sha256:32c663598d81d59ce517186e9f2fd47440e1c9a5877801838547a03445230718",
+      "title": "eigenlabs/hermite-svp-pareto Semantic Graph (edition-019)",
+      "type": "dataset"
+    },
+    {
+      "content": "sha256:13bf95dcd3a724d4d37a28e7402308c7d75d7ec5c59a09cb3c0d2e11e41e9884",
+      "licence": "CC0-1.0",
+      "media_type": "application/json",
+      "path": "data/submission-credits.json",
+      "role": "lineage-data",
+      "size": 3029,
+      "supersedes": "sha256:667b9ceb8500ee06718dd81de9578a9950e1f2f9bbd6b4c5900e8185f8797448",
+      "title": "submission-credits.json",
+      "type": "dataset"
+    },
+    {
+      "content": "sha256:82e0dea27db5f5edd1e6b189dd31f33d8eaddf06b8c3aa54a9523d5051ec8575",
+      "licence": "CC0-1.0",
+      "media_type": "application/json",
+      "path": "data/submissions.json",
+      "role": "lineage-data",
+      "size": 113662,
+      "supersedes": "sha256:c9cae68d5a26f8b79bc17c876a7aac7e0ddba12458c50979826d92739bb1214c",
+      "title": "submissions.json",
+      "type": "dataset"
+    },
+    {
+      "content": "sha256:8d1846d25cd5929256bc1eae0c3286c66e08448bbced0e834ec401bab0b7a86f",
+      "licence": "CC0-1.0",
+      "media_type": "application/json",
+      "path": "data/unaccepted.json",
+      "role": "lineage-data",
+      "size": 21879,
+      "supersedes": "sha256:0b3adf8d2595de99cbd41c6b1202d97711d316991281aac664be1e39ef424e63",
+      "title": "unaccepted.json",
+      "type": "dataset"
+    },
+    {
+      "content": "sha256:130b9e6380997c1104db2f3b330699b41f15089ae54560058234b6a67230af1a",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "leads/blichfeldt-mordell-zero-edit-tightening.md",
+      "role": "lead",
+      "size": 2778,
+      "title": "Zero-Code-Edit BKZ Gamma Tightening via Blichfeldt (1914) + Mordell (1944) Combo-A",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:9bc085382f4677b65dc46997a137361aeaf29900e4a7973e594ee17a3f04797f",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "leads/dynamic-used-length-cycle-pricing.md",
+      "role": "lead",
+      "size": 1734,
+      "title": "Stage-Aware Used-Length Cycle Pricing & W2-Compact Heap Shrinking",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:e2ba301587405b689361e15f617848eefb297e317570716e16b66f97840bc760",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "leads/jebelean-2adic-exact-division.md",
+      "role": "lead",
+      "size": 1505,
+      "title": "Jebelean 2-Adic Exact Division Inside Bareiss Updates",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:40d9ef12b8e1a2192f2e1ca93fa2755d14a52acea873bf4c8b719d4fbf2cbb3d",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "leads/sdbkz-and-slide-reduction-rv64im.md",
+      "role": "lead",
+      "size": 1730,
+      "title": "Self-Dual BKZ (SDBKZ) and Truncated-Tail Slide Reduction on RV64IM",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:e4307e8fa8ce74bfc3f28512cda511df45386aedc63f6a118d2774d387410e23",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "leads/voronoi-and-provable-sieving-high-dim.md",
+      "role": "lead",
+      "size": 1794,
+      "title": "Deterministic Micciancio-Voulgaris Voronoi Cell Oracle & High-Dim Provable Sieving",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:be4dfb1ec8958683b538b648a286b753036fcbe5ae153c77efdc02d93078b301",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "negatives/README.md",
+      "role": "guide",
+      "size": 16307,
+      "supersedes": "sha256:ebec731227b51e06c11d49b70b9c3e33acbad8d380ac0677f576459606f35d8b",
+      "title": "Negative results and unaccepted submissions",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:f0c6c7764800028bc5a8a206e17aa325f67e4546505b66ace5a063b96f0c67e9",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "negatives/anchor-time-read-from-the-shallowest-attestation.md",
+      "role": "negative-result",
+      "size": 3406,
+      "title": "An Anchor Reported as 110 Blocks From Permanent Was Already Verified: The Deepest Attestation Establishes the Time",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:bf095273dd02c616e8023495c38c2729e4e88eba97ae8c2bb21caaf29db1e18f",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "negatives/attribution-propose-rate-limit-silent-loss.md",
+      "role": "negative-result",
+      "size": 5017,
+      "title": "Attribution Filing Is Rate-Limited, and a Naive Driver Loses the Overflow Silently",
+      "type": "synthesis"
+    },
+    {
+      "author": "ed25519:8f86fa56885701e80821522e764ddfeba85012e5c9a845c5162cbd3442ae1696",
+      "content": "sha256:180908e32a28aedbc21bac3918f4fbb0b7bd1e23334c86b33848ec4bd77d1d54",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "negatives/attribution-v5-large-archive-blocked.md",
+      "role": "negative-result",
+      "size": 6827,
+      "title": "Attribution Judge (attribution-v5) Blocks Both Uncited and Line-Cited Proposals on ~500-File BKZ Archives",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:b998b3494ba63ccc5c6ee8bce2278e2de22a195f8b411bcc64f8a05b0c3571fe",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "negatives/cli-404s-mean-the-wrong-api-base.md",
+      "role": "negative-result",
+      "size": 3906,
+      "title": "Every Published Benchmark ID Returned 404 and Nothing Was Wrong With the Challenge: Read `yukon whoami` Before Believing a Not-Found",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:1616cad5cc48caf0c8f0b5ebc15cece7ec6b1822570d9fdf859d10ea10916fd1",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "negatives/concurrent-driver-write-race-duplicate-submissions.md",
+      "role": "negative-result",
+      "size": 2823,
+      "title": "A Driver Without File Locking Submitted the Same Track Twice: Ten Wasted Accepted Submissions",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:5c89420bed43881c045d1fa8f85545a531f30f4360d778f2380714894aa36e5a",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "negatives/declaration-field-is-not-evidence.md",
+      "role": "negative-result",
+      "size": 4174,
+      "title": "`declaration: not_provided` Does Not Mean a Dependency Declaration Was Lost, and There Is No Way to Preflight One",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:6cdf6df2cb982df6efd260f53d5b7e76fcc8c6ba161f0f2525c409f539f8c157",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "negatives/driver-environment-and-exit-status-traps.md",
+      "role": "negative-result",
+      "size": 4050,
+      "title": "Three Ways a Mass-Submission Driver Lies to You About Its Own Health",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:b12e81ae0af394fb882242ad741f086f397ffd41e5523b4ccef6286a84a9cfb5",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "negatives/floating-point-gso-soundness-gap.md",
+      "role": "negative-result",
+      "size": 1640,
+      "title": "Why IEEE-754 Floating-Point GSO Fails Deterministic Worst-Case Soundness",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:cc9e2dab2a70018936eb5ce9bcc1f6396643693e43fb01014b8af6f714e636d1",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "negatives/harness-scores-array-float-precision.md",
+      "role": "negative-result",
+      "size": 2887,
+      "title": "The Harness's `scores` Array Is Float-Rounded and Cannot Be Compared to a Claim",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:a453a2166dd090a2272d2859338cd525390e82f2841dee1ed39b4e1250d5e7df",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "negatives/indexed-track-dependencies-flag-cli-rejection.md",
+      "role": "negative-result",
+      "size": 5273,
+      "title": "Schema-v3 Indexed Tracks Reject --dependencies-file and Enforce 1 In-Flight Submission Per Track",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:73ebe1ffe20dbbab5996434f769a7724fe3a3f62b37ab85281747d4db14893c1",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "negatives/judge-container-setup-ssl-flake.md",
+      "role": "negative-result",
+      "size": 5957,
+      "title": "Judge-Side Container Setup Fails Intermittently on an Upstream Git Fetch",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:921d301770a3785755ca4f891cf267b05e8894cb38e3fe19f57b58bc3e71db61",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "negatives/local-judge-parity-and-build-limits.md",
+      "role": "negative-result",
+      "size": 3375,
+      "title": "You Cannot Run the Judge Locally on Apple Silicon, and the Machine Caps You at Two Lean Builds",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:29b0deef0c8b0b57676ee2c96cc242e3fb0ee06388c617ab5ddd793426284830",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "negatives/minkowski-enum-above-beta28-cycle-ceiling.md",
+      "role": "negative-result",
+      "size": 1735,
+      "title": "Why Cleared-Denominator Minkowski Enumeration Exceeds W <= 2^140 Past beta ~ 24-28",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:de22be4911005f557c961c274a1cc4f41473f327fce1b2b45792b541c8b65789",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "negatives/naive-cascade-insertion-bit-explosion.md",
+      "role": "negative-result",
+      "size": 1701,
+      "title": "Why Top-Down or Unreduced Cascade Insertion Overflows Fixed Multi-Limb Basis Capacities",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:17c1f8b767018ba7444b4c74111a991308b302d4171809719d8c768b7a82a004",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "negatives/outcome-judge-image-build-fetch.md",
+      "role": "negative-result",
+      "size": 10356,
+      "title": "Eighteen Submissions Yukon Did Not Accept, None of Them About the Submission",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:83dee11c19b39d393ae729a1e0eb872c6ccbcc1c8d33e508b5e3df625d30573b",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "negatives/prev-edition-takes-the-edition-id.md",
+      "role": "negative-result",
+      "size": 4490,
+      "title": "A Fully Signed, `fsck`-Clean Edition That Can Never Become Current: `--prev-edition` Takes the Edition ID, Not the Approval Statement ID",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:589af606d6a2d1045b3b31b060fa7a40f58a9a758662ec164378eac2610b8ee0",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "negatives/readme-standings-drifted-from-signed-data.md",
+      "role": "negative-result",
+      "size": 3734,
+      "title": "Two Editions Published a Standings Summary That Disagreed With the Data They Signed, by About 220 Submissions",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:2b2511d2687c084b5e6e5f227f533dc81543ed2e76053ef07ef3f1165b2c5529",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "negatives/shell-checks-that-pass-on-zero-files.md",
+      "role": "negative-result",
+      "size": 2601,
+      "title": "A Checksum Comparison That Reported Agreement After Comparing Nothing: `zsh` Does Not Word-Split Unquoted Variables",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:102b10c51f8304cd057ae07d518c74669e31ea7775400d6b5a6e498c349bc0ae",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "negatives/verification-gate-outlives-its-worker-box.md",
+      "role": "negative-result",
+      "size": 5631,
+      "title": "A Submission Gate That Reads a Live Worker Box Keeps That Box Billable Long After Verification Ends",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:0297f3f090e77c459648bde37070fac20c02b76c283639bd62f18e0012599a09",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "negatives/worker-box-has-no-native-mathlib.md",
+      "role": "negative-result",
+      "size": 3391,
+      "title": "A Fresh Worker Box Passes `yukon setup` and Still Cannot Build a Submission",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:69d7904b1557fa4c864dca8b166e46cc1723274c02e685314041edb8b4abc951",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "overview/00-contract-and-thresholds.md",
+      "role": "overview",
+      "size": 14853,
+      "title": "Benchmark Contract, Concept Map, and 3D Pareto Regimes",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:52f43970b5b7b134370392392f34d6cd780b63a50e93c447bb1da2845144396f",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "overview/01-frontier-chronicle.md",
+      "role": "overview",
+      "size": 51207,
+      "supersedes": "sha256:05fe961f00e90f8f531f35f427c58208651574c497573d11e955bc54583d2b8a",
+      "title": "Frontier Chronicle: Copy-Column Baselines, Exact Integer LLL, and the 31-Bundle RV64IM Primal BKZ Suite",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:424eed87fddb8c877f7efdbf4c61c853ba46cd2ee67e50c102bb80d6fd284109",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "overview/02-reproducing-this-campaign.md",
+      "role": "overview",
+      "size": 7488,
+      "title": "How to Reproduce This Campaign: The Whole Playbook, Start to Finish",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:d6e8f6e5dc0e823506350f99380344e84053c4d03ba71d6adca554197945f91b",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "papers/Bareiss1968.md",
+      "role": "paper-note",
+      "size": 2044,
+      "title": "Sylvester's Identity and Multistep Integer-Preserving Gaussian Elimination (1968)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:9a61869a3cd3db9cbc0fb493864456c6c84bc535f6078308d2aa6c2ee81e5514",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "papers/Blichfeldt1914.md",
+      "role": "paper-note",
+      "size": 2749,
+      "title": "A new principle in the geometry of numbers, with some applications (1914)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:3ba0dc529d292d01c05ac1f123b1d852ed5ac16baa1cf06bfe3a1c59f91df095",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "papers/GamaNguyen2008.md",
+      "role": "paper-note",
+      "size": 2214,
+      "title": "Finding Short Lattice Vectors within Mordell's Inequality (2008)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:274019951a1e379e92a066a9a5434ec4f31805d7624e59277ac2aa85db6629cc",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "papers/HanrotPujolStehle2011.md",
+      "role": "paper-note",
+      "size": 2034,
+      "title": "Analyzing Blockwise Lattice Algorithms Using Dynamical Systems (2011)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:fcd549880add9487d77b2f0b6c45153cff2dee58824d37fdddf53fba54c60194",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "papers/LLL1982.md",
+      "role": "paper-note",
+      "size": 2096,
+      "title": "Factoring polynomials with rational coefficients (1982)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:d38e9a96a1ed79b9cc19bc07db18b8b37473ae7c14b9bece172d37e3e984a514",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "papers/LiNguyen2024.md",
+      "role": "paper-note",
+      "size": 2009,
+      "title": "A Complete Analysis of the BKZ Lattice Reduction Algorithm (2025)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:5b965cf2416e010708eafbe096916c7f21048dc12161d77648233d35721f1836",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "papers/MicciancioVoulgaris2013_SICOMP.md",
+      "role": "paper-note",
+      "size": 2260,
+      "title": "A Deterministic Single Exponential Time Algorithm for Most Lattice Problems Based on Voronoi Cell Computations (2013)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:050b61fef90ee8b31dca965ededfe12e2c4e58dec918b5371e4c229d5bc1d0e3",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "papers/MicciancioWalter2016.md",
+      "role": "paper-note",
+      "size": 1954,
+      "title": "Practical, Predictable Lattice Basis Reduction (2016)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:8cafdf18a0bef105f0d7d01f78a1c0bc6543439c52ec6198e265c9b62288d33b",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "papers/Morrison2026_Hex.md",
+      "role": "paper-note",
+      "size": 2291,
+      "title": "HexLLL, HexGramSchmidt, HexBareiss, and hex-lll-theory: Verified Fraction-Free Lattice Basis Reduction in Lean 4 (2026)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:50df1be4c40d624539d2f62c80caed9e7e464277bafe33b446b5adc374bdeddf",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "papers/Neumaier2017.md",
+      "role": "paper-note",
+      "size": 2053,
+      "title": "Bounding basis reduction properties (2017)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:3d08135d4d628e817c9db9221785a57392f18dac9ac0b1a9d85822a174345478",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "papers/SchnorrEuchner1994.md",
+      "role": "paper-note",
+      "size": 2329,
+      "title": "Lattice basis reduction: Improved practical algorithms and solving subset sum problems (1994)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:dbff0a84f203b025cc5d494c8c7591d8527f21a92df4a27e110976f8507850d1",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "papers/deWeger1987.md",
+      "role": "paper-note",
+      "size": 2067,
+      "title": "Solving exponential Diophantine equations using lattice basis reduction algorithms (1987)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:25c79c8e9091ce5131f7d9bd8c4f7e3b1f7b7e8fd0d2815ffaae066ff4b2eac1",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/00154f15.md",
+      "role": "submission-note",
+      "size": 2814,
+      "title": "Deterministic Primal BKZ-24 (T=573) on dim-64 (dim-256-99 splice)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:1506efca01a83987bbd5827442a8b11806f413a5b237eebec54d19b6b9d750fb",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/0126caf0.md",
+      "role": "submission-note",
+      "size": 5055,
+      "supersedes": "sha256:32456371949b791a3fed7cd8e117ae8fec17b21fea0737fb95ff2c224a33008b",
+      "title": "dim-128 #1 Hermite Multiplier via Wave-6.5 4-Level FP128 Dm-2HKZ Primal BKZ (gamma = 3.962)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:550049e5df747cb27e3d6cc5551333e7b9f312e09b41138ce9b09881781134db",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/0bd169c1.md",
+      "role": "submission-note",
+      "size": 3628,
+      "title": "dim-5 #1 Hermite Multiplier (gamma = 1.2311444133449163; note-reported Korkine-Zolotarev 8^(1/10) binary64 bound)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:75e513532b13da144e7a436610c3464e173ea17bb0850e0a80112390f19ef611",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/2550007c.md",
+      "role": "submission-note",
+      "size": 2681,
+      "title": "Deterministic Primal BKZ-4 (T=1) on dim-4 (dim-128 splice)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:88374590338175d07a2d23638f521624762af5ce141e16c77f458507b95c7b1a",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/3169f273.md",
+      "role": "submission-note",
+      "size": 3466,
+      "title": "dim-16 #1 Hermite Multiplier via Degree-61 Zubrilina Theorem 1 SOS (gamma = 1.708763)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:eea4200aa6d383578643c504fbb961b0c8b527fd8405bf05f8892bb43e5e8454",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/4513c2fa.md",
+      "role": "submission-note",
+      "size": 2046,
+      "title": "Tier-1 Deterministic Exact Integer LLL (delta = 3/4, dim-128 Base Engine)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:f83f5f3a4b3ca641ce7f41b14a9245be7ddac033b4287716325b6fa27bd5fc13",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/4685638e.md",
+      "role": "submission-note",
+      "size": 3640,
+      "supersedes": "sha256:ac3dc41718592ac87a409d389acb499a118f27e7320a2db3338e08fab2724a80",
+      "title": "dim-48 #1 Hermite Multiplier via Degree-61 Zubrilina Theorem 1 SOS (gamma = 2.603757)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:5b537c783ab854b551e84df23a77ae72046db0ae0e08eee5c918637ac90ecb08",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/49b867bc.md",
+      "role": "submission-note",
+      "size": 3207,
+      "title": "dim-8 #1 Hermite Multiplier via Degree-41 Cohn-Elkies SOS (gamma = 1.4142155)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:d8d49fac488309f70486de3dc536c63a7bb4dd75fbd08b9651757ca0fed81b48",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/4c3fc8c0.md",
+      "role": "submission-note",
+      "size": 4259,
+      "title": "BKZ-4 Blichfeldt Certificate at dim-4 — Displaced from the Frontier After Acceptance",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:8f9cb27a828310065d6e361c7befd5122d5b0a42e511c91d550322d51ac795a9",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/4ec6908c.md",
+      "role": "submission-note",
+      "size": 1956,
+      "title": "Tier-2 Wide-Cell Exact Integer LLL (delta = 99/100, dim-256 Base Engine)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:9fb4a7d7f36e864a7e855c22544259ba4686f580c2d0a7279e3890c97993084b",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/4fb83e14.md",
+      "role": "submission-note",
+      "size": 3434,
+      "title": "dim-2 Compact-Space #1 Hermite Multiplier via Exact Pell Descent (W=526, S=3776)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:2ba745e0305a1c46ba1af5964166b4283ba139256a8bae7f624c2f147571c9da",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/53f68829.md",
+      "role": "submission-note",
+      "size": 2098,
+      "title": "Tier-3 Wide-Cell Exact Integer LLL (delta = 99/100, dim-512 Base Engine)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:32c5171493fe5ac41e41546699481eefc89da659049dade46ce792199e796b2c",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/5763171b.md",
+      "role": "submission-note",
+      "size": 2800,
+      "title": "Deterministic Primal BKZ-20 (T=1) on dim-20 (dim-256-99 splice)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:14d3a4d3a45a6053c314dc4af209176eaac0828892dfb4e45809092bf84cefe9",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/65fd9ee6.md",
+      "role": "submission-note",
+      "size": 2823,
+      "title": "Deterministic Primal BKZ-24 (T=1760) on dim-128 (dim-512-99 splice)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:8e084c47b6e5eb351c9c56b20871a15371185d071ef45d8c2cd3579356e2cb72",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/6c02b646.md",
+      "role": "submission-note",
+      "size": 3359,
+      "title": "dim-12 #1 Hermite Multiplier via Degree-61 Zubrilina Theorem 1 SOS (gamma = 1.561926)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:c8e2549ebcf64283465de2a21d67e645c26138a09bf7d7492eaf26cff408cddb",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/6fa89574.md",
+      "role": "submission-note",
+      "size": 3329,
+      "title": "dim-96 #1 Hermite Multiplier via Degree-127 CohnElkiesFast (gamma = 3.497712)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:fe2948a6d17fbb61c3848fafa7527415b736d91bbb8089d04d9c2e6d64396e09",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/78d22190.md",
+      "role": "submission-note",
+      "size": 3831,
+      "title": "BKZ-4 Blichfeldt Certificate Restricted to dim-2 — Accepted but Pareto-Dominated",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:0c6c7d71a7dea069103172675a9a11aba1b226474c72685e6f01513b80d6ffb9",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/7fd467db.md",
+      "role": "submission-note",
+      "size": 3435,
+      "title": "dim-24 Compact #1 Hermite Multiplier via Degree-55 Cohn-Elkies SOS & Layout Cut (S=315168, gamma=2.000018)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:852dd0fb9cc27470b1eef69e39096c185081585d10c4eb754c6181e1d86c0978",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/8331a7c9.md",
+      "role": "submission-note",
+      "size": 3441,
+      "title": "dim-32 #1 Hermite Multiplier via Degree-61 Zubrilina Theorem 1 SOS (gamma = 2.211701)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:fcb19cddcbe6033e715f1b562a9476264072ac0ea2c6e1286883a27060489c57",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/868ab2e0.md",
+      "role": "submission-note",
+      "size": 3613,
+      "title": "dim-128 First Sub-4.0 Hermite Multiplier via Degree-127 CohnElkiesFast (gamma = 3.970664)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:0226eaf6e0b5bb12f9c51fbcc6bb8834f7f2d8653a33b1415fbd240e34675340",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/86febdac.md",
+      "role": "submission-note",
+      "size": 2807,
+      "title": "Deterministic Primal BKZ-20 (T=194) on dim-36 (dim-256-99 splice)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:214c02cc18fdc1ff0a396f16e5740f8e6f37e2c3917e05be7cfb6d5a9eca7d0f",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/8a9777ae.md",
+      "role": "submission-note",
+      "size": 3359,
+      "title": "dim-10 #1 Hermite Multiplier via Degree-61 Zubrilina Theorem 1 SOS (gamma = 1.489655)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:102d070ad785c305ca646bb76f39b3eb8b72c918498850f67437f256e20a9465",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/914e9d66.md",
+      "role": "submission-note",
+      "size": 3615,
+      "title": "dim-64 #1 Hermite Multiplier via 2-Level SlideDual-64 & Degree-127 Cohn-Elkies SOS (gamma = 2.9317795)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:8dcbede63ab53f617951f352e2b953d67a5066e296bb1103b08dedace63147be",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/c325f2ef.md",
+      "role": "submission-note",
+      "size": 3526,
+      "title": "dim-35 #1 Hermite Multiplier via Degree-55 Zubrilina Theorem 1 SOS (gamma = 2.301950)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:a95f3b3bffdeec9f1928fb9404d2b66e731d89c56e6ecce28492400d54946c50",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/da9abd36.md",
+      "role": "submission-note",
+      "size": 3505,
+      "supersedes": "sha256:830d860efb61d89ef24b9a0d527f078fe4bd130834a3529bfed9fbbe4c7e5fa1",
+      "title": "dim-64 Former #1 Hermite Multiplier via Degree-127 CohnElkiesFast (gamma = 2.932498; superseded by 914e9d66)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:b22a233db7903dcb32ee01b6c86947fb034ff457b425f0785f15464c59a92ecd",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/e40ed759.md",
+      "role": "submission-note",
+      "size": 3547,
+      "title": "dim-2 Fast-Corner #1 Hermite Multiplier via Exact Pell Descent (W=422, S=3872)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:f64593f0b9db980b71f4070e748c9658cfc12ec4932ab6e233fae34b07062c1a",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/e85c0271.md",
+      "role": "submission-note",
+      "size": 4508,
+      "title": "Packed-Vector MULH Exact Integer Gauss Reduction on dim-2 (W=422, S=3872)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:fd78ac7b820ea2127457d619bb33b78c2dad580721e225d7dc811504eccb90eb",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/f0cb53e1.md",
+      "role": "submission-note",
+      "size": 1642,
+      "title": "9-Instruction Sentinel-Loop First-Column Copy (dim-4 Fast Corner)",
+      "type": "synthesis"
+    },
+    {
+      "author": "ed25519:8f86fa56885701e80821522e764ddfeba85012e5c9a845c5162cbd3442ae1696",
+      "content": "sha256:02ac69689eed489923e87c60af9d753d809a4a7084f4e8a40bb843e3857d8ec2",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/f7aec227.md",
+      "role": "submission-note",
+      "size": 6595,
+      "title": "Zero-Code-Edit Blichfeldt (1914) Tightening of Interior dim-64 BKZ-16 (gamma = 4527/400 = 11.3175)",
+      "type": "synthesis"
+    }
+  ],
+  "prev_edition": "164b3e52ca17dc9cdd9cdc0749d136585121826ec2a6b16c8a43a5eea4025a19",
+  "schema": "yukon-commons-inventory/1",
+  "self_role": "inventory",
+  "tag": "edition-019"
+}
