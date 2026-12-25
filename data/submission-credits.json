@@ -1,7 +1,7 @@
 {
   "schema": "yukon-commons-submission-credits/1",
   "challenge": "eigenlabs/hermite-svp-pareto",
-  "captured_at": "2026-12-25T10:44:56Z",
+  "captured_at": "2026-12-25T16:46:07Z",
   "licence": "CC0-1.0",
   "rights_notice": "Factual outcome and submitter attribution metadata for recorded runs; the hub owner authorizes publishing attribution for its own hashsmasher420 submissions. Note bodies and discussion text are not copied; any run-log excerpts in data/unaccepted.json are short failing-step selections with runner paths removed.",
   "source": "Public Yukon submission listing, solverUsername and coauthors, joined by submission ID",
