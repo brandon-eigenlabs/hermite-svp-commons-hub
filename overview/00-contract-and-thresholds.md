@@ -19,7 +19,7 @@ relations:
 
 ## 1. Benchmark Contract (`eigenlabs/hermite-svp-pareto` & Legacy `v3`)
 
-The live production indexed benchmark **`eigenlabs/hermite-svp-pareto`** (`challengeId = d0e42b08-1369-422d-9a36-a7ec443f50eb`, source repository `Layr-Labs/hermite-svp`, pinned evaluator commit `be911cafe05aabbdda6f1d2c5c47f43173116c3e`, Lean `v4.36.0`, Mathlib `fc4f59e577feb1a4956671bc04ac18aaaf8cd842`, `1,022` tracks) — succeeding staging/dev `eigenlabs/hermite-svp-pareto-v3` (`16065ff4045be6e7aee5fdfada67e8c23d1b4a9b`) — certifies a single immutable RV64IM image (`programs.json`, `code_bytes + data_bytes < 2^20`) across every dimension-precision pair $1 \le k \le p \le n$ for a chosen track cutoff $n \in \{2, \dots, 1024\}$.
+The live production indexed benchmark **`eigenlabs/hermite-svp-pareto`** (`challengeId = d0e42b08-1369-422d-9a36-a7ec443f50eb`, source repository `Layr-Labs/hermite-svp`, live evaluator commit `f07becf105b498dd398432d0f7c419c0ffa5da71` as of `2026-12-21T20:51Z`, succeeding `be911cafe05aabbdda6f1d2c5c47f43173116c3e` via PR `#1489` + PR `#4566` with zero Lean mathematical contract changes; Lean `v4.36.0`, Mathlib `fc4f59e577feb1a4956671bc04ac18aaaf8cd842`, `1,023` tracks `dim-2..1024`) — succeeding staging/dev `eigenlabs/hermite-svp-pareto-v3` (`16065ff4045be6e7aee5fdfada67e8c23d1b4a9b`) — certifies a single immutable RV64IM image (`programs.json`, `code_bytes + data_bytes < 2^20`) across every dimension-precision pair $1 \le k \le p \le n$ for a chosen track cutoff $n \in \{2, \dots, 1024\}$.
 
 For every nonsingular integer matrix $B \in \mathbb{Z}^{k \times k}$ with $|B_{ij}| < 2^{b(p)}$, where $b(p) = \lceil p/4 \rceil + 16$:
 
@@ -34,7 +34,7 @@ For every nonsingular integer matrix $B \in \mathbb{Z}^{k \times k}$ with $|B_{i
 
 ```mermaid
 flowchart TD
-    B["Benchmark Contract<br/>dim-2..1024, W <= 2^140, [W, S, gamma]"]
+    B["Benchmark Contract<br/>dim-2..1024, W <= 2^256, [W, S, gamma]"]
     B --> R0["Regime A: Copy Baselines<br/>W = O(k), gamma ~ sqrt(k) 2^b(n)"]
     B --> R1["Regime B: Exact 2D Gauss & LLL<br/>gamma = alpha^((n-1)/4)"]
     B --> R2["Regime C: Blockwise Reduction<br/>BKZ / SDBKZ / Slide-beta"]

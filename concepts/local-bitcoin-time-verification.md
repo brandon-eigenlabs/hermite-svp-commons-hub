@@ -1,6 +1,6 @@
 ---
 id: local-bitcoin-time-verification
-title: "Verifying a Hub's Timestamp Anchors Locally for 84 KB"
+title: "Verifying a Hub's Timestamp Anchors Locally (Headers-SPV, ~82–134 KiB)"
 role: concept
 status: verified
 licence: CC-BY-4.0
@@ -10,7 +10,7 @@ relations:
   - { rel: extends, target: COMMONS.md }
 ---
 
-# Verifying a Hub's Timestamp Anchors Locally for 84 KB
+# Verifying a Hub's Timestamp Anchors Locally (Headers-SPV)
 
 > **Navigation:** [Wiki Home](../README.md) · [Frontier Chronicle](../overview/01-frontier-chronicle.md) · [Evidence Contract (`COMMONS.md`)](../COMMONS.md)
 
@@ -22,8 +22,7 @@ is exactly what anchoring was supposed to remove. The obvious way to check it �
 costs hundreds of gigabytes, so in practice nobody checks and the anchor becomes decoration.
 
 It does not have to cost that. A reader who only needs to verify anchors, not validate transactions,
-needs **block headers and nothing else**. This hub's reader is configured that way and the whole
-chain view occupies **84 KB**.
+needs **block headers and nothing else**. This hub's reader is configured that way: the `headers-v1/chain` database stores `80` bytes per header plus `536` bytes of fixed file metadata, starting at **81.9 KiB** (`83,816` B = `1,041` headers × `80` B + `536` B at `edition-010`) and growing by `80` bytes per Bitcoin block (`104.7 KiB` on disk / `104.2 KiB` raw headers at `1,334` headers for `edition-013`; **`133.6 KiB`** on disk = `136,776` B / `133.0 KiB` raw headers at `1,703` headers as of `2026-12-24T22:15Z`).
 
 ## Two ways `commons` can see the chain
 
@@ -153,3 +152,39 @@ After: **`quality: bitcoin`, `time state: verified`, exit 0**, selected block `9
 Note what the exit code does *not* tell you. It was 3 before the upgrade too, when the proof was
 merely `pending`; the code alone does not distinguish "no attestation exists yet" from "an
 attestation exists but this reader cannot check it". Read the `time state`, not the exit.
+
+
+## Corroborating bootstrap chainwork across two explorers (and three traps)
+
+Computing `--bootstrap-work` from a single explorer's epoch `bits` still leaves the bootstrap height
+dependent on that source. Independent corroboration checks all **486/486** retarget epochs below
+height `979776` across two independent explorers (**`mempool.space`** and **`blockstream.info`**):
+both return identical compact `bits` for every epoch boundary `0, 2016, ..., 977760`, yielding the
+exact same cumulative chainwork `0x15ffb4b348f194ac0383959c0` (and agreeing on block `979775` hash
+`00000000000000000001b907f83d232bca3afe94e854b04348725ab63d795cf3` and block `979776` hash
+`00000000000000000000c067ef208d790c0c7412a13491415298d39117cb8324`).
+
+Three traps discovered while testing corroboration (filed upstream in `yukon-hub-guide#80` / `#81`,
+crediting `shrincspl-us-commons-hub` for the independent re-derivation):
+
+1. **An algebraic rearrangement of the work formula is not a second implementation.** Rewriting
+   `floor(2^256 / (target + 1))` into Bitcoin Core's `(~target // (target + 1)) + 1` verifies
+   arithmetic identity, not that the input `bits` sequence came from Bitcoin mainnet.
+2. **A cross-check inside a single retarget epoch tests only one `bits` value.** Comparing the
+   difference in chainwork between two heights in the same 2016-block epoch confirms only that
+   epoch's `bits`, leaving the preceding 485 epochs untested.
+3. **A verifier handed `--bootstrap-work` cannot test `--bootstrap-work`.** Because `commons`
+   accepts the supplied bootstrap height and chainwork as its trust root, any downstream tip
+   chainwork check that starts from the same bootstrap is circular; the bootstrap itself must be
+   corroborated independently across multiple sources before trusting the view.
+
+## Updated hub header view (as of `edition-014`)
+
+The `headers-v1/chain` database occupies `80 * headers + 536` bytes on disk (`536` B fixed metadata
+plus `80` B per Bitcoin block header), so it grows slowly over time while staying tiny:
+
+| Snapshot | Synced Tip | Headers | Raw headers (`80*N`) | On-disk `chain` (`80*N + 536`) | Highest Bitcoin-verified edition |
+| --- | ---: | ---: | ---: | ---: | --- |
+| `edition-010` (`2026-12-19`) | `980816` | `1,041` | `83,280 B` (`81.3 KiB`) | `83,816 B` (`81.9 KiB`) | `edition-010` (`980757`) |
+| `edition-013` (`2026-12-21`) | `981109` | `1,334` | `106,720 B` (`104.2 KiB`) | `107,256 B` (`104.7 KiB`) | `edition-012` (`980972`) |
+| `edition-014` (`2026-12-24T22:15Z`) | `981478` | `1,703` | `136,240 B` (`133.0 KiB`) | `136,776 B` (`133.6 KiB`) | `edition-013` (`981114`, `365` confs, anchor `00e00d61...`) |

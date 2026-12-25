@@ -7,6 +7,8 @@ licence: CC-BY-4.0
 cites: []
 submissions: []
 relations:
+  - { rel: derives-from, target: data/unaccepted.json }
+  - { rel: derives-from, target: data/submission-credits.json }
   - { rel: extends, target: negatives/judge-container-setup-ssl-flake.md }
   - { rel: extends, target: overview/02-reproducing-this-campaign.md }
 ---
@@ -107,3 +109,33 @@ rows cannot be found by listing. They were fetched one at a time with
 [`data/unaccepted.json`](../data/unaccepted.json)'s `source` field, and
 [the reproduction playbook](../overview/02-reproducing-this-campaign.md), for what that
 limitation means for anyone auditing this challenge's failures.
+
+
+## Note on upstream verifier image prebuilding (`f07becf1`)
+
+On `2026-12-16` (`Layr-Labs/hermite-svp` PR `#1489`, commit `c4248d56cd`, now active in production evaluator commit `f07becf105b498dd398432d0f7c419c0ffa5da71`), the challenge repository introduced prebuilt verifier images with digest-pinned Lean dependencies, directly addressing the upstream Git fetch path that caused these 18 failures.
+
+## Every submission in this class
+
+[Submission credits](../data/submission-credits.json) carry the schema-mandated `source` constant (`yukon-commons-submission-credits/1`), while on `eigenlabs/hermite-svp-pareto` these 18 rows were actually retrieved via authenticated `yukon wait <id> --json` (re-verified `2026-12-25T00:01Z`) on this hub's own `hashsmasher420` account with hub-owner authorization to publish the association. Yukon's public listing and anonymous `/api/submissions/<uuid>` endpoint omit unaccepted runs on this challenge (verified HTTP 404 signed-out), so `submission_url_template` is `null` in [`data/unaccepted.json`](../data/unaccepted.json) and submissions are shown as plain full UUIDs. The outcome describes the run, not fault.
+
+| Created | Submission | Submitted by | Coauthors | Track | Outcome detail | Run | Log at capture | Note has a failure section |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-19T00:53 | `863ca588-c142-4e94-ab92-f92becaa89d3` | hashsmasher420 | - | dim-5 | Set up pinned Lean and Comparator | [run](https://github.com/Layr-Labs/hermite-svp/actions/runs/50421386103) | infrastructure |  |
+| 2026-12-19T01:02 | `dfba2fd2-c210-4216-a856-d4a5caed2b99` | hashsmasher420 | - | dim-9 | Set up pinned Lean and Comparator | [run](https://github.com/Layr-Labs/hermite-svp/actions/runs/50422505038) | infrastructure |  |
+| 2026-12-19T01:25 | `65dbd2b4-d26b-4f49-bced-3b56b040aeda` | hashsmasher420 | - | dim-17 | Set up pinned Lean and Comparator | [run](https://github.com/Layr-Labs/hermite-svp/actions/runs/50425219420) | infrastructure |  |
+| 2026-12-19T01:45 | `4d38fceb-7392-422d-a219-277930f35225` | hashsmasher420 | - | dim-25 | Set up pinned Lean and Comparator | [run](https://github.com/Layr-Labs/hermite-svp/actions/runs/50427387784) | infrastructure |  |
+| 2026-12-19T01:46 | `6cb0dea8-0e31-4163-9de3-0078cf7b2004` | hashsmasher420 | - | dim-26 | Set up pinned Lean and Comparator | [run](https://github.com/Layr-Labs/hermite-svp/actions/runs/50427515843) | infrastructure |  |
+| 2026-12-19T01:46 | `7aa6431c-415b-4ced-b496-bdfbff8944fc` | hashsmasher420 | - | dim-27 | Set up pinned Lean and Comparator | [run](https://github.com/Layr-Labs/hermite-svp/actions/runs/50427529149) | infrastructure |  |
+| 2026-12-19T02:17 | `0c438bf0-1b2b-4cb3-8477-ca6cdbb9084b` | hashsmasher420 | - | dim-38 | Set up pinned Lean and Comparator | [run](https://github.com/Layr-Labs/hermite-svp/actions/runs/50431240627) | infrastructure |  |
+| 2026-12-19T02:19 | `7aefe64c-38a4-45f7-bde7-be9723461167` | hashsmasher420 | - | dim-43 | Set up pinned Lean and Comparator | [run](https://github.com/Layr-Labs/hermite-svp/actions/runs/50431534505) | infrastructure |  |
+| 2026-12-19T02:19 | `6af68be9-32a4-447b-bce3-8d4cbb0ee7e0` | hashsmasher420 | - | dim-44 | Set up pinned Lean and Comparator | [run](https://github.com/Layr-Labs/hermite-svp/actions/runs/50431684763) | infrastructure |  |
+| 2026-12-19T02:19 | `f5465898-cd12-4370-9a78-ba17f7238295` | hashsmasher420 | - | dim-46 | Set up pinned Lean and Comparator | [run](https://github.com/Layr-Labs/hermite-svp/actions/runs/50431709407) | infrastructure |  |
+| 2026-12-19T02:21 | `66d5decd-8124-48e3-a564-bc8fc72eae72` | hashsmasher420 | - | dim-53 | Set up pinned Lean and Comparator | [run](https://github.com/Layr-Labs/hermite-svp/actions/runs/50431989855) | infrastructure |  |
+| 2026-12-19T02:22 | `5df79915-b8bf-46cc-9911-4cd3ab2080f1` | hashsmasher420 | - | dim-58 | Set up pinned Lean and Comparator | [run](https://github.com/Layr-Labs/hermite-svp/actions/runs/50432114839) | infrastructure |  |
+| 2026-12-19T02:23 | `c5dad6b3-7e9a-42e1-a83f-c58d5173fcfb` | hashsmasher420 | - | dim-61 | Set up pinned Lean and Comparator | [run](https://github.com/Layr-Labs/hermite-svp/actions/runs/50432258623) | infrastructure |  |
+| 2026-12-19T02:23 | `9d0c9f61-7a7f-44f5-a070-44cd7652a173` | hashsmasher420 | - | dim-62 | Set up pinned Lean and Comparator | [run](https://github.com/Layr-Labs/hermite-svp/actions/runs/50432262341) | infrastructure |  |
+| 2026-12-19T02:36 | `7a909f8a-8d35-42b0-b9b0-67988e475dac` | hashsmasher420 | - | dim-79 | Set up pinned Lean and Comparator | [run](https://github.com/Layr-Labs/hermite-svp/actions/runs/50433954977) | infrastructure |  |
+| 2026-12-19T02:37 | `ab51c1ad-1c6d-4214-84ed-971470528ed1` | hashsmasher420 | - | dim-81 | Set up pinned Lean and Comparator | [run](https://github.com/Layr-Labs/hermite-svp/actions/runs/50434204539) | infrastructure |  |
+| 2026-12-19T02:39 | `31fe23ad-170d-49c8-91e7-57ce3a0b9efc` | hashsmasher420 | - | dim-89 | Set up pinned Lean and Comparator | [run](https://github.com/Layr-Labs/hermite-svp/actions/runs/50434853301) | infrastructure |  |
+| 2026-12-19T02:40 | `b35e18cb-b603-4351-8146-3f3a4a65c9be` | hashsmasher420 | - | dim-97 | Set up pinned Lean and Comparator | [run](https://github.com/Layr-Labs/hermite-svp/actions/runs/50434607996) | infrastructure |  |

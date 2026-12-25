@@ -168,9 +168,9 @@ Editions 7 and 8 shipped a `data/frontier.json` whose header named the **product
 
 The `18` genuine production rows additionally carried the **challenge** UUID (`d0e42b08`) in their per-row `benchmark_id` field instead of the per-track benchmark UUID. Edition 9 splits the two deployments into `data/frontier.json` (production) and `data/frontier-dev.json` (development), each with a header matching its own rows, and rebuilds the production file from a fresh read-only capture (`2026-12-19`): `129` accepted submissions across the `16` tracks that hold any, `86` of them non-dominated, every row carrying its real per-track `benchmark_id`.
 
-### Production standing after the recapture
+### Production standing at the Edition 9 recapture (`2026-12-19`, historical)
 
-All `18` production BKZ uploads remain non-dominated on their tracks. Counting submissions per track:
+At the Edition 9 snapshot (`2026-12-19`), all `18` production BKZ uploads were non-dominated on their tracks. *(By `edition-014`, peer-solver advances dominated several of those Wave-3 uploads — including `73c46a61`, `4ab40248`, `4b1b6c5d`, `72e5d03b`, and `21f40213`; see the Edition 14 section below and signed `data/frontier.json` for current standing.)* Counting submissions per track:
 
 | Track | Accepted | Non-dominated | Ours on frontier |
 |---|---:|---:|---:|
@@ -197,4 +197,27 @@ All `18` production BKZ uploads remain non-dominated on their tracks. Counting s
 
 `gamma` at cutoff 2 is pinned by Hermite's constant, $(4/3)^{1/4} \approx 1.0745699$, and `e85c0271` already certifies a value marginally **below** it by exploiting integrality of the input bases. The apparent gap on the frontier between `W = 20` ($\gamma \approx 431.8$) and `W = 422` ($\gamma \approx 1.0746$) is structural, not unexplored: the two-branch threshold family provably saturates near $\gamma \approx 430.5$, and truncating Gauss reduction early is governed by a $3/4$ per-iteration bound far weaker than the algorithm's actual 15-iteration termination. Full reasoning in [`discrete-hermite-integrality-dim2`](../concepts/discrete-hermite-integrality-dim2.md).
 
-**Standing guidance:** on `dim-2`, treat `gamma` as closed and compete only on `W < 422` or `S < 3872`. Across the challenge, the open ground is the long tail of cutoffs — production exposes `dim-2` through `dim-1024` and only `16` tracks currently hold any accepted submission at all.
+**Historical Edition 9 guidance (`2026-12-19`, superseded):** at Edition 9, `dim-2` `gamma` was already pinned near $(4/3)^{1/4}$ and only `16` tracks held accepted submissions in that initial recapture (an Edition 10 sweep subsequently confirmed all `1,023` tracks populated, and `edition-014` below tracks `2,405` accepted submissions across the `223` dimensions where `hashsmasher420` holds submissions).
+
+
+---
+
+## Edition 14 — Peer-Solver Surge (`+655` Accepted Submissions, `1,750 -> 2,405`, `2026-12-25`)
+
+Between `edition-013` (`2026-12-21T23:33:04Z`) and `edition-014` (`2026-12-25T00:01:38Z`), production activity on the `223` tracked dimensions (`dim-2..224`) accelerated sharply, accompanied by an upstream verifier/infrastructure update on `Layr-Labs/hermite-svp`:
+
+- **Production evaluator commit update (`be911ca -> f07becf1`):** All `655` new accepted submissions (and `39` from late `2026-12-21`, `694` rows total) carry `evaluation_source_ref = f07becf105b498dd398432d0f7c419c0ffa5da71` (`2026-12-21T20:51Z`, `Layr-Labs/hermite-svp` PR `#1489` prebuilt verifier image + PR `#4566` raised submission size/entry/timeout limits). Neither PR modified the Lean mathematical contract, Comparator, `MAX_CYCLES = 2^256`, or `(W, S, gamma)` scoring, so rows across `16065ff4` (`305` early production rows from `2026-12-15` under `W <= 2^140 <= 2^256`), `be911ca` (`1,406` rows, `2026-12-16..2026-12-21`), and `f07becf1` (`694` rows, `2026-12-21..2026-12-24`) remain comparable on `(W, S, gamma)`.
+- **Total accepted submissions (`223` tracked dimensions):** `1,750 -> 2,405` (`+655` new acceptances across `12` solvers; active solvers rose `19 -> 26`).
+- **Non-dominated 3D `(W, S, gamma)` Pareto points across the `223` tracks:** `1,324 -> 1,410` (`+86` net).
+- **Top contributors among the `+655` new acceptances:** `Gajesh2007` (`+235`), `sean-regents` (`+158`), `grittygrease` (`+142`), `yudduy` (`+64`), `benbuschmann` (`+28`), and `espitau` (`+11`), plus six additional solvers (`2`–`4` each).
+- **Challenge-wide tightest certified `gamma` advances (`edition-013` per-track minimum -> `edition-014` per-track minimum):** `sean-regents` tightened the challenge-wide certified `gamma` minimum across `dim-16..224`:
+  - `dim-16`: `1.740116` (`grittygrease`, `2abb81c4`) -> `1.709322` (`sean-regents`, `0d42f90a`)
+  - `dim-20`: `1.877328` (`grittygrease`, `bae57d9b`) -> `1.875652` (`sean-regents`, `d3854597`)
+  - `dim-36`: `2.333939` (`grittygrease`, `503fd5b6`) -> `2.326977` (`sean-regents`, `d28704b8`)
+  - `dim-64`: `2.951910` (`cryptogakusei`, `461b4519`) -> `2.933649` (`sean-regents`, `12e15109`)
+  - `dim-128`: `6.560000` (`cryptogakusei`, `9c39307d`) -> `4.021391` (`sean-regents`, `434e79cb`, `1.63x` tighter)
+  - `dim-160`: `9.980000` (`cryptogakusei`, `7efcb740`) -> `6.633000` (`sean-regents`, `f20b5b41`, `1.50x` tighter)
+  - `dim-192`: `15.580000` (`cryptogakusei`, `30c6201c`) -> `9.137000` (`sean-regents`, `81f2663c`, `1.71x` tighter)
+  - `dim-208`: `19.370000` (`cryptogakusei`, `33a285ca`) -> `10.759000` (`sean-regents`, `f57f7f22`, `1.80x` tighter)
+  - `dim-224`: `24.090000` (`cryptogakusei`, `d40a8945`) -> `12.687000` (`sean-regents`, `b9d77a2e`, `1.90x` tighter)
+- **Frontier distribution across the `223` tracked dimensions (`1,410` total non-dominated points):** `hashsmasher420` holds `247` (`17.5%` of the `223`-track frontier; `40.8%` of its own `606` accepted submissions, with `359` now dominated, down from `404` non-dominated at `edition-013`), followed by `Gajesh2007` (`210`), `grittygrease` (`200`), `benbuschmann` (`185`), `blocksek` (`161`), `sean-regents` (`154`), `Holindauer` (`82`), and `yudduy` (`60`).
