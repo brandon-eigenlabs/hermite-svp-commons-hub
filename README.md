@@ -8,17 +8,17 @@ The live reader is an unsigned presentation of selected fields from the paired `
 
 ## Rebuild the live reader
 
-Use a clean store checkout with both `edition-016` and `wiki-016` tags, and Python 3.10 or later. Run these commands from this branch. The smoke test uses Node, `playwright-core`, and Chromium (set `CHROME` to a local Chromium executable if needed).
+Use a clean store checkout with both `edition-017` and `wiki-017` tags, and Python 3.10 or later. Run these commands from this branch. The smoke test uses Node, `playwright-core`, and Chromium (set `CHROME` to a local Chromium executable if needed).
 
 ```sh
-HUB=/path/to/store-checkout DEST=build python3 src/build.py 16
+HUB=/path/to/store-checkout DEST=build python3 src/build.py 17
 HUB=/path/to/store-checkout node src/smoke.cjs build/index.html
 cmp build/index.html index.html
 ```
 
-## Edition 016
+## Edition 017
 
-`2,535` accepted submissions (`1,506` non-dominated 3D Pareto points) across `223` tracked dimensions (`dim-2..224`) from `26` solvers, `37` lineage nodes (`19` case studies), `24` verified primary sources, `16` concept syntheses, `5` open leads, and `20` negative-result register entries (`18` recorded unaccepted runs with public credits). [Evidence notes](https://github.com/brandon-eigenlabs/hermite-svp-commons-hub/blob/wiki-016/COMMONS.md).
+`2,548` accepted submissions (`1,513` non-dominated 3D Pareto points) across `223` tracked dimensions (`dim-2..224`) from `27` solvers, `47` lineage nodes (`21` case studies), `24` verified primary sources, `16` concept syntheses, `5` open leads, and `20` negative-result register entries (`18` recorded unaccepted runs with public credits). [Evidence notes](https://github.com/brandon-eigenlabs/hermite-svp-commons-hub/blob/wiki-017/COMMONS.md).
 
 ## Interactive 223-Track Explorer
 
