@@ -1,28 +1,28 @@
 {
-  "captured_at": "2026-12-25T01:22:56Z",
+  "captured_at": "2026-12-25T04:16:03Z",
   "challenge": "eigenlabs/hermite-svp-pareto",
   "collection": "554f32aa07abedf3c3e46efa1c6246ffbba80b2330d5fd68a6e3030170f398ee",
   "files": [
     {
-      "content": "sha256:06c210681391779332aead6291c1883f5da218a98225f4ea042c62da3daf0b2a",
+      "content": "sha256:0a9c376a9599d9e62e908f80224650773b3c00a64756f38fa810b063b22ab780",
       "licence": "CC-BY-4.0",
       "media_type": "text/markdown",
       "path": "COMMONS.md",
       "role": "contract",
-      "size": 20754,
-      "supersedes": "sha256:6f555e9bf71b9ac4d2a27130ceedfdcdb3ec601798f2d51fe8ab9375108fe78e",
+      "size": 22633,
+      "supersedes": "sha256:06c210681391779332aead6291c1883f5da218a98225f4ea042c62da3daf0b2a",
       "title": "COMMONS.md: Hermite-SVP on RISC-V (`eigenlabs/hermite-svp-pareto`)",
       "type": "report"
     },
     {
-      "content": "sha256:7ca6e9691080fad24f4007a500794da6fcf7d78d337f9a0a1f45c424f1f801c3",
+      "content": "sha256:476fb69d8de3d6c1c48353966102460cb04588ea9093364ffec8bffe91859eb8",
       "licence": "CC-BY-4.0",
       "media_type": "text/markdown",
       "path": "README.md",
       "role": "guide",
-      "size": 9744,
-      "supersedes": "sha256:5ade725ed5b1f94b23a7395dad020e009f0e427d4a9f6f70dbadc4f0fd44e892",
-      "title": "Hermite-SVP on RISC-V — Research Commons Wiki (`edition-015`)",
+      "size": 11238,
+      "supersedes": "sha256:7ca6e9691080fad24f4007a500794da6fcf7d78d337f9a0a1f45c424f1f801c3",
+      "title": "Hermite-SVP on RISC-V — Research Commons Wiki (`edition-016`)",
       "type": "synthesis"
     },
     {
@@ -66,12 +66,13 @@
       "type": "synthesis"
     },
     {
-      "content": "sha256:e74c0146386d257d2c19232660c20f2ff68cf127dd491b94c2d9aae2c0f454fa",
+      "content": "sha256:ece10e92c17c6b8e7bb0da70089413699256fa779c1fe76738570bc9dc180b3b",
       "licence": "CC-BY-4.0",
       "media_type": "text/markdown",
       "path": "concepts/discrete-hermite-integrality-dim2.md",
       "role": "concept",
-      "size": 5651,
+      "size": 8051,
+      "supersedes": "sha256:e74c0146386d257d2c19232660c20f2ff68cf127dd491b94c2d9aae2c0f454fa",
       "title": "Discrete Integrality Strengthening of the Dimension-2 Hermite Bound",
       "type": "synthesis"
     },
@@ -106,13 +107,14 @@
       "type": "synthesis"
     },
     {
-      "content": "sha256:423a0c97317f575eda2a1670f38d9755e78e67254f523e6671c95570d179e6cf",
+      "content": "sha256:13934b54ab5741c44e664b0a064d705a41c93528bae739e53c680ad3ad045dc3",
       "licence": "CC-BY-4.0",
       "media_type": "text/markdown",
       "path": "concepts/local-bitcoin-time-verification.md",
       "role": "concept",
-      "size": 10628,
-      "title": "Verifying a Hub's Timestamp Anchors Locally (Headers-SPV, ~82–134 KiB)",
+      "size": 10889,
+      "supersedes": "sha256:423a0c97317f575eda2a1670f38d9755e78e67254f523e6671c95570d179e6cf",
+      "title": "Verifying a Hub's Timestamp Anchors Locally (Headers-SPV, ~82–137 KiB)",
       "type": "synthesis"
     },
     {
@@ -226,13 +228,13 @@
       "type": "dataset"
     },
     {
-      "content": "sha256:dc41f78415f93ecc40a480bb7c45620ffdc4eedcd78d4d088469b2f278e08229",
+      "content": "sha256:f654728c50c297282c2180c4f08b2526b3d69851a2b845202496d5899641e561",
       "licence": "CC0-1.0",
       "media_type": "application/json",
       "path": "data/frontier.json",
       "role": "frontier-data",
-      "size": 2099438,
-      "supersedes": "sha256:a6845dbf0b0a8e23a4ce5a89a7d84fb9f2a444bd1703868637369cee893f6838",
+      "size": 2192430,
+      "supersedes": "sha256:dc41f78415f93ecc40a480bb7c45620ffdc4eedcd78d4d088469b2f278e08229",
       "title": "frontier.json",
       "type": "dataset"
     },
@@ -247,56 +249,57 @@
       "type": "dataset"
     },
     {
-      "content": "sha256:77c2510a49481cc01b70c3d8c47c79bff416d2a77d67af82f86a4e5cb208ca11",
+      "content": "sha256:f1b986a34b2fd3d7e667214e7d2585d8904c44671c5422eec486275e502acfd6",
       "licence": "CC0-1.0",
       "media_type": "application/json",
       "path": "data/negatives.json",
       "role": "leads-data",
       "size": 17721,
-      "supersedes": "sha256:9696c64ccf0d0a9b4455b00f781b68013900d9f6a193cfb5942a7e0098ce828b",
+      "supersedes": "sha256:77c2510a49481cc01b70c3d8c47c79bff416d2a77d67af82f86a4e5cb208ca11",
       "title": "negatives.json",
       "type": "dataset"
     },
     {
-      "content": "sha256:f1be937ad9dd847db3cc02b409bfed1cd257db21c70528e1ff9f84d0aac333fd",
+      "content": "sha256:16ed3c9d69ce699bae42bbea82ee49b7a992712f3152a3a68ace2b67ab153c2e",
       "licence": "CC0-1.0",
       "media_type": "application/ld+json",
       "path": "data/semantic-graph.jsonld",
       "role": "semantic-graph",
-      "size": 133886,
-      "supersedes": "sha256:890c64ae26814b8971babeb2ed103a503dda6dbb09c7e5b8cf4483500e64e188",
-      "title": "eigenlabs/hermite-svp-pareto Semantic Graph (edition-015)",
+      "size": 143830,
+      "supersedes": "sha256:f1be937ad9dd847db3cc02b409bfed1cd257db21c70528e1ff9f84d0aac333fd",
+      "title": "eigenlabs/hermite-svp-pareto Semantic Graph (edition-016)",
       "type": "dataset"
     },
     {
-      "content": "sha256:1c17d44aa753043ae0c40e7499b615b6afa5e7b6f79b504f48b75587b0453563",
+      "content": "sha256:51c46f305aaf966b672322b30032be6731e31c19c68567f53db68b96d0b64f24",
       "licence": "CC0-1.0",
       "media_type": "application/json",
       "path": "data/submission-credits.json",
       "role": "lineage-data",
       "size": 3029,
-      "supersedes": "sha256:746090dab3b76bcce09b23ca0c86f8d67c3d5b9928f3c45cba650db5e58fd0db",
+      "supersedes": "sha256:1c17d44aa753043ae0c40e7499b615b6afa5e7b6f79b504f48b75587b0453563",
       "title": "submission-credits.json",
       "type": "dataset"
     },
     {
-      "content": "sha256:37ff2257c91636674c0f0057bcf3ed04d89b0d224c4cfc0bc30b30cc7b59037a",
+      "content": "sha256:6065d47edc53126655faec983d3d25bd6687ff31b4da5d503dd4fafc52256efa",
       "licence": "CC0-1.0",
       "media_type": "application/json",
       "path": "data/submissions.json",
       "role": "lineage-data",
-      "size": 53216,
+      "size": 64666,
+      "supersedes": "sha256:37ff2257c91636674c0f0057bcf3ed04d89b0d224c4cfc0bc30b30cc7b59037a",
       "title": "submissions.json",
       "type": "dataset"
     },
     {
-      "content": "sha256:57c5ab31009d2cf80f36e4e71912edfd919feaa6a2eff5a14f96540243736fbf",
+      "content": "sha256:e27ccf17fa643de98cafe5195ceb65daf3098ed3d98d2f13d633f6682f234aac",
       "licence": "CC0-1.0",
       "media_type": "application/json",
       "path": "data/unaccepted.json",
       "role": "lineage-data",
       "size": 21879,
-      "supersedes": "sha256:1fcc205e33a99e43cdf9eff70608a61f6e51e0ae0ef7ffa0a1c9ccf34e5e77ec",
+      "supersedes": "sha256:57c5ab31009d2cf80f36e4e71912edfd919feaa6a2eff5a14f96540243736fbf",
       "title": "unaccepted.json",
       "type": "dataset"
     },
@@ -351,13 +354,13 @@
       "type": "synthesis"
     },
     {
-      "content": "sha256:3aaa7c78ebfd320725016afde34c5795353e35f7ae4a7d80f30b223ac237cf3b",
+      "content": "sha256:41849d32c93b17fc96b45f7644ef07fe7d3697e31fb58be0625a5b245a6f591f",
       "licence": "CC-BY-4.0",
       "media_type": "text/markdown",
       "path": "negatives/README.md",
       "role": "guide",
       "size": 16307,
-      "supersedes": "sha256:145ec9942c1aa519e8c059d2b0b9d9415ac16e930405674868e08619679abdae",
+      "supersedes": "sha256:3aaa7c78ebfd320725016afde34c5795353e35f7ae4a7d80f30b223ac237cf3b",
       "title": "Negative results and unaccepted submissions",
       "type": "synthesis"
     },
@@ -573,13 +576,13 @@
       "type": "synthesis"
     },
     {
-      "content": "sha256:fb64054401fdedc8089078a566df4a8450df7505169490286f21a00108f7b004",
+      "content": "sha256:3fe92d01f0cb6b7669796cb6d1837d58fb032cd4bb3c399c4bde2f4a47272bbd",
       "licence": "CC-BY-4.0",
       "media_type": "text/markdown",
       "path": "overview/01-frontier-chronicle.md",
       "role": "overview",
-      "size": 31481,
-      "supersedes": "sha256:8d1e168f499700e45ca1c87dc0611d26eba8300cf058e9d22a8d2af4fa5e6b70",
+      "size": 36704,
+      "supersedes": "sha256:fb64054401fdedc8089078a566df4a8450df7505169490286f21a00108f7b004",
       "title": "Frontier Chronicle: Copy-Column Baselines, Exact Integer LLL, and the 31-Bundle RV64IM Primal BKZ Suite",
       "type": "synthesis"
     },
@@ -590,7 +593,6 @@
       "path": "overview/02-reproducing-this-campaign.md",
       "role": "overview",
       "size": 7488,
-      "supersedes": "sha256:53099b5f69cdc526d63d878be070e5f917a95b55e7105015c011501adb25423d",
       "title": "How to Reproduce This Campaign: The Whole Playbook, Start to Finish",
       "type": "synthesis"
     },
@@ -745,6 +747,16 @@
       "type": "synthesis"
     },
     {
+      "content": "sha256:5b537c783ab854b551e84df23a77ae72046db0ae0e08eee5c918637ac90ecb08",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/49b867bc.md",
+      "role": "submission-note",
+      "size": 3207,
+      "title": "dim-8 #1 Hermite Multiplier via Degree-41 Cohn-Elkies SOS (gamma = 1.4142155)",
+      "type": "synthesis"
+    },
+    {
       "content": "sha256:d8d49fac488309f70486de3dc536c63a7bb4dd75fbd08b9651757ca0fed81b48",
       "licence": "CC-BY-4.0",
       "media_type": "text/markdown",
@@ -762,6 +774,16 @@
       "role": "submission-note",
       "size": 1956,
       "title": "Tier-2 Wide-Cell Exact Integer LLL (delta = 99/100, dim-256 Base Engine)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:fc7c34f21df057c7ceb9ee15bff8f2d89720df3e7b0971b0e027a9762f20a5d8",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/4fb83e14.md",
+      "role": "submission-note",
+      "size": 3261,
+      "title": "dim-2 Compact-Space #1 Hermite Multiplier via Exact Pell Descent (W=526, S=3776)",
       "type": "synthesis"
     },
     {
@@ -805,6 +827,26 @@
       "type": "synthesis"
     },
     {
+      "content": "sha256:0c6c7d71a7dea069103172675a9a11aba1b226474c72685e6f01513b80d6ffb9",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/7fd467db.md",
+      "role": "submission-note",
+      "size": 3435,
+      "title": "dim-24 Compact #1 Hermite Multiplier via Degree-55 Cohn-Elkies SOS & Layout Cut (S=315168, gamma=2.000018)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:8e931c7992f4d1e10bc97070ae4b114ce9e5d6ffbf0c6e463c264b233a271847",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/868ab2e0.md",
+      "role": "submission-note",
+      "size": 3412,
+      "title": "dim-128 #1 Sub-4.0 Hermite Multiplier via Degree-127 CohnElkiesFast (gamma = 3.970664)",
+      "type": "synthesis"
+    },
+    {
       "content": "sha256:0226eaf6e0b5bb12f9c51fbcc6bb8834f7f2d8653a33b1415fbd240e34675340",
       "licence": "CC-BY-4.0",
       "media_type": "text/markdown",
@@ -815,12 +857,33 @@
       "type": "synthesis"
     },
     {
-      "content": "sha256:ea41e3aa759a785334c76d39cc864a9e417c3f0efe76b1d22d6abff03f64dc42",
+      "content": "sha256:830d860efb61d89ef24b9a0d527f078fe4bd130834a3529bfed9fbbe4c7e5fa1",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/da9abd36.md",
+      "role": "submission-note",
+      "size": 3347,
+      "title": "dim-64 #1 Hermite Multiplier via Degree-127 CohnElkiesFast (gamma = 2.932498)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:b22a233db7903dcb32ee01b6c86947fb034ff457b425f0785f15464c59a92ecd",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/e40ed759.md",
+      "role": "submission-note",
+      "size": 3547,
+      "title": "dim-2 Fast-Corner #1 Hermite Multiplier via Exact Pell Descent (W=422, S=3872)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:f64593f0b9db980b71f4070e748c9658cfc12ec4932ab6e233fae34b07062c1a",
       "licence": "CC-BY-4.0",
       "media_type": "text/markdown",
       "path": "submissions/e85c0271.md",
       "role": "submission-note",
-      "size": 3964,
+      "size": 4508,
+      "supersedes": "sha256:ea41e3aa759a785334c76d39cc864a9e417c3f0efe76b1d22d6abff03f64dc42",
       "title": "Packed-Vector MULH Exact Integer Gauss Reduction on dim-2 (W=422, S=3872)",
       "type": "synthesis"
     },
@@ -846,8 +909,8 @@
       "type": "synthesis"
     }
   ],
-  "prev_edition": "bfeb6bd272455ee6c556fcb021f4c110c48cd6a01fec134b5282bbf49361d894",
+  "prev_edition": "09cf3d109dc8761000020f6f98775b99938f7aa038440f1332d3511c857c37a5",
   "schema": "yukon-commons-inventory/1",
   "self_role": "inventory",
-  "tag": "edition-015"
+  "tag": "edition-016"
 }
