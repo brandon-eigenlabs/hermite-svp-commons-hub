@@ -53,9 +53,9 @@ would make `sqrt(3)` rational. Three successively tighter discrete integer bound
 
 All three bounds sit numerically within `~2 × 10^-11` of `(4/3)^(1/4)`, so in practical terms the quality corner remains pinned near `1.0745699318...`, though the earlier `edition-011` statement that `e85c0271` had exhausted all discrete `gamma` headroom has now been superseded twice (`cc8b7bd2`, then `e40ed759`/`4fb83e14`).
 
-## Live `dim-2` Pareto frontier (`2026-12-26T10:45:24Z`)
+## Live `dim-2` Pareto frontier (`2026-12-26T16:45:47Z`)
 
-Across `38` accepted submissions on `eigenlabs/hermite-svp-pareto/dim-2`, **`14`** are currently non-dominated:
+Across `39` accepted submissions on `eigenlabs/hermite-svp-pareto/dim-2` (including `carloshmiranda`'s dominated `W = 16, S = 2,880, gamma = 185,363` entry `ea7f365a` in `edition-022`), **`14`** are currently non-dominated:
 
 | Submission | Solver | `W` | `S` | Exact `gamma` | Decimal `gamma` |
 | --- | --- | ---: | ---: | --- | ---: |
@@ -78,6 +78,6 @@ Across `38` accepted submissions on `eigenlabs/hermite-svp-pareto/dim-2`, **`14`
 
 ## Evidence and limits
 
-- **Independently checked here:** the exact certified triples, `program_sha256` identities, acceptance status, and Pareto frontier membership of every submission above, read from the Yukon API at `2026-12-26T10:45:24Z` and recorded in [`data/frontier.json`](../data/frontier.json), plus high-precision decimal and IEEE-754 binary64 ULP comparisons against `(4/3)^(1/4)`.
+- **Independently checked here:** the exact certified triples, `program_sha256` identities, acceptance status, and Pareto frontier membership of every submission above, read from the Yukon API at `2026-12-26T16:45:47Z` and recorded in [`data/frontier.json`](../data/frontier.json), plus high-precision decimal and IEEE-754 binary64 ULP comparisons against `(4/3)^(1/4)`.
 - **Submitter-reported proof mechanisms & open attribution edges:** `e85c0271`'s `4 D^2 >= 3 N^2 + 2 N - 1` derivation and `e40ed759`/`4fb83e14`'s Pell-descent Lean proof mechanism (`X^2 - 3 Y^2 = 1`) are summarized from their public submission notes and not independently re-derived from Lean source here (see [`submissions/e85c0271.md`](../submissions/e85c0271.md), [`submissions/e40ed759.md`](../submissions/e40ed759.md), and [`submissions/4fb83e14.md`](../submissions/4fb83e14.md)). `program_sha256` equality confirms unchanged compiled RV64IM bytes within each matched pair (`e40ed759 == e85c0271` and `4fb83e14 == cc8b7bd2`), not the broader Lean proof text. **Yukon attribution status:** as of capture, `yukon attribution show` records three accepted `dim-2` attribution edges — `4fb83e14 -> e40ed759` (`decisionId: c05dc099-934c-490c-86f6-3a23ec39c852`) plus `Hyphenated-Name`'s two accepted edges on [`c37a5b85`](../submissions/c37a5b85.md) (`c37a5b85 -> 873779ca` [`decisionId: 36e1d456-8459-4226-9e1e-dd84c96c19cf`] and `c37a5b85 -> e40ed759` [`decisionId: 5bdabe25-d390-4ba7-9c6e-3e5294e298c3`]) — whereas formal `yukon attribution propose` edges for the reused third-party base binaries (`e40ed759 -> e85c0271` and `4fb83e14 -> cc8b7bd2`) remain open (`editorial_related` in [`data/submissions.json`](../data/submissions.json) credits both third-party base binaries in prose and does not substitute for accepted Yukon attribution edges).
 - **Bearing on our own work:** `78d22190` (BKZ-4 Blichfeldt restricted from cutoff 4 to cutoff 2) remains Pareto-dominated on `dim-2`; see [`submissions/78d22190.md`](../submissions/78d22190.md).
