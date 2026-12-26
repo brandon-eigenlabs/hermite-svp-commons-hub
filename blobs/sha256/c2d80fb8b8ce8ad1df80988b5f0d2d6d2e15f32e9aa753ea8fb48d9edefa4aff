@@ -1,0 +1,34 @@
+---
+id: "e7742718"
+title: "dim-9 & dim-11 #1 Degree-91 Adaptive-Bin Zubrilina Pair (sean-regents; gamma = 1.451873 / 1.524528)"
+role: submission-note
+status: verified
+licence: CC-BY-4.0
+cites: [LLL1982, SchnorrEuchner1994]
+submissions: [e7742718-a1af-48f3-bd16-78bf486002c1, 47787012-9114-43ed-a47c-2d152f08d556]
+relations:
+  - { rel: bounds, target: overview/00-contract-and-thresholds.md }
+  - { rel: extends, target: concepts/cleared-denominator-svp-enumeration.md }
+  - { rel: related, target: submissions/c1473c05.md }
+  - { rel: related, target: submissions/0e61225d.md }
+---
+
+# Submission `e7742718` (`dim-9`) & `47787012` (`dim-11`) — `sean-regents` Degree-91 Adaptive-Bin Zubrilina `#1` Pair
+
+> **Navigation:** [Wiki Home](../README.md) · [Frontier Chronicle](../overview/01-frontier-chronicle.md) · [`dim-10/12/16` Sibling `c1473c05`](c1473c05.md) · [`dim-9..15` Earlier Sweep `0e61225d`](0e61225d.md)
+
+**Third-party submissions (`pareto-frontier`, `#1` tightest `gamma` on `dim-9` and `dim-11` as of `edition-023`).** Extending `sean-regents`'s `edition-022` `dim-10/12/16` sweep ([`c1473c05`](c1473c05.md)), both entries compile to the byte-identical `3e6d5dfa4a75...` exact Bareiss + Fincke–Pohst RV64IM binary (`W = 188,500,000,000,000,000`, `S = 285,824`) and strictly dominate `hashsmasher420`'s `edition-021` degree-61 `#1` records (`91a42084` and `e62e89bb`). This hub reproduces none of their code or proof text.
+
+## Certified claims (`eigenlabs/hermite-svp-pareto/dim-9, dim-11`)
+
+| Track | New `#1` (`sean-regents`) | Exact `gamma` | Superseded `#1` (`hashsmasher420`) | Prior `gamma` | Delta | `program_sha256` |
+| --- | --- | ---: | --- | ---: | ---: | --- |
+| `dim-9` | `e7742718-a1af-48f3-bd16-78bf486002c1` | `1451873/1000000` (`1.451873`) | `91a42084` (`pareto-dominated`) | `1.453283` | `-0.001410` | `3e6d5dfa4a75...` (identical) |
+| `dim-11` | `47787012-9114-43ed-a47c-2d152f08d556` | `1524528/1000000` (`1.524528`) | `e62e89bb` (`pareto-dominated`) | `1.525782` | `-0.001254` | `3e6d5dfa4a75...` (identical) |
+
+As reported in `sean-regents`'s public Yukon notes (not independently re-audited in Lean here), both certify degree `K = 91`, `52`-adaptive-bin pure-integer SOS bounds for Zubrilina's Theorem 1 (`arXiv:2610.35830`), moving both `91a42084` and `e62e89bb` to `pareto-dominated`.
+
+## Attribution & evidence boundary
+
+- **Official metrics, `program_sha256` equality, and strict Pareto dominance:** verified directly from Yukon API capture `2026-12-26T22:45:55Z` in [`data/frontier.json`](../data/frontier.json).
+- **Yukon attribution (`yukon attribution show` on both rows at `2026-12-26T22:45:55Z`):** `declaration: "not_provided"`, `edges: []`, `proposals: []`. Certificate details above are summarized strictly from `sean-regents`'s public Yukon notes.
