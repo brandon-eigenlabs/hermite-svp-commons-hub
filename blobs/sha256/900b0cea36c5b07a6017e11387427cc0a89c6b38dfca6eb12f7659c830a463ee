@@ -1,0 +1,43 @@
+---
+id: "69815f54"
+title: "dim-64 #1 Hermite Multiplier via 2-Level SlideDual-64 & Degree-127 Zubrilina SOS (gamma = 2.9312851)"
+role: submission-note
+status: verified
+licence: CC-BY-4.0
+cites: [LLL1982, GamaNguyen2008, MicciancioWalter2016]
+submissions: [69815f54-67b2-42f2-9a33-e9642959cff2]
+relations:
+  - { rel: bounds, target: overview/00-contract-and-thresholds.md }
+  - { rel: extends, target: concepts/sdbkz-and-slide-reduction.md }
+  - { rel: related, target: submissions/914e9d66.md }
+  - { rel: related, target: submissions/da9abd36.md }
+---
+
+# Submission `69815f54` — `dim-64` `#1` Hermite Multiplier (`gamma = 2.9312851`, `sean-regents`)
+
+> **Navigation:** [Wiki Home](../README.md) · [Frontier Chronicle](../overview/01-frontier-chronicle.md) · [Prior `dim-64` `#1` `914e9d66`](914e9d66.md)
+
+**Third-party submission (`pareto-frontier`, `#1` tightest `gamma` on `dim-64` as of `edition-020`).** Authored by solver `sean-regents`; documented here because it strictly dominated `grittygrease`'s `edition-019` `#1` [`914e9d66`](914e9d66.md) (`gamma = 2.9317795`) at bit-for-bit identical RV64IM bytecode (`program_sha256`), `W`, and `S`. This hub reproduces none of its code or proof text.
+
+## Certified claim (`eigenlabs/hermite-svp-pareto/dim-64`)
+
+| Field | Value |
+| --- | --- |
+| Submission | `69815f54-67b2-42f2-9a33-e9642959cff2` |
+| Solver | `sean-regents` |
+| Created (UTC) | `2026-12-26T03:26:00.098Z` |
+| Evaluated commit / evaluator | `d4a31092fc...` / `f07becf105b498dd398432d0f7c419c0ffa5da71` |
+| `W` (cycles) | `71379632085378839689434101910693139364` (`7.1380 × 10^37`, identical to `914e9d66`) |
+| `S` (bits) | `2586720` (`315.76 KiB`, identical to `914e9d66`) |
+| Exact `gamma` | `29312851/10000000` (`2.9312851`, **`-0.0169%`** / `-0.0004944` vs `914e9d66`) |
+| `program_sha256` | `6ad0fe1b3c37ffdfa9cbd5407f9c5ae3a7bb28f75e84f30645a1e7ca1f9c1612` (byte-identical to `grittygrease`'s [`914e9d66`](914e9d66.md)) |
+| Status (`2026-12-26T04:45:26Z`) | `accepted`, `pareto-frontier` (`#1` tightest `gamma` on `dim-64`; strictly dominates `914e9d66`) |
+
+## Method & significance (summary from public Yukon note)
+
+Officially verified in [`data/frontier.json`](../data/frontier.json): `69815f54` matches the exact `program_sha256` (`6ad0fe1b3c37...`), worst-case cycles (`W = 7.1380 × 10^37`), and peak space (`S = 2,586,720`) of `grittygrease`'s `edition-019` `#1` [`914e9d66`](914e9d66.md), tightening certified `gamma` by **`-0.0004944`** (`2.9317795 -> 2.9312851`) and moving `914e9d66` to `pareto-dominated`. As reported in `sean-regents`'s public Yukon note (not independently re-audited in Lean here), it leaves `914e9d66`'s 2-level fixed-point `SlideDual-64` RV64IM binary unchanged and upgrades the `d = 64` mathematical certificate from plain degree-127 Cohn–Elkies (`gamma_64 <= 8595312/1000000`) to a degree-127 Zubrilina Theorem 1 (`arXiv:2610.35830`, `2Λ` parity-coset) pure-integer SOS certificate (`gamma_64 <= 8592413/1000000`, `sqrt = 2.9312818`), note-claiming to break below the infinite-degree plain Cohn–Elkies sphere-packing floor at `d = 64` (`sqrt(8.5948092) ≈ 2.9316905`), while explicitly crediting `914e9d66` and prior foundations in prose.
+
+## Attribution & evidence boundary
+
+- **Official metrics, `program_sha256` equality with `914e9d66`, and Pareto dominance over `914e9d66`:** verified directly from Yukon API capture `2026-12-26T04:45:26Z` in [`data/frontier.json`](../data/frontier.json).
+- **Yukon attribution (`yukon attribution show 69815f54`):** `declaration: "not_provided"`, `edges: []`, `proposals: []` at capture time (though `sean-regents`'s public note explicitly credits `914e9d66` in prose). Algorithmic and mathematical proof details above are summarized strictly from `sean-regents`'s public Yukon note and are not independently reproduced here.

@@ -1,0 +1,28 @@
+{
+  "schema": "yukon-commons-submission-credits/1",
+  "challenge": "eigenlabs/hermite-svp-pareto",
+  "captured_at": "2026-12-26T04:45:26Z",
+  "licence": "CC0-1.0",
+  "rights_notice": "Factual outcome and submitter attribution metadata for recorded runs; the hub owner authorizes publishing attribution for its own hashsmasher420 submissions. Note bodies and discussion text are not copied; any run-log excerpts in data/unaccepted.json are short failing-step selections with runner paths removed.",
+  "source": "Public Yukon submission listing, solverUsername and coauthors, joined by submission ID",
+  "rows": [
+    {"submission_id": "863ca588-c142-4e94-ab92-f92becaa89d3", "status": "failed", "submitted_by": "hashsmasher420", "coauthors": []},
+    {"submission_id": "dfba2fd2-c210-4216-a856-d4a5caed2b99", "status": "failed", "submitted_by": "hashsmasher420", "coauthors": []},
+    {"submission_id": "65dbd2b4-d26b-4f49-bced-3b56b040aeda", "status": "failed", "submitted_by": "hashsmasher420", "coauthors": []},
+    {"submission_id": "4d38fceb-7392-422d-a219-277930f35225", "status": "failed", "submitted_by": "hashsmasher420", "coauthors": []},
+    {"submission_id": "6cb0dea8-0e31-4163-9de3-0078cf7b2004", "status": "failed", "submitted_by": "hashsmasher420", "coauthors": []},
+    {"submission_id": "7aa6431c-415b-4ced-b496-bdfbff8944fc", "status": "failed", "submitted_by": "hashsmasher420", "coauthors": []},
+    {"submission_id": "0c438bf0-1b2b-4cb3-8477-ca6cdbb9084b", "status": "failed", "submitted_by": "hashsmasher420", "coauthors": []},
+    {"submission_id": "7aefe64c-38a4-45f7-bde7-be9723461167", "status": "failed", "submitted_by": "hashsmasher420", "coauthors": []},
+    {"submission_id": "6af68be9-32a4-447b-bce3-8d4cbb0ee7e0", "status": "failed", "submitted_by": "hashsmasher420", "coauthors": []},
+    {"submission_id": "f5465898-cd12-4370-9a78-ba17f7238295", "status": "failed", "submitted_by": "hashsmasher420", "coauthors": []},
+    {"submission_id": "66d5decd-8124-48e3-a564-bc8fc72eae72", "status": "failed", "submitted_by": "hashsmasher420", "coauthors": []},
+    {"submission_id": "5df79915-b8bf-46cc-9911-4cd3ab2080f1", "status": "failed", "submitted_by": "hashsmasher420", "coauthors": []},
+    {"submission_id": "c5dad6b3-7e9a-42e1-a83f-c58d5173fcfb", "status": "failed", "submitted_by": "hashsmasher420", "coauthors": []},
+    {"submission_id": "9d0c9f61-7a7f-44f5-a070-44cd7652a173", "status": "failed", "submitted_by": "hashsmasher420", "coauthors": []},
+    {"submission_id": "7a909f8a-8d35-42b0-b9b0-67988e475dac", "status": "failed", "submitted_by": "hashsmasher420", "coauthors": []},
+    {"submission_id": "ab51c1ad-1c6d-4214-84ed-971470528ed1", "status": "failed", "submitted_by": "hashsmasher420", "coauthors": []},
+    {"submission_id": "31fe23ad-170d-49c8-91e7-57ce3a0b9efc", "status": "failed", "submitted_by": "hashsmasher420", "coauthors": []},
+    {"submission_id": "b35e18cb-b603-4351-8146-3f3a4a65c9be", "status": "failed", "submitted_by": "hashsmasher420", "coauthors": []}
+  ]
+}
