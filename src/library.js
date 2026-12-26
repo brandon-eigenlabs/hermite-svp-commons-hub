@@ -298,11 +298,10 @@ function plotBestGammaOverview() {
   const landmarks = [2, 8, 24, 64, 128, 160, 192, 208, 224];
   valid.forEach((tr, idx) => {
     const isLm = landmarks.includes(tr.dim);
-    const isOurs = tr.best_solver === 'hashsmasher420';
     if (!isLm && tr.dim % 4 !== 0) return;
     const cx = sx(tr.dim), cy = sy(tr.best_gamma);
-    svg.push('<a href="#frontier" data-dim="' + tr.dim + '" data-idx="' + idx + '" aria-label="dim-' + tr.dim + ' best gamma ' + tr.best_gamma + '">' +
-      '<circle class="point ' + (isOurs ? 'ours' : '') + '" cx="' + cx.toFixed(1) + '" cy="' + cy.toFixed(1) + '" r="' + (isLm ? 5 : 3) + '"/>' +
+    svg.push('<a href="#frontier" data-dim="' + tr.dim + '" data-idx="' + idx + '" aria-label="dim-' + tr.dim + ' best gamma ' + tr.best_gamma + ' by ' + esc(tr.best_solver) + '">' +
+      '<circle class="point' + (isLm ? ' landmark' : '') + '" cx="' + cx.toFixed(1) + '" cy="' + cy.toFixed(1) + '" r="' + (isLm ? 5 : 3) + '"/>' +
       '<circle cx="' + cx.toFixed(1) + '" cy="' + cy.toFixed(1) + '" r="10" fill="transparent"/></a>');
   });
   svg.push('</svg>');
@@ -341,7 +340,7 @@ function home() {
     '<div class="num">' + s.accepted.toLocaleString('en-US') + ' <small>accepted · </small>' + s.nonDominated.toLocaleString('en-US') + ' <small>Pareto · </small>' + s.solvers + ' <small>solvers</small></div></div>' +
     '<div class="tabs"><button id="openExplorer" type="button" aria-pressed="true">Inspect per-track 3D frontier →</button></div></div>' +
     '<div class="chart" id="drawing"></div><div id="peek"></div></section>' +
-    '<p class="sidenote">Orange dots mark tracks where <code>hashsmasher420</code> holds the #1 tightest certified <code>gamma</code>. Hover any point or open the <a href="#frontier">223-track frontier explorer</a>.</p>' +
+    '<p class="sidenote">Larger dots mark landmark dimensions (<code>dim-2, 8, 24, 64, 128, 160, 192, 208, 224</code>); smaller dots sample every fourth dimension. All participants share identical point styling. Hover or focus any point to inspect its #1 certified <code>gamma</code> and submitter, or open the <a href="#frontier">223-track frontier explorer</a>.</p>' +
     '<h2>Where to start</h2>' + menu([
       route('#frontier', 'Interactive 223-track 3D (W, S, gamma) frontier explorer', 'Inspect exact rational gamma, worst-case cycles W, peak space S, and evaluator commits for every non-dominated submission across dim-2..224.'),
       route('#o/01-frontier-chronicle', 'Frontier chronicle (Editions 001–' + code + ')', 'How copy baselines, exact Gauss/Pell descent, LLL, Blichfeldt Primal BKZ, SlideDual-132, and degree-127 Cohn-Elkies SOS reshaped the 3D frontier.'),

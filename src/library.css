@@ -82,7 +82,7 @@ p{max-width:76ch;line-height:1.65;text-wrap:pretty;margin-bottom:12px}
 .chart text{font:11px var(--mono);fill:#c4ded5}
 .chart text.axis{font:11px var(--mono);fill:#9ec5b9;text-transform:uppercase;letter-spacing:.06em}
 .chart circle.point{fill:#c5f1d6;stroke:var(--deep);stroke-width:1.4}
-.chart circle.point.ours{fill:#ff9861;stroke:#fffdf6;stroke-width:1.8}
+.chart circle.point.landmark{fill:#9fe4ba;stroke:#fffdf6;stroke-width:1.6}
 .chart a:hover circle.point,.chart a:focus circle.point{fill:#ff9861;r:7}
 #peek{font-size:13px;min-height:42px;padding:10px 0 2px;border-top:1px solid #437064;color:#d8e9e2;line-height:1.5}
 #peek a{font-family:var(--mono);color:#ffca9e}

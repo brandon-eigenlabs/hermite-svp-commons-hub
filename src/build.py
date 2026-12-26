@@ -153,52 +153,105 @@ for m in inv["files"]:
 # Live 223-track frontier summary & non-dominated points per track
 all_rows = frontier["accepted_submissions"]
 frontier_by_id = {x["submission_id"]: x for x in all_rows}
-nd_rows = [r for r in all_rows if r["promotion_status"] == "pareto-frontier"]
-solvers = sorted({r["solver"] for r in all_rows})
-nd_counts = Counter(r["solver"] for r in nd_rows).most_common(12)
 
-by_track_nd = defaultdict(list)
-by_track_acc = Counter(r["track"] for r in all_rows)
-for r in nd_rows:
-    gn, gd = map(int, r["metrics_exact"]["gamma_exact"].split("/"))
-    g_val = float(Fraction(gn, gd))
-    w_int = int(r["metrics_exact"]["W_exact"])
-    s_int = int(r["metrics_exact"]["S_exact"])
-    by_track_nd[r["track"]].append({
-        "id": r["submission_id"],
-        "short": r["submission_id"][:8],
-        "solver": r["solver"],
-        "W": r["metrics_exact"]["W_exact"],
-        "S": r["metrics_exact"]["S_exact"],
-        "gamma": r["metrics_exact"]["gamma_exact"],
-        "gamma_num": round(g_val, 6),
-        "logW": round(math.log10(max(w_int, 1)), 4),
-        "logS": round(math.log10(max(s_int, 1)), 4),
-        "logG": round(math.log10(max(g_val, 1e-12)), 6),
-        "eval_ref": (r.get("evaluation_source_ref") or "")[:8],
-        "created_at": (r.get("created_at") or "")[:19] + "Z",
-    })
 
-tracks_data = []
-for t in sorted(frontier["tracks"], key=lambda x: int(x["name"].split("-")[1])):
-    tname = t["name"]
-    dim = int(tname.split("-")[1])
-    pts = sorted(
-        by_track_nd.get(tname, []),
-        key=lambda x: (Fraction(*map(int, x["gamma"].split("/"))), int(x["W"]), int(x["S"]), x["id"]),
-    )
-    best = pts[0] if pts else None
-    tracks_data.append({
-        "dim": dim,
-        "name": tname,
-        "accepted": by_track_acc.get(tname, 0),
-        "nd": len(pts),
-        "best_gamma": best["gamma_num"] if best else None,
-        "best_gamma_exact": best["gamma"] if best else None,
-        "best_solver": best["solver"] if best else None,
-        "best_short": best["short"] if best else None,
-        "points": pts,
-    })
+def compute_frontier_views(tracks_meta, accepted_rows):
+    nd_list = [r for r in accepted_rows if r["promotion_status"] == "pareto-frontier"]
+    solvers_list = sorted({r["solver"] for r in accepted_rows})
+    nd_counter = Counter(r["solver"] for r in nd_list)
+    first_nd_result = {}
+    for r in nd_list:
+        rk = (
+            int(r["track"].split("-")[1]),
+            r.get("created_at") or "\uffff",
+            r["submission_id"],
+        )
+        s = r["solver"]
+        if s not in first_nd_result or rk < first_nd_result[s]:
+            first_nd_result[s] = rk
+    top_counts = sorted(
+        nd_counter.items(),
+        key=lambda kv: (-kv[1], first_nd_result[kv[0]]),
+    )[:12]
+
+    by_track_nd = defaultdict(list)
+    by_track_acc = Counter(r["track"] for r in accepted_rows)
+    for r in nd_list:
+        gn, gd = map(int, r["metrics_exact"]["gamma_exact"].split("/"))
+        g_val = float(Fraction(gn, gd))
+        w_int = int(r["metrics_exact"]["W_exact"])
+        s_int = int(r["metrics_exact"]["S_exact"])
+        by_track_nd[r["track"]].append({
+            "id": r["submission_id"],
+            "short": r["submission_id"][:8],
+            "solver": r["solver"],
+            "W": r["metrics_exact"]["W_exact"],
+            "S": r["metrics_exact"]["S_exact"],
+            "gamma": r["metrics_exact"]["gamma_exact"],
+            "gamma_num": round(g_val, 6),
+            "logW": round(math.log10(max(w_int, 1)), 4),
+            "logS": round(math.log10(max(s_int, 1)), 4),
+            "logG": round(math.log10(max(g_val, 1e-12)), 6),
+            "eval_ref": (r.get("evaluation_source_ref") or "")[:8],
+            "created_at": (r.get("created_at") or "")[:19] + "Z",
+        })
+
+    out_tracks = []
+    for t in sorted(tracks_meta, key=lambda x: int(x["name"].split("-")[1])):
+        tname = t["name"]
+        dim = int(tname.split("-")[1])
+        pts = sorted(
+            by_track_nd.get(tname, []),
+            key=lambda x: (Fraction(*map(int, x["gamma"].split("/"))), int(x["W"]), int(x["S"]), x["id"]),
+        )
+        best = pts[0] if pts else None
+        out_tracks.append({
+            "dim": dim,
+            "name": tname,
+            "accepted": by_track_acc.get(tname, 0),
+            "nd": len(pts),
+            "best_gamma": best["gamma_num"] if best else None,
+            "best_gamma_exact": best["gamma"] if best else None,
+            "best_solver": best["solver"] if best else None,
+            "best_short": best["short"] if best else None,
+            "points": pts,
+        })
+    return nd_list, solvers_list, top_counts, out_tracks
+
+
+def verify_build_handle_swap_invariance(tracks_meta, accepted_rows, orig_counts, orig_tracks):
+    """Prove build-layer ordering and selection are invariant under handle permutation."""
+    assert len(orig_counts) >= 2, "Need at least two frontier holders to test handle swap"
+    a, b = orig_counts[0][0], orig_counts[1][0]
+    swap = lambda h: b if h == a else (a if h == b else h)
+    swapped_rows = [{**r, "solver": swap(r["solver"])} for r in accepted_rows]
+    _, _, sw_counts, sw_tracks = compute_frontier_views(tracks_meta, swapped_rows)
+    assert [(swap(s), c) for s, c in orig_counts] == sw_counts, "topHolders order changed under handle swap"
+    assert len(orig_tracks) == len(sw_tracks)
+    for t0, t1 in zip(orig_tracks, sw_tracks):
+        assert t0["dim"] == t1["dim"] and t0["best_short"] == t1["best_short"]
+        assert t0["best_gamma_exact"] == t1["best_gamma_exact"]
+        assert (swap(t0["best_solver"]) if t0["best_solver"] is not None else None) == t1["best_solver"]
+        assert [p["id"] for p in t0["points"]] == [p["id"] for p in t1["points"]]
+        assert [swap(p["solver"]) for p in t0["points"]] == [p["solver"] for p in t1["points"]]
+    # Synthetic count-tie + missing-timestamp tie-break check
+    tie_tracks = [{"name": "dim-2"}, {"name": "dim-8"}]
+    tie_rows = [
+        {"submission_id": "id-early", "track": "dim-2", "promotion_status": "pareto-frontier", "solver": "zzz-handle", "created_at": "2026-12-20T00:00:00Z", "metrics_exact": {"gamma_exact": "1/1", "W_exact": "10", "S_exact": "10"}},
+        {"submission_id": "id-late", "track": "dim-2", "promotion_status": "pareto-frontier", "solver": "aaa-handle", "created_at": "2026-12-21T00:00:00Z", "metrics_exact": {"gamma_exact": "1/1", "W_exact": "20", "S_exact": "10"}},
+        {"submission_id": "id-nodate", "track": "dim-2", "promotion_status": "pareto-frontier", "solver": "000-nodate", "created_at": "", "metrics_exact": {"gamma_exact": "2/1", "W_exact": "30", "S_exact": "10"}},
+    ]
+    _, _, tc1, tt1 = compute_frontier_views(tie_tracks, tie_rows)
+    assert [s for s, _ in tc1] == ["zzz-handle", "aaa-handle", "000-nodate"], tc1
+    assert [p["id"] for p in tt1[0]["points"]] == ["id-early", "id-late", "id-nodate"]
+    tie_swap = lambda h: "aaa-handle" if h == "zzz-handle" else ("zzz-handle" if h == "aaa-handle" else h)
+    _, _, tc2, tt2 = compute_frontier_views(tie_tracks, [{**r, "solver": tie_swap(r["solver"])} for r in tie_rows])
+    assert [s for s, _ in tc2] == ["aaa-handle", "zzz-handle", "000-nodate"], tc2
+    assert [p["id"] for p in tt2[0]["points"]] == ["id-early", "id-late", "id-nodate"]
+
+
+nd_rows, solvers, nd_counts, tracks_data = compute_frontier_views(frontier["tracks"], all_rows)
+verify_build_handle_swap_invariance(frontier["tracks"], all_rows, nd_counts, tracks_data)
 
 # Milestone submissions (lineage nodes + all submission case studies)
 sub_nodes = []
@@ -438,5 +491,6 @@ dest.mkdir(parents=True, exist_ok=True)
 print(
     f"Built Hermite SVP edition {code}: {len(output.encode('utf-8'))} bytes | "
     f"verified {len(members)} members | tracks={len(tracks_data)} accepted={len(all_rows)} nd={len(nd_rows)} | "
-    f"papers={len(papers)} subs={len(sub_nodes)} concepts={len(topics)} leads={len(leads)} negatives={len(negatives)} overviews={len(overviews)}"
+    f"papers={len(papers)} subs={len(sub_nodes)} concepts={len(topics)} leads={len(leads)} negatives={len(negatives)} overviews={len(overviews)} | "
+    f"handle_swap_build_check=PASS"
 )
