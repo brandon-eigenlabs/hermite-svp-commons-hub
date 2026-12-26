@@ -1,0 +1,344 @@
+---
+id: frontier-chronicle
+title: "Frontier Chronicle: Copy-Column Baselines, Exact Integer LLL, and the 31-Bundle RV64IM Primal BKZ Suite"
+role: overview
+status: verified
+licence: CC-BY-4.0
+cites: [LLL1982, Bareiss1968, deWeger1987, SchnorrEuchner1994, HanrotPujolStehle2011, Neumaier2017, LiNguyen2024, Blichfeldt1914, Morrison2026_Hex]
+submissions: [f0cb53e1, 4513c2fa, 4ec6908c, 53f68829, 2550007c, 5763171b, 86febdac, 00154f15, 65fd9ee6]
+relations:
+  - { rel: extends, target: overview/00-contract-and-thresholds.md }
+  - { rel: implements, target: concepts/zero-edit-rv64im-coroutine-splice.md }
+  - { rel: implements, target: concepts/blichfeldt-density-gamma-tightening.md }
+---
+
+# Frontier Chronicle — Three Algorithmic Eras on `eigenlabs/hermite-svp-pareto-v3`
+
+> **Navigation:** [Wiki Home](../README.md) · [Contract & Thresholds](00-contract-and-thresholds.md) · [Frontier Data](../data/frontier.json) · [Lineage DAG](../data/submissions.json)
+
+Between `2026-12-14` and `2026-12-15`, the live `eigenlabs/hermite-svp-pareto-v3` frontier progressed through **three distinct algorithmic eras**:
+
+1. **Era 1 — Minimal-`(W, S)` Copy-Column & 2D Gauss Anchors:** Sentinel-loop 8–22 instruction first-column copies (`32 B`–`92 B`, e.g., [`f0cb53e1`](../submissions/f0cb53e1.md)) establishing the fast low-memory corner across 769 tracks (`dim-2..1024`), plus exact 2D Gauss–Lagrange reduction (`23958ca0`, $\gamma = 43/40 = 1.075$ on `dim-2`).
+2. **Era 2 — Fraction-Free Bareiss/de Weger Exact Integer LLL (`dim-128` / `256` / `512`):** Multi-limb `Digit32*` / `CellLayout64` / CPS `GuardedRuns` verified LLL engines over vendored `Hex*`, culminating in [`4513c2fa`](../submissions/4513c2fa.md) (`dim-128`, $\delta = 3/4$), the 11-word zero-PC-shift $\delta = 99/100$ patch (`0af99502`, $\gamma = 14,188$ on `dim-128`), and wide-cell `WideInput`/`WideOutput` tiers [`4ec6908c`](../submissions/4ec6908c.md) (`dim-256-99`) and [`53f68829`](../submissions/53f68829.md) (`dim-512-99`).
+3. **Era 3 — Zero-Edit Coroutine-Splice Deterministic Primal BKZ (`dim-4..128`, $\beta \in \{3..24\}$) & Wave-3 Blichfeldt Tightening (`dim-4..224`):** Appending a formally verified cleared-denominator Schnorr–Euchner enumeration + bottom-up Euclidean unimodular insertion coroutine onto all three untouched base LLL tiers via a single-instruction splice (`pcAt 2989 -> pcAt 3524/3562`), followed by `Submission/BkzMath/Blichfeldt.lean` (`2,154` lines), yielding **44/44 officially `accepted`** RV64IM Primal BKZ submissions across **15 tracks (`dim-4..224`)** (26 Wave-1/2 + 15 Wave-3 Blichfeldt + 3 Wave-2 multi-$\beta$ Pareto interior points, **29** on the live 3D Pareto frontier, **#1 tightest certified $\gamma$ on all 15/15 tracks**, `0` proof rejections).
+
+---
+
+## 1. Live Frontier Archaeology (`769` Tracks, `845` Submissions, `20` Binaries)
+
+Between Edition 1 (`33` tracks / `35` accepted submissions / `6` binaries) and Edition 2 (`769` tracks / `845` accepted submissions / `20` binaries), public activity on `eigenlabs/hermite-svp-pareto-v3` expanded across four distinct engineering patterns:
+
+### 1.1 Sentinel-Loop First-Column Copy `(W, S)` Corner Family (`32 B`–`92 B`)
+Eight compact copy binaries occupy the ultra-low-$(W, S)$ Pareto corner across `dim-2..1024`:
+- **Unrolled `dim-2` (`c8504402b09a`, `32 B`, 8 insns):** `W = 8`, `S = 2,816`, $\gamma = 322324057653 / 1738886$.
+- **Sentinel-loop 1-limb (`8bc3119f4f49`, `36 B`, 9 insns, `dim-3..36`):** Replaces counted loop overhead with pointer-sentinel termination, cutting cycles from $6n + 4$ (`40 B`, `5bb4db01f46c`) to **$5n + 4$** (e.g., `dim-36`: `W = 184`, `S = 87,712`).
+- **Adaptive sentinel-loop (`bbbb33e8535f`, `52 B`, 13 insns, `dim-40..64`):** Bridges the 1-limb-to-2-limb transition at `dim-40..64` (`dim-64`: `W = 580`, `S = 272,928`).
+- **Sentinel sign-extending 1→2 limb (`3a181d83bf73`, `44 B`, 11 insns, `dim-72..160`):** Cuts the `48 B` (`45d0bf13539a`, $8n + 4$) baseline down to **$7n + 4$** (`dim-160`: `W = 1,124`, `S = 1,661,408`).
+- **Triple-sentinel variable-limb (`ccc61f9f90eb`, `88 B`, 22 insns, `dim-192..1024`):** Cuts the `92 B` (`0aa4bea6cad7`, `606` tracks `dim-161..1024`) variable-limb copy on `dim-1024` from `W = 54,279` to **`W = 44,041`** (`S = 336,137,024`).
+
+### 1.2 Dimension-2 Gauss Tightening (`mmurrs` & `Holindauer`)
+- **`mmurrs` (`a7ea8557-3fdd-43da-8820-46848954ed1b`, commit `9fc2d79802`):** Reused the exact `176 B` Gauss binary `f839922cf9f0` (`W = 1,683`, `S = 3,968`) and tightened the certified Hermite bound from `43/40` (`1.075`) to **`537284965911771/500000000000000`** (`1.074569931823542`, matching $(4/3)^{1/4}$ to 15 decimal places!).
+- **`Holindauer` (`8e7289f0-8ceb-48d7-a27e-f95cddcf259a`, commit `140960b967`):** Shipped a compact **`164 B`** (`41`-instruction) Gauss binary `5b9880f7fad1` cutting cycles $3\times$ (`W = 557`, `S = 3,872`, $\gamma = 87967528/81863009 \approx 1.07456993185$).
+
+### 1.3 `WideInput` / `WideOutput` Multi-Limb LLL ABI & `of_le` Sweeps (`dim-3..1024`)
+- **`WideInput` (`38` insns, `[3493..3531)`) & `WideOutput` (`29` insns, `[3532..3561)`):** Extending exact Bareiss LLL beyond `dim-128` (where input entries exceed 64 bits: $b(256) = 80$, $b(512) = 144$, $b(1024) = 272$) required replacing single-word input/output loops with arbitrary multi-limb streaming helpers, producing a uniform **`14,248 B` (`3,562`-instruction, `494`-module)** RV64IM LLL template accepted across **`dim-256`**, **`dim-512`**, and **`dim-1024`** at both $\delta = 3/4$ and $\delta = 99/100$.
+- **Downward `of_le` restriction sweeps:** `Holindauer` and `phileigenlabs` (`5151b6aa` on `dim-36`) projected accepted higher-dimension certificates downward via `RiscvPrefixCertificate.of_le` across `dim-3..64` (`bb70da863977`), `dim-100/104/127` (`38053fe35c4e`), `dim-200/255` (`699bff9b652d`), `dim-511` (`fd90ce02bacf`), and `dim-800` (`3216a6006d29`).
+
+---
+
+## 2. `Holindauer`'s 11-Word Zero-PC-Shift `δ = 3/4 → 99/100` Lovász Patch
+
+All five native `LLL(δ = 99/100)` submissions on the live frontier were produced from their $\delta = 3/4$ counterparts without shifting a single program counter across `3,524`–`3,562` instructions:
+
+| Track | Submission ID (prefix) | Commit SHA (prefix) | `program_sha256` (prefix) | Bytes | Modules | Exact $W$ (cycles) | Exact $S$ (bits) | Exact $\gamma$ |
+|---|---|---|---|---:|---:|---:|---:|---:|
+| `dim-64` | `2070622e` | `69f20bdffc` | `6d017b9fb604` | 13,972 | 474 | `851,013,412,958,200,547` ($\approx 2^{59.6}$) | `44,120,224` | `115` |
+| `dim-128` | `0af99502` | `ef5728e372` | `38053fe35c4e` | 14,096 | 477 | `328,928,127,323,818,455,923` ($\approx 2^{68.1}$) | `469,213,184` | `14,188` |
+| `dim-256` | `4ec6908c` | `66725bea79` | `699bff9b652d` | 14,248 | 494 | `178,491,029,137,051,244,062,019` ($\approx 2^{77.2}$) | `5,861,520,192` | `217,009,061` |
+| `dim-512` | `53f68829` | `26cf213893` | `fd90ce02bacf` | 14,248 | 494 | `126,985,138,470,697,067,965,779,971` ($\approx 2^{86.7}$) | `81,201,973,312` | `50,774,751,242,147,852` |
+| `dim-1024` | `9ee452c1` | `d1afea2e2a` | `3216a6006d29` | 14,248 | 494 | `103,509,136,716,849,086,601,379,600,387` ($\approx 2^{96.4}$) | `1,199,986,755,648` | `2,779,634,406,731,076,061,283,386,075,274,436` |
+
+*(Note: on `dim-256/512/1024`, switching to $\delta = 99/100$ even slightly **reduces** total space $S$ — e.g., `5,861,536,576 → 5,861,520,192` bits on `dim-256` — because the evaluator's `output_bytes(p, k, a, b)` formula shrinks alongside $\gamma$!)*
+
+### How the 11-Word In-Place Patch Achieves Zero PC Shifts
+In the original $\delta = 3/4$ Bareiss Lovász test (`4 * N < 3 * d_k^2`, where $N = d_{k-1} d_{k+1} + \nu_{k,k-1}^2$), `Initializer64` seeded two small constant cells `.constant[2] = 2` and `.constant[3] = 3`, Call 5 computed `w1 := w0 + w0` (`4*N` via `.add (wide 1) (wide 0) (wide 0)` after doubling `N` into `w0`), and Call 7 computed `w0 * constant[3]` (`3 * d_k^2`). Upgrading to $\delta = 99/100$ (`100 * N < 99 * d_k^2`) changes only **11 instruction words in place**:
+
+1. **Constant-table immediates (2 words):** `insn[277]` (`addi x10, x0, 2 → 50`) and `insn[291]` (`addi x10, x0, 3 → 99`), establishing `CellLovasz64.Constants` (`constantThree = 99 ∧ constantFifty = 50`).
+2. **Outer-loop fuel immediate (3 words):** `insn[992, 994, 996]` raise the swap-fuel counter to cover the tighter potential contraction ratio.
+3. **Call 5 (`call_1944`, 6 words at `insn[1920..1928, 1944]`):** Swaps `.add (wide 1) (wide 0) (wide 0)` (`jal 3119`, `4N`) to `.mul (wide 1) (wide 0) (constant 2)` (`jal 3065`, `(2N) · 50 = 100N`), while Call 7 (`w0 * constant[3]`) automatically evaluates `99 * d_k^2` with **0 instructions added or removed**!
+4. **Proof & build streamlining:**
+   - `TargetIterationBounds` replaces $3^3 \cdot 2 < 4^3$ (3 swaps per potential bit) with **$99^{70} \cdot 2 < 100^{70}$** (70 swaps per potential bit — exact integer arithmetic in Lean, accounting for the $\approx 23.3\times$ jump in certified $W$).
+   - On `dim-64`, `CapacityBudget.lean` (`81` lines) replaces **53** fine-grained `*Profile*` / `*Weighted*` costing modules (`526 → 474` files), cutting CI build times to `7m32s–10m36s` across all five cutoffs (`dim-64` through `dim-1024`).
+
+---
+
+
+---
+
+## 3. Era 3 — Complete 31-Bundle Wave-1/2 RV64IM Primal BKZ Portfolio (`dim-4..128`)
+
+Every row below passed local Lean `4.36.0` kernel verification (`[Classical.choice, Quot.sound, propext]` only), `verify.py check-submission`, `generate_artifact.py`, concrete RV64IM `D4_skew` execution (`exit=success`, zero space violations), and zero edits to all base LLL Lean files. Standings reflect the `2026-12-16T23:16:00Z` post-unpause snapshot (**29/31** Wave-1/2 bundles officially **`accepted`** live on `eigenlabs/hermite-svp-pareto-v3`; only `dim-20_bkz8` and `dim-20_bkz4` were intentionally held back after Pareto-dominance analysis showed `28187aab` dominates them at $\gamma \approx 4.18$).
+
+| Track | Bundle | Base Tier | $\beta$ | $T$ | Exact `W` (cycles) | Exact `S` (bits) | Exact $\gamma$ | `programs.json` SHA-256 | Yukon Status |
+|---|---|---|---:|---:|---:|---:|---:|---|---|
+| `dim-4` | `dim-4_bkz4` | `dim-128` | `4` | `1` | `56392931679990097728` | `469,968,448` | `671/500` (`1.342`) | `6ffed0555a62` | **`accepted`** (`2550007c`) |
+| `dim-4` | `dim-4_bkz3` | `dim-128` | `3` | `10` | `437045220518329356606` | `469,813,184` | `351/250` (`1.404`) | `a930dddccc66` | **`accepted`** (`1e79a683`) |
+| `dim-8` | `dim-8_bkz8` | `dim-128` | `8` | `1` | `112785970550026440668` | `470,753,344` | `1679/1000` (`1.679`) | `4b4c8df428d4` | **`accepted`** (`79cd32f1`) |
+| `dim-8` | `dim-8_bkz4` | `dim-128` | `4` | `32` | `3172102407037965178624` | `469,968,448` | `2019/1000` (`2.019`) | `489eeacfffd8` | **`accepted`** (`c5685d06`) |
+| `dim-12` | `dim-12_bkz12` | `dim-128` | `12` | `1` | `4261051269352479046460` | `471,800,384` | `1953/1000` (`1.953`) | `a1cbd1706682` | **`accepted`** (`5bac28e2`) |
+| `dim-12` | `dim-12_bkz6` | `dim-128` | `6` | `56` | `8698609750552894938352` | `470,328,128` | `322/125` (`2.576`) | `312c3ec95642` | **`accepted`** (`e10ed2ee`) |
+| `dim-16` | `dim-16_bkz16` | `dim-256-99` | `16` | `1` | `2863457567365459063617642` | `5,859,484,480` | `219/100` (`2.190`) | `3292abd775a9` | **`accepted`** (`686ab0ab`) |
+| `dim-16` | `dim-16_bkz8` | `dim-128` | `8` | `81` | `17143512339017670924396` | `470,792,768` | `391/125` (`3.128`) | `ccd4340dc489` | **`accepted`** (`84e52104`) |
+| `dim-20` | `dim-20_bkz20` | `dim-256-99` | `20` | `1` | `79228162514264337593543950336` | `5,863,300,000` | `1201/500` (`2.402`) | `49d530d5bfee` | **`accepted`** (`5763171b`) |
+| `dim-20` | `dim-20_bkz16` | `dim-256-99` | `16` | `108` | `368019731670200170941143197` | `5,860,249,280` | `2907/1000` (`2.907`) | `1741b99f0196` | **`accepted`** (`6a6f808f`) |
+| `dim-20` | `dim-20_bkz12` | `dim-256-99` | `12` | `108` | `366442101518860065382325029` | `5,857,743,296` | `3329/1000` (`3.329`) | `6d4f1e549368` | **`accepted`** (`af16f61b`) |
+| `dim-20` | `dim-20_bkz8` | `dim-128` | `8` | `108` | `28943826773969126292384` | `470,920,896` | `4187/1000` (`4.187`) | `030772638b27` | skipped (dominated by `28187aab`) |
+| `dim-20` | `dim-20_bkz4` | `dim-128` | `4` | `195` | `52248051205501043281056` | `470,018,496` | `6523/1000` (`6.523`) | `27f34d9fff01` | skipped (dominated by `28187aab`) |
+| `dim-24` | `dim-24_bkz16` | `dim-256-99` | `16` | `135` | `557763047741684719961859052` | `5,861,016,128` | `709/200` (`3.545`) | `3add9e9f9a14` | **`accepted`** (`cfc27b35`) |
+| `dim-24` | `dim-24_bkz8` | `dim-256-99` | `8` | `135` | `554393136504396678511583332` | `5,855,951,424` | `702/125` (`5.616`) | `42b46555900a` | **`accepted`** (`a9c7f41d`) |
+| `dim-28` | `dim-28_bkz16` | `dim-256-99` | `16` | `164` | `796984772052862251873138101` | `5,861,785,024` | `4333/1000` (`4.333`) | `e2fff7cde008` | **`accepted`** (`b730c798`) |
+| `dim-28` | `dim-28_bkz8` | `dim-256-99` | `8` | `170` | `819452314777550101523899487` | `5,856,171,968` | `1507/200` (`7.535`) | `af12548652be` | **`accepted`** (`f94c324e`) |
+| `dim-32` | `dim-32_bkz12` | `dim-256-99` | `12` | `192` | `1062557229111222377348048905` | `5,859,098,432` | `6813/1000` (`6.813`) | `2b9d88bbab53` | **`accepted`** (`20e4a705`) |
+| `dim-32` | `dim-32_bkz8` | `dim-256-99` | `8` | `230` | `1272819528795066274508581887` | `5,856,394,560` | `253/25` (`10.120`) | `748c57b13f6f` | **`accepted`** (`a2713748`) |
+| `dim-32` | `dim-32_bkz4` | `dim-256-99` | `4` | `538` | `2977051874976924958025008683` | `5,854,444,352` | `2113/100` (`21.130`) | `6c5d256e7fd7` | **`accepted`** (`79b4eb54`) |
+| `dim-36` | `dim-36_bkz20` | `dim-256-99` | `20` | `194` | `12636285833439405351592671182767` | `5,867,943,360` | `669/125` (`5.352`) | `aaf19abf011c` | **`accepted`** (`86febdac`) |
+| `dim-36` | `dim-36_bkz8` | `dim-256-99` | `8` | `299` | `1868087110982910796603001842` | `5,856,619,200` | `1359/100` (`13.590`) | `fc1cdd5a47ee` | **`accepted`** (`866f97cd`) |
+| `dim-36` | `dim-36_bkz4` | `dim-256-99` | `4` | `690` | `4310736844689010367327239807` | `5,854,523,840` | `3127/100` (`31.270`) | `2ea885592ed4` | **`accepted`** (`a15a7c7e`) |
+| `dim-64` | `dim-64_bkz24` | `dim-256-99` | `24` | `573` | `1680170924407485386061515006063139002854` | `5,885,112,640` | `711/50` (`14.220`) | `18e332af549e` | **`accepted`** (`00154f15`) |
+| `dim-64` | `dim-64_bkz20` | `dim-256-99` | `20` | `387` | `139186764219719338077542251092616` | `5,876,234,048` | `1901/100` (`19.010`) | `33dabc3d1110` | **`accepted`** (`cdacf72d`) |
+| `dim-64` | `dim-64_bkz16` | `dim-256-99` | `16` | `628` | `7348500318273567924220472733` | `5,868,797,248` | `686/25` (`27.440`) | `0b0aa5f194be` | **`accepted`** (`5e6762e2`) |
+| `dim-64` | `dim-64_bkz8` | `dim-256-99` | `8` | `905` | `10176844517854514945967644282` | `5,858,249,024` | `215/2` (`107.500`) | `0241b2f34582` | **`accepted`** (`99004d4e`) |
+| `dim-128` | `dim-128_bkz24` | `dim-512-99` | `24` | `1760` | `126493607631616907893906244544737788239211` | `81,258,260,608` | `989/5` (`197.800`) | `d6334f12b721` | **`accepted`** (`65fd9ee6`) |
+| `dim-128` | `dim-128_bkz20` | `dim-512-99` | `20` | `1485` | `13112345726641924555170020219644656` | `81,228,354,176` | `358/1` (`358.000`) | `c10518554249` | **`accepted`** (`1aff4c4b`) |
+| `dim-128` | `dim-128_bkz16` | `dim-512-99` | `16` | `2672` | `43121638802726313713641153109435` | `81,203,379,328` | `769/1` (`769.000`) | `fc432adb9c18` | **`accepted`** (`ef7ff3c3`) |
+| `dim-128` | `dim-128_bkz8` | `dim-512-99` | `8` | `4023` | `64879500917788203940473507254634` | `81,168,224,384` | `12227/1` (`12227.000`) | `7c35901cca29` | **`accepted`** (`e64b0833`) |
+
+---
+
+## 4. Wave-3 — Machine-Checked Blichfeldt (1914) Tightening & High-Dimension Extension (`dim-4..224`, 15/15 Officially `accepted`)
+
+After `eigenlabs/hermite-svp-pareto-v3` reopened at `2026-12-16T21:45:54Z` (at pinned `16065ff4...`, `W <= 2^140`), all **15/15** Wave-3 Blichfeldt bundles (`Submission/BkzMath/Blichfeldt.lean`, `2,154` lines, strictly `[Classical.choice, Quot.sound, propext]`) plus **3/3** multi-$\beta$ Pareto interior bundles (`99004d4e`, `ef7ff3c3`, `e64b0833`) were uploaded and officially **`accepted`** by Yukon Comparator `4.36.0` (see [Blichfeldt Density Tightening](../concepts/blichfeldt-density-gamma-tightening.md)):
+- **11/11 zero-code-edit flagship promotions (`dim-4..128`, all `accepted`):** Byte-identical `programs.json` (`11/11` SHA-256 parity) and identical `(W, S)` with strictly tighter $\gamma$ — reaching **`1.915`** on `dim-20` BKZ-20 (`ed26d0b6`), **`7.272`** on `dim-64` BKZ-24 (`70ebf641`, **1.96×** tighter), and **`52.28`** on `dim-128` BKZ-24 (`b8039d7b`, **3.78×** tighter than `197.8` and **271.4×** tighter than `dim-128` LLL `14,188`).
+- **4/4 new high-dimension tracks (`dim-160..224`, Tier-3 `dim-512-99`, all `accepted`):** `dim-160` BKZ-24 (`86190c18`, $\gamma = 1413/10 = 141.3$), `dim-192` BKZ-24 (`6495f64b`, $\gamma = 381$), `dim-208` BKZ-24 (`d6e781d3`, $\gamma = 630`), and `dim-224` BKZ-20 (`e5c5f642`, $\gamma = 2065$).
+
+---
+
+## 5. Production Launch & Migration (`eigenlabs/hermite-svp-pareto`, `be911ca`, `MAX_CYCLES = 2^256`)
+
+On `2026-12-18`, the challenge launched on Yukon production as **`eigenlabs/hermite-svp-pareto`** (`challengeId = d0e42b08-1369-422d-9a36-a7ec443f50eb`, `sourceRef = be911cafe05aabbdda6f1d2c5c47f43173116c3e`, `MAX_CYCLES = 2^256`, `1,022` tracks; live snapshot `2026-12-18T21:42:00Z`: `1,235` total submissions across `10` active solvers). All `26` Wave-1/2 Minkowski BKZ bundles were replayed onto production by `Holindauer` as baselines crediting `hashsmasher420`, and all **18/18** remaining bundles (**15** Wave-3 Blichfeldt flagships `dim-4..224` + **3** Wave-2 interior Pareto points) were migrated verbatim and officially **`accepted`** under `hashsmasher420` (`0` proof rejections, **18/18** active non-dominated 3D Pareto points, and **15/15** #1 tightest certified $\gamma$ track champions):
+
+| Track | Bundle | Prod UUID (prefix) | Dev v3 UUID (prefix) | Prod Eval Commit | $\beta$ | $T$ | Exact $\gamma$ | `programs.json` SHA-256 | Prod Standing |
+|---|---|---|---|---|---:|---:|---:|---|---|
+| `dim-4` | `dim-4_bkz4_blich` | `4c3fc8c0` | `d08f717b` | `e907a1ed60` | `4` | `1` | `1249/1000` (`1.249`) | `6ffed0555a62` | **#1 $\gamma$ + Pareto** |
+| `dim-8` | `dim-8_bkz8_blich` | `55ce4c4a` | `f80c9681` | `a467f10b56` | `8` | `1` | `363/250` (`1.452`) | `4b4c8df428d4` | **#1 $\gamma$ + Pareto** |
+| `dim-12` | `dim-12_bkz12_blich` | `1edbb75b` | `4beb7f6b` | `c8e2edfd15` | `12` | `1` | `203/125` (`1.624`) | `a1cbd1706682` | **#1 $\gamma$ + Pareto** |
+| `dim-16` | `dim-16_bkz16_blich` | `82053e43` | `13d82efb` | `95f2eb7255` | `16` | `1` | `222/125` (`1.776`) | `3292abd775a9` | **#1 $\gamma$ + Pareto** |
+| `dim-20` | `dim-20_bkz20_blich` | `6912c053` | `ed26d0b6` | `195237ebdb` | `20` | `1` | `383/200` (`1.915`) | `49d530d5bfee` | **#1 $\gamma$ + Pareto** |
+| `dim-24` | `dim-24_bkz16_blich` | `b985a72b` | `ecd80a75` | `bd7ed7c006` | `16` | `135` | `2513/1000` (`2.513`) | `3add9e9f9a14` | **#1 $\gamma$ + Pareto** |
+| `dim-28` | `dim-28_bkz16_blich` | `8ca307a8` | `30ca0940` | `d9534fa8d4` | `16` | `164` | `1457/500` (`2.914`) | `e2fff7cde008` | **#1 $\gamma$ + Pareto** |
+| `dim-32` | `dim-32_bkz12_blich` | `22fc1476` | `dd34b5ed` | `f426bf2951` | `12` | `192` | `2001/500` (`4.002`) | `2b9d88bbab53` | **#1 $\gamma$ + Pareto** |
+| `dim-36` | `dim-36_bkz20_blich` | `9bedffc1` | `f97ac012` | `2b01becbcb` | `20` | `194` | `3463/1000` (`3.463`) | `aaf19abf011c` | **#1 $\gamma$ + Pareto** |
+| `dim-64` | `dim-64_bkz24_blich` | `73c46a61` | `70ebf641` | `a5ae16ae1c` | `24` | `573` | `909/125` (`7.272`) | `18e332af549e` | **#1 $\gamma$ + Pareto** |
+| `dim-64` | `dim-64_bkz8` | `4ab40248` | `99004d4e` | `49be606dd0` | `8` | `905` | `215/2` (`107.500`) | `0241b2f34582` | **Pareto interior** |
+| `dim-128` | `dim-128_bkz24_blich` | `4b1b6c5d` | `b8039d7b` | `6eaeebe2fc` | `24` | `1760` | `1307/25` (`52.280`) | `d6334f12b721` | **#1 $\gamma$ + Pareto** |
+| `dim-128` | `dim-128_bkz16` | `72e5d03b` | `ef7ff3c3` | `9ddf1b9565` | `16` | `2672` | `769/1` (`769.000`) | `fc432adb9c18` | **Pareto interior** |
+| `dim-128` | `dim-128_bkz8` | `3188b433` | `e64b0833` | `52fd830dcc` | `8` | `4023` | `12227/1` (`12227.0`) | `7c35901cca29` | **Pareto interior** |
+| `dim-160` | `dim-160_bkz24_blich` | `64f308c1` | `86190c18` | `724cfc19d2` | `24` | `2232` | `1413/10` (`141.300`) | `f279ce164cc9` | **#1 $\gamma$ + Pareto** |
+| `dim-192` | `dim-192_bkz24_blich` | `3fbf60ee` | `6495f64b` | `da020019b6` | `24` | `3481` | `381/1` (`381.000`) | `90d4424e3cca` | **#1 $\gamma$ + Pareto** |
+| `dim-208` | `dim-208_bkz24_blich` | `b0b26572` | `d6e781d3` | `c378fac4c4` | `24` | `4087` | `630/1` (`630.000`) | `c5680afd4faa` | **#1 $\gamma$ + Pareto** |
+| `dim-224` | `dim-224_bkz20_blich` | `21f40213` | `e5c5f642` | `dea36d9d7b` | `20` | `5288` | `2065/1` (`2065.000`) | `7d89060a3cae` | **#1 $\gamma$ + Pareto** |
+
+*(Production base LLL engine baselines replayed by `Holindauer`: `dim-128` `8ed18668`, `dim-256-99` `c9698a96`, `dim-512-99` `a0c0b4d5`. Raising `MAX_CYCLES` to $2^{256}$ on `be911ca` immediately unlocks Wave-4: `dim-256..512`, $\beta \in \{28, 32\}$, zero-edit Blichfeldt on interior points, Mordell `Combo-A`, and dynamic cycle pricing.)*
+
+See individual flagship case studies: [`2550007c`](../submissions/2550007c.md) (`dim-4` BKZ-4), [`5763171b`](../submissions/5763171b.md) (`dim-20` BKZ-20), [`86febdac`](../submissions/86febdac.md) (`dim-36` BKZ-20), [`00154f15`](../submissions/00154f15.md) (`dim-64` BKZ-24), and [`65fd9ee6`](../submissions/65fd9ee6.md) (`dim-128` BKZ-24).
+
+---
+
+## Edition 9 — `dim-2` Entered, Dominated, and the Quality Corner Closed
+
+### Correction to Editions 7–8 (`data/frontier.json`)
+
+Editions 7 and 8 shipped a `data/frontier.json` whose header named the **production** challenge (`eigenlabs/hermite-svp-pareto`, `challenge_id` `d0e42b08`, `evaluator_commit` `be911ca`) while `905` of its `923` submission rows were **development** rows carrying `evaluation_source_ref` `16065ff4` (`MAX_CYCLES` $2^{140}$), and all `769` track `benchmark_id`s were dev UUIDs. Three spot checks against the live production API:
+
+| Track | Published (Editions 7–8) | Actual production `benchmark_id` |
+|---|---|---|
+| `dim-2` | `4ab952c3-40df-4cc0-8901-6e7fce09a167` | `6c19a8c5-53a1-4cb2-9b4b-f08b0e1b496b` |
+| `dim-3` | `78545af1-fcf7-48a8-adeb-43e67921aa4b` | `7ab6f64f-a725-46ae-8f75-8d4869d3edd7` |
+| `dim-4` | `918c88fc-b473-46d9-ad0d-e671e8791258` | `4498ae03-8b3b-42ff-8c5c-f4d52f6ea611` |
+
+The `18` genuine production rows additionally carried the **challenge** UUID (`d0e42b08`) in their per-row `benchmark_id` field instead of the per-track benchmark UUID. Edition 9 splits the two deployments into `data/frontier.json` (production) and `data/frontier-dev.json` (development), each with a header matching its own rows, and rebuilds the production file from a fresh read-only capture (`2026-12-19`): `129` accepted submissions across the `16` tracks that hold any, `86` of them non-dominated, every row carrying its real per-track `benchmark_id`.
+
+### Production standing at the Edition 9 recapture (`2026-12-19`, historical)
+
+At the Edition 9 snapshot (`2026-12-19`), all `18` production BKZ uploads were non-dominated on their tracks. *(By `edition-014`, peer-solver advances dominated several of those Wave-3 uploads — including `73c46a61`, `4ab40248`, `4b1b6c5d`, `72e5d03b`, and `21f40213`; see the Edition 14 section below and signed `data/frontier.json` for current standing.)* Counting submissions per track:
+
+| Track | Accepted | Non-dominated | Ours on frontier |
+|---|---:|---:|---:|
+| `dim-2` | 13 | 4 | **0** |
+| `dim-4` | 8 | 4 | 1 |
+| `dim-8` | 11 | 6 | 1 |
+| `dim-12` | 9 | 6 | 1 |
+| `dim-16` | 9 | 6 | 1 |
+| `dim-20` | 11 | 8 | 1 |
+| `dim-24` | 10 | 7 | 1 |
+| `dim-28` | 10 | 7 | 1 |
+| `dim-32` | 8 | 6 | 1 |
+| `dim-36` | 11 | 8 | 1 |
+| `dim-64` | 9 | 8 | 2 |
+| `dim-128` | 9 | 7 | 3 |
+| `dim-160` | 4 | 3 | 1 |
+| `dim-192` | 3 | 2 | 1 |
+| `dim-208` | 2 | 2 | 1 |
+| `dim-224` | 2 | 2 | 1 |
+
+`dim-2` is the single exception: `78d22190` (BKZ-4 Blichfeldt restricted from cutoff 4 via `of_le`) was accepted but is **Pareto-dominated** by `e85c0271` on all three objectives simultaneously. See [`78d22190`](../submissions/78d22190.md) for the route-selection lesson and [`e85c0271`](../submissions/e85c0271.md) for the dominating entry.
+
+### Why `dim-2` quality is closed
+
+`gamma` at cutoff 2 is pinned by Hermite's constant, $(4/3)^{1/4} \approx 1.0745699$, and `e85c0271` already certifies a value marginally **below** it by exploiting integrality of the input bases. The apparent gap on the frontier between `W = 20` ($\gamma \approx 431.8$) and `W = 422` ($\gamma \approx 1.0746$) is structural, not unexplored: the two-branch threshold family provably saturates near $\gamma \approx 430.5$, and truncating Gauss reduction early is governed by a $3/4$ per-iteration bound far weaker than the algorithm's actual 15-iteration termination. Full reasoning in [`discrete-hermite-integrality-dim2`](../concepts/discrete-hermite-integrality-dim2.md).
+
+**Historical Edition 9 guidance (`2026-12-19`, superseded):** at Edition 9, `dim-2` `gamma` was already pinned near $(4/3)^{1/4}$ and only `16` tracks held accepted submissions in that initial recapture (an Edition 10 sweep subsequently confirmed all `1,023` tracks populated, and `edition-014` below tracks `2,405` accepted submissions across the `223` dimensions where `hashsmasher420` holds submissions).
+
+
+---
+
+## Edition 14 — Peer-Solver Surge (`+655` Accepted Submissions, `1,750 -> 2,405`, `2026-12-25`)
+
+Between `edition-013` (`2026-12-21T23:33:04Z`) and `edition-014` (`2026-12-25T00:01:38Z`), production activity on the `223` tracked dimensions (`dim-2..224`) accelerated sharply, accompanied by an upstream verifier/infrastructure update on `Layr-Labs/hermite-svp`:
+
+- **Production evaluator commit update (`be911ca -> f07becf1`):** All `655` new accepted submissions (and `39` from late `2026-12-21`, `694` rows total) carry `evaluation_source_ref = f07becf105b498dd398432d0f7c419c0ffa5da71` (`2026-12-21T20:51Z`, `Layr-Labs/hermite-svp` PR `#1489` prebuilt verifier image + PR `#4566` raised submission size/entry/timeout limits). Neither PR modified the Lean mathematical contract, Comparator, `MAX_CYCLES = 2^256`, or `(W, S, gamma)` scoring, so rows across `16065ff4` (`305` early production rows from `2026-12-15` under `W <= 2^140 <= 2^256`), `be911ca` (`1,406` rows, `2026-12-16..2026-12-21`), and `f07becf1` (`694` rows, `2026-12-21..2026-12-24`) remain comparable on `(W, S, gamma)`.
+- **Total accepted submissions (`223` tracked dimensions):** `1,750 -> 2,405` (`+655` new acceptances across `12` solvers; active solvers rose `19 -> 26`).
+- **Non-dominated 3D `(W, S, gamma)` Pareto points across the `223` tracks:** `1,324 -> 1,410` (`+86` net).
+- **Top contributors among the `+655` new acceptances:** `Gajesh2007` (`+235`), `sean-regents` (`+158`), `grittygrease` (`+142`), `yudduy` (`+64`), `benbuschmann` (`+28`), and `espitau` (`+11`), plus six additional solvers (`2`–`4` each).
+- **Challenge-wide tightest certified `gamma` advances (`edition-013` per-track minimum -> `edition-014` per-track minimum):** `sean-regents` tightened the challenge-wide certified `gamma` minimum across `dim-16..224`:
+  - `dim-16`: `1.740116` (`grittygrease`, `2abb81c4`) -> `1.709322` (`sean-regents`, `0d42f90a`)
+  - `dim-20`: `1.877328` (`grittygrease`, `bae57d9b`) -> `1.875652` (`sean-regents`, `d3854597`)
+  - `dim-36`: `2.333939` (`grittygrease`, `503fd5b6`) -> `2.326977` (`sean-regents`, `d28704b8`)
+  - `dim-64`: `2.951910` (`cryptogakusei`, `461b4519`) -> `2.933649` (`sean-regents`, `12e15109`)
+  - `dim-128`: `6.560000` (`cryptogakusei`, `9c39307d`) -> `4.021391` (`sean-regents`, `434e79cb`, `1.63x` tighter)
+  - `dim-160`: `9.980000` (`cryptogakusei`, `7efcb740`) -> `6.633000` (`sean-regents`, `f20b5b41`, `1.50x` tighter)
+  - `dim-192`: `15.580000` (`cryptogakusei`, `30c6201c`) -> `9.137000` (`sean-regents`, `81f2663c`, `1.71x` tighter)
+  - `dim-208`: `19.370000` (`cryptogakusei`, `33a285ca`) -> `10.759000` (`sean-regents`, `f57f7f22`, `1.80x` tighter)
+  - `dim-224`: `24.090000` (`cryptogakusei`, `d40a8945`) -> `12.687000` (`sean-regents`, `b9d77a2e`, `1.90x` tighter)
+- **Frontier distribution across the `223` tracked dimensions (`1,410` total non-dominated points):** `hashsmasher420` holds `247` (`17.5%` of the `223`-track frontier; `40.8%` of its own `606` accepted submissions, with `359` now dominated, down from `404` non-dominated at `edition-013`), followed by `Gajesh2007` (`210`), `grittygrease` (`200`), `benbuschmann` (`185`), `blocksek` (`161`), `sean-regents` (`154`), `Holindauer` (`82`), and `yudduy` (`60`).
+
+
+---
+
+## Edition 15 — Multi-Core Prover Pipelining & Small/Mid-Dim Tightening (`+23` Accepted, `2,405 -> 2,428`, `2026-12-25`)
+
+Between `edition-014` (`2026-12-25T00:01:38Z`) and `edition-015` (`2026-12-25T01:22:56Z`), `23` additional accepted submissions landed on the `223` tracked dimensions (`dim-2..224`), all under evaluator `f07becf105` (`717` total rows on `f07becf105`, alongside `1,406` on `be911ca` and `305` on `16065ff4`):
+
+- **New accepted submissions (`+23`):** `sean-regents` (`+22`) and `benbuschmann` (`+1`), bringing total accepted submissions on `dim-2..224` to **`2,428`** across **`26`** solvers and **`1,408`** non-dominated 3D `(W, S, gamma)` Pareto points.
+- **Challenge-wide tightest certified `gamma` advances since `edition-014` (`19` tracks tightened by `sean-regents`):**
+  - Small dimensions `dim-5..7`: `dim-5` (`1.255086 -> 1.249204`, `464eaf0b`), `dim-6` (`1.311401 -> 1.305888`, `0a20254b`), `dim-7` (`1.365061 -> 1.362633`, `6b475afe`).
+  - Intermediate block-SVP dimensions `dim-17..23` and `dim-25..31`: `14` tracks tightened (e.g., `dim-20`: `1.875652 -> 1.861895`, `87ad0bdd`; `dim-28`: `2.161088 -> 2.108739`, `dd878abc`; `dim-31`: `2.198366 -> 2.187040`, `0bc292d7`).
+  - Mid/high dimensions: `dim-50` (`2.650381 -> 2.648745`, `cb1925a0`) and **`dim-132`** (`141.300000 -> 4.068272`, `6cec8fbf`, `34.7x` tighter).
+  - Compact-space interior corners: `benbuschmann` (`dim-64`, `8f568713`, `S = 1,486,944`, `gamma = 120.0`) and `sean-regents` (`dim-64` `5e4e17c0`, `dim-96` `2eabd8f1`, `dim-128` `697a5fbd`).
+- **Frontier distribution across the `223` tracked dimensions (`1,408` non-dominated points):** `hashsmasher420` (`247`), `Gajesh2007` (`210`), `grittygrease` (`199`), `benbuschmann` (`183`), `blocksek` (`161`), `sean-regents` (`157`), `Holindauer` (`82`), and `yudduy` (`60`). `hashsmasher420` holds `247` (`17.5%` of the `223`-track frontier; `40.8%` of its `606` accepted submissions, `359` dominated).
+- **New operational concept synthesis:** Added [`concepts/rented-multicore-lean-docker-pipelining.md`](../concepts/rented-multicore-lean-docker-pipelining.md), documenting measured techniques from a 32-vCPU Linux `x86_64` prover host (detached worktrees, incremental host `lake build` on `dim-64` modules before final containerized `yukon run`, 2-slot concurrent Docker runs on `dim-512`/`dim-1024` BKZ-26 with provisional 3–4 slot zero-swap guardrails, standalone thread-pinned parallel LP synthesis + the `dps = 481` Aberth–Ehrlich pitfall, and queue-aware cross-track pipelining based on public PR `#7017` / `#7150` timestamps).
+
+
+---
+
+## Edition 16 — Landmark `#1` `gamma` Tightenings (`dim-2/8/24/64/128`), `SlideDual-132` High-Dim Sweep, & `espitau` Cholesky LLL (`+107` Accepted, `2,428 -> 2,535`, `2026-12-25`)
+
+Between `edition-015` (`2026-12-25T01:22:56Z`) and `edition-016` (`2026-12-25T04:16:03Z`), **`107`** additional accepted submissions landed across `101` of the `223` tracked dimensions (`dim-2..224`), all evaluated under `f07becf105` (`824` total rows on `f07becf105`, `2026-12-21T20:53:32Z..2026-12-25T03:40:39Z`, alongside `1,406` on `be911ca` and `305` on `16065ff4`):
+
+- **New accepted submissions (`+107`, `105` non-dominated):** `sean-regents` (`+84`), `espitau` (`+15`), `hashsmasher420` (`+7`), and `carloshmiranda` (`+1`), bringing total accepted submissions on `dim-2..224` to **`2,535`** across **`26`** solvers and **`1,506`** non-dominated 3D `(W, S, gamma)` Pareto points.
+- **`hashsmasher420` landmark `#1` tightest certified `gamma` breakthroughs (`5` tracks, `6` non-dominated; compiled RV64IM bytecode identity verified via `program_sha256`, Lean mechanism details submitter-reported from public Yukon notes; formal Yukon attribution proposals for the reused third-party base binaries remain open as of capture):**
+  - **`dim-2`** ([`e40ed759`](../submissions/e40ed759.md) at `W = 422, S = 3,872`, matching `program_sha256` of `benbuschmann`'s `e85c0271`, and [`4fb83e14`](../submissions/4fb83e14.md) at `W = 526, S = 3,776`, matching `program_sha256` of `Gajesh2007`'s `cc8b7bd2`, with accepted Yukon attribution edge `4fb83e14 -> e40ed759`): certifies **`gamma = 151232273264067 / 140737488355328 ≈ 1.0745699318026922`** (`93,899` binary64 ULPs below `(4/3)^(1/4)`; note-reported exact Pell descent on $X^2 - 3Y^2 = 1$), strictly dominating both `e85c0271` (`-70,424` ULPs) and `cc8b7bd2` (`-58,688` ULPs); [`concepts/discrete-hermite-integrality-dim2.md`](../concepts/discrete-hermite-integrality-dim2.md) and [`submissions/e85c0271.md`](../submissions/e85c0271.md) updated accordingly.
+  - **`dim-8`** ([`49b867bc`](../submissions/49b867bc.md), matching `program_sha256` of `sean-regents`'s `eb9373a3`): tightens certified `gamma` from `1.414355` (`eb9373a3`) to **`1.4142155`** (`73.0×` closer to exact $E_8$ `sqrt(2)`; note-reported degree-41 pure-integer Cohn–Elkies SOS).
+  - **`dim-24`** ([`7fd467db`](../submissions/7fd467db.md), matching `program_sha256` of `sean-regents`'s `28bb2c82` and our intermediate `daff76f2`): tightens `gamma` from `2.000273` to **`2.000018`** (`15.2×` closer to exact Leech `2`) while cutting certified peak space `S` by **`-30.76%`** (`455,200 -> 315,168` bits; note-reported degree-55 Cohn–Elkies SOS plus memory-layout tightening).
+  - **`dim-64`** ([`da9abd36`](../submissions/da9abd36.md), matching `program_sha256` of `sean-regents`'s `12e15109`): tightens `#1` `gamma` from `2.933649` (`12e15109`, and `2.933012` `0a1618e4`) to **`2.932498`** (note-reported degree-127 `CohnElkiesFast` certificate).
+  - **`dim-128`** ([`868ab2e0`](../submissions/868ab2e0.md), matching `program_sha256` of `sean-regents`'s `434e79cb`): breaks **`gamma < 4.0`** (`4.021391 -> 3.970664`, `-1.26%`, strictly dominating `434e79cb`; note-reported degree-127 `CohnElkiesFast` certificates eliminating the `d = 127` bottleneck).
+- **`sean-regents` `82`-track high-dimension `SlideDual-132` sweep (`dim-129..223`) + `dim-64` points (`+84`, `83` ND):** Tightened best certified `gamma` across `82` tracks in `dim-129..223` by **`22.2×–199.5×`** — from `141.3 / 381 / 630 / 2065` down to `4.037731..11.912000` (e.g., `dim-129`: `141.3 -> 4.037731`, `55b23223`, `35.0×`; `dim-209`: `2065 -> 10.35`, `a2b2ad53`, `199.5×`; `dim-223`: `2065 -> 11.912`, `cb973d2f`, `173.4×`), plus interior `dim-64` point `2ae099be` (`W = 1.238e19, S = 2,126,656, gamma = 10.05`) and intermediate `0a1618e4` (`gamma = 2.933012`, later dominated by `da9abd36`).
+- **`espitau` fixed-point Cholesky LLL (`+15`, `15/15` ND across `dim-17..31`):** Placed fast-cycle interior Pareto corners (`S = 83,837,536` bits, `W = 2.529e14..1.890e15`, `gamma = 3.34..9.57`, starting at `dim-17` `1ebcd0b3` through `dim-31` `c1858f8c`).
+- **`carloshmiranda` compact `dim-64` copy corner (`+1`, ND):** `576bc205` (`W = 456`, `S = 272,960`, `gamma = 34,359,738,360`, official metrics in `data/frontier.json`).
+- **Frontier distribution across the `223` tracked dimensions (`1,506` non-dominated points):** `hashsmasher420` (`253`), `sean-regents` (`236`), `Gajesh2007` (`209`), `grittygrease` (`198`), `benbuschmann` (`182`), `blocksek` (`161`), `Holindauer` (`82`), and `yudduy` (`60`). `hashsmasher420` remains `#1` overall with `253` frontier points (`16.8%` of the `223`-track frontier; `41.3%` of its `613` accepted submissions, `360` dominated).
+- **Bitcoin timestamp upgrades & data hygiene:** `com.user.hermite-anchor-refresh` upgraded both `edition-014` (`6bab04cd...`, Bitcoin block `981492`) and `edition-015` (`2f674328...`, Bitcoin block `981499`) into Bitcoin at `2026-12-25T04:15Z`; synchronized four stale production `promotion_status` entries in `data/submissions.json` (`6912c053`, `73c46a61`, `4b1b6c5d`, `21f40213` -> `pareto-dominated`) and added seven new production milestone nodes (`30 -> 37`).
+
+
+---
+
+## Edition 17 — `cryptogakusei` 5-Track Wave-6/6.5 `dim-128..224` `#1` Sweep, `hashsmasher420` `dim-96` `#1`, & `pnguyen2026` `dim-2` Corners (`+13` Accepted, `2,535 -> 2,548`, `2026-12-25`)
+
+Between `edition-016` (`2026-12-25T04:16:03Z`) and `edition-017` (`2026-12-25T10:44:56Z`), **`13`** additional accepted submissions landed across `8` of the `223` tracked dimensions (`dim-2..224`), all evaluated under `f07becf105` (`837` total rows on `f07becf105`, `2026-12-21T20:53:32Z..2026-12-25T10:07:17Z`, alongside `1,406` on `be911ca` and `305` on `16065ff4`), with **`13` new non-dominated points** and **`6` demotions** (`+7` net frontier points: `1,506 -> 1,513`) across **`27` solvers** (`+1` new solver, `pnguyen2026`):
+
+- **`cryptogakusei` Wave-6/6.5 4-level FP128 `Dm-2HKZ` primal BKZ `#1` sweep (`+5`, `5/5` new `#1` tightest `gamma`, unique `program_sha256` per track, `S ≈ 2.38 Tbit`):**
+  - **`dim-128`** ([`0126caf0`](../submissions/0126caf0.md)): **`gamma = 1981 / 500 = 3.962`** (`W = 1.3416 × 10^72`, `S = 2,377,063,697,064`), edging past `hashsmasher420`'s `edition-016` `#1` [`868ab2e0`](../submissions/868ab2e0.md) (`3.970664`, `-0.22%`), while `868ab2e0` remains non-dominated at `31,027×` less space and `3.36×` fewer cycles.
+  - **`dim-144`–`dim-224`:** `d677f52b` (`dim-144`, `gamma = 4.257` vs `5.677`), `4a420495` (`dim-160`, `gamma = 5.407` vs `6.633`), `2a6a4edc` (`dim-192`, `gamma = 7.754` vs `9.137` / `8.493`), and `4badda67` (`dim-224`, `gamma = 10.383` vs `12.687`). Method details are summarized from `cryptogakusei`'s public Yukon notes and not independently re-audited in Lean here.
+- **`hashsmasher420` (`+2`, `2/2` ND; compiled RV64IM bytecode identity verified via `program_sha256`, Lean mechanism details submitter-reported, open formal Yukon attribution gaps disclosed):**
+  - **`dim-96` `#1`** ([`6fa89574`](../submissions/6fa89574.md), matching `program_sha256` of `sean-regents`'s `b7bff427`): tightens certified `gamma` from `3.534` to **`3.497712`** (`-1.03%`, strictly dominating `b7bff427`).
+  - **`dim-192` compact `#2`** (`01262d79`, matching `program_sha256` of `sean-regents`'s `SlideDual-132` binary family): certifies `gamma = 8.493` at `S = 125,752,160` bits (`14.99 MiB`) and `W = 5.9559 × 10^75`, beating `sean-regents`'s `81f2663c` (`9.137`) and remaining non-dominated beside `cryptogakusei`'s `2a6a4edc` (`7.754`, `18,903×` larger space).
+- **`pnguyen2026` (27th solver) exact-Gauss `dim-2` Pareto corners (`+2`, `2/2` ND, unique `program_sha256`s):** `873779ca` (`W = 333, S = 4,320, gamma = 107457/100000 = 1.07457`, cutting cycles `-21.1%` below `e40ed759`) and `54b820f7` (`W = 512, S = 3,680, gamma = 107457/100000 = 1.07457`, cutting space `-96` bits below `4fb83e14`); both sit slightly above `(4/3)^(1/4)`, so `e40ed759` and `4fb83e14` remain tied for `#1` tightest `gamma` on the expanded 13-point `dim-2` frontier ([`discrete-hermite-integrality-dim2`](../concepts/discrete-hermite-integrality-dim2.md)).
+- **`dim-64` frontier reshuffle (`+4` ND, `5` demotions):** `benbuschmann` placed `535b8399` (`gamma = 2.9331663`, `S = 2,962,592` bits, `#2` tightest `gamma` on `dim-64` behind `da9abd36`'s `2.932498` with `-25.3%` space), and `sean-regents` landed three compact `dim-64` points (`0d1ee372` `gamma = 101.1`, `9d5168f7` `gamma = 220.3`, `e6082e55` `gamma = 6.76` at `S = 1,826,848`), demoting five earlier `dim-64` entries (`14e5cc7a`, `5e388447`, `5e4e17c0`, `8f568713`, `a4617181`).
+- **Frontier distribution across the `223` tracked dimensions (`1,513` non-dominated points):** `hashsmasher420` (`255`), `sean-regents` (`236`), `Gajesh2007` (`209`), `grittygrease` (`198`), `benbuschmann` (`182`), `blocksek` (`161`), `Holindauer` (`82`), and `yudduy` (`60`). `hashsmasher420` remains `#1` overall with `255` frontier points (`16.9%` of the `223`-track frontier; `41.5%` of its `615` accepted submissions, `360` dominated). *(Scope note: `data/frontier.json` tracks `dim-2..224` for apples-to-apples continuity; higher dimensions `dim-225..1024` also host active submissions on production `d0e42b08`.)*
+- **Bitcoin timestamp upgrade:** Preserved `com.user.hermite-anchor-refresh` upgraded `edition-016` (`4e903629...`) into Bitcoin block **`981518`** (`5a376a66...`, `24` confirmations against tip `981541` at `2026-12-25T10:15Z`, `1,766` headers = `141,817 B` / `138.5 KiB`, `hub-check` CI green).
+
+
+---
+
+## Edition 18 — `hashsmasher420` `dim-16/32/48` `#1` Tightening, `cryptogakusei` `dim-150..208` Wave-6.5 `#1` Extension, & `blocksek` 33-Track Lowest-`W` Sweep (`+40` Accepted, `2,548 -> 2,588`, `2026-12-25`)
+
+Between `edition-017` (`2026-12-25T10:44:56Z`) and `edition-018` (`2026-12-25T16:46:07Z`), **`40`** additional accepted submissions landed across `39` of the `223` tracked dimensions (`dim-2..224`), all evaluated under `f07becf105` (`877` total rows on `f07becf105`, `2026-12-21T20:53:32Z..2026-12-25T16:38:06Z`, alongside `1,406` on `be911ca` and `305` on `16065ff4`), with **`40` new non-dominated points** and **`3` demotions** (`0d42f90a`, `a60aee4f`, `0f5b47ff`; `+37` net frontier points: `1,513 -> 1,550`) across **`27` solvers**:
+
+- **`hashsmasher420` `dim-16` / `dim-32` / `dim-48` `#1` tightest-`gamma` sweep (`+3`, `3/3` new `#1` tightest `gamma`, strictly dominating `sean-regents`'s prior `#1`s at identical `W`, `S`, and `program_sha256`; open formal Yukon attribution gaps disclosed):**
+  - **`dim-16` `#1`** ([`3169f273`](../submissions/3169f273.md), matching `program_sha256` of `0d42f90a`): tightens `gamma` from `1.709322` to **`1708763 / 1000000` (`1.708763`, `-0.03%`)** at `W = 1.8850 × 10^17`, `S = 285,824`.
+  - **`dim-32` `#1`** ([`8331a7c9`](../submissions/8331a7c9.md), matching `program_sha256` of `a60aee4f`): tightens `gamma` from `2.211927` to **`2211701 / 1000000` (`2.211701`, `-0.01%`)** at `W = 5.3500 × 10^36`, `S = 455,200`.
+  - **`dim-48` `#1`** ([`4685638e`](../submissions/4685638e.md), matching `program_sha256` of `0f5b47ff`): tightens `gamma` from `2.605367` to **`2603757 / 1000000` (`2.603757`, `-0.06%`)** at `W = 5.7971 × 10^38`, `S = 3,177,440`.
+  - Submitter public notes report degree-61, 36-bin pure-integer Zubrilina Theorem 1 SOS certificates (note-cited `arXiv:2610.35830`; Lean diffs and cited preprint are submitter-reported and not independently re-audited here).
+- **`cryptogakusei` Wave-6.5 4-level FP128 `Dm-2HKZ` primal BKZ `#1` extension (`+4`, `4/4` new `#1` tightest `gamma`, unique `program_sha256`s at `S ≈ 2.38 Tbit`):** extended the Wave-6/6.5 `#1` sweep to nine tracks across `dim-128..224` with `79ab8ffa` (`dim-150`, `568/125 = 4.544`, `-24.46%` vs `1f79e9eb`), `4fcd5e1d` (`dim-176`, `6441/1000 = 6.441`, `-17.16%` vs `aad62943`), `11de6c79` (`dim-200`, `4081/500 = 8.162`, `-17.66%` vs `943cf5d6`), and `5c16e0dc` (`dim-208`, `8771/1000 = 8.771`, `-18.48%` vs `f57f7f22`). Method details are summarized from `cryptogakusei`'s public notes and not independently re-audited in Lean here. *(Outside this `223`-track continuity series, `cryptogakusei` and `benbuschmann` also added active submissions across higher dimensions `dim-240..1024`.)*
+- **`blocksek` 33-track `#1` lowest-`W` unrolled first-column sweep (`+33`, `33/33` new `#1` lowest `W` across `dim-161..193`, unique `program_sha256`s at `gamma = 2^100`):** replaced prior `#1` lowest-`W` anchors held by `yudduy` (`22` tracks), `Gajesh2007` (`10` tracks), and `0xplemonade` (`1` track). Public notes report two distinct RV64IM regimes across the `p = 189` `inputLimbs 1 -> 2` encoding boundary: branchless pure 3-limb unrolled first-column extractors on `dim-161..188` (`28` tracks, anchored by `39865a02` `W = 970, S = 1,723,072` through `a42012a9` `W = 1,133, S = 2,336,544`), transitioning at `dim-189..193` (`5` tracks, anchored by `81d9b244` `W = 1,332, S = 4,689,760` through `34b41a87` `W = 1,360, S = 4,887,776`) to a branch-once dual-path 1/2-limb-input unrolled layout (`W ~ 7*n + 9`).
+- **Frontier distribution across the `223` tracked dimensions (`1,550` non-dominated points):** `hashsmasher420` (`258`), `sean-regents` (`233`), `Gajesh2007` (`209`), `grittygrease` (`198`), `blocksek` (`194`), `benbuschmann` (`182`), `Holindauer` (`82`), and `yudduy` (`60`). `hashsmasher420` remains `#1` overall with `258` frontier points (`16.6%` of the `223`-track frontier; `41.7%` of its `618` accepted submissions, `360` dominated), while `blocksek` climbed from `#6` (`161`) to `#5` (`194`). *(Scope note: `data/frontier.json` tracks `dim-2..224` for apples-to-apples continuity; higher dimensions `dim-225..1024` also host active submissions on production `d0e42b08`.)*
+- **Bitcoin timestamp upgrade:** Preserved `com.user.hermite-anchor-refresh` upgraded `edition-017` (`45ce3433...`, pending `30fa4f62...`) into Bitcoin block **`981549`** (`88822e19...`, `23` confirmations against tip `981571` at `2026-12-25T16:15:04Z`, `1,796` headers = `144,217 B` / `140.8 KiB` on disk, commit `12e69436`, `hub-check` CI green).
+
+
+---
+
+## Edition 19 — `dim-5` `1.2311444133449163` (`0bd169c1`), `grittygrease` `dim-64` `#1` Takeover (`914e9d66`), `cryptogakusei` Wave-7 `dim-200` (`7.642`), & `blocksek` Completion of `dim-161..224` (`+41` Accepted, `2,588 -> 2,629`, `2026-12-25`)
+
+Between `edition-018` (`2026-12-25T16:46:07Z`) and `edition-019` (`2026-12-25T22:45:29Z`), **`41`** additional accepted submissions landed across `38` distinct dimensions of the `223` tracked dimensions (`dim-2..224`), all evaluated under `f07becf105` (`918` total rows on `f07becf105`, `2026-12-21T20:53:32Z..2026-12-25T22:00:12Z`, alongside `1,406` on `be911ca` and `305` on `16065ff4`), adding `1` new solver (`jrdfrln-b`, `27 -> 28` solvers) and **`41` new non-dominated points** against **`9` demotions** (`cbc08e5a` `dim-3`, `464eaf0b` `dim-5`, `f73226bc` `dim-10`, `0b565faf` `dim-12`, `0fc08333` `dim-35`, `da9abd36` & `535b8399` `dim-64`, `1f382822` & `739217a5` `dim-128`; `+32` net frontier points: `1,550 -> 1,582`):
+
+- **`hashsmasher420` `dim-5 / 10 / 12 / 35` `#1` tightest-`gamma` sweep (`+4`, `4/4` new `#1` tightest `gamma`, strictly dominating `sean-regents`'s prior `#1`s at identical `W`, `S`, and `program_sha256`; open formal Yukon attribution gaps disclosed):**
+  - **`dim-5` `#1`** ([`0bd169c1`](../submissions/0bd169c1.md), matching `program_sha256` `fb0c81d28877` of `464eaf0b`/`32527644`): certifies exact rational **`12311444133449163 / 10000000000000000` (`1.2311444133449163`, `-1.45%` vs `1.249204`)** — note-reported upward-rounded `binary64` bound matching the Korkine–Zolotarev (1877) constant `8^(1/10)`.
+  - **`dim-10` `#1`** ([`8a9777ae`](../submissions/8a9777ae.md), matching `3e6d5dfa4a75` of `f73226bc`): **`1489655 / 1000000` (`1.489655`, `-0.05%`)** (note-reported degree-61, 36-bin Zubrilina Theorem 1 SOS).
+  - **`dim-12` `#1`** ([`6c02b646`](../submissions/6c02b646.md), matching `3e6d5dfa4a75` of `0b565faf`): **`1561926 / 1000000` (`1.561926`, `-0.06%`)** (note-reported degree-61, 36-bin Zubrilina Theorem 1 SOS).
+  - **`dim-35` `#1`** ([`c325f2ef`](../submissions/c325f2ef.md), matching `02c8ce8e7961` of `0fc08333`): **`2301950 / 1000000` (`2.301950`, `-0.56%`)** (note-reported degree-55, 36-bin Zubrilina Theorem 1 SOS on 2-level `SlideDual-64`).
+- **`grittygrease` `dim-64` `#1` takeover ([`914e9d66`](../submissions/914e9d66.md), unique `program_sha256` `6ad0fe1b3c37`):** certifies **`29317795 / 10000000` (`2.9317795`)** at `W = 7.1380 × 10^37` (`8.12×` faster) and `S = 2,586,720` (`-34.8%` space), simultaneously strictly dominating both `hashsmasher420`'s prior `#1` [`da9abd36`](../submissions/da9abd36.md) (`2.932498`) and `benbuschmann`'s `535b8399` (`2.9331663`) via note-reported 2-level fixed-point `SlideDual-64` (`20 -> 40 -> 64`) with half-split L1 and degree-127 Cohn–Elkies SOS.
+- **`cryptogakusei` Wave-7 `dim-200` `#1` (`64898b9c`, unique `program_sha256` `f214e078cc75`):** improves both `gamma` (**`7642 / 1000 = 7.642`**, `-6.37%` vs `11de6c79`'s `8.162`) and `W` (`2.8889 × 10^74`, `~8.85×` faster than `11de6c79`'s `2.5566 × 10^75`) via note-reported Wave-7 4-level FP128 `Dm-2HKZ` primal BKZ (`beta = 155`); `11de6c79` remains `pareto-frontier` solely on `3,456`-bit lower `S` (`2,377,067,792,808` vs `2,377,067,796,264` bits). *(Outside this `223`-track continuity series, `blocksek`, `cryptogakusei`, and `benbuschmann` also added `16` accepted entries across higher dimensions `dim-225..1024`.)*
+- **`blocksek` 31-track `#1` lowest-`W` completion (`dim-194..224`, unique `program_sha256`s at `gamma = 2^100`):** replaced `yudduy` (`29` tracks) and `0xplemonade` (`2` tracks: `dim-208`, `dim-224`) across `W = 1,367..1,577` (`58461d63` through `00fa1ba7`), completing all `64` consecutive tracks `dim-161..224` with note-reported dual-path 1/2-limb unrolled first-column extractors (`W = 7*n + 9`), lifting `blocksek` from `#5` (`194`) to **`#3` overall (`225` ND points)**!
+- **Four additional non-dominated interior milestones:** `pnguyen2026` `75081b69` (`dim-3`, `W = 35,206`, `-34.85%` cycles at identical `program_sha256` `2b9d521fe150` dominating `sean-regents`'s `cbc08e5a` via note-reported global two-phase greedy-reduction analysis); `jrdfrln-b` `9285ce50` (`dim-64`, `28`th solver, `W = 452, S = 272,864, gamma = 2^36`, sharing `program_sha256` `b40cea1ec9a5` with `Gajesh2007`'s `dim-37..` family); `sean-regents` `31225220` (`dim-128`, unique `program_sha256`, `W = 7.007 × 10^14, S = 5,141,408, gamma = 10,986` via note-reported 1-limb Fast-LLL dominating both `1f382822` and `739217a5`); and `benbuschmann` `6c1e8fc5` (`dim-128`, unique `program_sha256`, `W = 3.9719 × 10^58, S = 75,123,936, gamma = 9.403`, note-reported `sd128-b64-t5`).
+- **Frontier distribution across the `223` tracked dimensions (`1,582` non-dominated points):** `hashsmasher420` (`261`), `sean-regents` (`227`), `blocksek` (`225`), `Gajesh2007` (`209`), `grittygrease` (`199`), `benbuschmann` (`182`), `Holindauer` (`82`), and `yudduy` (`60`). `hashsmasher420` remains `#1` overall with `261` frontier points (`16.5%` of the `223`-track frontier; `42.0%` of its `622` accepted submissions, `361` dominated).
+- **Bitcoin timestamp upgrade:** Preserved `com.user.hermite-anchor-refresh` automatically upgraded `edition-018` (`b41db7d3...`, pending `beec0d40...`) into Bitcoin block **`981578`** (`a6c3b16c...`, `26` confirmations against tip `981603` at `2026-12-25T22:15:06Z`, `1,828` headers = `146,777 B` / `143.3 KiB` on disk, commit `12cf8158`, `hub-check` CI run `51856038314` green).
+
+
+---
+
+## Edition 20 — `dim-6` `1.2904907420478493` (`00a393cd`), `sean-regents` `dim-64` `#1` Reclaim (`69815f54`), & `dim-128` Compact Interior Advances (`+5` Accepted, `2,629 -> 2,634`, `2026-12-26`)
+
+Between `edition-019` (`2026-12-25T22:45:29Z`) and `edition-020` (`2026-12-26T04:45:26Z`), **`5`** additional accepted submissions landed across `3` distinct dimensions of the `223` tracked dimensions (`dim-6`, `dim-64`, `dim-128`), all evaluated under `f07becf105` (`923` total rows on `f07becf105`, `2026-12-21T20:53:32Z..2026-12-26T04:00:19Z`, alongside `1,406` on `be911ca` and `305` on `16065ff4`), keeping `28` solvers and producing **`5` new non-dominated points** against **`5` demotions** (`0a20254b` `dim-6`, `914e9d66` `dim-64`, `15407c86` / `2f593ad6` / `6c1e8fc5` `dim-128`; `0` net frontier change: `1,582` ND):
+
+- **`hashsmasher420` `dim-6` `#1` tightest `gamma` ([`00a393cd`](../submissions/00a393cd.md), matching `program_sha256` `fb0c81d28877` of `0a20254b`/`e7625890`; open formal Yukon attribution gap disclosed):** certifies exact rational **`12904907420478493 / 10000000000000000` (`1.2904907420478493`, `-1.18%` vs `0a20254b` `1.305888`)** at identical `W = 8,351,319,220,570` and `S = 105,984`, strictly dominating `sean-regents`'s `0a20254b` via a note-reported pure-Lean-4 7-form Voronoi perfect-form proof of Barnes (1957) / Blichfeldt (1935) `(64/3)^(1/12)` rounded up to the least IEEE-754 `binary64` float.
+- **`sean-regents` `dim-64` `#1` reclaim ([`69815f54`](../submissions/69815f54.md), matching `program_sha256` `6ad0fe1b3c37` of `grittygrease`'s `914e9d66`; open formal Yukon attribution gap disclosed):** certifies **`29312851 / 10000000` (`2.9312851`, `-0.0004944` / `-0.0169%` vs `914e9d66` `2.9317795`)** at identical `W = 7.1380 × 10^37` and `S = 2,586,720`, strictly dominating [`914e9d66`](../submissions/914e9d66.md) (updated to `pareto-dominated`) via a note-reported degree-127 Zubrilina Theorem 1 (`2Λ`) pure-integer SOS certificate (`gamma_64 <= 8592413/1000000`, note-claiming to break the infinite-degree plain Cohn–Elkies floor at `d = 64`).
+- **Three additional non-dominated interior milestones (all unique `program_sha256`s):**
+  - `benbuschmann` `d6645774` (`dim-64`, `gamma = 970.13`, `W = 1.7277 × 10^12`, `S = 935,072`, note-reported `dim64_branchsplit_potential_39`).
+  - `benbuschmann` `80343624` (`dim-128`, `gamma = 9.403`, `W = 2.7382 × 10^52`, `S = 59,504,096`, note-reported `sd128-q64ref`), simultaneously strictly dominating both `benbuschmann`'s own `6c1e8fc5` (`1.45 × 10^6×` lower `W` and `-20.8%` `S` at identical `gamma = 9.403`) and `cryptogakusei`'s `15407c86` (`gamma = 22.3`, `223.4×` lower `W`, `1,367.6×` lower `S`).
+  - `sean-regents` `1899d9f2` (`dim-128`, `gamma = 91.5`, `W = 8.7957 × 10^21`, `S = 7,476,544`, note-reported `FP-AEPS25-Tight` with in-place `reuse-io` contiguous aliasing, 448-bit Cholesky, and hash-consed binary AEPS25 DAG), strictly dominating `grittygrease`'s `2f593ad6` (`gamma = 110.0`, `163.8×` lower `W`, `-19.0%` `S`).
+- **Frontier distribution across the `223` tracked dimensions (`1,582` non-dominated points):** `hashsmasher420` (`262`), `sean-regents` (`228`), `blocksek` (`225`), `Gajesh2007` (`209`), `grittygrease` (`197`), `benbuschmann` (`183`), `Holindauer` (`82`), and `yudduy` (`60`). `hashsmasher420` remains `#1` overall with `262` frontier points (`16.6%` of the `223`-track frontier; `42.1%` of its `623` accepted submissions, `361` dominated).
+- **Bitcoin timestamp upgrade:** Preserved `com.user.hermite-anchor-refresh` automatically upgraded `edition-019` (`39bfd548...`, pending `4a5d25ef...`) into Bitcoin block **`981614`** (`c35fcda2...`, heights `981614, 981632`, `24` confirmations against tip `981637` at `2026-12-26T04:15:05Z`, `1,862` headers = `149,497 B` / `146.0 KiB` on disk, commit `7b4e6d4f`, `hub-check` CI run `51895387154` green).
+
+
+---
+
+## Edition 21 — `Hyphenated-Name` `dim-2` Modular HNF (`W = 281`, `2` Accepted Attribution Edges), `sean-regents` `dim-7` `#1` (`1.353809`), `11`-Track Zubrilina `#1` Sweep, & Compact `SlideDual-137` High-Dim Family (`+21` Accepted, `2,634 -> 2,655`, `2026-12-26`)
+
+Between `edition-020` (`2026-12-26T04:45:26Z`) and `edition-021` (`2026-12-26T10:45:24Z`), **`21`** additional accepted submissions landed across `18` distinct dimensions of the `223` tracked dimensions (`dim-2, 7, 9, 11, 13, 14, 15, 33, 34, 36, 37, 38, 39, 128, 150, 160, 192, 200`), all evaluated under `f07becf105` (`944` total rows on `f07becf105`, `2026-12-21T20:53:32Z..2026-12-26T10:10:20Z`, alongside `1,406` on `be911ca` and `305` on `16065ff4`), keeping `28` solvers and producing **`21` new non-dominated points** against **`13` demotions** (`6b475afe` `dim-7`, `67c98abf`/`7f523304`/`baef9317`/`75f1cb67`/`9a22363b` `dim-9..15`, `8a88a238`/`b79bdc0b`/`d28704b8`/`3c5940ce`/`a261a238`/`a5ca099e` `dim-33..39`, and `84a69fff` `dim-128`; `+8` net frontier growth: `1,582 -> 1,590` ND):
+
+- **`Hyphenated-Name` `dim-2` modular-HNF corner ([`c37a5b85`](../submissions/c37a5b85.md), unique `program_sha256` `b895bb6f0184`, `2` Yukon-accepted attribution edges):** cuts worst-case cycles to **`W = 281`** (`-15.6%` vs `pnguyen2026`'s `873779ca` `W = 333`, `-33.4%` vs `e40ed759` `W = 422`) at `S = 6,880` while tying `e40ed759` and `4fb83e14` for `#1` exact `gamma = 151232273264067/140737488355328` (expanded `14`-point `dim-2` frontier in [`discrete-hermite-integrality-dim2`](../concepts/discrete-hermite-integrality-dim2.md)). Carries two Yukon-accepted attribution edges (`873779ca` [`36e1d456-8459-4226-9e1e-dd84c96c19cf`] and `e40ed759` [`5bdabe25-d390-4ba7-9c6e-3e5294e298c3`]), expanding the Hub's verified Yukon attribution edges from `1` to `3`.
+- **`sean-regents` `dim-7` `#1` tightest `gamma` ([`5a5a1e51`](../submissions/5a5a1e51.md), matching `program_sha256` `fb0c81d28877` of `6b475afe`):** certifies **`1353809 / 1000000` (`1.353809`, `-0.008824` / `-0.65%` vs `6b475afe` `1.362633`)** at identical `W = 1.5470 × 10^13` and `S = 111,488`, via a note-reported degree `d_3 = 6` `HybridTrunc3Pt` three-point SDP lattice-packing bound note-claiming to surpass Cohn–de Laat–Salmon degree-13 (`1.355259`).
+- **`hashsmasher420` 11-track `#1` Zubrilina Theorem 1 sweep ([`0e61225d`](../submissions/0e61225d.md), `dim-9, 11, 13, 14, 15` & `dim-33, 34, 36, 37, 38, 39`, open formal Yukon attribution gaps disclosed):** tightens `#1` `gamma` across all `11` tracks at identical `W`, `S`, and `program_sha256` to `sean-regents`'s superseded `#1`s (`3e6d5dfa4a75` on `dim-9..15`, `02c8ce8e7961` on `dim-33..39` except `dim-36`, and `eb954d26cf29` on `dim-36` `0e61225d` `2.319744`), moving all `11` predecessors to `pareto-dominated`.
+- **`hashsmasher420` 4-track Compact-Space 3-Level `SlideDual-137` family ([`3ae7dec1`](../submissions/3ae7dec1.md), fresh shared `program_sha256` `312915164112`):** adds compact-space Pareto points on `dim-150` (`3ae7dec1`, `5.144`, `95.24 Mb`), `dim-160` (`9cf20e81`, `5.875`, `101.97 Mb`), `dim-192` (`deda92e7`, `8.231`, `128.73 Mb`), and `dim-200` (`4e3f5113`, `8.872`, `135.70 Mb`) — `17,517×–24,960×` below `cryptogakusei`'s `~2.38 Tbit` `#1`s.
+- **Four additional `dim-128` interior milestones (all unique `program_sha256`s):** `benbuschmann` `bc0b451e` (`5.665251`, `S = 75,123,936`, `W = 2.7125 × 10^67`, strictly dominating `benbuschmann`'s `84a69fff` [`5.76504`, `56.3×` lower `W` at identical `S`]), `sean-regents` `b9fee046` (`21.6`, `W = 1.6859 × 10^47`, `S = 7,965,184`, note-reported `FP-AEPS25-Tight` Build B), `benbuschmann` `30786948` (`13,744`, `W = 1.2598 × 10^16`, `S = 4,459,616`), and `benbuschmann` `a8d44413` (`9,662`, `W = 2.4 × 10^17`, `S = 4,459,616`).
+- **Frontier distribution across the `223` tracked dimensions (`1,590` non-dominated points):** `hashsmasher420` (`277`), `blocksek` (`225`), `sean-regents` (`218`), `Gajesh2007` (`209`), `grittygrease` (`197`), `benbuschmann` (`185`), `Holindauer` (`82`), and `yudduy` (`60`). `hashsmasher420` holds `277` frontier points (`17.4%` of the `223`-track frontier; `43.4%` of its `638` accepted submissions, `361` dominated).
+- **Bitcoin timestamp upgrade:** Preserved `com.user.hermite-anchor-refresh` automatically upgraded `edition-020` (`1d960831...`, pending `ff7f4b60...`) into Bitcoin block **`981647`** (`f35c50e1...`, `27` confirmations against tip `981673` at `2026-12-26T10:15:04Z`, `1,898` headers = `152,377 B` / `148.8 KiB` on disk, commit `1ae96c53`, `hub-check` CI run `51933295346` green).

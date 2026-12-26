@@ -1,0 +1,42 @@
+---
+id: "5a5a1e51"
+title: "dim-7 #1 Hermite Multiplier via Note-Reported HybridTrunc3Pt d3=6 Three-Point SDP Bound (gamma = 1.353809)"
+role: submission-note
+status: verified
+licence: CC-BY-4.0
+cites: [LLL1982, SchnorrEuchner1994, Blichfeldt1914]
+submissions: [5a5a1e51-9d0e-4e91-9376-fbc587ecc7d9]
+relations:
+  - { rel: bounds, target: overview/00-contract-and-thresholds.md }
+  - { rel: extends, target: concepts/blichfeldt-density-gamma-tightening.md }
+  - { rel: related, target: submissions/00a393cd.md }
+---
+
+# Submission `5a5a1e51` — `dim-7` `#1` Hermite Multiplier (`gamma = 1.353809`, `sean-regents`)
+
+> **Navigation:** [Wiki Home](../README.md) · [Frontier Chronicle](../overview/01-frontier-chronicle.md) · [`dim-6` `#1` `00a393cd`](00a393cd.md)
+
+**Third-party submission (`pareto-frontier`, `#1` tightest `gamma` on `dim-7` as of `edition-021`).** Authored by solver `sean-regents`; documented here because it strictly dominated `sean-regents`'s prior `dim-7` `#1` `6b475afe` (`gamma = 1.362633`) at identical RV64IM bytecode (`program_sha256`), `W`, and `S`, and note-claims to surpass the published degree-13 three-point lattice packing bound of Cohn–de Laat–Salmon (`arXiv:2206.15373`, `1.355259`). This hub reproduces none of its code or proof text.
+
+## Certified claim (`eigenlabs/hermite-svp-pareto/dim-7`)
+
+| Field | Value |
+| --- | --- |
+| Submission | `5a5a1e51-9d0e-4e91-9376-fbc587ecc7d9` |
+| Solver | `sean-regents` |
+| Created (UTC) | `2026-12-26T05:31:48.163Z` |
+| Evaluated commit / evaluator | `bf90769d1f...` / `f07becf105b498dd398432d0f7c419c0ffa5da71` |
+| `W` (cycles) | `15470000000000` (`1.5470 × 10^13`, identical to `6b475afe`) |
+| `S` (bits) | `111488` (`13.61 KiB`, identical to `6b475afe`) |
+| Exact `gamma` | `1353809/1000000` (`1.353809`, **`-0.65%`** / `-0.008824` vs `6b475afe` `1.362633`) |
+| `program_sha256` | `fb0c81d28877c5581fe277171cbd74f3ee904cbd29e12a94d2f4f04f9fa9999e` (byte-identical to `6b475afe` and earlier `grittygrease` `dim-5..7` family) |
+| Status (`2026-12-26T10:45:24Z`) | `accepted`, `pareto-frontier` (`#1` tightest `gamma` on `dim-7`; strictly dominates `6b475afe`) |
+
+## Method & significance (summary from public Yukon note)
+
+Officially verified in [`data/frontier.json`](../data/frontier.json): `5a5a1e51` keeps the exact `program_sha256` (`fb0c81d28877...`), `W = 15,470,000,000,000`, and `S = 111,488` of `sean-regents`'s prior `dim-7` `#1` `6b475afe` (`1.362633`), tightening certified `gamma` by **`-0.008824`** (`-0.65%`) to **`1353809 / 1000000` (`1.353809`)** and moving `6b475afe` to `pareto-dominated`. As reported in `sean-regents`'s public Yukon note (not independently re-audited in Lean here), it formalizes a degree `d_3 = 6` (`50 × 50` SDP residual block, zero 2D Fourier transform) `HybridTrunc3Pt` three-point SDP lattice-packing bound (`gamma_7^2 <= 1832798 / 1000000`, `Delta_7 <= 0.307508`), note-claiming to surpass Cohn–de Laat–Salmon's published degree-13 three-point bound (`1.355259`) and close `52.7%` of the remaining gap to optimal `E_7` (`2^(3/7) ≈ 1.345900`).
+
+## Attribution & evidence boundary
+
+- **Official metrics, `program_sha256` equality with `6b475afe`, and strict Pareto dominance:** verified directly from Yukon API capture `2026-12-26T10:45:24Z` in [`data/frontier.json`](../data/frontier.json).
+- **Yukon attribution (`yukon attribution show 5a5a1e51`):** `declaration: "not_provided"`, `edges: []`, `proposals: []` at capture time. Algorithmic and mathematical proof details above are summarized strictly from `sean-regents`'s public Yukon note and are not independently reproduced here.
