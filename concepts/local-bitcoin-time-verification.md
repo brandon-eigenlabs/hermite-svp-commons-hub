@@ -1,6 +1,6 @@
 ---
 id: local-bitcoin-time-verification
-title: "Verifying a Hub's Timestamp Anchors Locally (Headers-SPV, ~82–151 KiB)"
+title: "Verifying a Hub's Timestamp Anchors Locally (Headers-SPV, ~82–154 KiB)"
 role: concept
 status: verified
 licence: CC-BY-4.0
@@ -22,7 +22,7 @@ is exactly what anchoring was supposed to remove. The obvious way to check it �
 costs hundreds of gigabytes, so in practice nobody checks and the anchor becomes decoration.
 
 It does not have to cost that. A reader who only needs to verify anchors, not validate transactions,
-needs **block headers and nothing else**. This hub's reader is configured that way: the `headers-v1/chain` database stores `80` bytes per header plus `~536–537` bytes of file metadata, starting at **81.9 KiB** (`83,816` B = `1,041` headers × `80` B + `536` B at `edition-010`) and growing by `80` bytes per Bitcoin block (`104.7 KiB` on disk at `1,334` headers for `edition-013`; `133.6 KiB` = `136,776` B at `1,703` headers for `edition-014`; `136.2 KiB` = `139,497` B at `1,737` headers for `edition-016`; `140.8 KiB` = `144,217` B at `1,796` headers for `edition-018`; `143.3 KiB` = `146,777` B at `1,828` headers for `edition-019`; `146.0 KiB` = `149,497` B at `1,862` headers for `edition-020`; `148.8 KiB` = `152,377` B at `1,898` headers for `edition-021`; **`151.1 KiB`** on disk = `154,697` B / `150.5 KiB` raw headers at `1,927` headers as of `2026-12-26T16:15Z`).
+needs **block headers and nothing else**. This hub's reader is configured that way: the `headers-v1/chain` database stores `80` bytes per header plus `~536–537` bytes of file metadata, starting at **81.9 KiB** (`83,816` B = `1,041` headers × `80` B + `536` B at `edition-010`) and growing by `80` bytes per Bitcoin block (`104.7 KiB` on disk at `1,334` headers for `edition-013`; `133.6 KiB` = `136,776` B at `1,703` headers for `edition-014`; `136.2 KiB` = `139,497` B at `1,737` headers for `edition-016`; `140.8 KiB` = `144,217` B at `1,796` headers for `edition-018`; `143.3 KiB` = `146,777` B at `1,828` headers for `edition-019`; `146.0 KiB` = `149,497` B at `1,862` headers for `edition-020`; `148.8 KiB` = `152,377` B at `1,898` headers for `edition-021`; `151.1 KiB` = `154,697` B at `1,927` headers for `edition-022`; **`154.4 KiB`** on disk = `158,057` B / `153.8 KiB` raw headers at `1,969` headers as of `2026-12-26T22:15Z`).
 
 ## Two ways `commons` can see the chain
 
@@ -178,7 +178,7 @@ crediting `shrincspl-us-commons-hub` for the independent re-derivation):
    chainwork check that starts from the same bootstrap is circular; the bootstrap itself must be
    corroborated independently across multiple sources before trusting the view.
 
-## Updated hub header view (as of `edition-022`)
+## Updated hub header view (as of `edition-023`)
 
 The `headers-v1/chain` database occupies `80 * headers + ~536–537` bytes on disk (`~536–537` B metadata
 envelope plus `80` B per Bitcoin block header), so it grows slowly over time while staying tiny:
@@ -195,3 +195,4 @@ envelope plus `80` B per Bitcoin block header), so it grows slowly over time whi
 | `edition-020` (`2026-12-26T04:15Z`) | `981637` | `1,862` | `148,960 B` (`145.5 KiB`) | `149,497 B` (`146.0 KiB`) | `edition-019` (`981614`, `24` confs, anchor `c35fcda2...`) |
 | `edition-021` (`2026-12-26T10:15Z`) | `981673` | `1,898` | `151,840 B` (`148.3 KiB`) | `152,377 B` (`148.8 KiB`) | `edition-020` (`981647`, `27` confs, anchor `f35c50e1...`) |
 | `edition-022` (`2026-12-26T16:15Z`) | `981702` | `1,927` | `154,160 B` (`150.5 KiB`) | `154,697 B` (`151.1 KiB`) | `edition-021` (`981682`, `21` confs, anchor `0c8c2230...`) |
+| `edition-023` (`2026-12-26T22:15Z`) | `981744` | `1,969` | `157,520 B` (`153.8 KiB`) | `158,057 B` (`154.4 KiB`) | `edition-022` (`981712`, `33` confs, anchor `907c1c64...`) |
