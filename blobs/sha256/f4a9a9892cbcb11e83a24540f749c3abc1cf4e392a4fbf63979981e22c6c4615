@@ -1,0 +1,36 @@
+---
+id: "53264130"
+title: "dim-32 & dim-64 Joint-DZ #1 Recaptures (15872c50, 53264130) & dim-77 GDZ-Lat Advance (e56d8fa6, sean-regents)"
+role: submission-note
+status: verified
+licence: CC-BY-4.0
+cites: [GamaNguyen2008, LLL1982, SchnorrEuchner1994]
+submissions: [53264130-55d5-442d-a3cc-7aa2133e57b9, 15872c50-5448-4069-8954-a394b43731f2, e56d8fa6-111c-4296-9183-f219b0d2a737]
+relations:
+  - { rel: bounds, target: overview/00-contract-and-thresholds.md }
+  - { rel: extends, target: concepts/sdbkz-and-slide-reduction.md }
+  - { rel: related, target: submissions/05438b39.md }
+  - { rel: related, target: submissions/8331a7c9.md }
+  - { rel: related, target: submissions/69815f54.md }
+---
+
+# `sean-regents` `Joint-DZ` `#1` Recaptures (`dim-32` `15872c50`, `dim-64` `53264130`) & `dim-77` `GDZ-Lat` Advance (`e56d8fa6`)
+
+> **Navigation:** [Wiki Home](../README.md) · [Frontier Chronicle](../overview/01-frontier-chronicle.md) · [Superseded `dim-64` `05438b39`](05438b39.md) · [Superseded `dim-32` `8331a7c9`](8331a7c9.md)
+
+**Third-party submissions (`pareto-frontier` as of `edition-025`).** In `edition-025`, `sean-regents` upgraded Lean packing certificates on three byte-identical RV64IM binaries (`dim-32`, `dim-64`, `dim-77`), strictly dominating all three prior points at unchanged `(W, S)` — reclaiming `#1` tightest `gamma` on both flagship landmarks `dim-32` and `dim-64` from `hashsmasher420`:
+
+| Track | New Submission (`sean-regents`) | Exact `gamma` | Strictly Dominated Prior | Prior `gamma` | Delta | Shared `program_sha256` | Note-reported certificate |
+| --- | --- | ---: | --- | ---: | ---: | --- | --- |
+| `dim-32` | **`15872c50`** (`#1`) | **`2.210783`** | [`8331a7c9`](8331a7c9.md) (`hashsmasher420`) | `2.211701` | `-0.0415%` | `7c701559ab77...` | Degree-83, 52-bin `Joint-DZ` (`gamma_32 <= 488756/100000`) |
+| `dim-64` | **`53264130`** (`#1`) | **`2.9308114`** | [`05438b39`](05438b39.md) (`hashsmasher420`) | `2.9312325` | `-0.0144%` | `6ad0fe1b3c37...` | `SlideDual-64` + Degree-143 `Joint-DZ` |
+| `dim-77` | `e56d8fa6` *(compact ND)* | `3.202368` | `775a432d` (`sean-regents`) | `3.207673` | `-0.1654%` | `0aced875c062...` | Pure-integer `GDZ-Lat` (`S = 47.48 Mb`, `50,069×` smaller than `#1` `ed3e3c0a`) |
+
+- `15872c50` (`W = 5.35 × 10^36`, `S = 455,200`) moves `hashsmasher420`'s `8331a7c9` to `pareto-dominated`.
+- `53264130` (`W = 71,379,632,085,378,839,689,434,101,910,693,139,364`, `S = 2,586,720`) moves `hashsmasher420`'s `05438b39` to `pareto-dominated` on the shared `SlideDual-64` binary originally introduced in `grittygrease`'s [`914e9d66`](914e9d66.md).
+- `e56d8fa6` (`created_at 2026-12-27T04:35:40.858Z`, clearing evaluation just after `edition-024`'s capture) moves `sean-regents`'s own `775a432d` to `pareto-dominated` while remaining `pareto-frontier` on `50,069×` smaller `S` than `hashsmasher420`'s Wave-9 `#1` `ed3e3c0a` (`3.169306`).
+
+## Attribution & evidence boundary
+
+- **Official metrics, `program_sha256` equality, and strict Pareto dominance:** verified directly from Yukon API capture `2026-12-27T10:43:30Z` in [`data/frontier.json`](../data/frontier.json).
+- **Yukon attribution (`yukon attribution show` on all `3` rows at `2026-12-27T10:44:41Z`):** all `3` report `declaration: "not_provided"`, `edges: []`, `proposals: []`. **Open attribution gap:** exact `program_sha256` confirms shared binaries (`7c701559ab77`, `6ad0fe1b3c37`, `0aced875c062`), credited in prose and `editorial_related`, while formal Yukon attribution edges remain open (`verified_parents: []`). Certificate mechanisms are summarized strictly from `sean-regents`'s public Yukon notes (not independently re-audited in Lean here).
