@@ -1,0 +1,33 @@
+---
+id: "5800e001"
+title: "dim-54..59 SlideDual-64 #1 Continuation (4 hashsmasher420 Zubrilina + 2 sean-regents GDZ-Lat)"
+role: submission-note
+status: verified
+licence: CC-BY-4.0
+cites: [GamaNguyen2008, LLL1982]
+submissions: [5800e001-a8f8-459a-97f2-93623dfe75d5, e27f9133-30e9-4b11-9868-e5b9df8efbd2, 169c51a6-af7e-4ebe-8f55-e8364e7e7c35, 9bfe189e-ce22-4160-9fd4-661f27e06514, 812c9b8d-6637-4e7e-9f92-113758bbaa29, de8081fe-558e-41cf-8800-b13f824fa0fe]
+relations:
+  - { rel: bounds, target: overview/00-contract-and-thresholds.md }
+  - { rel: extends, target: concepts/sdbkz-and-slide-reduction.md }
+  - { rel: related, target: submissions/9e0c3193.md }
+---
+
+# Submission `5800e001` (`dim-54`) & `dim-54..59` `SlideDual-64` `#1` Continuation
+
+> **Navigation:** [Wiki Home](../README.md) · [Frontier Chronicle](../overview/01-frontier-chronicle.md) · [`dim-40..53` Cohort `9e0c3193`](9e0c3193.md)
+
+Continuing the `edition-022` `dim-40..53` certificate race ([`9e0c3193`](9e0c3193.md)), **`6`** newly accepted submissions across `dim-54..59` — all compiling to the byte-identical Fixed-Point 2-Level `SlideDual-64` RV64IM binary (`program_sha256 = 02c8ce8e7961...`) with identical `W = 579,713,336,855,731,301,973,422,911,131,614,825,246` and identical per-track `S` as the prior `#1`s — strictly dominated every prior `#1` on those six tracks (`99a3d115`, `6fbe3822`, `007cb252`, `82c39d15`, `a57fe907`, `dc656c7d` all moved to `pareto-dominated`):
+
+| Track | New `#1` | Solver | Exact `gamma` | Superseded Prior `#1` (`sean-regents`) | Prior `gamma` | Shared `S` (bits; identical `W` & `S`) | Note-reported certificate |
+| --- | --- | --- | ---: | --- | ---: | ---: | --- |
+| `dim-54` | **`5800e001`** | `hashsmasher420` | `2.732982` | `99a3d115` | `2.746575` | `3,449,120` | `deg-81` Zubrilina Thm 1 SOS |
+| `dim-55` | `e27f9133` | `hashsmasher420` | `2.754570` | `6fbe3822` | `2.768231` | `3,497,312` | `deg-81` Zubrilina Thm 1 SOS |
+| `dim-56` | `169c51a6` | `hashsmasher420` | `2.775057` | `007cb252` | `2.776305` | `3,546,336` | `deg-81` Zubrilina Thm 1 SOS |
+| `dim-57` | `9bfe189e` | `hashsmasher420` | `2.795495` | `82c39d15` | `2.811041` | `3,596,192` | `deg-81` Zubrilina Thm 1 SOS |
+| `dim-58` | `812c9b8d` *(superseded in ed. 024 by `92d2bc9b`, see [`56a524eb`](56a524eb.md))* | `sean-regents` | `2.828454` | `a57fe907` | `2.832204` | `3,646,880` | Global `GDZ-Lat` (`2Λ` dead zone) |
+| `dim-59` | `de8081fe` *(superseded in ed. 024 by `357bf019`, see [`56a524eb`](56a524eb.md))* | `sean-regents` | `2.847869` | `dc656c7d` | `2.851464` | `3,698,400` | Global `GDZ-Lat` (`2Λ` dead zone) |
+
+## Attribution & evidence boundary
+
+- **Official metrics, `program_sha256` equality, and strict Pareto dominance:** verified directly from Yukon API capture `2026-12-26T22:45:55Z` in [`data/frontier.json`](../data/frontier.json).
+- **Yukon attribution (`yukon attribution show` on all `6` rows at `2026-12-26T22:45:55Z`):** all `6` report `declaration: "not_provided"`, `edges: []`, `proposals: []`. **Open attribution gap:** exact `program_sha256` (`02c8ce8e7961`) confirms shared `SlideDual-64` binary reuse across both solvers (credited in prose and `editorial_related`), while formal Yukon attribution edges remain open (`verified_parents: []`). Certificate mechanisms are summarized from public Yukon notes.

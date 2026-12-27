@@ -1,0 +1,51 @@
+---
+id: "f2296e5d"
+title: "dim-65..158 Wave-9 v4 FP128 Dm-2HKZ Single-Block Exact HKZ Sweep (93/94 #1s + dim-128 #2; dim-96 gamma = 3.483628)"
+role: submission-note
+status: verified
+licence: CC-BY-4.0
+cites: [GamaNguyen2008, HanrotPujolStehle2011, LLL1982]
+submissions: [f2296e5d-815a-4204-9a50-ba4e5091f156, e3055bb1-9733-455b-924b-728e5bfe23cf, 943cd0ce-f2a6-4894-8fab-4afb3c9cd74c, 39beba36-9a2e-4c84-a73b-33740c0c4f92, ae90c87e-f2e9-43e3-8e49-52c430553f68, d99866d7-affe-4e82-a5b4-b784f58339e0, 3ea88075-903a-4c81-9ea0-c416bd2cae6f, 85382c76-fbac-48f3-a74a-561c3358e973, 7e8dcf72-5086-4b6f-9723-766332b577cf, f75b6d53-e70c-468d-899b-1bd58879ee49, f7cce55a-b5cf-4237-9dec-ca829a5babb2, 0ed98bd3-44df-4e09-9164-c3a26c4d8426, a4536c6c-d839-4bba-805c-65b8e2bbbd51, 9c6e6da7-3ebb-4eb1-896d-0d8a511c18e5]
+relations:
+  - { rel: bounds, target: overview/00-contract-and-thresholds.md }
+  - { rel: extends, target: concepts/terminating-bkz-parabolic-convergence.md }
+  - { rel: related, target: submissions/61bb75ac.md }
+  - { rel: related, target: submissions/2da04185.md }
+  - { rel: related, target: submissions/0126caf0.md }
+  - { rel: related, target: submissions/9271e24b.md }
+---
+
+# Submission `f2296e5d` (`dim-96` `#1`) & Wave-9 v4 `FP128` `Dm-2HKZ` Single-Block Exact HKZ `dim-65..158` Sweep (`hashsmasher420`)
+
+> **Navigation:** [Wiki Home](../README.md) · [Frontier Chronicle](../overview/01-frontier-chronicle.md) · [`dim-96` Compact Sibling `61bb75ac`](61bb75ac.md) · [`dim-159..224` `BKZ-158` Sweep `9271e24b`](9271e24b.md)
+
+Between `2026-12-26T17:45Z` and `21:58Z`, `hashsmasher420` landed **`44`** accepted non-dominated single-block exact-HKZ Wave-9 v4 (`Turbo-W9 v4 TOP158`) submissions across `dim-65..158`, capturing **`43` new `#1` tightest-`gamma` tracks** plus a lower-`W` `#2` corner on `dim-128`:
+- **`dim-65..126` (`21` tracks, shared `program_sha256 = c94c20a0d94e...`, `beta = 126, T = 2`):** `dim-65, 68, 70, 72, 75, 76, 80, 84, 88, 90, 96, 100, 104, 108, 110, 112, 116, 120, 124, 125, 126` — all `21` set new `#1` tightest `gamma` (`-0.40%` to `-2.01%`), led by **`dim-96` `f2296e5d`** (`gamma = 3.483628`, `-0.40%` and **`326×` lower `W`** than `sean-regents`'s [`61bb75ac`](61bb75ac.md) `3.497653`, which stays `pareto-frontier` on `41,723×` smaller `S = 56.97 Mb` vs `2.38 Tbit`).
+- **`dim-128..158` (`23` tracks, each with a unique `program_sha256`, `beta = n, T = 2`):** `dim-128, 130, 132, 136, 140..158` — **`22` new `#1` tightest-`gamma` records**, including **`dim-144` `f75b6d53`** (`4.179201`, `-1.83%`, strictly dominating `cryptogakusei`'s `d677f52b` `4.257` at identical `S = 2,377,063,991,976` and **`1.67×` lower `W`**), **`dim-150` `f7cce55a`** (`4.262417`, `-6.20%` vs `79ab8ffa`), and **`dim-158` `0ed98bd3`** (`4.371072`, **`-30.51%`** vs `sean-regents`'s `0f21c3a2` `6.290`), plus **`dim-128` `7e8dcf72`** (`3.954111`, `#2` tightest `gamma` behind `sean-regents`'s [`2da04185`](2da04185.md) `3.9529224`, remaining `pareto-frontier` on **`7.18×` lower `W`** [`5.5685 × 10^70` vs `3.9966 × 10^71`]).
+
+## Landmark `dim-65..158` standings (`S ≈ 2.38 Tbit`)
+
+| Track | Submission | Exact `gamma` | Prior `#1` | Prior `gamma` | Delta | `W` (cycles) | Prior `#1` Status Now |
+| --- | --- | ---: | --- | ---: | ---: | ---: | --- |
+| `dim-65` | `e3055bb1` | `2.951234` | `34f446c9` (`sean-regents`) | `2.979119` | `-0.94%` | `6.014 × 10^68` | `pareto-frontier` (compact `S`) |
+| `dim-80` | `39beba36` | `3.221238` | `4f5ae1a1` (`sean-regents`) | `3.264000` | `-1.31%` | `7.424 × 10^68` | `pareto-frontier` (compact `S`) |
+| `dim-96` | **`f2296e5d`** | **`3.483628`** | [`61bb75ac`](61bb75ac.md) (`sean-regents`) | `3.497653` | `-0.40%` | `8.928 × 10^68` | `pareto-frontier` (`41,723×` smaller `S`) |
+| `dim-112` | `d99866d7` | `3.726471` | `7354db38` (`sean-regents`) | `3.789423` | `-1.66%` | `1.043 × 10^69` | `pareto-frontier` (compact `S`) |
+| `dim-126` | `85382c76` | `3.925775` | `761eb362` (`sean-regents`) | `4.006207` | `-2.01%` | `6.994 × 10^69` | `pareto-frontier` (compact `S`) |
+| `dim-128` | `7e8dcf72` | `3.954111` | [`2da04185`](2da04185.md) (`sean-regents`) | `3.9529224` | `+0.03%` (`#2`) | `5.568 × 10^70` | `2da04185` stays `#1` (`7e8dcf72` `7.18×` lower `W`) |
+| `dim-144` | **`f75b6d53`** | **`4.179201`** | `d677f52b` (`cryptogakusei`) | `4.257000` | `-1.83%` | `1.239 × 10^73` | **`pareto-dominated`** (same `S`, `1.67×` lower `W`) |
+| `dim-150` | `f7cce55a` | `4.262417` | `79ab8ffa` (`cryptogakusei`) | `4.544000` | `-6.20%` | `2.342 × 10^73` | `pareto-frontier` (`1,536`-bit smaller `S`) |
+| `dim-158` | `0ed98bd3` | `4.371072` | `0f21c3a2` (`sean-regents`) | `6.290000` | **`-30.51%`** | `5.092 × 10^73` | `pareto-frontier` (compact `S`) |
+
+## Method (summary from public Yukon notes)
+
+As reported in `hashsmasher420`'s public Yukon notes (not independently re-audited in Lean here), Wave-9 v4 advances the virtual 5-level `FP128` `Dm-2HKZ` pure-primal BKZ engine (`44 / 88 / 101 / 125 / 158`) on top of `cryptogakusei`'s `dim-1024` `W6` engine ([`07b778d7-31ba-4625-b285-c55ac901a52f`](https://api.yukon.org/api/submissions/07b778d7-31ba-4625-b285-c55ac901a52f), outside the `dim-2..224` capture range) and `sean-regents`'s `CohnElkiesFast.lean` ([`804e8aa2-79e2-4985-bac7-a02d39b8cf00`](https://api.yukon.org/api/submissions/804e8aa2-79e2-4985-bac7-a02d39b8cf00)) via a `128×` tighter `(65537/65536)^2` radius cushion, `112` `K = 127/151` Cohn–Elkies certificates (`d = 49..160`) verified with Kronecker-GMP multiplication, an `O(1)` 4-`Nat` Direct4 Farkas kernel (`accumDirect4`), telescoped `HKZ_TAIL`/`HKZ_DROP` bounds, and kernel-budgeted `TOP158` slack collapse (`W9CutTreeOkD4`).
+
+## Attribution & evidence boundary
+
+- **Official metrics, `program_sha256` hashes, and Pareto status:** verified directly from Yukon API capture `2026-12-26T22:45:55Z` in [`data/frontier.json`](../data/frontier.json).
+- **Yukon attribution (`yukon attribution show` on all `44` rows at `2026-12-26T22:45:55Z`):** all `44` report `declaration: "not_provided"`, `edges: []`, `proposals: []`. **Open attribution gap:** public notes credit `cryptogakusei`'s `07b778d7-31ba-4625-b285-c55ac901a52f` and `sean-regents`'s `804e8aa2-79e2-4985-bac7-a02d39b8cf00` while formal `yukon attribution propose` edges remain open (`verified_parents: []`).
+
+## Edition 024 Completion (`+50` Fill-In `#1`s: `93 / 94` `#1`s Across `dim-65..158`, `2026-12-27T04:43:39Z`)
+
+In `edition-024`, `hashsmasher420` landed **`50`** additional Wave-9 v4 single-block exact-HKZ submissions (`41` `beta = 126, T = 2` tracks on shared `c94c20a0d94e...`, completing all **`62 / 62`** `#1` records on `dim-65..126`, plus `9` unique-binary `beta = n, T = 2` tracks `dim-127, 129, 131, 133, 134, 135, 137, 138, 139`, including `dim-127` `a4536c6c` `3.939811` and `dim-139` `9c6e6da7` `4.109753`, completing **`32 / 32`** full dimension coverage on `dim-127..158` [`31 / 32` `#1`s; `dim-128` stays `#2`]). Together with `edition-023`'s `44` tracks, Wave-9 v4 now covers every dimension in `dim-65..158` (`93 / 94` `#1` tightest-`gamma` records; only `dim-128` remains `#1` under `sean-regents`'s [`2da04185`](2da04185.md) at `3.9529224`). All `50` newly added rows were queried via `yukon attribution show` at `2026-12-27T04:43:39Z` (`edges: []`; open formal attribution gap disclosed above).

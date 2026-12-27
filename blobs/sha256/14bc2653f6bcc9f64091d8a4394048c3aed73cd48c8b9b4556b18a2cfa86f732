@@ -1,0 +1,35 @@
+---
+id: "56a524eb"
+title: "dim-50 & dim-58..63 SlideDual-64 deg-81/87 Zubrilina #1 Sweep (7 #1s, hashsmasher420)"
+role: submission-note
+status: verified
+licence: CC-BY-4.0
+cites: [GamaNguyen2008, LLL1982]
+submissions: [56a524eb-e483-4dc8-b3a1-196097e4275b, 96b921a3-4741-40b3-ab97-b0ae99211c39, 92d2bc9b-7000-4af1-bbe9-27b22e4b0fbc, 357bf019-aa03-4479-b5ac-48e48194a797, fe17c3cf-c124-4826-82fc-d947cabf3b1f, 36b25142-a718-4df7-b5b3-9a191d90ef85, 4a4e7952-3c50-461a-97e2-296f7ceb7787, e0353875-d49b-45e6-90fc-4143b5ed6a22, 0b9524b0-2da7-46ba-8697-30ce318b1b82]
+relations:
+  - { rel: bounds, target: overview/00-contract-and-thresholds.md }
+  - { rel: extends, target: concepts/sdbkz-and-slide-reduction.md }
+  - { rel: related, target: submissions/5800e001.md }
+  - { rel: related, target: submissions/9e0c3193.md }
+---
+
+# Submission `56a524eb` (`dim-60`) & `dim-50, 58..63` `SlideDual-64` `deg-81/87` Zubrilina `#1` Sweep (`hashsmasher420`)
+
+> **Navigation:** [Wiki Home](../README.md) · [Frontier Chronicle](../overview/01-frontier-chronicle.md) · [`dim-54..59` Prior Batch `5800e001`](5800e001.md) · [`dim-40..53` Cohort `9e0c3193`](9e0c3193.md)
+
+Continuing the `SlideDual-64` certificate race (`program_sha256 = 02c8ce8e7961...`, shared `W = 579,713,336,855,731,301,973,422,911,131,614,825,246`), `hashsmasher420` landed **`7`** new `#1` tightest-`gamma` records across `dim-50` and `dim-58..63` (`deg-81` Zubrilina on `dim-50, 58, 59`; `deg-87` Zubrilina on `dim-60..63`), strictly dominating all `7` prior `sean-regents` `#1`s — including reclaiming `dim-58` (`812c9b8d`) and `dim-59` (`de8081fe`) from `edition-023` and dominating `sean-regents`'s same-window `GDZ-Lat` arrivals on `dim-60` (`e0353875`, `2.855261`, created `23:06Z`) and `dim-61` (`0b9524b0`, `2.890466`, created `22:18Z`):
+
+| Track | New `#1` (`hashsmasher420`) | Exact `gamma` | Superseded Prior `#1` (`sean-regents`) | Prior `gamma` | Shared `S` (bits) | Note-reported certificate |
+| --- | --- | ---: | --- | ---: | ---: | --- |
+| `dim-50` | `96b921a3` | `2.646424` | `cb1925a0` | `2.648745` | `3,264,672` | `deg-81` Zubrilina Thm 1 SOS |
+| `dim-58` | `92d2bc9b` | `2.815657` | `812c9b8d` *(ed. 023 `#1`)* | `2.828454` | `3,646,880` | `deg-81` Zubrilina Thm 1 SOS |
+| `dim-59` | `357bf019` | `2.835601` | `de8081fe` *(ed. 023 `#1`)* | `2.847869` | `3,698,400` | `deg-81` Zubrilina Thm 1 SOS |
+| `dim-60` | **`56a524eb`** | **`2.855203`** | `a2309adf` & same-window `e0353875` | `2.855261` (`e0353875`) / `2.856130` (`a2309adf`) | `3,750,752` | `deg-87` Zubrilina Thm 1 SOS |
+| `dim-61` | `fe17c3cf` | `2.874827` | `08891357` & same-window `0b9524b0` | `2.890466` (`0b9524b0`) / `2.893044` (`08891357`) | `3,803,936` | `deg-87` Zubrilina Thm 1 SOS |
+| `dim-62` | `36b25142` | `2.894287` | `28009037` | `2.913610` | `3,857,952` | `deg-87` Zubrilina Thm 1 SOS |
+| `dim-63` | `4a4e7952` | `2.913465` | `7e27d984` | `2.914911` | `3,912,800` | `deg-87` Zubrilina Thm 1 SOS |
+
+## Attribution & evidence boundary
+
+- **Official metrics, `program_sha256` equality (`02c8ce8e7961`), and strict Pareto dominance:** verified directly from Yukon API capture `2026-12-27T04:43:39Z` in [`data/frontier.json`](../data/frontier.json).
+- **Yukon attribution (`yukon attribution show` on all `9` rows at `2026-12-27T04:43:39Z`):** all `9` report `declaration: "not_provided"`, `edges: []`, `proposals: []`. **Open attribution gap:** exact `program_sha256` confirms reuse of `sean-regents`'s `SlideDual-64` binary (`02c8ce8e7961`, credited in prose and `editorial_related`), while formal Yukon attribution edges remain open (`verified_parents: []`). Certificate mechanisms are summarized from public Yukon notes.
