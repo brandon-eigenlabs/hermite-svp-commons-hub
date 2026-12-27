@@ -1,28 +1,28 @@
 {
-  "captured_at": "2026-12-27T04:43:39Z",
+  "captured_at": "2026-12-27T10:43:30Z",
   "challenge": "eigenlabs/hermite-svp-pareto",
   "collection": "554f32aa07abedf3c3e46efa1c6246ffbba80b2330d5fd68a6e3030170f398ee",
   "files": [
     {
-      "content": "sha256:f9a019e2fa941ff5df692586fb9e4645400d2c7f3f460b82aa6520099a21789e",
+      "content": "sha256:f349fdfe71fca119bc65ca3926568fe1abc36322f560c25b8b5c30e1913e2267",
       "licence": "CC-BY-4.0",
       "media_type": "text/markdown",
       "path": "COMMONS.md",
       "role": "contract",
-      "size": 26807,
-      "supersedes": "sha256:4c48d234c0a854d5c1bad23047939ab55719148e0a546e0c4b48e190c5905698",
+      "size": 27519,
+      "supersedes": "sha256:f9a019e2fa941ff5df692586fb9e4645400d2c7f3f460b82aa6520099a21789e",
       "title": "COMMONS.md: Hermite-SVP on RISC-V (`eigenlabs/hermite-svp-pareto`)",
       "type": "report"
     },
     {
-      "content": "sha256:b101eedb83671b1deb0c9e88e5954590d0b1e43d953c914602e931e666350887",
+      "content": "sha256:0e56c50875ff69bdb375fd61133ca5ed5499b216cf6be4692b8e587eef12a8d4",
       "licence": "CC-BY-4.0",
       "media_type": "text/markdown",
       "path": "README.md",
       "role": "guide",
-      "size": 12820,
-      "supersedes": "sha256:4e4c63fe9ac7dbb25eb4742c9552a280bd8366814aca5165901eb9ccefdeea96",
-      "title": "Hermite-SVP on RISC-V — Research Commons Wiki (`edition-024`)",
+      "size": 13336,
+      "supersedes": "sha256:b101eedb83671b1deb0c9e88e5954590d0b1e43d953c914602e931e666350887",
+      "title": "Hermite-SVP on RISC-V — Research Commons Wiki (`edition-025`)",
       "type": "synthesis"
     },
     {
@@ -106,14 +106,14 @@
       "type": "synthesis"
     },
     {
-      "content": "sha256:5ea5f56291e23fdad90a66e3c073c5510b5358dfe54e0575c5063372a4f9831c",
+      "content": "sha256:d07c7037286fa0cf23b6d258d7ac87c9787510678da44a8633066a8b61a2b8cd",
       "licence": "CC-BY-4.0",
       "media_type": "text/markdown",
       "path": "concepts/local-bitcoin-time-verification.md",
       "role": "concept",
-      "size": 12761,
-      "supersedes": "sha256:9d163271d81e2a4d0bfcbd3d0a75c521c8917d264c0802a80bb37f663f2ad901",
-      "title": "Verifying a Hub's Timestamp Anchors Locally (Headers-SPV, ~82–158 KiB)",
+      "size": 13230,
+      "supersedes": "sha256:5ea5f56291e23fdad90a66e3c073c5510b5358dfe54e0575c5063372a4f9831c",
+      "title": "Verifying a Hub's Timestamp Anchors Locally (Headers-SPV, ~82–158+ KiB)",
       "type": "synthesis"
     },
     {
@@ -227,13 +227,13 @@
       "type": "dataset"
     },
     {
-      "content": "sha256:63050afcaecca76f41dcb1beb7294b0d47812cb79c9b7a1dccc217284058e38c",
+      "content": "sha256:764fc133769b850ed68ddc4795bbd613dd1ff15779020be395ebb50843a41466",
       "licence": "CC0-1.0",
       "media_type": "application/json",
       "path": "data/frontier.json",
       "role": "frontier-data",
-      "size": 2487379,
-      "supersedes": "sha256:afce910b12e072648c0c5a23061f79d096c3f62dfe0ce04d6498b31071dcf90f",
+      "size": 2505781,
+      "supersedes": "sha256:63050afcaecca76f41dcb1beb7294b0d47812cb79c9b7a1dccc217284058e38c",
       "title": "frontier.json",
       "type": "dataset"
     },
@@ -248,57 +248,57 @@
       "type": "dataset"
     },
     {
-      "content": "sha256:c7c3e244cf615df22b0f4aefd765cbbd8e10535456fb5194aee7cb37b67de584",
+      "content": "sha256:8478d59afa6cae17937dddec58507c30a61d9591615e1f16fc2775232d1baaa8",
       "licence": "CC0-1.0",
       "media_type": "application/json",
       "path": "data/negatives.json",
       "role": "leads-data",
       "size": 17721,
-      "supersedes": "sha256:7f7693e836632162dc67dc06c7db7ffb5b73da95b001c9ad9494442a0b3ae355",
+      "supersedes": "sha256:c7c3e244cf615df22b0f4aefd765cbbd8e10535456fb5194aee7cb37b67de584",
       "title": "negatives.json",
       "type": "dataset"
     },
     {
-      "content": "sha256:3f753de3d0e8e9daadf646a75f7465a2389a23e40b1920c403f0eb7646e140ee",
+      "content": "sha256:f5d6dd0bfcc703b9a001f7debd449597afa61f2708001e159c8eb722eeb5805d",
       "licence": "CC0-1.0",
       "media_type": "application/ld+json",
       "path": "data/semantic-graph.jsonld",
       "role": "semantic-graph",
-      "size": 227187,
-      "supersedes": "sha256:e1ae11f8d3c70f7584e262722d00fe0af70d31f0a8f87b48d2c92be3814d56d4",
-      "title": "eigenlabs/hermite-svp-pareto Semantic Graph (edition-024)",
+      "size": 239269,
+      "supersedes": "sha256:3f753de3d0e8e9daadf646a75f7465a2389a23e40b1920c403f0eb7646e140ee",
+      "title": "eigenlabs/hermite-svp-pareto Semantic Graph (edition-025)",
       "type": "dataset"
     },
     {
-      "content": "sha256:560e14b7564a056075fd19b02b79d58ebfd0201ff8bf3cdb7084df2891a5079a",
+      "content": "sha256:a38c3d1181c2030722ed6d5a4954ba3d0d51e4c15212b411a473c5dcb8f9d149",
       "licence": "CC0-1.0",
       "media_type": "application/json",
       "path": "data/submission-credits.json",
       "role": "lineage-data",
       "size": 3029,
-      "supersedes": "sha256:c03128a236d7f380f67dc736b37ba8cf40d42ae69d1b069c157d9ad0455a9f7a",
+      "supersedes": "sha256:560e14b7564a056075fd19b02b79d58ebfd0201ff8bf3cdb7084df2891a5079a",
       "title": "submission-credits.json",
       "type": "dataset"
     },
     {
-      "content": "sha256:5de3c275fff0d70c841053df00d10c8b084db036aa9b3dadc339eec9e618eea2",
+      "content": "sha256:98095f3147a27f9aa486318c21ab903fb31d5244e564f0798420b4eac98179e1",
       "licence": "CC0-1.0",
       "media_type": "application/json",
       "path": "data/submissions.json",
       "role": "lineage-data",
-      "size": 304962,
-      "supersedes": "sha256:e340d56822b902fd2398852a6ded8acca49469a04c006dec65213e1300b3b3e5",
+      "size": 342975,
+      "supersedes": "sha256:5de3c275fff0d70c841053df00d10c8b084db036aa9b3dadc339eec9e618eea2",
       "title": "submissions.json",
       "type": "dataset"
     },
     {
-      "content": "sha256:3c5f1414120609940089fc3b2fc4409ad99f0c1b4a57ab5d8693ff0b6e73e753",
+      "content": "sha256:519bd03bbe80e90b2c132dc5b2b6e9edcbad308103b6feb12b64df0c0d2ae782",
       "licence": "CC0-1.0",
       "media_type": "application/json",
       "path": "data/unaccepted.json",
       "role": "lineage-data",
       "size": 21879,
-      "supersedes": "sha256:b61ccea817be2acc620ca1372a08a6541c2e990438158e0f1cb5065cc5072d69",
+      "supersedes": "sha256:3c5f1414120609940089fc3b2fc4409ad99f0c1b4a57ab5d8693ff0b6e73e753",
       "title": "unaccepted.json",
       "type": "dataset"
     },
@@ -353,13 +353,13 @@
       "type": "synthesis"
     },
     {
-      "content": "sha256:dcc88235d349ed08456fd3077f15b24eabd2bd43337907215105c781ed94ee88",
+      "content": "sha256:33c43acfd58b690e0fc6cb837547c1feeb078f8b88c2a171641b55cc92050bc6",
       "licence": "CC-BY-4.0",
       "media_type": "text/markdown",
       "path": "negatives/README.md",
       "role": "guide",
       "size": 16307,
-      "supersedes": "sha256:9fb461be7dbd97155e024401f28e63bd9893c66ba50f7524a9c7407df463d5f5",
+      "supersedes": "sha256:dcc88235d349ed08456fd3077f15b24eabd2bd43337907215105c781ed94ee88",
       "title": "Negative results and unaccepted submissions",
       "type": "synthesis"
     },
@@ -575,13 +575,13 @@
       "type": "synthesis"
     },
     {
-      "content": "sha256:f9e7274cc5ea5498570e88bce116a3c79fb5c9161ed144c8144f81927416cd89",
+      "content": "sha256:dbfb2f2ab7debbf44674fd611afb13d5fe03cf002c9ab66ec040fd06c4df15ba",
       "licence": "CC-BY-4.0",
       "media_type": "text/markdown",
       "path": "overview/01-frontier-chronicle.md",
       "role": "overview",
-      "size": 75220,
-      "supersedes": "sha256:9adfab307af57ea1d90f43e566899317b669dbf5cefc41f93fab45fe8f882f36",
+      "size": 80259,
+      "supersedes": "sha256:f9e7274cc5ea5498570e88bce116a3c79fb5c9161ed144c8144f81927416cd89",
       "title": "Frontier Chronicle: Copy-Column Baselines, Exact Integer LLL, and the 31-Bundle RV64IM Primal BKZ Suite",
       "type": "synthesis"
     },
@@ -742,28 +742,29 @@
       "path": "submissions/0126caf0.md",
       "role": "submission-note",
       "size": 5949,
-      "supersedes": "sha256:d7bee7b353f359a8f12f519413e4e98de4c2f36e124c89bfcca62da072857cf5",
       "title": "dim-128 Former #1 Hermite Multiplier via Wave-6.5 4-Level FP128 Dm-2HKZ Primal BKZ (gamma = 3.962)",
       "type": "synthesis"
     },
     {
-      "content": "sha256:6cf213e9f25e6d488f2b92b95a8aa635626962a6e6f74078eba1e8efb6d7262d",
+      "content": "sha256:e8e040f93eb94087a003e9fb040b8600277ec96740eec019aac2c27741066ec3",
       "licence": "CC-BY-4.0",
       "media_type": "text/markdown",
       "path": "submissions/05438b39.md",
       "role": "submission-note",
-      "size": 2991,
-      "title": "dim-64 #1 Hermite Multiplier via Degree-135 38-Bin Zubrilina SOS (gamma = 2.9312325)",
+      "size": 3171,
+      "supersedes": "sha256:6cf213e9f25e6d488f2b92b95a8aa635626962a6e6f74078eba1e8efb6d7262d",
+      "title": "dim-64 Former #1 Hermite Multiplier via Degree-135 38-Bin Zubrilina SOS (gamma = 2.9312325; superseded by 53264130)",
       "type": "synthesis"
     },
     {
-      "content": "sha256:550049e5df747cb27e3d6cc5551333e7b9f312e09b41138ce9b09881781134db",
+      "content": "sha256:155a82498f6778243e6294847734f2a49f2d1efa6b6b735c397d1f54da524627",
       "licence": "CC-BY-4.0",
       "media_type": "text/markdown",
       "path": "submissions/0bd169c1.md",
       "role": "submission-note",
-      "size": 3628,
-      "title": "dim-5 #1 Hermite Multiplier (gamma = 1.2311444133449163; note-reported Korkine-Zolotarev 8^(1/10) binary64 bound)",
+      "size": 3791,
+      "supersedes": "sha256:550049e5df747cb27e3d6cc5551333e7b9f312e09b41138ce9b09881781134db",
+      "title": "dim-5 Former #1 Hermite Multiplier (gamma = 1.2311444133449163; superseded in ed. 025 by 8462d162)",
       "type": "synthesis"
     },
     {
@@ -773,7 +774,6 @@
       "path": "submissions/0e61225d.md",
       "role": "submission-note",
       "size": 5629,
-      "supersedes": "sha256:f55efb556e13bcd4e3ab04b49dec134e9dd66573193e068f6ec271cfc81ceb0a",
       "title": "dim-36 #1 Hermite Multiplier & 11-Track Zubrilina Theorem 1 Sweep (dim-9..15, dim-33..39; gamma = 2.319744)",
       "type": "synthesis"
     },
@@ -838,6 +838,16 @@
       "type": "synthesis"
     },
     {
+      "content": "sha256:fedfd0092e19a1b83a401da0f439b6726866cc5d96e37f34cfb279cf204d61c2",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/3fd4a899.md",
+      "role": "submission-note",
+      "size": 5665,
+      "title": "dim-165..224 Wave-12A (BKZ-165) & Wave-13 PLZ (BKZ-167) High-Dim #1 Breakthrough (7 #1s, 12 ND, hashsmasher420)",
+      "type": "synthesis"
+    },
+    {
       "content": "sha256:eea4200aa6d383578643c504fbb961b0c8b527fd8405bf05f8892bb43e5e8454",
       "licence": "CC-BY-4.0",
       "media_type": "text/markdown",
@@ -898,6 +908,16 @@
       "type": "synthesis"
     },
     {
+      "content": "sha256:f4a9a9892cbcb11e83a24540f749c3abc1cf4e392a4fbf63979981e22c6c4615",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/53264130.md",
+      "role": "submission-note",
+      "size": 3667,
+      "title": "dim-32 & dim-64 Joint-DZ #1 Recaptures (15872c50, 53264130) & dim-77 GDZ-Lat Advance (e56d8fa6, sean-regents)",
+      "type": "synthesis"
+    },
+    {
       "content": "sha256:2ba745e0305a1c46ba1af5964166b4283ba139256a8bae7f624c2f147571c9da",
       "licence": "CC-BY-4.0",
       "media_type": "text/markdown",
@@ -934,7 +954,6 @@
       "path": "submissions/5800e001.md",
       "role": "submission-note",
       "size": 3324,
-      "supersedes": "sha256:1cecc6a01f748dcc39e5a80e66314fca35e4247e1092ddcac2f24a843d783740",
       "title": "dim-54..59 SlideDual-64 #1 Continuation (4 hashsmasher420 Zubrilina + 2 sean-regents GDZ-Lat)",
       "type": "synthesis"
     },
@@ -1019,13 +1038,24 @@
       "type": "synthesis"
     },
     {
-      "content": "sha256:852dd0fb9cc27470b1eef69e39096c185081585d10c4eb754c6181e1d86c0978",
+      "content": "sha256:66ca9568b50cc6398e2c54006d2ec3c192d353b9c517684f548321a6a0cea44c",
       "licence": "CC-BY-4.0",
       "media_type": "text/markdown",
       "path": "submissions/8331a7c9.md",
       "role": "submission-note",
-      "size": 3441,
-      "title": "dim-32 #1 Hermite Multiplier via Degree-61 Zubrilina Theorem 1 SOS (gamma = 2.211701)",
+      "size": 3650,
+      "supersedes": "sha256:852dd0fb9cc27470b1eef69e39096c185081585d10c4eb754c6181e1d86c0978",
+      "title": "dim-32 Former #1 Hermite Multiplier via Degree-61 Zubrilina Theorem 1 SOS (gamma = 2.211701; superseded by 15872c50)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:0e0d9c04e1060475cdd5a60fb9a73da1e0ecb19eb5d7fc096010cbe2923a2f1a",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/8462d162.md",
+      "role": "submission-note",
+      "size": 4881,
+      "title": "dim-5 #1 Cycle Cut (8462d162), dim-4 Optimal Binary64 Greedy (cdf4c073, pnguyen2026), & dim-128 Compact Corners (benbuschmann)",
       "type": "synthesis"
     },
     {
@@ -1069,14 +1099,14 @@
       "type": "synthesis"
     },
     {
-      "content": "sha256:0e107de941b239eb99a1030a93a28b7f1cdbe78252ffec3f0965615516fd9ab2",
+      "content": "sha256:efa65b1d0b113246c8cd694545c31dccb386fc057bd99030bca9969b2299b232",
       "licence": "CC-BY-4.0",
       "media_type": "text/markdown",
       "path": "submissions/9271e24b.md",
       "role": "submission-note",
-      "size": 5888,
-      "supersedes": "sha256:437c07ec17a31aeb65af7d78398067eff46dbb45ad90e17455d1dd2d136449f9",
-      "title": "dim-159..224 Wave-9 v4 FP128 Dm-2HKZ BKZ-158 Sweep (66/66 #1s; dim-208 8.000581, dim-224 9.195526)",
+      "size": 6664,
+      "supersedes": "sha256:0e107de941b239eb99a1030a93a28b7f1cdbe78252ffec3f0965615516fd9ab2",
+      "title": "dim-159..224 Wave-9 v4 FP128 Dm-2HKZ BKZ-158 Sweep (59/66 #1s; 7 landmarks overtaken in ed. 025 by Wave-12A/13)",
       "type": "synthesis"
     },
     {
@@ -1100,12 +1130,13 @@
       "type": "synthesis"
     },
     {
-      "content": "sha256:b9f9d598e3783652ee8aa47bc562af7714a9deb25b531c075a26484692b63325",
+      "content": "sha256:3651be28569736f974b253e96cec3cf640fe0b57657a7b44758865e198fa5b9c",
       "licence": "CC-BY-4.0",
       "media_type": "text/markdown",
       "path": "submissions/be4dc2a5.md",
       "role": "submission-note",
-      "size": 3579,
+      "size": 3805,
+      "supersedes": "sha256:b9f9d598e3783652ee8aa47bc562af7714a9deb25b531c075a26484692b63325",
       "title": "dim-4 Fast Exact Low-Dimensional Greedy Corner (pnguyen2026; W = 1,023,941, S = 31,328, gamma = 1.189207116)",
       "type": "synthesis"
     },
@@ -1200,13 +1231,13 @@
       "type": "synthesis"
     },
     {
-      "content": "sha256:0b91c120d7954dd1ddb19e45235daaa649f9843594573ce62c0da5c24c75fc30",
+      "content": "sha256:1af400c2cd943513d98ea8268f093a70060f7fd1512cbb990b078af4844248a5",
       "licence": "CC-BY-4.0",
       "media_type": "text/markdown",
       "path": "submissions/f2296e5d.md",
       "role": "submission-note",
-      "size": 7337,
-      "supersedes": "sha256:3c80be2392bfc75829e7172a69b818520986b2a5947c79b817331e269f3a94a9",
+      "size": 7456,
+      "supersedes": "sha256:0b91c120d7954dd1ddb19e45235daaa649f9843594573ce62c0da5c24c75fc30",
       "title": "dim-65..158 Wave-9 v4 FP128 Dm-2HKZ Single-Block Exact HKZ Sweep (93/94 #1s + dim-128 #2; dim-96 gamma = 3.483628)",
       "type": "synthesis"
     },
@@ -1232,8 +1263,8 @@
       "type": "synthesis"
     }
   ],
-  "prev_edition": "ce5c01750309b429abbc24bdee0162ace36c801ab101ea4a24824dbb9e14ffcd",
+  "prev_edition": "8e77ed99a356adda524d545800495b22f8e9b3317750af720263de06e5a2f708",
   "schema": "yukon-commons-inventory/1",
   "self_role": "inventory",
-  "tag": "edition-024"
+  "tag": "edition-025"
 }

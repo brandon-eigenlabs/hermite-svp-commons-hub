@@ -16,7 +16,7 @@ relations:
 
 > **Navigation:** [Wiki Home](../README.md) · [Frontier Chronicle](../overview/01-frontier-chronicle.md) · [`dim-4` `#1` `2e4e02b5`](2e4e02b5.md)
 
-**Third-party submission (`pareto-frontier` on `dim-4` as of `edition-023`).** Authored by solver `pnguyen2026`; documented here because this fresh RV64IM binary (`program_sha256 = 93f04fde82e1...`) strictly dominated `grittygrease`'s longstanding `dim-4` corner `af130824` on all three objectives simultaneously while approaching exact `2^(1/4)` within `10^-9` at `1.63 × 10^6×` fewer cycles than `#1` [`2e4e02b5`](2e4e02b5.md). This hub reproduces none of its code or proof text.
+**Third-party submission (former `pareto-frontier` corner on `dim-4` in `edition-023`–`024`; moved to `pareto-dominated` in `edition-025` by `pnguyen2026`'s own [`cdf4c073`](8462d162.md) / `8de1784d`).** Authored by solver `pnguyen2026`; documented here because this fresh RV64IM binary (`program_sha256 = 93f04fde82e1...`) strictly dominated `grittygrease`'s longstanding `dim-4` corner `af130824` on all three objectives simultaneously while approaching exact `2^(1/4)` within `10^-9` at `1.63 × 10^6×` fewer cycles than `#1` [`2e4e02b5`](2e4e02b5.md). This hub reproduces none of its code or proof text.
 
 ## Certified claim (`eigenlabs/hermite-svp-pareto/dim-4`)
 
@@ -30,7 +30,7 @@ relations:
 | `S` (bits) | `31328` (`3.82 KiB`; `-4,512` bits vs `af130824` `35,840`; **`3.20×`** lower than `2e4e02b5` `100,352`) |
 | Exact `gamma` | `1189207116/1000000000` (`1.189207116`; strictly tighter than `af130824` `1.189208`; `+9.97 × 10^-10` above `2e4e02b5`) |
 | `program_sha256` | `93f04fde82e19347b9fb28267c952b9f50cd35037747c1b2f215780e8aa64c0f` (unique) |
-| Status (`2026-12-26T22:45:55Z`) | `accepted`, `pareto-frontier` (strictly dominates `af130824` on all three objectives; `#2` tightest `gamma` on `dim-4`) |
+| Status (`2026-12-27T10:43:30Z`) | `accepted`, `pareto-dominated` (strictly dominated in `edition-025` by `pnguyen2026`'s own [`cdf4c073`](8462d162.md) / `8de1784d` at `W = 912,761` [`-10.86%`], `S = 31,328`, `gamma = 2677856359996299/2251799813685248`) |
 
 ## Method & significance (summary from public Yukon note)
 

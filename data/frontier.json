@@ -6,7 +6,7 @@
  "evaluator_commit": "f07becf105b498dd398432d0f7c419c0ffa5da71",
  "toolchain": "leanprover/lean4:v4.36.0",
  "mode": "pareto",
- "captured_at": "2026-12-27T04:43:39Z",
+ "captured_at": "2026-12-27T10:43:30Z",
  "licence": "CC0-1.0",
  "tracks": [
   {
@@ -3950,7 +3950,7 @@
    "benchmark_id": "4498ae03-8b3b-42ff-8c5c-f4d52f6ea611",
    "track": "dim-4",
    "status": "accepted",
-   "promotion_status": "pareto-frontier",
+   "promotion_status": "pareto-dominated",
    "created_at": "2026-12-26T18:23:57.264Z",
    "evaluated_commit": "73c6e46799adda608f312b8d6b1ff36b6605d2d6",
    "evaluation_source_ref": "f07becf105b498dd398432d0f7c419c0ffa5da71",
@@ -3967,6 +3967,78 @@
    "artifact_hashes": {
     "program_sha256": "93f04fde82e19347b9fb28267c952b9f50cd35037747c1b2f215780e8aa64c0f",
     "source_sha256": "d470279d673460c5426d7855fb1d6dca46fe318e5f486c2535ec27a0efdc6351"
+   }
+  },
+  {
+   "submission_id": "e9f1ce7d-2aef-4cf6-9a10-95413447b4c4",
+   "benchmark_id": "4498ae03-8b3b-42ff-8c5c-f4d52f6ea611",
+   "track": "dim-4",
+   "status": "accepted",
+   "promotion_status": "pareto-dominated",
+   "created_at": "2026-12-27T07:06:29.313Z",
+   "evaluated_commit": "c7404207a8aede69e54d8311ce490e04c77041b4",
+   "evaluation_source_ref": "f07becf105b498dd398432d0f7c419c0ffa5da71",
+   "solver": "pnguyen2026",
+   "metrics_exact": {
+    "W_exact": "912761",
+    "S_exact": "31328",
+    "gamma_exact": "1189207116/1000000000",
+    "n": 4
+   },
+   "metrics_float64": {
+    "gamma": 1.189207116
+   },
+   "artifact_hashes": {
+    "program_sha256": "8333b8c3b16492b13ff624218df01c596c81766bad3fdd1792d543d33abeecaf",
+    "source_sha256": "1523dc41612d08e6e765b718f9ae6d65899e9dc9a7eb7163fba3c4195b894e78"
+   }
+  },
+  {
+   "submission_id": "cdf4c073-1075-4d72-a08a-489e8a2104cb",
+   "benchmark_id": "4498ae03-8b3b-42ff-8c5c-f4d52f6ea611",
+   "track": "dim-4",
+   "status": "accepted",
+   "promotion_status": "pareto-frontier",
+   "created_at": "2026-12-27T07:28:36.308Z",
+   "evaluated_commit": "61a950561b2bad9de5d7e02a1629a55b64e18e2a",
+   "evaluation_source_ref": "f07becf105b498dd398432d0f7c419c0ffa5da71",
+   "solver": "pnguyen2026",
+   "metrics_exact": {
+    "W_exact": "912761",
+    "S_exact": "31328",
+    "gamma_exact": "2677856359996299/2251799813685248",
+    "n": 4
+   },
+   "metrics_float64": {
+    "gamma": 1.1892071150027212
+   },
+   "artifact_hashes": {
+    "program_sha256": "8333b8c3b16492b13ff624218df01c596c81766bad3fdd1792d543d33abeecaf",
+    "source_sha256": "f772783f209523da29805a55e27e2d7151eeee47566ce3c7365cebed726258df"
+   }
+  },
+  {
+   "submission_id": "8de1784d-a9b5-42ae-a6ec-6623f8f85c6e",
+   "benchmark_id": "4498ae03-8b3b-42ff-8c5c-f4d52f6ea611",
+   "track": "dim-4",
+   "status": "accepted",
+   "promotion_status": "pareto-frontier",
+   "created_at": "2026-12-27T10:13:35.845Z",
+   "evaluated_commit": "cde4e1b5ad32d8641cdd7caa52af1c5bb918c0d5",
+   "evaluation_source_ref": "f07becf105b498dd398432d0f7c419c0ffa5da71",
+   "solver": "pnguyen2026",
+   "metrics_exact": {
+    "W_exact": "912761",
+    "S_exact": "31328",
+    "gamma_exact": "2677856359996299/2251799813685248",
+    "n": 4
+   },
+   "metrics_float64": {
+    "gamma": 1.1892071150027212
+   },
+   "artifact_hashes": {
+    "program_sha256": "8333b8c3b16492b13ff624218df01c596c81766bad3fdd1792d543d33abeecaf",
+    "source_sha256": "f772783f209523da29805a55e27e2d7151eeee47566ce3c7365cebed726258df"
    }
   },
   {
@@ -4382,7 +4454,7 @@
    "benchmark_id": "40efbaf9-1bfc-4cd8-8e0f-dfba0dddb335",
    "track": "dim-5",
    "status": "accepted",
-   "promotion_status": "pareto-frontier",
+   "promotion_status": "pareto-dominated",
    "created_at": "2026-12-25T20:05:54.324Z",
    "evaluated_commit": "f26ed3d47a89746182b30c40db75ca13c1faa91e",
    "evaluation_source_ref": "f07becf105b498dd398432d0f7c419c0ffa5da71",
@@ -4399,6 +4471,30 @@
    "artifact_hashes": {
     "program_sha256": "fb0c81d28877c5581fe277171cbd74f3ee904cbd29e12a94d2f4f04f9fa9999e",
     "source_sha256": "e6c416e7838ac34e630c8134226d9600b37b4632f2fe6daed9beddc9d3ba0479"
+   }
+  },
+  {
+   "submission_id": "8462d162-c843-4127-b993-9bf8d531760c",
+   "benchmark_id": "40efbaf9-1bfc-4cd8-8e0f-dfba0dddb335",
+   "track": "dim-5",
+   "status": "accepted",
+   "promotion_status": "pareto-frontier",
+   "created_at": "2026-12-27T10:14:01.802Z",
+   "evaluated_commit": "5bfb20421a7edf8c46dc1272fe12f79bc5396fd2",
+   "evaluation_source_ref": "f07becf105b498dd398432d0f7c419c0ffa5da71",
+   "solver": "pnguyen2026",
+   "metrics_exact": {
+    "W_exact": "1420670877345",
+    "S_exact": "100992",
+    "gamma_exact": "12311444133449163/10000000000000000",
+    "n": 5
+   },
+   "metrics_float64": {
+    "gamma": 1.2311444133449163
+   },
+   "artifact_hashes": {
+    "program_sha256": "fb0c81d28877c5581fe277171cbd74f3ee904cbd29e12a94d2f4f04f9fa9999e",
+    "source_sha256": "04c464d4f2958b6c350acdc010fe1123846ef26bc66163206a6f21efbd923118"
    }
   },
   {
@@ -14918,7 +15014,7 @@
    "benchmark_id": "8769ad0c-fb24-4f50-a862-7e25634c3bb4",
    "track": "dim-32",
    "status": "accepted",
-   "promotion_status": "pareto-frontier",
+   "promotion_status": "pareto-dominated",
    "created_at": "2026-12-25T12:35:35.295Z",
    "evaluated_commit": "f859441e73e610b14d5ae2ce56f0b955f74ce2cd",
    "evaluation_source_ref": "f07becf105b498dd398432d0f7c419c0ffa5da71",
@@ -14935,6 +15031,30 @@
    "artifact_hashes": {
     "program_sha256": "7c701559ab77388cba7a84c10fbfdf77c524c41c79790175109dc5c50f9a330f",
     "source_sha256": "1ed30c970e56be5ad2922a95207689516086d3d31b503c0250c9b1571b3e9c55"
+   }
+  },
+  {
+   "submission_id": "15872c50-5448-4069-8954-a394b43731f2",
+   "benchmark_id": "8769ad0c-fb24-4f50-a862-7e25634c3bb4",
+   "track": "dim-32",
+   "status": "accepted",
+   "promotion_status": "pareto-frontier",
+   "created_at": "2026-12-27T07:22:01.629Z",
+   "evaluated_commit": "b56cd51be247bb66298215b47fcf956d7a2f106d",
+   "evaluation_source_ref": "f07becf105b498dd398432d0f7c419c0ffa5da71",
+   "solver": "sean-regents",
+   "metrics_exact": {
+    "W_exact": "5350000000000000000000000000000000000",
+    "S_exact": "455200",
+    "gamma_exact": "2210783/1000000",
+    "n": 32
+   },
+   "metrics_float64": {
+    "gamma": 2.210783
+   },
+   "artifact_hashes": {
+    "program_sha256": "7c701559ab77388cba7a84c10fbfdf77c524c41c79790175109dc5c50f9a330f",
+    "source_sha256": "d3ccf5fc98cceaf4453096e80d48381acee1dc051985953ffdaa63035f8db973"
    }
   },
   {
@@ -25190,7 +25310,7 @@
    "benchmark_id": "8ae526ba-dbe0-4be6-b18f-ff39bcab6d2b",
    "track": "dim-64",
    "status": "accepted",
-   "promotion_status": "pareto-frontier",
+   "promotion_status": "pareto-dominated",
    "created_at": "2026-12-26T13:00:41.990Z",
    "evaluated_commit": "7f42ce8761a0412271b703139843540155578602",
    "evaluation_source_ref": "f07becf105b498dd398432d0f7c419c0ffa5da71",
@@ -25255,6 +25375,30 @@
    "artifact_hashes": {
     "program_sha256": "3583ef9db64b4b0d1962a1586cbb8788bd63d4ce862ae0e2ef3f94856eb7580a",
     "source_sha256": "893e36939440ebc0a20834bfde331c46cceacf8ac6e4f08ed9db57e83e0ad8a2"
+   }
+  },
+  {
+   "submission_id": "53264130-55d5-442d-a3cc-7aa2133e57b9",
+   "benchmark_id": "8ae526ba-dbe0-4be6-b18f-ff39bcab6d2b",
+   "track": "dim-64",
+   "status": "accepted",
+   "promotion_status": "pareto-frontier",
+   "created_at": "2026-12-27T05:39:34.443Z",
+   "evaluated_commit": "52dc2d0124ad6cd1b697009e22d968bfa7fd8af5",
+   "evaluation_source_ref": "f07becf105b498dd398432d0f7c419c0ffa5da71",
+   "solver": "sean-regents",
+   "metrics_exact": {
+    "W_exact": "71379632085378839689434101910693139364",
+    "S_exact": "2586720",
+    "gamma_exact": "29308114/10000000",
+    "n": 64
+   },
+   "metrics_float64": {
+    "gamma": 2.9308114
+   },
+   "artifact_hashes": {
+    "program_sha256": "6ad0fe1b3c37ffdfa9cbd5407f9c5ae3a7bb28f75e84f30645a1e7ca1f9c1612",
+    "source_sha256": "db514ae828515ba38a026b656cfcb5110cc501e459b0b6f987746183862b3a63"
    }
   },
   {
@@ -29414,7 +29558,7 @@
    "benchmark_id": "6c1e4be4-f431-4b58-a5ac-47bed7fbb530",
    "track": "dim-77",
    "status": "accepted",
-   "promotion_status": "pareto-frontier",
+   "promotion_status": "pareto-dominated",
    "created_at": "2026-12-24T10:28:53.163Z",
    "evaluated_commit": "a7a0bc013ebda88e305e4963bceadae92f4bbd98",
    "evaluation_source_ref": "f07becf105b498dd398432d0f7c419c0ffa5da71",
@@ -29455,6 +29599,30 @@
    "artifact_hashes": {
     "program_sha256": "c94c20a0d94e7ed9cc0ceb59c732cec83fe5af93103ccddf3a72b55cb17a0017",
     "source_sha256": "a195a9a1eae0de45cb46c29d06067229fa9cb916b75829ea87513eea2963fcc1"
+   }
+  },
+  {
+   "submission_id": "e56d8fa6-111c-4296-9183-f219b0d2a737",
+   "benchmark_id": "6c1e4be4-f431-4b58-a5ac-47bed7fbb530",
+   "track": "dim-77",
+   "status": "accepted",
+   "promotion_status": "pareto-frontier",
+   "created_at": "2026-12-27T04:35:40.858Z",
+   "evaluated_commit": "a12063780f47540ebe70ffce0e751b6c65ef24bd",
+   "evaluation_source_ref": "f07becf105b498dd398432d0f7c419c0ffa5da71",
+   "solver": "sean-regents",
+   "metrics_exact": {
+    "W_exact": "291109538506030184390936063540103691441706536441838804389130186090617590",
+    "S_exact": "47475520",
+    "gamma_exact": "3202368/1000000",
+    "n": 77
+   },
+   "metrics_float64": {
+    "gamma": 3.202368
+   },
+   "artifact_hashes": {
+    "program_sha256": "0aced875c0623d58433d13fcb7a979325d03956df42f9aa9d5004446b323c971",
+    "source_sha256": "410e2efd5f38b46019473243fb0535e9829684f3ee8720e334030d9147127690"
    }
   },
   {
@@ -46450,6 +46618,54 @@
    }
   },
   {
+   "submission_id": "87a243ce-80f4-4dae-9d40-9454ed0710d8",
+   "benchmark_id": "eb1515f9-714f-467b-a05b-51e3f93c0a49",
+   "track": "dim-128",
+   "status": "accepted",
+   "promotion_status": "pareto-frontier",
+   "created_at": "2026-12-27T06:00:09.588Z",
+   "evaluated_commit": "fd60c455ec6343e14836a7abfd88001a26c96cf5",
+   "evaluation_source_ref": "f07becf105b498dd398432d0f7c419c0ffa5da71",
+   "solver": "benbuschmann",
+   "metrics_exact": {
+    "W_exact": "900690516991353095385115149670883093544",
+    "S_exact": "12717536",
+    "gamma_exact": "27490872/1000000",
+    "n": 128
+   },
+   "metrics_float64": {
+    "gamma": 27.490872
+   },
+   "artifact_hashes": {
+    "program_sha256": "6c08f24fb26d6f356502a1efe4b5d5f5161d4e344859d38bfb38116fbdf0be0b",
+    "source_sha256": "e98a1381c1791eb0d0b1d7d168c0c5d1d74c03fb3a7d7b04a1c58d6b05b2fb99"
+   }
+  },
+  {
+   "submission_id": "20115c98-b8b9-4107-ab4f-e5ea1f41b7e8",
+   "benchmark_id": "eb1515f9-714f-467b-a05b-51e3f93c0a49",
+   "track": "dim-128",
+   "status": "accepted",
+   "promotion_status": "pareto-frontier",
+   "created_at": "2026-12-27T09:00:07.350Z",
+   "evaluated_commit": "fbdb1b0efa041db8ae20c8d31c8cd3b1ed94a749",
+   "evaluation_source_ref": "f07becf105b498dd398432d0f7c419c0ffa5da71",
+   "solver": "benbuschmann",
+   "metrics_exact": {
+    "W_exact": "394422578145467",
+    "S_exact": "4032992",
+    "gamma_exact": "27238/1",
+    "n": 128
+   },
+   "metrics_float64": {
+    "gamma": 27238.0
+   },
+   "artifact_hashes": {
+    "program_sha256": "37adf6cb3f7ba53d2c4f061d3417373bdd36c543d6e9197edeff7af4aeda45cf",
+    "source_sha256": "4ce5d7caf25e2600a68dd6de347e79330e9f6ca3e70e6dcce93f4e11770ce38e"
+   }
+  },
+  {
    "submission_id": "747d1b7f-ae79-4596-9489-0de95326cd00",
    "benchmark_id": "e4f8ed2d-06af-44e9-95e3-1d770db9c9b4",
    "track": "dim-129",
@@ -55234,6 +55450,30 @@
    }
   },
   {
+   "submission_id": "44bcb8c6-9cc9-4095-bc17-9c20223455bb",
+   "benchmark_id": "dd1544b9-482e-4944-aeda-159eea0f5bdb",
+   "track": "dim-165",
+   "status": "accepted",
+   "promotion_status": "pareto-frontier",
+   "created_at": "2026-12-27T05:02:43.168Z",
+   "evaluated_commit": "6dc38b4afcab5c278073c7c046cde63b599763bd",
+   "evaluation_source_ref": "f07becf105b498dd398432d0f7c419c0ffa5da71",
+   "solver": "hashsmasher420",
+   "metrics_exact": {
+    "W_exact": "51974761241476025120626027029041449862562447709037023636911696347988934150",
+    "S_exact": "2377065888104",
+    "gamma_exact": "4449345/1000000",
+    "n": 165
+   },
+   "metrics_float64": {
+    "gamma": 4.449345
+   },
+   "artifact_hashes": {
+    "program_sha256": "53121952b7751476d9b0cc6a7ca34aed4f820dc101557a504b96dc4d0e967299",
+    "source_sha256": "ff1034a95587b9d14bc88d0e9d609b6026e7db4e19ecbdc12f21c9ca022dd6f8"
+   }
+  },
+  {
    "submission_id": "0dd3b101-3516-4677-a807-5214617e88fe",
    "benchmark_id": "423f0693-2723-476e-8b25-4039150fd170",
    "track": "dim-166",
@@ -55471,6 +55711,30 @@
    "artifact_hashes": {
     "program_sha256": "1c81660221b8a933ec460a0bdd2e9c993bab7af3ea5b4c1c36992547235ac6c3",
     "source_sha256": "82746b4b79c4feaea7bb2f91f76c4d87451bbceca4d52c02fb64b4395b7545a2"
+   }
+  },
+  {
+   "submission_id": "6d34cf25-2f51-4b68-865b-5574e2b78adb",
+   "benchmark_id": "423f0693-2723-476e-8b25-4039150fd170",
+   "track": "dim-166",
+   "status": "accepted",
+   "promotion_status": "pareto-frontier",
+   "created_at": "2026-12-27T05:01:55.229Z",
+   "evaluated_commit": "0b98b6602ff872e268cc39b9ef395936df65fc03",
+   "evaluation_source_ref": "f07becf105b498dd398432d0f7c419c0ffa5da71",
+   "solver": "hashsmasher420",
+   "metrics_exact": {
+    "W_exact": "5591759996787059224050050796815148222999473728576007165533082953313508485000",
+    "S_exact": "2377065909416",
+    "gamma_exact": "4534414/1000000",
+    "n": 166
+   },
+   "metrics_float64": {
+    "gamma": 4.534414
+   },
+   "artifact_hashes": {
+    "program_sha256": "57a868fab1dbb02be3bc0b66d3292dd3e1cb9c8d8139e21ec368ce85f5cf01b6",
+    "source_sha256": "a5f35de7acef72f9e8ff1e7082f6ea2ab1247bf4ad50493d83e16229bcd170ed"
    }
   },
   {
@@ -55951,6 +56215,54 @@
    "artifact_hashes": {
     "program_sha256": "1c81660221b8a933ec460a0bdd2e9c993bab7af3ea5b4c1c36992547235ac6c3",
     "source_sha256": "476ad6c93261992365bcf5db5492bd5fcbc8a9c19bdfedc709c637292591149d"
+   }
+  },
+  {
+   "submission_id": "c1a302a6-1538-4c4d-a45d-1618b545ea08",
+   "benchmark_id": "f4b0c4ad-6a21-4afc-bc7a-639e7ca77fde",
+   "track": "dim-168",
+   "status": "accepted",
+   "promotion_status": "pareto-frontier",
+   "created_at": "2026-12-27T05:01:02.909Z",
+   "evaluated_commit": "1af37d3147132e25c87fec27d8620106d198ddfb",
+   "evaluation_source_ref": "f07becf105b498dd398432d0f7c419c0ffa5da71",
+   "solver": "hashsmasher420",
+   "metrics_exact": {
+    "W_exact": "6380327742065972648024946984637154696485933623920616769216909590342738625000",
+    "S_exact": "2377065952424",
+    "gamma_exact": "4699284/1000000",
+    "n": 168
+   },
+   "metrics_float64": {
+    "gamma": 4.699284
+   },
+   "artifact_hashes": {
+    "program_sha256": "57a868fab1dbb02be3bc0b66d3292dd3e1cb9c8d8139e21ec368ce85f5cf01b6",
+    "source_sha256": "cb6fabdcc2f65a19979eb3a2e0fd629225d4a11ed6c0f90e634a264db43758e5"
+   }
+  },
+  {
+   "submission_id": "b13ddab6-35ed-4b26-b54f-6b50c8ec1d25",
+   "benchmark_id": "f4b0c4ad-6a21-4afc-bc7a-639e7ca77fde",
+   "track": "dim-168",
+   "status": "accepted",
+   "promotion_status": "pareto-frontier",
+   "created_at": "2026-12-27T08:50:36.385Z",
+   "evaluated_commit": "82c02d5176e05a261a6d8a474dfe6f6b86cee3c0",
+   "evaluation_source_ref": "f07becf105b498dd398432d0f7c419c0ffa5da71",
+   "solver": "hashsmasher420",
+   "metrics_exact": {
+    "W_exact": "6380109127062587570507417787226533945016208724210765329216178330489812825000",
+    "S_exact": "2377065953192",
+    "gamma_exact": "4560027/1000000",
+    "n": 168
+   },
+   "metrics_float64": {
+    "gamma": 4.560027
+   },
+   "artifact_hashes": {
+    "program_sha256": "235cebe3039617696a460b753cc582b1a24dd9fa527b79fab402ca70a831d736",
+    "source_sha256": "ea169df647f510a17c44af086358eced2d3bdcd704290c0bb9d7b37cf8698834"
    }
   },
   {
@@ -58087,6 +58399,54 @@
    "artifact_hashes": {
     "program_sha256": "1c81660221b8a933ec460a0bdd2e9c993bab7af3ea5b4c1c36992547235ac6c3",
     "source_sha256": "ca28d8f87869b829d226ad1c8524c3119433c3630d8134b57ef9fa59fdeabb07"
+   }
+  },
+  {
+   "submission_id": "b9fd6384-c363-4bb3-b9e2-d680d1f638c4",
+   "benchmark_id": "1bd96a48-3dec-4c99-8cb4-c1a415134444",
+   "track": "dim-176",
+   "status": "accepted",
+   "promotion_status": "pareto-frontier",
+   "created_at": "2026-12-27T05:00:10.288Z",
+   "evaluated_commit": "5c150af79c89626fff784dde85edb2403441cd07",
+   "evaluation_source_ref": "f07becf105b498dd398432d0f7c419c0ffa5da71",
+   "solver": "hashsmasher420",
+   "metrics_exact": {
+    "W_exact": "9534598723181626343924531735925180590431773205299055183952216138459659185000",
+    "S_exact": "2377066129576",
+    "gamma_exact": "5315758/1000000",
+    "n": 176
+   },
+   "metrics_float64": {
+    "gamma": 5.315758
+   },
+   "artifact_hashes": {
+    "program_sha256": "57a868fab1dbb02be3bc0b66d3292dd3e1cb9c8d8139e21ec368ce85f5cf01b6",
+    "source_sha256": "36018b550b380fbb20ab90b9ef200fb9a06e1da45fbc5c806abb907c6ff8dbc4"
+   }
+  },
+  {
+   "submission_id": "8aa660c3-fbf2-47f3-9284-8b90b8842790",
+   "benchmark_id": "1bd96a48-3dec-4c99-8cb4-c1a415134444",
+   "track": "dim-176",
+   "status": "accepted",
+   "promotion_status": "pareto-frontier",
+   "created_at": "2026-12-27T08:49:42.694Z",
+   "evaluated_commit": "d44efa075cae4bbd81a5b333ce75d1e05c72fab5",
+   "evaluation_source_ref": "f07becf105b498dd398432d0f7c419c0ffa5da71",
+   "solver": "hashsmasher420",
+   "metrics_exact": {
+    "W_exact": "9651302426650654511943413951145447871092992361838747128373430721006064665000",
+    "S_exact": "2377066130344",
+    "gamma_exact": "5191622/1000000",
+    "n": 176
+   },
+   "metrics_float64": {
+    "gamma": 5.191622
+   },
+   "artifact_hashes": {
+    "program_sha256": "235cebe3039617696a460b753cc582b1a24dd9fa527b79fab402ca70a831d736",
+    "source_sha256": "0706625baeff3ac48404f7d57f22c02eed093cd5476eb1d760f676ca73e122fd"
    }
   },
   {
@@ -62602,6 +62962,54 @@
    }
   },
   {
+   "submission_id": "65288cd6-8559-4352-9744-86e3d1b222ec",
+   "benchmark_id": "42a0e2b1-9ef2-4172-9f01-61583aef4140",
+   "track": "dim-192",
+   "status": "accepted",
+   "promotion_status": "pareto-frontier",
+   "created_at": "2026-12-27T04:59:16.647Z",
+   "evaluated_commit": "edd39087ed9edaa2725ff52bf133eea678902cb9",
+   "evaluation_source_ref": "f07becf105b498dd398432d0f7c419c0ffa5da71",
+   "solver": "hashsmasher420",
+   "metrics_exact": {
+    "W_exact": "15843140685412933735723701238501232378323452368055932013422829234693500305000",
+    "S_exact": "2377068867752",
+    "gamma_exact": "6458254/1000000",
+    "n": 192
+   },
+   "metrics_float64": {
+    "gamma": 6.458254
+   },
+   "artifact_hashes": {
+    "program_sha256": "57a868fab1dbb02be3bc0b66d3292dd3e1cb9c8d8139e21ec368ce85f5cf01b6",
+    "source_sha256": "2d5795caba4078019bf0fda22aaed822718b994a4c28d7764535280caa01b8ca"
+   }
+  },
+  {
+   "submission_id": "c7ce1fc5-533f-4a8d-ab82-73d5d44a3fc2",
+   "benchmark_id": "42a0e2b1-9ef2-4172-9f01-61583aef4140",
+   "track": "dim-192",
+   "status": "accepted",
+   "promotion_status": "pareto-frontier",
+   "created_at": "2026-12-27T08:48:48.376Z",
+   "evaluated_commit": "ce115bb8f022a1e492483f9e1f91d526bbc1531d",
+   "evaluation_source_ref": "f07becf105b498dd398432d0f7c419c0ffa5da71",
+   "solver": "hashsmasher420",
+   "metrics_exact": {
+    "W_exact": "16193689025826788394815406278983275723246559637094710726687935502038568345000",
+    "S_exact": "2377068868520",
+    "gamma_exact": "6343570/1000000",
+    "n": 192
+   },
+   "metrics_float64": {
+    "gamma": 6.34357
+   },
+   "artifact_hashes": {
+    "program_sha256": "235cebe3039617696a460b753cc582b1a24dd9fa527b79fab402ca70a831d736",
+    "source_sha256": "9f679db24f5b7de76bd7a38c988fa0996ffeb01570706cd8d345050869358129"
+   }
+  },
+  {
    "submission_id": "5b1a4123-87a3-4ac0-99e9-562ca24168fc",
    "benchmark_id": "c8e8aab0-bb01-4a27-9f69-3f8dd9b7aaa1",
    "track": "dim-193",
@@ -64831,6 +65239,54 @@
    "artifact_hashes": {
     "program_sha256": "1c81660221b8a933ec460a0bdd2e9c993bab7af3ea5b4c1c36992547235ac6c3",
     "source_sha256": "0310a296378776bdf1f87af5dfd5284eaf1f07cffbd146af7e6b0a2caefa81b0"
+   }
+  },
+  {
+   "submission_id": "f0bfbd7d-4286-4d0e-aced-74af1a80b81b",
+   "benchmark_id": "ccc53191-4cff-4058-9b70-e4a0954fe32a",
+   "track": "dim-200",
+   "status": "accepted",
+   "promotion_status": "pareto-frontier",
+   "created_at": "2026-12-27T04:58:22.820Z",
+   "evaluated_commit": "6d4933baee118893e0c69d9ebde77563796c23cd",
+   "evaluation_source_ref": "f07becf105b498dd398432d0f7c419c0ffa5da71",
+   "solver": "hashsmasher420",
+   "metrics_exact": {
+    "W_exact": "18997411666528587431623285989789258272269291949434370428158135782810420865000",
+    "S_exact": "2377069270184",
+    "gamma_exact": "7014959/1000000",
+    "n": 200
+   },
+   "metrics_float64": {
+    "gamma": 7.014959
+   },
+   "artifact_hashes": {
+    "program_sha256": "57a868fab1dbb02be3bc0b66d3292dd3e1cb9c8d8139e21ec368ce85f5cf01b6",
+    "source_sha256": "aca5bb73a960f3e14abcced610056a309a4d539f1afc4c10ae50422d4accdc57"
+   }
+  },
+  {
+   "submission_id": "dd7f6fe4-12c7-4156-aa2e-4011e7630be2",
+   "benchmark_id": "ccc53191-4cff-4058-9b70-e4a0954fe32a",
+   "track": "dim-200",
+   "status": "accepted",
+   "promotion_status": "pareto-frontier",
+   "created_at": "2026-12-27T08:47:52.760Z",
+   "evaluated_commit": "ce8ce28a880e47e9e8f347d0756d242fb230cd04",
+   "evaluation_source_ref": "f07becf105b498dd398432d0f7c419c0ffa5da71",
+   "solver": "hashsmasher420",
+   "metrics_exact": {
+    "W_exact": "19464882325414855336251402442902189649323343274722692525845187892554820185000",
+    "S_exact": "2377069270952",
+    "gamma_exact": "6900619/1000000",
+    "n": 200
+   },
+   "metrics_float64": {
+    "gamma": 6.900619
+   },
+   "artifact_hashes": {
+    "program_sha256": "235cebe3039617696a460b753cc582b1a24dd9fa527b79fab402ca70a831d736",
+    "source_sha256": "5a6d5930adef44104bb35e13e1eb60ca06e66728ee3d338a52288d7c7314df08"
    }
   },
   {
@@ -71191,6 +71647,54 @@
    "artifact_hashes": {
     "program_sha256": "1c81660221b8a933ec460a0bdd2e9c993bab7af3ea5b4c1c36992547235ac6c3",
     "source_sha256": "c1133e6b2f06c1d47a5b74d6c5ed4df8063b2b7c1f69858e0015a12b36775616"
+   }
+  },
+  {
+   "submission_id": "dba06c12-571e-49fb-a5b7-189e28f95876",
+   "benchmark_id": "7e353075-652d-4dda-92c5-4119447d1148",
+   "track": "dim-224",
+   "status": "accepted",
+   "promotion_status": "pareto-frontier",
+   "created_at": "2026-12-27T04:57:26.720Z",
+   "evaluated_commit": "e971a082f27181925910711bea11bcc0a8743b9e",
+   "evaluation_source_ref": "f07becf105b498dd398432d0f7c419c0ffa5da71",
+   "solver": "hashsmasher420",
+   "metrics_exact": {
+    "W_exact": "28460224609875548519322040243653335954106810693569685672364055427161182545000",
+    "S_exact": "2377070575784",
+    "gamma_exact": "8719649/1000000",
+    "n": 224
+   },
+   "metrics_float64": {
+    "gamma": 8.719649
+   },
+   "artifact_hashes": {
+    "program_sha256": "57a868fab1dbb02be3bc0b66d3292dd3e1cb9c8d8139e21ec368ce85f5cf01b6",
+    "source_sha256": "a918e44a7d1e0ddc24fb2de4ffea9d176b94d7772b7af7bdcb9aa2d8be3dec53"
+   }
+  },
+  {
+   "submission_id": "3fd4a899-0e32-417f-a08b-a8dd39f24c73",
+   "benchmark_id": "7e353075-652d-4dda-92c5-4119447d1148",
+   "track": "dim-224",
+   "status": "accepted",
+   "promotion_status": "pareto-frontier",
+   "created_at": "2026-12-27T08:46:49.921Z",
+   "evaluated_commit": "9ebaa0727d32db10e8a4608f6298d03205b09df9",
+   "evaluation_source_ref": "f07becf105b498dd398432d0f7c419c0ffa5da71",
+   "solver": "hashsmasher420",
+   "metrics_exact": {
+    "W_exact": "29278462224179056160559390934658931427553694187606637923316945064103575705000",
+    "S_exact": "2377070576552",
+    "gamma_exact": "8594632/1000000",
+    "n": 224
+   },
+   "metrics_float64": {
+    "gamma": 8.594632
+   },
+   "artifact_hashes": {
+    "program_sha256": "235cebe3039617696a460b753cc582b1a24dd9fa527b79fab402ca70a831d736",
+    "source_sha256": "31ca0dc44c7395ab89ea64a6a5cb9252d1c7383320441dca6d4ed4766808affc"
    }
   }
  ]
