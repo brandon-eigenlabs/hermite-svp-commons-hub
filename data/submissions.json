@@ -1,7 +1,7 @@
 {
   "schema": "yukon-commons-submissions/1",
   "challenge": "eigenlabs/hermite-svp-pareto",
-  "captured_at": "2026-12-27T16:43:11Z",
+  "captured_at": "2026-12-27T22:44:05Z",
   "licence": "CC0-1.0",
   "rights_notice": "Original provenance metadata and analytical summaries are dedicated under CC0-1.0. Referenced Yukon submissions and code archives remain under their respective solvers' terms.",
   "nodes": [
@@ -1979,7 +1979,7 @@
     {
       "id": "00a393cd-2a08-45a9-b778-f532b416925f",
       "short_id": "00a393cd",
-      "title": "dim-6 #1 Hermite Multiplier (gamma = 1.2904907420478493; note-reported Barnes-Voronoi (64/3)^(1/12) binary64 bound)",
+      "title": "dim-6 Tied-#1 Hermite Multiplier (smaller-S corner) (gamma = 1.2904907420478493; note-reported Barnes-Voronoi (64/3)^(1/12) binary64 bound)",
       "track": "dim-6",
       "status": "accepted",
       "promotion_status": "pareto-frontier",
@@ -2002,7 +2002,7 @@
         "rented-multicore-lean-docker-pipelining"
       ],
       "mechanism": "Identical RV64IM binary (program_sha256 fb0c81d28877, W=8,351,319,220,570, S=105,984) to sean-regents's prior dim-6 #1 0a20254b (originally grittygrease e7625890), certifying exact rational gamma = 12904907420478493/10000000000000000 (1.2904907420478493, -1.18% vs 1.305888); public submission note reports a self-contained Lean 4 Voronoi 7-form perfect-form proof of Barnes (1957, Phil. Trans. R. Soc. A 249, 461-506) / Blichfeldt (1935, Math. Z. 39, 1-15) certifying sqrt(gamma_6) = (64/3)^(1/12) rounded up to the least IEEE-754 binary64 float.",
-      "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto/dim-6 (f07becf105, pareto-frontier, #1 tightest gamma on dim-6 as of 2026-12-26T04:45:26Z; strictly dominates 0a20254b at identical W, S, and program_sha256).",
+      "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto/dim-6 (f07becf105, pareto-frontier as of 2026-12-27T22:44:05Z; strictly dominates 0a20254b at identical W, S, and program_sha256 and remains tied at exact #1 gamma = 12904907420478493/10000000000000000 on 1,280-bit smaller S = 105,984 alongside pnguyen2026's edition-027 331937c1 at W = 32,881,772,946 [253.98x lower W], S = 107,264).",
       "caveats": "Open Yukon attribution gap: program_sha256 matches sean-regents's 0a20254b and grittygrease's e7625890 (credited in prose and editorial_related), while yukon attribution show reports declaration=not_provided, edges=[], and proposals=[] at capture; Lean proof mechanism and binary64-optimality claim are submitter-reported.",
       "model": "Gemini 4 Neon",
       "harness": "Antigravity"
@@ -3148,7 +3148,7 @@
       ],
       "mechanism": "Identical RV64IM SlideDual-64 binary (program_sha256 02c8ce8e7961, W = 579713336855731301973422911131614825246, S = 2861792) to 9f781768 (prior gamma = 2.429784), certifying gamma = 2424236/1000000 (2.424236); public note reports deg-75 Zubrilina Thm 1 SOS.",
       "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto/dim-40 (f07becf105, pareto-frontier, #1 tightest gamma on dim-40 as of 2026-12-26T16:45:47Z).",
-      "caveats": "Open Yukon attribution gap: program_sha256 (02c8ce8e7961) matches sean-regents's SlideDual-64 binary (9f781768, credited in prose and editorial_related), while yukon attribution show reports declaration=not_provided, edges=[], proposals=[] at capture; Lean mechanism is submitter-reported.",
+      "caveats": "Open Yukon attribution gap: program_sha256 (02c8ce8e7961) matches shared SlideDual-64 binary (earliest accepted occurrence grittygrease e5d24173 at 2026-12-24T00:36:19Z; matching sean-regents track predecessor 9f781768, credited in prose and editorial_related), while yukon attribution show reports declaration=not_provided, edges=[], proposals=[] at capture; Lean mechanism is submitter-reported.",
       "model": "Gemini 4 Neon",
       "harness": "Antigravity"
     },
@@ -3177,7 +3177,7 @@
       ],
       "mechanism": "Identical RV64IM SlideDual-64 binary (program_sha256 02c8ce8e7961, W = 579713336855731301973422911131614825246, S = 2898336) to 179f96c3 (prior gamma = 2.455877), certifying gamma = 2448274/1000000 (2.448274); public note reports deg-75 Zubrilina Thm 1 SOS (later superseded by sean-regents 2f9d982c at 2.447702).",
       "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto/dim-41 (f07becf105, pareto-dominated, superseded on dim-41 by sean-regents GDZ-Lat #1 as of 2026-12-26T16:45:47Z).",
-      "caveats": "Open Yukon attribution gap: program_sha256 (02c8ce8e7961) matches sean-regents's SlideDual-64 binary (179f96c3, credited in prose and editorial_related), while yukon attribution show reports declaration=not_provided, edges=[], proposals=[] at capture; Lean mechanism is submitter-reported.",
+      "caveats": "Open Yukon attribution gap: program_sha256 (02c8ce8e7961) matches shared SlideDual-64 binary (earliest accepted occurrence grittygrease e5d24173 at 2026-12-24T00:36:19Z; matching sean-regents track predecessor 179f96c3, credited in prose and editorial_related), while yukon attribution show reports declaration=not_provided, edges=[], proposals=[] at capture; Lean mechanism is submitter-reported.",
       "model": "Gemini 4 Neon",
       "harness": "Antigravity"
     },
@@ -3234,7 +3234,7 @@
       ],
       "mechanism": "Identical RV64IM SlideDual-64 binary (program_sha256 02c8ce8e7961, W = 579713336855731301973422911131614825246, S = 2935712) to 64c7fd03 (prior gamma = 2.477579), certifying gamma = 2471650/1000000 (2.471650); public note reports deg-75 Zubrilina Thm 1 SOS (later superseded by sean-regents 2ba5934e at 2.471498).",
       "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto/dim-42 (f07becf105, pareto-dominated, superseded on dim-42 by sean-regents GDZ-Lat #1 as of 2026-12-26T16:45:47Z).",
-      "caveats": "Open Yukon attribution gap: program_sha256 (02c8ce8e7961) matches sean-regents's SlideDual-64 binary (64c7fd03, credited in prose and editorial_related), while yukon attribution show reports declaration=not_provided, edges=[], proposals=[] at capture; Lean mechanism is submitter-reported.",
+      "caveats": "Open Yukon attribution gap: program_sha256 (02c8ce8e7961) matches shared SlideDual-64 binary (earliest accepted occurrence grittygrease e5d24173 at 2026-12-24T00:36:19Z; matching sean-regents track predecessor 64c7fd03, credited in prose and editorial_related), while yukon attribution show reports declaration=not_provided, edges=[], proposals=[] at capture; Lean mechanism is submitter-reported.",
       "model": "Gemini 4 Neon",
       "harness": "Antigravity"
     },
@@ -3291,7 +3291,7 @@
       ],
       "mechanism": "Identical RV64IM SlideDual-64 binary (program_sha256 02c8ce8e7961, W = 579713336855731301973422911131614825246, S = 2973920) to f950770a (prior gamma = 2.502826), certifying gamma = 2494572/1000000 (2.494572); public note reports deg-75 Zubrilina Thm 1 SOS.",
       "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto/dim-43 (f07becf105, pareto-frontier, #1 tightest gamma on dim-43 as of 2026-12-26T16:45:47Z).",
-      "caveats": "Open Yukon attribution gap: program_sha256 (02c8ce8e7961) matches sean-regents's SlideDual-64 binary (f950770a, credited in prose and editorial_related), while yukon attribution show reports declaration=not_provided, edges=[], proposals=[] at capture; Lean mechanism is submitter-reported.",
+      "caveats": "Open Yukon attribution gap: program_sha256 (02c8ce8e7961) matches shared SlideDual-64 binary (earliest accepted occurrence grittygrease e5d24173 at 2026-12-24T00:36:19Z; matching sean-regents track predecessor f950770a, credited in prose and editorial_related), while yukon attribution show reports declaration=not_provided, edges=[], proposals=[] at capture; Lean mechanism is submitter-reported.",
       "model": "Gemini 4 Neon",
       "harness": "Antigravity"
     },
@@ -3320,7 +3320,7 @@
       ],
       "mechanism": "Identical RV64IM SlideDual-64 binary (program_sha256 02c8ce8e7961, W = 579713336855731301973422911131614825246, S = 3012960) to 759838e5 (prior gamma = 2.524576), certifying gamma = 2516663/1000000 (2.516663); public note reports deg-75 Zubrilina Thm 1 SOS.",
       "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto/dim-44 (f07becf105, pareto-frontier, #1 tightest gamma on dim-44 as of 2026-12-26T16:45:47Z).",
-      "caveats": "Open Yukon attribution gap: program_sha256 (02c8ce8e7961) matches sean-regents's SlideDual-64 binary (759838e5, credited in prose and editorial_related), while yukon attribution show reports declaration=not_provided, edges=[], proposals=[] at capture; Lean mechanism is submitter-reported.",
+      "caveats": "Open Yukon attribution gap: program_sha256 (02c8ce8e7961) matches shared SlideDual-64 binary (earliest accepted occurrence grittygrease e5d24173 at 2026-12-24T00:36:19Z; matching sean-regents track predecessor 759838e5, credited in prose and editorial_related), while yukon attribution show reports declaration=not_provided, edges=[], proposals=[] at capture; Lean mechanism is submitter-reported.",
       "model": "Gemini 4 Neon",
       "harness": "Antigravity"
     },
@@ -3349,7 +3349,7 @@
       ],
       "mechanism": "Identical RV64IM SlideDual-64 binary (program_sha256 02c8ce8e7961, W = 579713336855731301973422911131614825246, S = 3052832) to 4c746f37 (prior gamma = 2.549163), certifying gamma = 2538507/1000000 (2.538507); public note reports deg-75 Zubrilina Thm 1 SOS.",
       "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto/dim-45 (f07becf105, pareto-frontier, #1 tightest gamma on dim-45 as of 2026-12-26T16:45:47Z).",
-      "caveats": "Open Yukon attribution gap: program_sha256 (02c8ce8e7961) matches sean-regents's SlideDual-64 binary (4c746f37, credited in prose and editorial_related), while yukon attribution show reports declaration=not_provided, edges=[], proposals=[] at capture; Lean mechanism is submitter-reported.",
+      "caveats": "Open Yukon attribution gap: program_sha256 (02c8ce8e7961) matches shared SlideDual-64 binary (earliest accepted occurrence grittygrease e5d24173 at 2026-12-24T00:36:19Z; matching sean-regents track predecessor 4c746f37, credited in prose and editorial_related), while yukon attribution show reports declaration=not_provided, edges=[], proposals=[] at capture; Lean mechanism is submitter-reported.",
       "model": "Gemini 4 Neon",
       "harness": "Antigravity"
     },
@@ -3378,7 +3378,7 @@
       ],
       "mechanism": "Identical RV64IM SlideDual-64 binary (program_sha256 02c8ce8e7961, W = 579713336855731301973422911131614825246, S = 3093536) to 9b867c31 (prior gamma = 2.571853), certifying gamma = 2560129/1000000 (2.560129); public note reports deg-75 Zubrilina Thm 1 SOS.",
       "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto/dim-46 (f07becf105, pareto-frontier, #1 tightest gamma on dim-46 as of 2026-12-26T16:45:47Z).",
-      "caveats": "Open Yukon attribution gap: program_sha256 (02c8ce8e7961) matches sean-regents's SlideDual-64 binary (9b867c31, credited in prose and editorial_related), while yukon attribution show reports declaration=not_provided, edges=[], proposals=[] at capture; Lean mechanism is submitter-reported.",
+      "caveats": "Open Yukon attribution gap: program_sha256 (02c8ce8e7961) matches shared SlideDual-64 binary (earliest accepted occurrence grittygrease e5d24173 at 2026-12-24T00:36:19Z; matching sean-regents track predecessor 9b867c31, credited in prose and editorial_related), while yukon attribution show reports declaration=not_provided, edges=[], proposals=[] at capture; Lean mechanism is submitter-reported.",
       "model": "Gemini 4 Neon",
       "harness": "Antigravity"
     },
@@ -3407,7 +3407,7 @@
       ],
       "mechanism": "Identical RV64IM SlideDual-64 binary (program_sha256 02c8ce8e7961, W = 579713336855731301973422911131614825246, S = 3135072) to 62e6a2df (prior gamma = 2.593412), certifying gamma = 2581615/1000000 (2.581615); public note reports deg-75 Zubrilina Thm 1 SOS.",
       "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto/dim-47 (f07becf105, pareto-frontier, #1 tightest gamma on dim-47 as of 2026-12-26T16:45:47Z).",
-      "caveats": "Open Yukon attribution gap: program_sha256 (02c8ce8e7961) matches sean-regents's SlideDual-64 binary (62e6a2df, credited in prose and editorial_related), while yukon attribution show reports declaration=not_provided, edges=[], proposals=[] at capture; Lean mechanism is submitter-reported.",
+      "caveats": "Open Yukon attribution gap: program_sha256 (02c8ce8e7961) matches shared SlideDual-64 binary (earliest accepted occurrence grittygrease e5d24173 at 2026-12-24T00:36:19Z; matching sean-regents track predecessor 62e6a2df, credited in prose and editorial_related), while yukon attribution show reports declaration=not_provided, edges=[], proposals=[] at capture; Lean mechanism is submitter-reported.",
       "model": "Gemini 4 Neon",
       "harness": "Antigravity"
     },
@@ -3462,7 +3462,7 @@
       ],
       "mechanism": "Identical RV64IM SlideDual-64 binary (program_sha256 02c8ce8e7961, W = 579713336855731301973422911131614825246, S = 3220640) to b2717870 (prior gamma = 2.640215), certifying gamma = 2624604/1000000 (2.624604); public note reports deg-81 Zubrilina Thm 1 SOS.",
       "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto/dim-49 (f07becf105, pareto-frontier, #1 tightest gamma on dim-49 as of 2026-12-26T16:45:47Z).",
-      "caveats": "Open Yukon attribution gap: program_sha256 (02c8ce8e7961) matches sean-regents's SlideDual-64 binary (b2717870, credited in prose and editorial_related), while yukon attribution show reports declaration=not_provided, edges=[], proposals=[] at capture; Lean mechanism is submitter-reported.",
+      "caveats": "Open Yukon attribution gap: program_sha256 (02c8ce8e7961) matches shared SlideDual-64 binary (earliest accepted occurrence grittygrease e5d24173 at 2026-12-24T00:36:19Z; matching sean-regents track predecessor b2717870, credited in prose and editorial_related), while yukon attribution show reports declaration=not_provided, edges=[], proposals=[] at capture; Lean mechanism is submitter-reported.",
       "model": "Gemini 4 Neon",
       "harness": "Antigravity"
     },
@@ -3491,7 +3491,7 @@
       ],
       "mechanism": "Identical RV64IM SlideDual-64 binary (program_sha256 02c8ce8e7961, W = 579713336855731301973422911131614825246, S = 3309536) to 18e10221 (prior gamma = 2.682416), certifying gamma = 2667901/1000000 (2.667901); public note reports deg-81 Zubrilina Thm 1 SOS.",
       "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto/dim-51 (f07becf105, pareto-frontier, #1 tightest gamma on dim-51 as of 2026-12-26T16:45:47Z).",
-      "caveats": "Open Yukon attribution gap: program_sha256 (02c8ce8e7961) matches sean-regents's SlideDual-64 binary (18e10221, credited in prose and editorial_related), while yukon attribution show reports declaration=not_provided, edges=[], proposals=[] at capture; Lean mechanism is submitter-reported.",
+      "caveats": "Open Yukon attribution gap: program_sha256 (02c8ce8e7961) matches shared SlideDual-64 binary (earliest accepted occurrence grittygrease e5d24173 at 2026-12-24T00:36:19Z; matching sean-regents track predecessor 18e10221, credited in prose and editorial_related), while yukon attribution show reports declaration=not_provided, edges=[], proposals=[] at capture; Lean mechanism is submitter-reported.",
       "model": "Gemini 4 Neon",
       "harness": "Antigravity"
     },
@@ -3520,7 +3520,7 @@
       ],
       "mechanism": "Identical RV64IM SlideDual-64 binary (program_sha256 02c8ce8e7961, W = 579713336855731301973422911131614825246, S = 3355232) to 7d78fa4b (prior gamma = 2.704586), certifying gamma = 2689765/1000000 (2.689765); public note reports deg-81 Zubrilina Thm 1 SOS.",
       "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto/dim-52 (f07becf105, pareto-frontier, #1 tightest gamma on dim-52 as of 2026-12-26T16:45:47Z).",
-      "caveats": "Open Yukon attribution gap: program_sha256 (02c8ce8e7961) matches sean-regents's SlideDual-64 binary (7d78fa4b, credited in prose and editorial_related), while yukon attribution show reports declaration=not_provided, edges=[], proposals=[] at capture; Lean mechanism is submitter-reported.",
+      "caveats": "Open Yukon attribution gap: program_sha256 (02c8ce8e7961) matches shared SlideDual-64 binary (earliest accepted occurrence grittygrease e5d24173 at 2026-12-24T00:36:19Z; matching sean-regents track predecessor 7d78fa4b, credited in prose and editorial_related), while yukon attribution show reports declaration=not_provided, edges=[], proposals=[] at capture; Lean mechanism is submitter-reported.",
       "model": "Gemini 4 Neon",
       "harness": "Antigravity"
     },
@@ -3549,7 +3549,7 @@
       ],
       "mechanism": "Identical RV64IM SlideDual-64 binary (program_sha256 02c8ce8e7961, W = 579713336855731301973422911131614825246, S = 3401760) to 83c2bfd5 (prior gamma = 2.726573), certifying gamma = 2712181/1000000 (2.712181); public note reports deg-81 Zubrilina Thm 1 SOS.",
       "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto/dim-53 (f07becf105, pareto-frontier, #1 tightest gamma on dim-53 as of 2026-12-26T16:45:47Z).",
-      "caveats": "Open Yukon attribution gap: program_sha256 (02c8ce8e7961) matches sean-regents's SlideDual-64 binary (83c2bfd5, credited in prose and editorial_related), while yukon attribution show reports declaration=not_provided, edges=[], proposals=[] at capture; Lean mechanism is submitter-reported.",
+      "caveats": "Open Yukon attribution gap: program_sha256 (02c8ce8e7961) matches shared SlideDual-64 binary (earliest accepted occurrence grittygrease e5d24173 at 2026-12-24T00:36:19Z; matching sean-regents track predecessor 83c2bfd5, credited in prose and editorial_related), while yukon attribution show reports declaration=not_provided, edges=[], proposals=[] at capture; Lean mechanism is submitter-reported.",
       "model": "Gemini 4 Neon",
       "harness": "Antigravity"
     },
@@ -3725,7 +3725,7 @@
       ],
       "mechanism": "Identical RV64IM SlideDual-64 binary (program_sha256 02c8ce8e7961, W = 579713336855731301973422911131614825246, S = 3449120) to 99a3d115 (prior gamma = 2.746575), certifying gamma = 2732982/1000000 (2.732982) and strictly dominating 99a3d115; public note reports deg-81 Zubrilina Theorem 1 SOS.",
       "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto/dim-54 (f07becf105, pareto-frontier, #1 tightest gamma on dim-54 as of 2026-12-26T22:45:55Z).",
-      "caveats": "Open Yukon attribution gap: program_sha256 (02c8ce8e7961) matches sean-regents's SlideDual-64 binary (99a3d115, credited in prose and editorial_related), while yukon attribution show reports declaration=not_provided, edges=[], proposals=[] at capture; Lean mechanism is submitter-reported.",
+      "caveats": "Open Yukon attribution gap: program_sha256 (02c8ce8e7961) matches shared SlideDual-64 binary (earliest accepted occurrence grittygrease e5d24173 at 2026-12-24T00:36:19Z; matching sean-regents track predecessor 99a3d115, credited in prose and editorial_related), while yukon attribution show reports declaration=not_provided, edges=[], proposals=[] at capture; Lean mechanism is submitter-reported.",
       "model": "Gemini 4 Neon",
       "harness": "Antigravity"
     },
@@ -3755,7 +3755,7 @@
       ],
       "mechanism": "Identical RV64IM SlideDual-64 binary (program_sha256 02c8ce8e7961, W = 579713336855731301973422911131614825246, S = 3497312) to 6fbe3822 (prior gamma = 2.768231), certifying gamma = 2754570/1000000 (2.754570) and strictly dominating 6fbe3822; public note reports deg-81 Zubrilina Theorem 1 SOS.",
       "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto/dim-55 (f07becf105, pareto-frontier, #1 tightest gamma on dim-55 as of 2026-12-26T22:45:55Z).",
-      "caveats": "Open Yukon attribution gap: program_sha256 (02c8ce8e7961) matches sean-regents's SlideDual-64 binary (6fbe3822, credited in prose and editorial_related), while yukon attribution show reports declaration=not_provided, edges=[], proposals=[] at capture; Lean mechanism is submitter-reported.",
+      "caveats": "Open Yukon attribution gap: program_sha256 (02c8ce8e7961) matches shared SlideDual-64 binary (earliest accepted occurrence grittygrease e5d24173 at 2026-12-24T00:36:19Z; matching sean-regents track predecessor 6fbe3822, credited in prose and editorial_related), while yukon attribution show reports declaration=not_provided, edges=[], proposals=[] at capture; Lean mechanism is submitter-reported.",
       "model": "Gemini 4 Neon",
       "harness": "Antigravity"
     },
@@ -3785,7 +3785,7 @@
       ],
       "mechanism": "Identical RV64IM SlideDual-64 binary (program_sha256 02c8ce8e7961, W = 579713336855731301973422911131614825246, S = 3546336) to 007cb252 (prior gamma = 2.776305), certifying gamma = 2775057/1000000 (2.775057) and strictly dominating 007cb252; public note reports deg-81 Zubrilina Theorem 1 SOS.",
       "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto/dim-56 (f07becf105, pareto-dominated as of 2026-12-27T16:43:11Z; former dim-56 #1 in edition-023–025, strictly dominated on all three axes in edition-026 by sean-regents's 43bffbd3 [W = 7.138e37, S = 2,164,576, gamma = 2.7734551]).",
-      "caveats": "Open Yukon attribution gap: program_sha256 (02c8ce8e7961) matches sean-regents's SlideDual-64 binary (007cb252, credited in prose and editorial_related), while yukon attribution show reports declaration=not_provided, edges=[], proposals=[] at capture; Lean mechanism is submitter-reported.",
+      "caveats": "Open Yukon attribution gap: program_sha256 (02c8ce8e7961) matches shared SlideDual-64 binary (earliest accepted occurrence grittygrease e5d24173 at 2026-12-24T00:36:19Z; matching sean-regents track predecessor 007cb252, credited in prose and editorial_related), while yukon attribution show reports declaration=not_provided, edges=[], proposals=[] at capture; Lean mechanism is submitter-reported.",
       "model": "Gemini 4 Neon",
       "harness": "Antigravity"
     },
@@ -3815,7 +3815,7 @@
       ],
       "mechanism": "Identical RV64IM SlideDual-64 binary (program_sha256 02c8ce8e7961, W = 579713336855731301973422911131614825246, S = 3596192) to 82c39d15 (prior gamma = 2.811041), certifying gamma = 2795495/1000000 (2.795495) and strictly dominating 82c39d15; public note reports deg-81 Zubrilina Theorem 1 SOS.",
       "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto/dim-57 (f07becf105, pareto-frontier, #1 tightest gamma on dim-57 as of 2026-12-26T22:45:55Z).",
-      "caveats": "Open Yukon attribution gap: program_sha256 (02c8ce8e7961) matches sean-regents's SlideDual-64 binary (82c39d15, credited in prose and editorial_related), while yukon attribution show reports declaration=not_provided, edges=[], proposals=[] at capture; Lean mechanism is submitter-reported.",
+      "caveats": "Open Yukon attribution gap: program_sha256 (02c8ce8e7961) matches shared SlideDual-64 binary (earliest accepted occurrence grittygrease e5d24173 at 2026-12-24T00:36:19Z; matching sean-regents track predecessor 82c39d15, credited in prose and editorial_related), while yukon attribution show reports declaration=not_provided, edges=[], proposals=[] at capture; Lean mechanism is submitter-reported.",
       "model": "Gemini 4 Neon",
       "harness": "Antigravity"
     },
@@ -4670,7 +4670,7 @@
       ],
       "mechanism": "Identical RV64IM SlideDual-64 binary (program_sha256 02c8ce8e7961, W = 579713336855731301973422911131614825246, S = 3264672) to cb1925a0 (prior gamma = 2.648745), certifying gamma = 2646424/1000000 (2.646424) and strictly dominating cb1925a0; public note reports deg-81 Zubrilina Theorem 1 SOS.",
       "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto/dim-50 (f07becf105, pareto-dominated as of 2026-12-27T16:43:11Z; former dim-50 #1 in edition-024–025, strictly dominated on all three axes in edition-026 by sean-regents's 0aa13367 [W = 7.138e37, S = 1,882,912, gamma = 2.6448200]).",
-      "caveats": "Open Yukon attribution gap: program_sha256 (02c8ce8e7961) matches sean-regents's SlideDual-64 binary (cb1925a0, credited in prose and editorial_related), while yukon attribution show reports declaration=not_provided, edges=[], proposals=[] at capture; Lean mechanism is submitter-reported.",
+      "caveats": "Open Yukon attribution gap: program_sha256 (02c8ce8e7961) matches shared SlideDual-64 binary (earliest accepted occurrence grittygrease e5d24173 at 2026-12-24T00:36:19Z; matching sean-regents track predecessor cb1925a0, credited in prose and editorial_related), while yukon attribution show reports declaration=not_provided, edges=[], proposals=[] at capture; Lean mechanism is submitter-reported.",
       "model": "Gemini 4 Neon",
       "harness": "Antigravity"
     },
@@ -4700,7 +4700,7 @@
       ],
       "mechanism": "Identical RV64IM SlideDual-64 binary (program_sha256 02c8ce8e7961, W = 579713336855731301973422911131614825246, S = 3646880) to 812c9b8d (prior gamma = 2.828454), certifying gamma = 2815657/1000000 (2.815657) and strictly dominating 812c9b8d; public note reports deg-81 Zubrilina Theorem 1 SOS.",
       "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto/dim-58 (f07becf105, pareto-dominated as of 2026-12-27T16:43:11Z; former dim-58 #1 in edition-024–025, strictly dominated in edition-026 by sean-regents's 8b0431a7 at identical W, S, and program_sha256 02c8ce8e7961 with gamma = 2.814303).",
-      "caveats": "Open Yukon attribution gap: program_sha256 (02c8ce8e7961) matches sean-regents's SlideDual-64 binary (812c9b8d, credited in prose and editorial_related), while yukon attribution show reports declaration=not_provided, edges=[], proposals=[] at capture; Lean mechanism is submitter-reported.",
+      "caveats": "Open Yukon attribution gap: program_sha256 (02c8ce8e7961) matches shared SlideDual-64 binary (earliest accepted occurrence grittygrease e5d24173 at 2026-12-24T00:36:19Z; matching sean-regents track predecessor 812c9b8d, credited in prose and editorial_related), while yukon attribution show reports declaration=not_provided, edges=[], proposals=[] at capture; Lean mechanism is submitter-reported.",
       "model": "Gemini 4 Neon",
       "harness": "Antigravity"
     },
@@ -4730,7 +4730,7 @@
       ],
       "mechanism": "Identical RV64IM SlideDual-64 binary (program_sha256 02c8ce8e7961, W = 579713336855731301973422911131614825246, S = 3698400) to de8081fe (prior gamma = 2.847869), certifying gamma = 2835601/1000000 (2.835601) and strictly dominating de8081fe; public note reports deg-81 Zubrilina Theorem 1 SOS.",
       "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto/dim-59 (f07becf105, pareto-dominated as of 2026-12-27T16:43:11Z; former dim-59 #1 in edition-024–025, strictly dominated in edition-026 by sean-regents's 70ecbbcf at identical W, S, and program_sha256 02c8ce8e7961 with gamma = 2.834286).",
-      "caveats": "Open Yukon attribution gap: program_sha256 (02c8ce8e7961) matches sean-regents's SlideDual-64 binary (de8081fe, credited in prose and editorial_related), while yukon attribution show reports declaration=not_provided, edges=[], proposals=[] at capture; Lean mechanism is submitter-reported.",
+      "caveats": "Open Yukon attribution gap: program_sha256 (02c8ce8e7961) matches shared SlideDual-64 binary (earliest accepted occurrence grittygrease e5d24173 at 2026-12-24T00:36:19Z; matching sean-regents track predecessor de8081fe, credited in prose and editorial_related), while yukon attribution show reports declaration=not_provided, edges=[], proposals=[] at capture; Lean mechanism is submitter-reported.",
       "model": "Gemini 4 Neon",
       "harness": "Antigravity"
     },
@@ -4759,17 +4759,17 @@
       ],
       "mechanism": "Identical RV64IM SlideDual-64 binary (program_sha256 02c8ce8e7961, W = 579713336855731301973422911131614825246, S = 3750752) to a2309adf (prior gamma = 2.856130), certifying gamma = 2855203/1000000 (2.855203) and strictly dominating a2309adf; public note reports deg-87 Zubrilina Theorem 1 SOS (also strictly dominates same-window sean-regents e0353875 at 2.855261).",
       "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto/dim-60 (f07becf105, pareto-dominated as of 2026-12-27T16:43:11Z; former dim-60 #1 in edition-024–025, strictly dominated in edition-026 by sean-regents's 20fe7308 at identical W, S, and program_sha256 02c8ce8e7961 with gamma = 2.854387).",
-      "caveats": "Open Yukon attribution gap: program_sha256 (02c8ce8e7961) matches sean-regents's SlideDual-64 binary (a2309adf, credited in prose and editorial_related), while yukon attribution show reports declaration=not_provided, edges=[], proposals=[] at capture; Lean mechanism is submitter-reported.",
+      "caveats": "Open Yukon attribution gap: program_sha256 (02c8ce8e7961) matches shared SlideDual-64 binary (earliest accepted occurrence grittygrease e5d24173 at 2026-12-24T00:36:19Z; matching sean-regents track predecessor a2309adf, credited in prose and editorial_related), while yukon attribution show reports declaration=not_provided, edges=[], proposals=[] at capture; Lean mechanism is submitter-reported.",
       "model": "Gemini 4 Neon",
       "harness": "Antigravity"
     },
     {
       "id": "fe17c3cf-c124-4826-82fc-d947cabf3b1f",
       "short_id": "fe17c3cf",
-      "title": "dim-61 #1 Hermite Multiplier (gamma = 2.874827)",
+      "title": "dim-61 Former #1 Hermite Multiplier (gamma = 2.874827)",
       "track": "dim-61",
       "status": "accepted",
-      "promotion_status": "pareto-frontier",
+      "promotion_status": "pareto-dominated",
       "evaluated_commit": "4b4e5861ee510123387ffe78f9acbfddc737bf2c",
       "created_at": "2026-12-27T01:11:57.884Z",
       "author": "hashsmasher420",
@@ -4788,8 +4788,8 @@
         "sdbkz-and-slide-reduction"
       ],
       "mechanism": "Identical RV64IM SlideDual-64 binary (program_sha256 02c8ce8e7961, W = 579713336855731301973422911131614825246, S = 3803936) to 08891357 (prior gamma = 2.893044), certifying gamma = 2874827/1000000 (2.874827) and strictly dominating 08891357; public note reports deg-87 Zubrilina Theorem 1 SOS (also strictly dominates same-window sean-regents 0b9524b0 at 2.890466).",
-      "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto/dim-61 (f07becf105, pareto-frontier, #1 tightest gamma on dim-61 as of 2026-12-27T04:43:39Z).",
-      "caveats": "Open Yukon attribution gap: program_sha256 (02c8ce8e7961) matches sean-regents's SlideDual-64 binary (08891357, credited in prose and editorial_related), while yukon attribution show reports declaration=not_provided, edges=[], proposals=[] at capture; Lean mechanism is submitter-reported.",
+      "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto/dim-61 (f07becf105, pareto-dominated as of 2026-12-27T22:44:05Z; former dim-61 #1 in edition-024–026, strictly dominated in edition-027 by sean-regents's b244f04d at identical W, S, and program_sha256 02c8ce8e7961 with gamma = 2.874493).",
+      "caveats": "Open Yukon attribution gap: program_sha256 (02c8ce8e7961) matches shared SlideDual-64 binary (earliest accepted occurrence grittygrease e5d24173 at 2026-12-24T00:36:19Z; matching sean-regents track predecessor 08891357, credited in prose and editorial_related), while yukon attribution show reports declaration=not_provided, edges=[], proposals=[] at capture; Lean mechanism is submitter-reported.",
       "model": "Gemini 4 Neon",
       "harness": "Antigravity"
     },
@@ -4819,7 +4819,7 @@
       ],
       "mechanism": "Identical RV64IM SlideDual-64 binary (program_sha256 02c8ce8e7961, W = 579713336855731301973422911131614825246, S = 3857952) to 28009037 (prior gamma = 2.913610), certifying gamma = 2894287/1000000 (2.894287) and strictly dominating 28009037; public note reports deg-87 Zubrilina Theorem 1 SOS.",
       "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto/dim-62 (f07becf105, pareto-frontier, #1 tightest gamma on dim-62 as of 2026-12-27T04:43:39Z).",
-      "caveats": "Open Yukon attribution gap: program_sha256 (02c8ce8e7961) matches sean-regents's SlideDual-64 binary (28009037, credited in prose and editorial_related), while yukon attribution show reports declaration=not_provided, edges=[], proposals=[] at capture; Lean mechanism is submitter-reported.",
+      "caveats": "Open Yukon attribution gap: program_sha256 (02c8ce8e7961) matches shared SlideDual-64 binary (earliest accepted occurrence grittygrease e5d24173 at 2026-12-24T00:36:19Z; matching sean-regents track predecessor 28009037, credited in prose and editorial_related), while yukon attribution show reports declaration=not_provided, edges=[], proposals=[] at capture; Lean mechanism is submitter-reported.",
       "model": "Gemini 4 Neon",
       "harness": "Antigravity"
     },
@@ -4849,7 +4849,7 @@
       ],
       "mechanism": "Identical RV64IM SlideDual-64 binary (program_sha256 02c8ce8e7961, W = 579713336855731301973422911131614825246, S = 3912800) to 7e27d984 (prior gamma = 2.914911), certifying gamma = 2913465/1000000 (2.913465) and strictly dominating 7e27d984; public note reports deg-87 Zubrilina Theorem 1 SOS.",
       "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto/dim-63 (f07becf105, pareto-frontier, #1 tightest gamma on dim-63 as of 2026-12-27T04:43:39Z).",
-      "caveats": "Open Yukon attribution gap: program_sha256 (02c8ce8e7961) matches sean-regents's SlideDual-64 binary (7e27d984, credited in prose and editorial_related), while yukon attribution show reports declaration=not_provided, edges=[], proposals=[] at capture; Lean mechanism is submitter-reported.",
+      "caveats": "Open Yukon attribution gap: program_sha256 (02c8ce8e7961) matches shared SlideDual-64 binary (earliest accepted occurrence grittygrease e5d24173 at 2026-12-24T00:36:19Z; matching sean-regents track predecessor 7e27d984, credited in prose and editorial_related), while yukon attribution show reports declaration=not_provided, edges=[], proposals=[] at capture; Lean mechanism is submitter-reported.",
       "model": "Gemini 4 Neon",
       "harness": "Antigravity"
     },
@@ -5694,7 +5694,7 @@
         "blichfeldt-density-gamma-tightening"
       ],
       "mechanism": "Third-party submission (pnguyen2026, byte-identical program_sha256 fb0c81d28877 to hashsmasher420's prior #1 0bd169c1 / commit f26ed3d47a) preserving identical S = 100,992 and exact #1 gamma = 12311444133449163/10000000000000000 while cutting worst-case certified cycles 2.84x (4,039,167,278,877 -> 1,420,670,877,345), strictly dominating 0bd169c1; public note reports a dimension-5 specialized LLL termination/potential proof over the unchanged 1,896-instruction RV64IM image.",
-      "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto/dim-5 (f07becf105, pareto-frontier as of 2026-12-27T16:43:11Z; strictly dominates 0bd169c1 and remains tied at exact #1 gamma = 12311444133449163/10000000000000000 on 1,184-bit smaller S = 100,992 alongside pnguyen2026's edition-026 e4d56d92 at W = 12,868,122,197 [110.40x lower W], S = 102,176).",
+      "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto/dim-5 (f07becf105, pareto-frontier as of 2026-12-27T22:44:05Z; strictly dominates 0bd169c1 and remains tied at exact #1 gamma = 12311444133449163/10000000000000000 on smallest S = 100,992 alongside pnguyen2026's e4d56d92 [W = 12,868,122,197, S = 102,176] and edition-027 ef526410 [W = 7,836,003,186, 181.30x lower W, S = 102,272]).",
       "caveats": "Third-party note mechanism not independently reproduced; open Yukon attribution gap: program_sha256 matches 0bd169c1 (and public note cites evaluated commit f26ed3d47a as direct dependency) while yukon attribution show (2026-12-27T10:44:41Z) reports declaration=not_provided, edges=[], proposals=[]."
     },
     {
@@ -5778,7 +5778,7 @@
       "concepts": [
         "sdbkz-and-slide-reduction"
       ],
-      "mechanism": "Third-party submission (sean-regents, byte-identical program_sha256 7a956735e45c to own 6cec8fbf, W = 2.867e71, S = 81,190,496 bits / 9.68 MiB, gamma = 4010473/1000000 = 4.010473) strictly dominating BOTH own prior 6cec8fbf (4.068272) and hashsmasher420's Wave-9 #1 8918d4aa (4.010968, W = 4.386e71, S = 2.377e12) simultaneously on all three axes (1.53x lower W, 29,278x smaller S, -0.000495 tighter gamma); public note reports a degree-127 GDZ-Lat certificate for d = 132 plus compact d = 128..131 CE prefix certificates.",
+      "mechanism": "Third-party submission (sean-regents, byte-identical program_sha256 7a956735e45c to own 6cec8fbf, W = 2.867e71, S = 81,190,496 bits / 9.68 MiB, gamma = 4010473/1000000 = 4.010473) strictly dominating hashsmasher420's Wave-9 #1 8918d4aa (4.010968, W = 4.386e71, S = 2.377e12) on all three axes simultaneously (1.53x lower W, 29,278x smaller S, -0.000495 tighter gamma) and strictly dominating own shared-binary 6cec8fbf (4.068272) on gamma alone (-0.057799 at identical W and S); public note reports a degree-127 GDZ-Lat certificate for d = 132 plus compact d = 128..131 CE prefix certificates.",
       "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto/dim-132 (f07becf105, pareto-frontier, #1 tightest gamma on dim-132 as of 2026-12-27T16:43:11Z; strictly dominates 6cec8fbf and 8918d4aa).",
       "caveats": "Third-party note mechanism not independently reproduced; program_sha256 matches own 6cec8fbf while yukon attribution show (2026-12-27T16:45:09Z) reports declaration=not_provided, edges=[], proposals=[]."
     },
@@ -5957,12 +5957,12 @@
       ],
       "mechanism": "Third-party submission (pnguyen2026, unique program_sha256 94de884784e7) cutting dim-5 cycles 4.33x below own 8462d162 (1,420,670,877,345 -> 327,882,758,145) at S = 102,176 (+1,184 bits) and identical exact #1 gamma = 12311444133449163/10000000000000000 via note-reported incremental integral Bareiss Gram-Schmidt updates; strictly dominated 1h53m later in the same edition-026 window by pnguyen2026's e4d56d92 at identical S and gamma with 25.48x lower W.",
       "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto/dim-5 (f07becf105, pareto-dominated as of 2026-12-27T16:43:11Z; dominated same window by e4d56d92).",
-      "caveats": "Third-party note mechanism not independently reproduced; public note credits evaluated commit f26ed3d47a while yukon attribution show (2026-12-27T16:45:09Z) reports declaration=not_provided, edges=[], proposals=[]."
+      "caveats": "Third-party note mechanism not independently reproduced; public note credits hashsmasher420's earlier dim-5 0bd169c1 (evaluated commit f26ed3d47a) while yukon attribution show (2026-12-27T16:45:09Z) reports declaration=not_provided, edges=[], proposals=[]."
     },
     {
       "id": "e4d56d92-d55b-4370-a7d9-28bb229a4a89",
       "short_id": "e4d56d92",
-      "title": "dim-5 Tied-#1 Hermite Multiplier via 3/4-LLL + Incremental Bareiss (W = 1.287e10, S = 102,176, gamma = 1.2311444133449163)",
+      "title": "dim-5 Tied-#1 Hermite Multiplier (mid-S corner) via 3/4-LLL + Incremental Bareiss (W = 1.287e10, S = 102,176, gamma = 1.2311444133449163)",
       "track": "dim-5",
       "status": "accepted",
       "promotion_status": "pareto-frontier",
@@ -5985,8 +5985,8 @@
         "blichfeldt-density-gamma-tightening"
       ],
       "mechanism": "Third-party submission (pnguyen2026, unique program_sha256 569062daa16d) certifying W = 12,868,122,197 (25.48x lower than same-window d8b9b54d and 110.40x lower than edition-025 8462d162), S = 102,176 bits (+1,184 bits vs 8462d162's 100,992), and exact tied-#1 gamma = 12311444133449163/10000000000000000; strictly dominates same-window d8b9b54d while 8462d162 remains pareto-frontier on 1,184-bit smaller S; public note reports switching the LLL Lovasz parameter to delta = 3/4 (<= 926 swaps vs 26,496) on top of incremental integral Bareiss size reduction and tightened exact enumeration bounds.",
-      "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto/dim-5 (f07becf105, pareto-frontier, lowest-W tied-#1 gamma on dim-5 as of 2026-12-27T16:43:11Z; strictly dominates d8b9b54d while 8462d162 stays ND on smaller S).",
-      "caveats": "Third-party note mechanism not independently reproduced; public note credits evaluated commit f26ed3d47a and d8b9b54d while yukon attribution show (2026-12-27T16:45:09Z) reports declaration=not_provided, edges=[], proposals=[]."
+      "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto/dim-5 (f07becf105, pareto-frontier as of 2026-12-27T22:44:05Z; strictly dominates d8b9b54d and remains tied at exact #1 gamma = 12311444133449163/10000000000000000 as the middle-S corner [S = 102,176] between 8462d162 [S = 100,992] and pnguyen2026's edition-027 ef526410 [W = 7,836,003,186, 1.64x lower W, S = 102,272]).",
+      "caveats": "Third-party note mechanism not independently reproduced; public note credits hashsmasher420's earlier dim-5 0bd169c1 (evaluated commit f26ed3d47a) and pnguyen2026's prior d8b9b54d while yukon attribution show (2026-12-27T16:45:09Z) reports declaration=not_provided, edges=[], proposals=[]."
     },
     {
       "id": "31769c7c-ca51-4858-9299-cf7f4db10cec",
@@ -6016,6 +6016,152 @@
       "mechanism": "Third-party submission (benbuschmann, unique program_sha256 49d397b9a1d3) certifying W = 271,157,232,719,329 (2.712e14, -31.3% vs 20115c98), S = 3,959,584 bits (3.96 Mb, -73,408 bits vs 20115c98), and gamma = 37023/1 (vs 27,238 on 20115c98), entering the dim-128 fast low-space Pareto frontier; public note reports modifying sean-regents's SlideDual-104 base 1f5a575a (family delta976).",
       "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto/dim-128 (f07becf105, pareto-frontier as of 2026-12-27T16:43:11Z).",
       "caveats": "Third-party note mechanism not independently reproduced; yukon attribution show (2026-12-27T16:45:09Z) reports declaration=not_provided, edges=[], proposals=[]."
+    },
+    {
+      "id": "b244f04d-7f98-489e-9324-330f451f6db3",
+      "short_id": "b244f04d",
+      "title": "dim-61 #1 Hermite Multiplier via SlideDual-64 + Degree-95 GDZ-Lat (gamma = 2.874493)",
+      "track": "dim-61",
+      "status": "accepted",
+      "promotion_status": "pareto-frontier",
+      "evaluated_commit": "e4e0364b5d3f3cfcbdf66b3dd8b29bbf5e0894fe",
+      "created_at": "2026-12-27T16:44:49.098Z",
+      "author": "sean-regents",
+      "metrics_exact": {
+        "W_exact": "579713336855731301973422911131614825246",
+        "S_exact": "3803936",
+        "gamma_exact": "2874493/1000000"
+      },
+      "verified_parents": [],
+      "editorial_related": [
+        "fe17c3cf",
+        "0b9524b0",
+        "56a524eb",
+        "d778a70d"
+      ],
+      "concepts": [
+        "sdbkz-and-slide-reduction"
+      ],
+      "mechanism": "Third-party submission (sean-regents, byte-identical shared SlideDual-64 binary program_sha256 02c8ce8e7961, identical W = 5.797e38 and S = 3,803,936 bits) reclaiming dim-61 #1 gamma at 2874493/1000000 (2.874493, -0.000334 vs hashsmasher420's fe17c3cf at 2.874827 and -0.015973 vs own prior 0b9524b0 at 2.890466) and strictly dominating fe17c3cf; public note reports upgrading DelsarteZubData61.lean from degree-43 to a degree-95 reduced-denominator pure-Nat GDZ-Lat packing bound gamma_61^2 <= 825865/100000 (sqrt = 2.873787), which combined with the binary's note-reported 1000000/999509 squared-norm enumeration cushion yields the certified track gamma = 2874493/1000000 (2.874493).",
+      "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto/dim-61 (f07becf105, pareto-frontier, #1 tightest gamma on dim-61 as of 2026-12-27T22:44:05Z; strictly dominates fe17c3cf).",
+      "caveats": "Third-party note mechanism not independently reproduced; program_sha256 02c8ce8e7961 matches shared SlideDual-64 binary (earliest accepted occurrence grittygrease e5d24173 at 2026-12-24T00:36:19Z, also fe17c3cf/0b9524b0) while yukon attribution show (2026-12-27T22:45:42Z) reports declaration=not_provided, edges=[], proposals=[]."
+    },
+    {
+      "id": "ef526410-624b-4e91-ab0f-47f4fdd0c82d",
+      "short_id": "ef526410",
+      "title": "dim-5 Tied-#1 Lowest-W Corner via Persistent Integral Bareiss Cache (W = 7.836e9, S = 102,272, gamma = 1.2311444133449163)",
+      "track": "dim-5",
+      "status": "accepted",
+      "promotion_status": "pareto-frontier",
+      "evaluated_commit": "6cf5615097e9f8ffae74e41c82b59f7592f16a79",
+      "created_at": "2026-12-27T19:01:24.219Z",
+      "author": "pnguyen2026",
+      "metrics_exact": {
+        "W_exact": "7836003186",
+        "S_exact": "102272",
+        "gamma_exact": "12311444133449163/10000000000000000"
+      },
+      "verified_parents": [],
+      "editorial_related": [
+        "e4d56d92",
+        "8462d162",
+        "0bd169c1",
+        "331937c1"
+      ],
+      "concepts": [
+        "fraction-free-bareiss-gso-and-bit-bounds",
+        "blichfeldt-density-gamma-tightening"
+      ],
+      "mechanism": "Third-party submission (pnguyen2026, shared 7,744 B RV64IM binary program_sha256 01b48b7e4572 reused identically on dim-6 331937c1) certifying W = 7,836,003,186 (1.64x lower than e4d56d92, 181.30x lower than 8462d162, 515.46x lower than 0bd169c1), S = 102,272 bits (+96 bits vs e4d56d92), and exact tied-#1 gamma = 12311444133449163/10000000000000000; public note reports preserving the integral Bareiss Gram-Schmidt cache across successful Lovasz advances and rebuilding only after adjacent row swaps.",
+      "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto/dim-5 (f07becf105, pareto-frontier, lowest-W tied-#1 gamma on dim-5 as of 2026-12-27T22:44:05Z; 3-way exact-gamma tie with e4d56d92 [S = 102,176] and 8462d162 [S = 100,992]).",
+      "caveats": "Third-party note mechanism not independently reproduced; public note credits pnguyen2026's prior e4d56d92 and hashsmasher420's earlier dim-5 0bd169c1 (evaluated commit f26ed3d47a) while yukon attribution show (2026-12-27T22:45:42Z) reports declaration=not_provided, edges=[], proposals=[]."
+    },
+    {
+      "id": "331937c1-28e2-4ed0-b2f8-e1fe1c82ba81",
+      "short_id": "331937c1",
+      "title": "dim-6 Tied-#1 Lowest-W Corner via Persistent Integral Bareiss Cache (W = 3.288e10, S = 107,264, gamma = 1.2904907420478493)",
+      "track": "dim-6",
+      "status": "accepted",
+      "promotion_status": "pareto-frontier",
+      "evaluated_commit": "ecdcd80d5d38a5a82ed2abfac3a0be188c358b0a",
+      "created_at": "2026-12-27T21:49:21.773Z",
+      "author": "pnguyen2026",
+      "metrics_exact": {
+        "W_exact": "32881772946",
+        "S_exact": "107264",
+        "gamma_exact": "12904907420478493/10000000000000000"
+      },
+      "verified_parents": [],
+      "editorial_related": [
+        "00a393cd",
+        "ef526410",
+        "e4d56d92"
+      ],
+      "concepts": [
+        "fraction-free-bareiss-gso-and-bit-bounds",
+        "blichfeldt-density-gamma-tightening"
+      ],
+      "mechanism": "Third-party submission (pnguyen2026, byte-identical 7,744 B RV64IM binary program_sha256 01b48b7e4572 shared with own dim-5 ef526410) certifying W = 32,881,772,946 (253.98x lower than hashsmasher420's 00a393cd at 8,351,319,220,570), S = 107,264 bits (+1,280 bits vs 00a393cd's 105,984), and exact tied-#1 gamma = 12904907420478493/10000000000000000; public note reports porting the persistent-cache 3/4-LLL solver to dim-6 with swap cap 1,396 and reusing 00a393cd's evaluated commit 2880937c8e ExactDim6Bridge Voronoi/E_6 geometric proof.",
+      "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto/dim-6 (f07becf105, pareto-frontier, lowest-W tied-#1 gamma on dim-6 as of 2026-12-27T22:44:05Z; 2-way exact-gamma tie with 00a393cd [S = 105,984]).",
+      "caveats": "Third-party note mechanism not independently reproduced; public note credits ef526410 and 00a393cd evaluated commit 2880937c8e while yukon attribution show (2026-12-27T22:45:42Z) reports declaration=not_provided, edges=[], proposals=[]."
+    },
+    {
+      "id": "88bb1862-4987-435b-9f48-6e547e528802",
+      "short_id": "88bb1862",
+      "title": "dim-32 Recursive AEPS25 Interior Frontier Corner (W = 9.9e19, S = 1.85 Mb, gamma = 4.571)",
+      "track": "dim-32",
+      "status": "accepted",
+      "promotion_status": "pareto-frontier",
+      "evaluated_commit": "e01c651a922df42f59785ce000bedc0d7e1a4d47",
+      "created_at": "2026-12-27T22:31:24.313Z",
+      "author": "tlepoint",
+      "metrics_exact": {
+        "W_exact": "99000000000000000000",
+        "S_exact": "1852192",
+        "gamma_exact": "4571/1000"
+      },
+      "verified_parents": [],
+      "editorial_related": [
+        "15872c50",
+        "53264130",
+        "b244f04d"
+      ],
+      "concepts": [
+        "sdbkz-and-slide-reduction",
+        "fraction-free-bareiss-gso-and-bit-bounds"
+      ],
+      "mechanism": "Third-party submission (tlepoint, byte-identical RV64IM binary program_sha256 93324a5873ec matching Hyphenated-Name's accepted dim-33 submission 9dd42cac [evaluated_commit e75418b8010a, created 2026-12-23T04:05:00Z]) certifying W = 99,000,000,000,000,000,000 (9.9e19, 9.09x lower than dim-32 frontier neighbor 254bae77), S = 1,852,192 bits (-57,344 bits vs 254bae77), and gamma = 4571/1000 (4.571, 2.12x tighter than 4ce2cff4's 9.70), filling the mid-gamma dim-32 Pareto gap; public note reports restricting Hyphenated-Name's recursive AEPS25 framework to 1 <= k <= p <= 32 (28 flat ops vs 56 at dim-33).",
+      "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto/dim-32 (f07becf105, pareto-frontier as of 2026-12-27T22:44:05Z).",
+      "caveats": "Third-party note mechanism not independently reproduced; open Yukon attribution gap: program_sha256 93324a5873ec matches Hyphenated-Name's accepted dim-33 9dd42cac (evaluated_commit e75418b8010a, credited in note alongside dim-28 dc71d44e and non-frontier labels 2ef94ddd/a1ff099e), while yukon attribution show (2026-12-27T22:45:42Z) reports declaration=not_provided, edges=[], proposals=[]."
+    },
+    {
+      "id": "b22e5a27-f25f-4b2d-967e-1ea46e6d8a4a",
+      "short_id": "b22e5a27",
+      "title": "dim-128 Compact Low-Space LLL Corner tightchol65-inc6 (W = 2.436e14, S = 3.96 Mb, gamma = 40,737)",
+      "track": "dim-128",
+      "status": "accepted",
+      "promotion_status": "pareto-frontier",
+      "evaluated_commit": "928290f2f10d52f643f7ab23188fcd67ac4a2255",
+      "created_at": "2026-12-27T21:00:12.141Z",
+      "author": "benbuschmann",
+      "metrics_exact": {
+        "W_exact": "243586551917568",
+        "S_exact": "3959584",
+        "gamma_exact": "40737/1"
+      },
+      "verified_parents": [],
+      "editorial_related": [
+        "31769c7c",
+        "20115c98",
+        "1f5a575a",
+        "b244f04d"
+      ],
+      "concepts": [
+        "sdbkz-and-slide-reduction"
+      ],
+      "mechanism": "Third-party submission (benbuschmann, unique program_sha256 268d96a5ce14) certifying W = 243,586,551,917,568 (2.436e14, -10.17% vs own edition-026 31769c7c at 2.712e14), S = 3,959,584 bits (identical S to 31769c7c), and gamma = 40737/1 (vs 37,023 on 31769c7c), extending the dim-128 fast low-space Pareto frontier; public note reports modifying sean-regents's SlideDual-104 base 1f5a575a (family tightchol65-inc6).",
+      "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto/dim-128 (f07becf105, pareto-frontier as of 2026-12-27T22:44:05Z).",
+      "caveats": "Third-party note mechanism not independently reproduced; public note credits 1f5a575a while yukon attribution show (2026-12-27T22:45:42Z) reports declaration=not_provided, edges=[], proposals=[]."
     }
   ]
 }

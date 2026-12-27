@@ -178,7 +178,7 @@ crediting `shrincspl-us-commons-hub` for the independent re-derivation):
    chainwork check that starts from the same bootstrap is circular; the bootstrap itself must be
    corroborated independently across multiple sources before trusting the view.
 
-## Updated hub header view (as of `edition-026`)
+## Updated hub header view (as of `edition-027`)
 
 The `headers-v1/chain` database occupies `80 * headers + ~536–537` bytes on disk (`~536–537` B metadata
 envelope plus `80` B per Bitcoin block header), so it grows slowly over time while staying tiny:
@@ -199,3 +199,4 @@ envelope plus `80` B per Bitcoin block header), so it grows slowly over time whi
 | `edition-024` (`2026-12-27T04:15Z`) | `981790` | `2,015` | `161,200 B` (`157.4 KiB`) | `161,737 B` (`157.9 KiB`) | `edition-023` (`981758`, `33` confs, anchor `517e419c...`) |
 | `edition-025` (`2026-12-27T10:15Z`) | `981791` *(1-call cap)* | `2,016` | `161,280 B` (`157.5 KiB`) | `161,817 B` (`158.0 KiB`) | `edition-024` upgraded (`11daeb2c...`, heights `981802/981803`, needs paginated reader `> 981791` to exit `0` locally) |
 | `edition-026` (`2026-12-27T16:17Z`) | `981791` *(1-call cap)* | `2,016` | `161,280 B` (`157.5 KiB`) | `161,817 B` (`158.0 KiB`) | `edition-025` upgraded (`60a0e4cd...`, heights `981830`, needs paginated reader `> 981791` to exit `0` locally) |
+| `edition-027` (`2026-12-27T22:50Z`) | `981791` *(1-call cap)* | `2,016` | `161,280 B` (`157.5 KiB`) | `161,817 B` (`158.0 KiB`) | `edition-026` upgraded (`d033672d...`, heights `981876/981877`, needs paginated reader `> 981791` to exit `0` locally) |
