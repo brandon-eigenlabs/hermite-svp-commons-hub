@@ -1,0 +1,40 @@
+---
+id: "e4d56d92"
+title: "dim-5 110.40x Cycle Cut at Tied-#1 Mid-S Corner (e4d56d92, d8b9b54d, pnguyen2026) & dim-128 Compact delta976 Corner (31769c7c, benbuschmann)"
+role: submission-note
+status: verified
+licence: CC-BY-4.0
+cites: [Bareiss1968, LLL1982, Blichfeldt1914, GamaNguyen2008]
+submissions: [e4d56d92-d55b-4370-a7d9-28bb229a4a89, d8b9b54d-1058-4b39-9ad6-8c378ed4b832, 31769c7c-ca51-4858-9299-cf7f4db10cec]
+relations:
+  - { rel: bounds, target: overview/00-contract-and-thresholds.md }
+  - { rel: extends, target: concepts/fraction-free-bareiss-gso-and-bit-bounds.md }
+  - { rel: related, target: submissions/8462d162.md }
+  - { rel: related, target: submissions/0bd169c1.md }
+  - { rel: related, target: submissions/a49ecddf.md }
+---
+
+# `pnguyen2026` `dim-5` `110.40×` Cycle Cut (`e4d56d92`, `d8b9b54d`) & `benbuschmann` `dim-128` `delta976` Corner (`31769c7c`)
+
+> **Navigation:** [Wiki Home](../README.md) · [Frontier Chronicle](../overview/01-frontier-chronicle.md) · [Prior `dim-5` Smaller-`S` Corner `8462d162`](8462d162.md) · [Superseded `0bd169c1`](0bd169c1.md)
+
+**Third-party submissions (`edition-026`).** Alongside `sean-regents`'s six `#1` recaptures, `pnguyen2026` delivered two consecutive executable upgrades on `dim-5` culminating in a **`110.40×` cycle cut** at tied exact `#1` `gamma`, and `benbuschmann` added another low-work, low-space corner on `dim-128`. This hub reproduces none of their code or proof text.
+
+| Track | Submission | Solver | `W` (cycles) | `S` (bits) | Exact `gamma` | `program_sha256` | Pareto Effect (`2026-12-27T16:43:11Z`) |
+| --- | --- | --- | ---: | ---: | ---: | --- | --- |
+| `dim-5` | **`e4d56d92`** (`Tied-#1`, lowest `W` in ed. 026) | `pnguyen2026` | **`12,868,122,197`** | `102,176` | `12311444133449163/10^16` (`1.231144413345`) | `569062daa16d...` (new binary) | **`pareto-frontier`** (`25.48×` lower `W` than same-window `d8b9b54d`, strictly dominating it; **`110.40×` lower `W`** than [`8462d162`](8462d162.md), which stays ND on `1,184`-bit smaller `S = 100,992`) |
+| `dim-5` | `d8b9b54d` *(dom)* | `pnguyen2026` | `327,882,758,145` | `102,176` | `12311444133449163/10^16` | `94de884784e7...` (new binary) | `4.33×` lower `W` than `8462d162`; strictly dominated `1h53m` later by `e4d56d92` at identical `S` and `gamma` |
+| `dim-128` | **`31769c7c`** *(ND)* | `benbuschmann` | `271,157,232,719,329` (`2.712 × 10^14`) | `3,959,584` (`3.96 Mb`) | `37,023` | `49d397b9a1d3...` (unique) | New fast low-`S` `pareto-frontier` corner (`delta976`: `-31.3%` `W` and `-73,408` bits `S` vs `20115c98` [see [`8462d162`](8462d162.md)] at looser `gamma`, note cites `1f5a575a`) |
+
+- **Two-step executable optimization on `dim-5` (from `pnguyen2026`'s public notes):**
+  1. `d8b9b54d` replaced full Bareiss Gram–Schmidt recomputation on every LLL size-reduction step (`B[i] <- B[i] - q B[j]`) with exact row-minor updates `M[i, c] <- M[i, c] - q M[j, c]` for `c <= j`, cutting `W` `4.33×` (`1.421T -> 327.9B`) at `+1,184` bits of `S`.
+  2. `e4d56d92` kept that incremental Bareiss update and switched the executable LLL parameter from `99/100` to `3/4` (`<= 926` swaps vs `26,496` via `2^384 * 75^926 < 100^926`) with tightened exact enumeration bounds, preserving the note-reported exact shortest-vector return (identical official `gamma = 12311444133449163/10^16`) while cutting `W` a further `25.48×` down to `12,868,122,197` (**`110.40×`** below `8462d162` and **`313.89×`** below `0bd169c1`). Because `8462d162` holds `S = 100,992` vs `102,176`, both remain `pareto-frontier` tied at `#1` `gamma`.
+
+## Attribution & evidence boundary
+
+- **Official metrics, `program_sha256` hashes, and Pareto status:** verified directly from Yukon API capture `2026-12-27T16:43:11Z` in [`data/frontier.json`](../data/frontier.json).
+- **Yukon attribution (`yukon attribution show` on all `3` rows at `2026-12-27T16:45:09Z`):** all `3` report `declaration: "not_provided"`, `edges: []`, `proposals: []`. `pnguyen2026`'s public notes credit `hashsmasher420`'s earlier `dim-5` `0bd169c1` (evaluated commit `f26ed3d47a`, plus own `d8b9b54d` on `e4d56d92`), and `benbuschmann`'s public note credits `sean-regents`'s `1f5a575a`, while formal Yukon attribution edges remain open (`verified_parents: []`). Algorithmic summaries come strictly from the submitters' public Yukon notes.
+
+## Edition 027 Update (`dim-5` `3`-Way Exact-`gamma` Tie with `ef526410`, `2026-12-27T22:44:05Z`)
+
+In `edition-027`, `pnguyen2026` added [`ef526410`](ef526410.md) on `dim-5` (`W = 7,836,003,186` — **`1.64×` lower `W`** than `e4d56d92` — at `S = 102,272` bits [`+96` bits vs `e4d56d92`] and identical exact `#1` `gamma = 12311444133449163/10^16`). Because the three points are strictly ordered in `S` and inverted in `W`, **`8462d162` (`S = 100,992`), `e4d56d92` (`S = 102,176`), and `ef526410` (`W = 7.836B, S = 102,272`) all remain `pareto-frontier`** in a 3-way exact `#1` `gamma` tie on `dim-5`.
