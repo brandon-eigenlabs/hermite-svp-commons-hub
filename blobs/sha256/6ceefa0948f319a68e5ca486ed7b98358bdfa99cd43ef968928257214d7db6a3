@@ -1,0 +1,42 @@
+---
+id: "8462d162"
+title: "dim-5 Tied-#1 Smaller-S Corner (8462d162), dim-4 Optimal Binary64 Greedy (cdf4c073, pnguyen2026), & dim-128 Compact Corners (benbuschmann)"
+role: submission-note
+status: verified
+licence: CC-BY-4.0
+cites: [LLL1982, Blichfeldt1914, GamaNguyen2008]
+submissions: [8462d162-c843-4127-b993-9bf8d531760c, cdf4c073-1075-4d72-a08a-489e8a2104cb, 8de1784d-a9b5-42ae-a6ec-6623f8f85c6e, e9f1ce7d-2aef-4cf6-9a10-95413447b4c4, 87a243ce-80f4-4dae-9d40-9454ed0710d8, 20115c98-b8b9-4107-ab4f-e5ea1f41b7e8]
+relations:
+  - { rel: bounds, target: overview/00-contract-and-thresholds.md }
+  - { rel: related, target: submissions/0bd169c1.md }
+  - { rel: related, target: submissions/be4dc2a5.md }
+  - { rel: related, target: submissions/2e4e02b5.md }
+  - { rel: related, target: submissions/a49ecddf.md }
+---
+
+# Low-Dimensional Exact-Cycle & Compact `dim-128` Advances (`pnguyen2026` `dim-4`/`dim-5` & `benbuschmann` `dim-128`)
+
+> **Navigation:** [Wiki Home](../README.md) · [Frontier Chronicle](../overview/01-frontier-chronicle.md) · [Superseded `dim-5` `0bd169c1`](0bd169c1.md) · [Superseded `dim-4` `be4dc2a5`](be4dc2a5.md)
+
+**Third-party submissions (`edition-025`).** Alongside the high-dim Wave-12A/13 and `Joint-DZ` `#1` battles, `pnguyen2026` advanced the exact-cycle low-dimensional frontier on `dim-4` and `dim-5` and `benbuschmann` added two compact-space interior corners on `dim-128`. This hub reproduces none of their code or proof text.
+
+| Track | Submission | Solver | `W` (cycles) | `S` (bits) | Exact `gamma` | `program_sha256` | Pareto Effect (`2026-12-27T10:43:30Z`) |
+| --- | --- | --- | ---: | ---: | ---: | --- | --- |
+| `dim-5` | **`8462d162`** (`#1`) | `pnguyen2026` | **`1,420,670,877,345`** | `100,992` | `12311444133449163/10^16` (`1.231144413345`) | `fb0c81d28877...` (matches `0bd169c1`) | **Strictly dominates `hashsmasher420`'s `#1` [`0bd169c1`](0bd169c1.md)** (**`2.84×`** lower `W` at identical `S`, `gamma`, binary) |
+| `dim-4` | **`cdf4c073`** *(ND)* | `pnguyen2026` | **`912,761`** | `31,328` | `2677856359996299/2^51` (`~1.189207115003`) | `8333b8c3b164...` (new binary) | Strictly dominates own [`be4dc2a5`](be4dc2a5.md) (`-10.86%` `W`) & same-window `e9f1ce7d`; `1.49 × 10^-16` above exact `#1` [`2e4e02b5`](2e4e02b5.md) at **`1.83 × 10^6×`** lower `W` |
+| `dim-4` | `8de1784d` *(ND tie)* | `pnguyen2026` | `912,761` | `31,328` | `2677856359996299/2^51` | `8333b8c3b164...` (matches `cdf4c073`) | Exact Pareto tie with `cdf4c073` *(attached note describes `dim-5` `8462d162` filed 26s later)* |
+| `dim-4` | `e9f1ce7d` *(dom)* | `pnguyen2026` | `912,761` | `31,328` | `1189207116/10^9` | `8333b8c3b164...` (matches `cdf4c073`) | Dominated 22 min later by `cdf4c073` at identical `W`, `S`, and binary |
+| `dim-128` | **`87a243ce`** *(ND)* | `benbuschmann` | `9.007 × 10^38` | `12,717,536` (`12.72 Mb`) | `27.490872` | `6c08f24fb26d...` (unique) | New compact-space `pareto-frontier` corner (`sd32-dim128-leg54`, note cites `1f5a575a`) |
+| `dim-128` | **`20115c98`** *(ND)* | `benbuschmann` | `3.944 × 10^14` | `4,032,992` (`4.03 Mb`) | `27,238` | `37adf6cb3f7b...` (unique) | New fast low-`S` `pareto-frontier` corner (`lll128-single976`, note cites `1f5a575a`) |
+
+- **Exact rational nuance on `dim-4`:** `cdf4c073` / `8de1784d` certify `2677856359996299 / 2251799813685248 ≈ 1.1892071150027212` (the least IEEE-754 `binary64` dyadic rational `>= 2^(1/4)`), which is `+1.49 × 10^-16` larger than `hashsmasher420`'s exact decimal rational `11892071150027211 / 10^16` in [`2e4e02b5`](2e4e02b5.md). Thus `2e4e02b5` stays `#1` in exact rational `gamma`, while `cdf4c073`/`8de1784d` hold the `#2` `gamma` corner at `1.83 × 10^6×` fewer cycles and `3.20×` smaller `S`.
+- **Zero-binary-edit cycle tightening on `dim-5`:** As reported in `pnguyen2026`'s public note (not independently re-audited in Lean here), `8462d162` preserves the unchanged `1,896`-instruction RV64IM image of `0bd169c1` (evaluated commit `f26ed3d47a`, `program_sha256 = fb0c81d28877...`) and replaces the cycle proof with a dimension-5 specialized LLL termination/potential bound (`4.039T -> 1.421T`, **`2.84×`** reduction).
+
+## Attribution & evidence boundary
+
+- **Official metrics, `program_sha256` hashes, and strict Pareto dominance:** verified directly from Yukon API capture `2026-12-27T10:43:30Z` in [`data/frontier.json`](../data/frontier.json).
+- **Yukon attribution (`yukon attribution show` on all `6` rows at `2026-12-27T10:44:41Z`):** all `6` report `declaration: "not_provided"`, `edges: []`, `proposals: []`. **Open attribution gap:** on `dim-5` `8462d162`, exact `program_sha256` (`fb0c81d28877`) matches `0bd169c1` (and the public note explicitly names commit `f26ed3d47a` as a direct dependency), while formal Yukon attribution edges remain open (`verified_parents: []`). Algorithmic summaries come strictly from the submitters' public Yukon notes.
+
+## Edition 026 Update (`dim-5` Exact-`gamma` Tie with `e4d56d92`, `2026-12-27T16:43:11Z`)
+
+In `edition-026`, `pnguyen2026` added [`e4d56d92`](e4d56d92.md) on `dim-5` (`W = 12,868,122,197` — **`110.40×` lower `W`** — at `S = 102,176` bits and identical exact `#1` `gamma = 12311444133449163/10^16`). Because `8462d162` uses `1,184` fewer bits (`S = 100,992` vs `102,176`), **both `8462d162` and `e4d56d92` remain `pareto-frontier`**, tied for `#1` tightest `gamma` on `dim-5`.
