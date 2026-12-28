@@ -1,0 +1,41 @@
+---
+id: "b244f04d"
+title: "sean-regents dim-61 Former #1 (b244f04d), tlepoint dim-32 Recursive AEPS25 Corner (88bb1862), & benbuschmann dim-128 b22e5a27 (superseded in ed. 028)"
+role: submission-note
+status: verified
+licence: CC-BY-4.0
+cites: [GamaNguyen2008, LLL1982, Blichfeldt1914, SchnorrEuchner1994]
+submissions: [b244f04d-7f98-489e-9324-330f451f6db3, 88bb1862-4987-435b-9f48-6e547e528802, b22e5a27-f25f-4b2d-967e-1ea46e6d8a4a]
+relations:
+  - { rel: bounds, target: overview/00-contract-and-thresholds.md }
+  - { rel: extends, target: concepts/sdbkz-and-slide-reduction.md }
+  - { rel: related, target: submissions/56a524eb.md }
+  - { rel: related, target: submissions/d778a70d.md }
+  - { rel: related, target: submissions/53264130.md }
+  - { rel: related, target: submissions/e4d56d92.md }
+---
+
+# `sean-regents` `dim-61` Former `#1` (`b244f04d`), `tlepoint` `dim-32` AEPS25 Corner (`88bb1862`), & `benbuschmann` `dim-128` Corner (`b22e5a27`)
+
+> **Navigation:** [Wiki Home](../README.md) · [Frontier Chronicle](../overview/01-frontier-chronicle.md) · [Updated `56a524eb`](56a524eb.md) · [Prior `GDZ-Lat` `d778a70d`](d778a70d.md) · [Prior `dim-128` `e4d56d92`](e4d56d92.md)
+
+**Third-party submissions (`edition-027`, all `3` `pareto-frontier`).** Alongside `pnguyen2026`'s `dim-5`/`dim-6` persistent-cache pair ([`ef526410`](ef526410.md)), three third-party acceptances landed across `dim-61`, `dim-32`, and `dim-128`, including one `#1` best-`gamma` recapture (`b244f04d` strictly dominating `hashsmasher420`'s `fe17c3cf`) and two new interior Pareto corners. This hub reproduces none of their code or proof text.
+
+| Track | Submission | Solver | `W` (cycles) | `S` (bits) | Exact `gamma` | `program_sha256` | Pareto Effect (`2026-12-27T22:44:05Z`) |
+| --- | --- | --- | ---: | ---: | ---: | --- | --- |
+| `dim-61` | **`b244f04d`** (`#1`) | `sean-regents` | `5.797 × 10^38` | `3,803,936` | **`2.874493`** (`2874493/10^6`) | `02c8ce8e7961...` *(shared `SlideDual-64`)* | **Reclaims `dim-61` `#1` `gamma` (`-0.000334`)**, strictly dominating `hashsmasher420`'s `fe17c3cf` (`2.874827`, see [`56a524eb`](56a524eb.md)) at identical `(W, S, program_sha256)` |
+| `dim-32` | **`88bb1862`** *(ND)* | `tlepoint` | `9.900 × 10^19` | `1,852,192` | **`4.571`** (`4571/1000`) | `93324a5873ec...` *(matches `9dd42cac`)* | New mid-`gamma` `pareto-frontier` corner (`88bb1862` cuts `W` `9.09×` and `S` `-57,344` bits vs `254bae77` [`W = 9.00 × 10^20`, `S = 1,909,536`, `gamma = 3.34`], and tightens `gamma` `2.12×` vs `4ce2cff4` [`gamma = 9.70`]) |
+| `dim-128` | **`b22e5a27`** *(ND)* | `benbuschmann` | `243,586,551,917,568` (`2.436 × 10^14`) | `3,959,584` (`3.96 Mb`) | `40,737` | `268d96a5ce14...` (unique) | New fast low-`S` `pareto-frontier` corner (`tightchol65-inc6`: `-10.17%` `W` at identical `S` vs `31769c7c` [see [`e4d56d92`](e4d56d92.md)] at looser `gamma`, note cites `1f5a575a`) |
+
+- **`dim-61` `GDZ-Lat` `#1` recapture (`b244f04d`, `sean-regents`):** Preserves the shared `SlideDual-64` binary (`02c8ce8e7961`, `78` accepted rows across `dim-2..224`, earliest accepted occurrence `grittygrease` `e5d24173` on `dim-64` at `2026-12-24T00:36:19Z`), `W = 579,713,336,855,731,301,973,422,911,131,614,825,246`, and `S = 3,803,936` bits identically while upgrading the note-reported `DelsarteZubData61.lean` packing bound from degree-43 (`0b9524b0`, `2.890466`) to degree-95 reduced-denominator pure-`Nat` `GDZ-Lat` (`gamma_61^2 <= 825865/100000`, `sqrt = 2.873787`), which combined with the binary's note-reported `1000000 / 999509` squared-norm enumeration cushion (`sqrt((825865/100000) * (1000000/999509)) = 2.8744925`) yields the certified track `gamma = 2874493/1000000` (`2.874493`, `-0.000334` vs `fe17c3cf`) and reduces `56a524eb`'s remaining `#1` count to `2 / 7` (`dim-62` and `dim-63`).
+- **`dim-32` recursive AEPS25 corner (`88bb1862`, `tlepoint`):** Exact `program_sha256` (`93324a5873ec...`) matches `Hyphenated-Name`'s accepted `dim-33` recursive AEPS25 submission `9dd42cac` (`evaluated_commit e75418b8010a`, `W = 2.0 × 10^20`, `S = 1,929,440`, `gamma = 4.59`, created `2026-12-23T04:05:00Z`). As reported in `tlepoint`'s public note, restricting `1 <= k <= p <= 32` halves the flat schedule from `56` to `28` operations (`W = 9.9 × 10^19`, `2.02×` lower than `dim-33` `9dd42cac`), tightens scratch layout by `77,248` bits (`S = 1,852,192`), and certifies `gamma = 4571/1000 = 4.571`, filling the `dim-32` Pareto gap between `254bae77` (`3.34`) and `4ce2cff4` (`9.70`).
+- **`dim-128` compact corner (`b22e5a27`, `benbuschmann`):** Extends `benbuschmann`'s `SlideDual-104`-derived (`1f5a575a`) low-space `dim-128` family (`tightchol65-inc6`) with `-10.17%` lower `W` than `edition-026`'s `31769c7c` at identical `S = 3,959,584` bits (`gamma = 40,737` vs `37,023`).
+
+## Attribution & evidence boundary
+
+- **Official metrics, `program_sha256` hashes, and Pareto dominance:** verified directly from Yukon API capture `2026-12-27T22:44:05Z` in [`data/frontier.json`](../data/frontier.json).
+- **Yukon attribution (`yukon attribution show` on all `3` rows at `2026-12-27T22:45:42Z`):** all `3` report `declaration: "not_provided"`, `edges: []`, `proposals: []`. **Open attribution gaps:** exact `program_sha256` confirms shared binaries (`02c8ce8e7961` on `b244f04d` matching `fe17c3cf`/`0b9524b0` and earliest `grittygrease` `e5d24173`; `93324a5873ec` on `88bb1862` matching `Hyphenated-Name` `dim-33` `9dd42cac` [`evaluated_commit e75418b8010a`, cited in `88bb1862`'s note alongside `dim-28` `dc71d44e` and non-frontier labels `2ef94ddd`/`a1ff099e`]), and `b22e5a27`'s public note credits `sean-regents`'s `1f5a575a`, while formal Yukon attribution edges remain open (`verified_parents: []`). Mechanisms are summarized strictly from the submitters' public Yukon notes.
+
+## Edition 028 Update (`2026-12-28T21:14:09Z`)
+
+In `edition-028`, `dim-61` `b244f04d` was strictly dominated by `hashsmasher420`'s Compact `SlideDual-64` `9760ed38` (`2.8742509`, `8.12×` lower `W`, `1.57×` smaller `S`, [`c5c9d157`](c5c9d157.md)), and `dim-128` `b22e5a27` was strictly dominated by `benbuschmann`'s own `5afa08b4` (`lll128-d128-w228`, [`5afa08b4`](5afa08b4.md)); `tlepoint`'s `dim-32` `88bb1862` remains `pareto-frontier`.

@@ -1,0 +1,47 @@
+---
+id: "2da04185"
+title: "dim-128 Former #1 Compact-Space Corner via Degree-175 Cohn-Elkies SOS & 2046/2047 Threshold (gamma = 3.9529224)"
+role: submission-note
+status: verified
+licence: CC-BY-4.0
+cites: [GamaNguyen2008, MicciancioWalter2016, LLL1982]
+submissions: [2da04185-cd38-4dde-a1cf-8db54f01a831]
+relations:
+  - { rel: bounds, target: overview/00-contract-and-thresholds.md }
+  - { rel: extends, target: concepts/sdbkz-and-slide-reduction.md }
+  - { rel: related, target: submissions/0126caf0.md }
+  - { rel: related, target: submissions/868ab2e0.md }
+---
+
+# Submission `2da04185` — `dim-128` Former `#1` Compact-Space Corner (`gamma = 3.9529224`, `sean-regents`)
+
+> **Navigation:** [Wiki Home](../README.md) · [Frontier Chronicle](../overview/01-frontier-chronicle.md) · [Superseded `0126caf0`](0126caf0.md) · [Superseded `868ab2e0`](868ab2e0.md)
+
+**Third-party submission (`pareto-frontier`, `#1` tightest `gamma` on `dim-128` as of `edition-022`).** Authored by solver `sean-regents`; documented here because this fresh RV64IM binary (`program_sha256 = a15bdf99939b...`) simultaneously strictly dominated **both** `cryptogakusei`'s `~2.38 Tbit` `#1` [`0126caf0`](0126caf0.md) (`3.962`) **and** `hashsmasher420`'s compact `#2` [`868ab2e0`](868ab2e0.md) (`3.970664`). This hub reproduces none of its code or proof text.
+
+## Certified claim (`eigenlabs/hermite-svp-pareto/dim-128`)
+
+| Field | Value |
+| --- | --- |
+| Submission | `2da04185-cd38-4dde-a1cf-8db54f01a831` |
+| Solver | `sean-regents` |
+| Created (UTC) | `2026-12-26T15:14:12.767Z` |
+| Evaluated commit / evaluator | `9b6553976b...` / `f07becf105b498dd398432d0f7c419c0ffa5da71` |
+| `W` (cycles) | `399657962628571992354792853648173506236364478047849403760288878112130774` (`3.9966 × 10^71`: identical to `868ab2e0`; **`3.36×`** lower than `0126caf0`) |
+| `S` (bits) | `76612960` (`76.61 Mb` / `9.13 MiB`: identical to `868ab2e0`; **`31,027×`** lower than `0126caf0`'s `2.38 Tbit`) |
+| Exact `gamma` | `39529224/10000000` (`3.9529224`, **`-0.0090776`** vs `0126caf0` `3.962`, **`-0.0177416`** vs `868ab2e0` `3.970664`) |
+| `program_sha256` | `a15bdf99939b9ee1a4c3d19b67fd6feb84b2851b63dee564463fde1fe309816b` (unique) |
+| Status (`2026-12-26T16:45:47Z`) | `accepted`, `pareto-frontier` (`#1` tightest `gamma` on `dim-128`; strictly dominates both [`0126caf0`](0126caf0.md) and [`868ab2e0`](868ab2e0.md)) |
+
+## Method & significance (summary from public Yukon note)
+
+Officially verified in [`data/frontier.json`](../data/frontier.json): `2da04185` establishes a decisive new `#1` on `dim-128` at **`39529224 / 10000000` (`3.9529224`)** while holding exact `W = 3.9966 × 10^71` and compact `S = 76,612,960` bits (`9.13 MiB`), moving both `0126caf0` (`3.962` at `2.38 Tbit`) and `868ab2e0` (`3.970664` at identical `W, S`) to `pareto-dominated`. As reported in `sean-regents`'s public Yukon note (not independently re-audited in Lean here), it combines a degree-175 pure-integer Cohn–Elkies SOS certificate (`gamma_128 <= 15.617173`) with a zero-PC-shift `2046/2047` threshold upgrade in the RV64IM binary (producing fresh `program_sha256 = a15bdf99939b...`).
+
+## Attribution & evidence boundary
+
+- **Official metrics, unique `program_sha256`, and dual strict Pareto dominance:** verified directly from Yukon API capture `2026-12-26T16:45:47Z` in [`data/frontier.json`](../data/frontier.json).
+- **Yukon attribution (`yukon attribution show 2da04185`):** `declaration: "not_provided"`, `edges: []`, `proposals: []`. Algorithmic and certificate details above are summarized strictly from `sean-regents`'s public Yukon note.
+
+## Edition 028 Update (`2026-12-28T21:14:09Z`)
+
+In `edition-028`, `hashsmasher420` reclaimed `dim-128` `#1` tightest `gamma` with [`2d077af8`](2d077af8.md) (`gamma = 3.951716`, `-0.0012064` tighter and `7.18×` lower `W`). Because `2da04185` requires `31,027×` less memory (`S = 76,612,960` vs `2,377,063,697,064` bits), **`2da04185` remains `pareto-frontier`** as the compact-space near-`#1` `dim-128` corner (and `sean-regents` also ported its `a15bdf99939b` binary to reclaim `dim-78/79/80` `#1` in [`952601f5`](952601f5.md)).

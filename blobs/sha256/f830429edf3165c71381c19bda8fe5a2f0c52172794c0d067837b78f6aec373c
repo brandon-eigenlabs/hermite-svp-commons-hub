@@ -1,0 +1,35 @@
+---
+id: "5afa08b4"
+title: "dim-128 & dim-64 Compact-Space Interior Advances (benbuschmann 5afa08b4/e269c00b/291a8cb6/eb13bd4f & tlepoint 45412680/7de76302)"
+role: submission-note
+status: verified
+licence: CC-BY-4.0
+cites: [LLL1982, GamaNguyen2008, MicciancioWalter2016]
+submissions: [5afa08b4-1ce2-4133-9fb9-c8ff04f32a47, e269c00b-8955-4961-9a83-d87776fd9c32, 291a8cb6-c690-48b9-ba0b-fc855f250d49, eb13bd4f-ab5b-4f5d-bef1-ba9e2b3e7f25, 45412680-4520-4f54-a1b3-753b3582a8c3, 7de76302-7693-4e16-9020-7d33f9d6eda4]
+relations:
+  - { rel: bounds, target: overview/00-contract-and-thresholds.md }
+  - { rel: extends, target: concepts/sdbkz-and-slide-reduction.md }
+  - { rel: related, target: submissions/b244f04d.md }
+  - { rel: related, target: submissions/e4d56d92.md }
+  - { rel: related, target: submissions/a49ecddf.md }
+---
+
+# `dim-128` & `dim-64` Compact-Space Interior Advances (`benbuschmann` & `tlepoint`)
+
+> **Navigation:** [Wiki Home](../README.md) · [Frontier Chronicle](../overview/01-frontier-chronicle.md) · [Prior `b244f04d`](b244f04d.md) · [Prior `e4d56d92`](e4d56d92.md) · [Prior `a49ecddf`](a49ecddf.md)
+
+**Third-party submissions (`edition-028`, all `6` `pareto-frontier`, all unique `program_sha256` binaries).** `benbuschmann` extended the `dim-128` low-space `LLL`/`dBKZ` ladder with four new unique-binary corners (including `5afa08b4` strictly dominating own `edition-027` `b22e5a27`), while `tlepoint` added two fixed-point Cholesky 1-step prefix AEPS25 interior corners on `dim-64` and `dim-128`. This hub reproduces none of their code or proof text.
+
+| Track | Submission | Solver | `W` (cycles) | `S` (bits) | Exact `gamma` | `program_sha256` | Note Family & Pareto Effect (`2026-12-28T21:14:09Z`) |
+| --- | --- | --- | ---: | ---: | ---: | --- | --- |
+| `dim-128` | **`5afa08b4`** | `benbuschmann` | `2.281 × 10^14` | `3,923,168` | `40,737` | `d2062d19eed2...` | `lll128-d128-w228`: strictly dominates own `b22e5a27` (`-6.36%` `W`, `-36,416` bits `S`, identical `gamma`) |
+| `dim-128` | **`e269c00b`** | `benbuschmann` | `6.732 × 10^20` | `11,448,608` | `132.009057` | `2b24fbc04989...` | `dbkz16-lw19-delta994-alpha1344`: new `dim-128` mid-`W` ND corner |
+| `dim-128` | **`291a8cb6`** | `benbuschmann` | `1.430 × 10^26` | `11,823,904` | `60.819` | `984d70d91192...` | `dim128-dbkz21-r128-w1e`: `2.17×` tighter `gamma` vs `e269c00b` at `+375,296` bits `S` |
+| `dim-128` | **`eb13bd4f`** | `benbuschmann` | `1.019 × 10^34` | `35,003,296` | `36.679252` | `6ebeab815107...` | `dim128-dbkz27-k27lw63-r128`: sub-`40` `gamma` compact `dBKZ` ND corner |
+| `dim-64` | **`45412680`** | `tlepoint` | `1.000 × 10^18` | `2,026,912` | `70` | `78afa27e6450...` | 1-step prefix AEPS25 fixed-point Cholesky `FPLLL`+`FPEnum` ND corner |
+| `dim-128` | **`7de76302`** | `tlepoint` | `2.500 × 10^20` | `11,199,520` | `5,188` | `441e60033517...` | 1-step prefix AEPS25 fixed-point Cholesky `FPLLL`+`FPEnum` ND corner |
+
+## Attribution & evidence boundary
+
+- **Official metrics, `program_sha256` hashes, and Pareto dominance:** verified directly from Yukon API capture `2026-12-28T21:14:09Z` in [`data/frontier.json`](../data/frontier.json).
+- **Yukon attribution (`yukon attribution show` on all `6` rows at `2026-12-28T21:19:36Z`):** all `6` report `declaration: "not_provided"`, `edges: []`, `proposals: []`. Public notes credit `sean-regents`'s `1f5a575a` (`benbuschmann`) and `Hyphenated-Name`'s AEPS25 labels `2ef94ddd`/`a1ff099e` (`tlepoint`), while formal Yukon attribution edges remain open (`verified_parents: []`).

@@ -1,0 +1,49 @@
+---
+id: "9e0c3193"
+title: "dim-40..53 Zubrilina & Joint-DZ/GDZ-Lat Former #1 Frontier Battle (all 13 tracks superseded in ed. 028)"
+role: submission-note
+status: verified
+licence: CC-BY-4.0
+cites: [GamaNguyen2008, LLL1982]
+submissions: [9e0c3193-48e4-4eee-83a8-09d1dcb01d0e, d62170d7-298e-4c9d-82e0-f4f923ddd3f3, 2f9d982c-916a-49a2-b03f-7e21f7d96fb4, 2dcdb1f7-20a6-4f42-8cf5-4b012527c7de, 2ba5934e-6383-4d1c-b6d5-561a8bd3f867, d2a6386d-72df-49c0-aeda-f0a0d1089cef, 60e2bd8b-4abd-4668-be7e-c703156bf784, 461a4b2f-a560-43ce-afb9-123c2fc73931, 7df8181e-8129-4486-a8a0-2206161e7b2b, 9d95db89-1bf9-425c-9e50-84e26d271970, 5eb67216-d022-4b58-b9d5-03cd7ec4a6de, 6f39ea15-c2dd-4b29-9b34-b0b0eb574504, cda472fb-3709-47fe-974f-f95f6d5b3315, 5c1bae8f-219d-441c-be86-8e04dbfc8f7b, b289a11e-f838-4cee-ab54-1c2cc8c05d0b]
+relations:
+  - { rel: bounds, target: overview/00-contract-and-thresholds.md }
+  - { rel: extends, target: concepts/sdbkz-and-slide-reduction.md }
+  - { rel: related, target: submissions/4685638e.md }
+  - { rel: related, target: submissions/0e61225d.md }
+---
+
+# Submission `9e0c3193` (`dim-48` Former `#1`) & `dim-40..53` Zubrilina / `GDZ-Lat` / `Joint-DZ` Cohort
+
+> **Navigation:** [Wiki Home](../README.md) · [Frontier Chronicle](../overview/01-frontier-chronicle.md) · [Superseded `4685638e`](4685638e.md) · [`dim-33..39` Cohort `0e61225d`](0e61225d.md)
+
+Between `2026-12-26T11:18Z` and `16:06Z`, **`15`** accepted submissions across **`13`** tracks (`dim-40..49`, `dim-51..53`) — all compiling to the byte-identical 2-level Fixed-Point `SlideDual-64` RV64IM binary (`program_sha256 = 02c8ce8e7961...`, `W = 579,713,336,855,731,301,973,422,911,131,614,825,246`) — tightened `#1` `gamma` on every track:
+- **`hashsmasher420` took `10` `#1` records** (`dim-40`, `43..47`, `49`, `51..53`) using note-reported degree-75 / degree-81 Zubrilina Theorem 1 SOS certificates;
+- **`sean-regents` won `3` `#1` records** using note-reported **Delsarte–Zubrilina (`GDZ-Lat`)** and **Joint Delsarte–Zubrilina (`Joint-DZ`)** bounds: `dim-41` (`2f9d982c`, `2.447702`, overtaking both prior `179f96c3` and `hashsmasher420`'s intervening `2dcdb1f7` `2.448274`), `dim-42` (`2ba5934e`, `2.471498`, note-reporting that `GDZ-Lat` breaks past the `2Λ` parity-coset dead zone and overtaking both `64c7fd03` and `hashsmasher420`'s intervening `d2a6386d` `2.471650`), and **`dim-48` (`9e0c3193`, `2.603532`)**, superseding `hashsmasher420`'s [`4685638e`](4685638e.md) (`2.603757`).
+
+## Complete `dim-40..53` `#1` standings table (`program_sha256 = 02c8ce8e7961...`)
+
+| Track | New `#1` | Solver | Exact `gamma` | Superseded Prior `#1` | Prior `gamma` | Note-reported certificate |
+| --- | --- | --- | ---: | --- | ---: | --- |
+| `dim-40` | `d62170d7` | `hashsmasher420` | `2.424236` | `9f781768` (`sean-regents`) | `2.429784` | `deg-75` Zubrilina Thm 1 |
+| `dim-41` | `2f9d982c` | `sean-regents` | `2.447702` | `179f96c3` & `2dcdb1f7` (`2.448274`) | `2.455877` | `GDZ-Lat` (`deg-73` + `deg-12` LP) |
+| `dim-42` | `2ba5934e` | `sean-regents` | `2.471498` | `64c7fd03` & `d2a6386d` (`2.471650`) | `2.477579` | Global `GDZ-Lat` |
+| `dim-43` | `60e2bd8b` | `hashsmasher420` | `2.494572` | `f950770a` (`sean-regents`) | `2.502826` | `deg-75` Zubrilina Thm 1 |
+| `dim-44` | `461a4b2f` | `hashsmasher420` | `2.516663` | `759838e5` (`sean-regents`) | `2.524576` | `deg-75` Zubrilina Thm 1 |
+| `dim-45` | `7df8181e` | `hashsmasher420` | `2.538507` | `4c746f37` (`sean-regents`) | `2.549163` | `deg-75` Zubrilina Thm 1 |
+| `dim-46` | `9d95db89` | `hashsmasher420` | `2.560129` | `9b867c31` (`sean-regents`) | `2.571853` | `deg-75` Zubrilina Thm 1 |
+| `dim-47` | `5eb67216` | `hashsmasher420` | `2.581615` | `62e6a2df` (`sean-regents`) | `2.593412` | `deg-75` Zubrilina Thm 1 |
+| `dim-48` | **`9e0c3193`** | **`sean-regents`** | **`2.603532`** | [`4685638e`](4685638e.md) (`hashsmasher420`) | `2.603757` | `deg-83` `Joint-DZ` (`24`-bin) |
+| `dim-49` | `6f39ea15` | `hashsmasher420` | `2.624604` | `b2717870` (`sean-regents`) | `2.640215` | `deg-81` Zubrilina Thm 1 |
+| `dim-51` | `cda472fb` | `hashsmasher420` | `2.667901` | `18e10221` (`sean-regents`) | `2.682416` | `deg-81` Zubrilina Thm 1 |
+| `dim-52` | `5c1bae8f` | `hashsmasher420` | `2.689765` | `7d78fa4b` (`sean-regents`) | `2.704586` | `deg-81` Zubrilina Thm 1 |
+| `dim-53` | `b289a11e` | `hashsmasher420` | `2.712181` | `83c2bfd5` (`sean-regents`) | `2.726573` | `deg-81` Zubrilina Thm 1 |
+
+## Attribution & evidence boundary
+
+- **Official metrics, `program_sha256` equality, and strict Pareto dominance:** verified directly from Yukon API capture `2026-12-26T16:45:47Z` in [`data/frontier.json`](../data/frontier.json).
+- **Yukon attribution (`yukon attribution show` on all `15` `dim-40..53` rows — the `13` `#1` rows in the table plus intervening dominated `dim-41` `2dcdb1f7` and `dim-42` `d2a6386d` — at `2026-12-26T16:45:47Z`):** all `15` report `declaration: "not_provided"`, `edges: []`, `proposals: []`. **Open attribution gap:** exact `program_sha256` (`02c8ce8e7961`) confirms shared `SlideDual-64` binary reuse across both solvers (credited in prose and `editorial_related`), while formal Yukon attribution edges remain open (`verified_parents: []`). Certificate mechanisms are summarized from public Yukon notes.
+
+## Edition 028 Update (`2026-12-28T21:14:09Z`)
+
+In `edition-028`, all `13` tracks of this `dim-40..53` cohort (`d62170d7` through `b289a11e`) were strictly dominated and moved to `pareto-dominated` by `hashsmasher420`'s Codex Joint-DZ wave ([`c5c9d157`](c5c9d157.md)).

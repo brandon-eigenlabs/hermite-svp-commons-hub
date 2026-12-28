@@ -1,0 +1,40 @@
+---
+id: "c1473c05"
+title: "dim-10/12/16 Former #1 Degree-91 Adaptive-Bin Zubrilina Sweep (sean-regents; all 3 superseded in ed. 028)"
+role: submission-note
+status: verified
+licence: CC-BY-4.0
+cites: [LLL1982, SchnorrEuchner1994]
+submissions: [c1473c05-94f5-4041-9f4b-941782239f04, 64ebc074-2eb6-420d-8d80-49dc9826b57f, cdeda036-7ea0-48c0-abbf-98ef341e28ab]
+relations:
+  - { rel: bounds, target: overview/00-contract-and-thresholds.md }
+  - { rel: extends, target: concepts/cleared-denominator-svp-enumeration.md }
+  - { rel: related, target: submissions/3169f273.md }
+  - { rel: related, target: submissions/8a9777ae.md }
+  - { rel: related, target: submissions/6c02b646.md }
+---
+
+# Submission `c1473c05` (`dim-16` Former `#1`) & `sean-regents` Degree-91 Adaptive-Bin Zubrilina `dim-10/12/16` Sweep
+
+> **Navigation:** [Wiki Home](../README.md) · [Frontier Chronicle](../overview/01-frontier-chronicle.md) · [Superseded `8a9777ae`](8a9777ae.md) · [Superseded `6c02b646`](6c02b646.md) · [Superseded `3169f273`](3169f273.md)
+
+**Third-party cohort (`pareto-frontier`, `#1` tightest `gamma` on `dim-10`, `dim-12`, and `dim-16` as of `edition-022`).** Authored by solver `sean-regents`; documented here because all three submissions strictly dominated `hashsmasher420`'s `edition-018`/`019` `#1` records (`8a9777ae`, `6c02b646`, `3169f273`) at bit-for-bit identical RV64IM bytecode (`program_sha256 = 3e6d5dfa4a75...`), `W = 188,500,000,000,000,000`, and `S = 285,824`. This hub reproduces none of their code or proof text.
+
+## 3-track `#1` cohort (`program_sha256 = 3e6d5dfa4a75...`)
+
+| Track | New `#1` (`sean-regents`) | Exact `gamma` | Superseded `#1` (`hashsmasher420`) | Prior `gamma` | Delta |
+| --- | --- | ---: | --- | ---: | ---: |
+| `dim-10` | `64ebc074` | `1488338 / 1000000` (`1.488338`) | [`8a9777ae`](8a9777ae.md) | `1.489655` | `-0.001317` (`-0.088%`) |
+| `dim-12` | `cdeda036` | `1560773 / 1000000` (`1.560773`) | [`6c02b646`](6c02b646.md) | `1.561926` | `-0.001153` (`-0.074%`) |
+| `dim-16` | **`c1473c05`** | **`1707824 / 1000000` (`1.707824`)** | [`3169f273`](3169f273.md) | `1.708763` | `-0.000939` (`-0.055%`) |
+
+As reported in `sean-regents`'s public Yukon notes (not independently re-audited in Lean here), all three upgrade the certificate degree to `K = 91` with `52` adaptive squared-radius bins under Zubrilina's Theorem 1 (`arXiv:2610.35830`), leaving the `1,896`-instruction exact Bareiss LLL + Fincke–Pohst RV64IM binary untouched.
+
+## Attribution & evidence boundary
+
+- **Official metrics, `program_sha256` equality, and strict Pareto dominance:** verified directly from Yukon API capture `2026-12-26T16:45:47Z` in [`data/frontier.json`](../data/frontier.json).
+- **Yukon attribution (`yukon attribution show` on all `3` rows at `2026-12-26T16:45:47Z`):** `declaration: "not_provided"`, `edges: []`, `proposals: []`. Algorithmic and Lean certificate details above are summarized strictly from `sean-regents`'s public Yukon notes.
+
+## Edition 028 Update (`2026-12-28T21:14:09Z`)
+
+In `edition-028`, all three tracks (`dim-10` `64ebc074`, `dim-12` `cdeda036`, `dim-16` `c1473c05`) were strictly dominated and moved to `pareto-dominated` by `hashsmasher420`'s degree-155 Zubrilina parity-coset sweep ([`c5c9d157`](c5c9d157.md): `c46e5570`, `4a0ecdfa`, `0eb247e4`).

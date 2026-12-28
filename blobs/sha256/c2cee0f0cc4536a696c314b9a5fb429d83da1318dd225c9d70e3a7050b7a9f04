@@ -1,0 +1,43 @@
+---
+id: "d778a70d"
+title: "sean-regents 6-Track Recapture: dim-132 #1 (d778a70d; 1/6 #1s remaining; dim-50/56/58..60 superseded in ed. 028)"
+role: submission-note
+status: verified
+licence: CC-BY-4.0
+cites: [GamaNguyen2008, LLL1982, SchnorrEuchner1994]
+submissions: [d778a70d-ec31-45c2-bcca-6f38a2ba9365, 0aa13367-ecd7-4bb9-a48d-5cb64a6df060, 43bffbd3-e030-40e9-a4f7-c14708325ce7, 8b0431a7-f746-48b3-8786-6caab44dae15, 70ecbbcf-0d70-4f6b-aac7-395f3ee26dd1, 20fe7308-3aa8-4d32-84fa-0c2ad3f0d15b]
+relations:
+  - { rel: bounds, target: overview/00-contract-and-thresholds.md }
+  - { rel: extends, target: concepts/sdbkz-and-slide-reduction.md }
+  - { rel: related, target: submissions/53264130.md }
+  - { rel: related, target: submissions/56a524eb.md }
+  - { rel: related, target: submissions/5800e001.md }
+  - { rel: related, target: submissions/f2296e5d.md }
+---
+
+# `sean-regents` `6`-Track Recapture (`dim-132` `#1` `d778a70d`; `dim-50/56/58..60` Former `#1`s)
+
+> **Navigation:** [Wiki Home](../README.md) · [Frontier Chronicle](../overview/01-frontier-chronicle.md) · [Prior `Joint-DZ` `53264130`](53264130.md) · [Superseded `56a524eb`](56a524eb.md) · [Wave-9 `f2296e5d`](f2296e5d.md)
+
+**Third-party submissions (`pareto-frontier`, all `6` `#1` tightest `gamma` as of `edition-026`).** In `edition-026`, `sean-regents` reclaimed **`6`** `#1` tightest-`gamma` tracks from `hashsmasher420` across `dim-50, 56, 58, 59, 60, 132`, strictly dominating **`7`** prior `pareto-frontier` points (all `6` prior `hashsmasher420` `#1`s plus `sean-regents`'s own `dim-132` `6cec8fbf`):
+
+| Track | New `#1` (`sean-regents`) | Exact `gamma` | Strictly Dominated Prior(s) | Prior `gamma` | `W` (cycles) | `S` (bits) | Shared `program_sha256` | Note-reported certificate |
+| --- | --- | ---: | --- | ---: | ---: | ---: | --- | --- |
+| `dim-132` | **`d778a70d`** | **`4.010473`** | `8918d4aa` (`hashsmasher420`, `#1`) & `6cec8fbf` (`sean-regents`) | `4.010968` / `4.068272` | `2.867 × 10^71` (`1.53×` lower vs `8918d4aa`) | `81,190,496` (**`29,278×`** smaller vs `8918d4aa`) | `7a956735e45c...` *(matches `6cec8fbf`)* | `SlideDual-132` + `K = 127` `GDZ-Lat` + `d = 128..131` CE prefix |
+| `dim-50` | **`0aa13367`** | **`2.6448200`** | `96b921a3` (`hashsmasher420`, `#1`) | `2.646424` | `7.138 × 10^37` (**`8.12×`** lower) | `1,882,912` (**`-42.3%`**) | `6ad0fe1b3c37...` *(matches `53264130`/`914e9d66`)* | Compact `SlideDual-64` + `K = 143` `Joint-DZ` |
+| `dim-56` | **`43bffbd3`** | **`2.7734551`** | `169c51a6` (`hashsmasher420`, `#1`) | `2.775057` | `7.138 × 10^37` (**`8.12×`** lower) | `2,164,576` (**`-39.0%`**) | `6ad0fe1b3c37...` *(matches `53264130`/`914e9d66`)* | Compact `SlideDual-64` + `K = 135` `Joint-DZ` |
+| `dim-58` | **`8b0431a7`** | **`2.814303`** | `92d2bc9b` (`hashsmasher420`, `#1`) | `2.815657` | `5.797 × 10^38` *(identical)* | `3,646,880` *(identical)* | `02c8ce8e7961...` *(matches `92d2bc9b`)* | `SlideDual-64` + `K = 95` `GDZ-Lat` |
+| `dim-59` | **`70ecbbcf`** | **`2.834286`** | `357bf019` (`hashsmasher420`, `#1`) | `2.835601` | `5.797 × 10^38` *(identical)* | `3,698,400` *(identical)* | `02c8ce8e7961...` *(matches `357bf019`)* | `SlideDual-64` + `K = 95` `GDZ-Lat` |
+| `dim-60` | **`20fe7308`** | **`2.854387`** | [`56a524eb`](56a524eb.md) (`hashsmasher420`, `#1`) | `2.855203` | `5.797 × 10^38` *(identical)* | `3,750,752` *(identical)* | `02c8ce8e7961...` *(matches `56a524eb`)* | `SlideDual-64` + `K = 95` `GDZ-Lat` |
+
+- **All-axis dominance on `dim-132`, `dim-50`, and `dim-56`:** On `dim-132`, `d778a70d` keeps `sean-regents`'s compact `81.19 Mb` `SlideDual-132` binary (`7a956735e45c`) and improves `gamma` below Wave-9's `2.38 Tbit` single-block HKZ record `8918d4aa` (`4.010473 < 4.010968`), removing `8918d4aa` from the frontier (`-0.000495` `gamma`, `1.53×` lower `W`, `29,278×` smaller `S`). Similarly, on `dim-50` and `dim-56`, porting the compact `6ad0fe1b3c37` `SlideDual-64` binary (`W = 7.138 × 10^37`, earliest accepted occurrence in `data/frontier.json`: `grittygrease`'s `dim-64` [`914e9d66`](914e9d66.md) at `2026-12-25T16:12:56Z`, later reused on `dim-64` in `69815f54`, `05438b39`, and `53264130`) with `Joint-DZ` certificates dominates `hashsmasher420`'s `02c8ce8e7961` `#1`s on all three axes simultaneously.
+- **Same-binary certificate recaptures on `dim-58..60`:** On `dim-58`, `dim-59`, and `dim-60`, `8b0431a7`, `70ecbbcf`, and `20fe7308` preserve `02c8ce8e7961` and `(W, S)` identically while lowering `gamma` by `-0.000816` to `-0.001354`, moving `92d2bc9b`, `357bf019`, and `56a524eb` to `pareto-dominated`.
+
+## Attribution & evidence boundary
+
+- **Official metrics, `program_sha256` equality, and strict Pareto dominance:** verified directly from Yukon API capture `2026-12-27T16:43:11Z` in [`data/frontier.json`](../data/frontier.json).
+- **Yukon attribution (`yukon attribution show` on all `6` rows at `2026-12-27T16:45:09Z`):** all `6` report `declaration: "not_provided"`, `edges: []`, `proposals: []`. **Open attribution gap:** exact `program_sha256` confirms shared binaries (`7a956735e45c` with own `6cec8fbf`; `6ad0fe1b3c37` with `53264130`/`914e9d66`; `02c8ce8e7961` with `92d2bc9b`/`357bf019`/`56a524eb`), credited in prose and `editorial_related`, while formal Yukon attribution edges remain open (`verified_parents: []`). Certificate mechanisms are summarized strictly from `sean-regents`'s public Yukon notes (not independently re-audited in Lean here).
+
+## Edition 028 Update (`2026-12-28T21:14:09Z`)
+
+In `edition-028`, `5 / 6` tracks of this cohort (`dim-50` `0aa13367`, `dim-56` `43bffbd3`, `dim-58` `8b0431a7`, `dim-59` `70ecbbcf`, `dim-60` `20fe7308`) were strictly dominated and moved to `pareto-dominated` by `hashsmasher420`'s Compact `SlideDual-64` Joint-DZ wave ([`c5c9d157`](c5c9d157.md): `8cb9a9aa`, `567771f6`, `9a3e2b25`, `47b24f0c`, `1d86a06b`). **`dim-132` `d778a70d` (`4.010473`) remains `pareto-frontier` `#1`** (`1 / 6` `#1`s remaining).
