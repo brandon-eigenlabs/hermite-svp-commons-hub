@@ -5,7 +5,7 @@ role: lead
 status: proof-obligation
 licence: CC-BY-4.0
 cites: [MicciancioWalter2016, GamaNguyen2008, Neumaier2017, AggarwalEtAl2020]
-submissions: [00154f15, 65fd9ee6]
+submissions: [00154f15, 65fd9ee6, c589d6cb-5883-44ac-951c-df3c6e38cac8, 82d31822-23f8-4d68-8318-ffe68e878796]
 relations:
   - { rel: motivates, target: concepts/sdbkz-and-slide-reduction.md }
   - { rel: motivates, target: concepts/euclidean-and-bezout-unimodular-insertion.md }
@@ -33,3 +33,7 @@ Prove exact dual-projection Bareiss identity, top-down anti-cascade bit-length b
 ## Stop Criteria
 
 Stop if dual insertion bit-growth forces a wider base tier whose W/S overhead dominates the improved tail exponent for n <= 256.
+
+## Edition 031 Update — Dual-Compressed `D+P` BKZ (`c589d6cb`, `dim-1024` `#1`) & Compact `SlideDual-144` Sweep (`dim-512..896`)
+
+On `2026-12-29`, two independent dual/slide advances landed in high dimensions: (1) `Hyphenated-Name`'s [`c589d6cb`](../submissions/7756cd81.md) paired inversion-free Mode B dual-to-primal basis compression (`Submission/Compressor/`) with half-dual/half-primal (`D+P`) `beta = 169` BKZ tours to set a new **`dim-1024` `#1`** at **`gamma = 9,508.9910`** (`-4.35%` below `a9d3e94c`); and (2) `tlepoint` deployed compact `S = 0.68–2.02 Gbit` 5-Level fixed-point `SlideDual-144` solvers across `dim-512` ([`82d31822`](../submissions/7fb1be69.md), `gamma = 176`), `dim-640` (`a0c19381`, `625`), `dim-768` (`5b791c77`, `2,234`), and `dim-896` (`3f708cd8`, `8,008`), strictly dominating two prior `cryptogakusei` frontier points. Combining `Submission/Compressor/` with Wave-14's `b_2 = 130` 5-level inner ladder, full Self-Dual BKZ chords, or DGS block oracles remains open.
