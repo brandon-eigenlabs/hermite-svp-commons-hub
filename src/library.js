@@ -347,8 +347,10 @@ function plotBestGammaOverview() {
   pane.innerHTML = svg.join('');
   const peek = tr => {
     const study = subByShort.has(tr.best_short) ? link('#s/' + tr.best_short, tr.best_short) : '<code>' + esc(tr.best_short) + '</code>';
-    const tieInfo = tr.exact_ties ? ', ' + tr.exact_ties + ' exact ' + (tr.exact_ties === 1 ? 'tie' : 'ties') + ' deduped' : '';
-    el('peek').innerHTML = '<strong>' + esc(tr.name) + '</strong> (' + tr.accepted + ' accepted, ' + tr.nd + ' non-dominated' + tieInfo + ') · best <code>gamma = ' + esc(fmtExactGamma(tr.best_gamma_exact)) + '</code> (' + fmtGamma(tr.best_gamma) + ') by <strong>' + esc(tr.best_solver) + '</strong> · ' + study;
+    const tieInfo = tr.exact_ties
+      ? ', ' + tr.exact_ties + ' exact ' + (tr.exact_ties === 1 ? 'tie' : 'ties') + (data.summary.tieDeduplicated ? ' deduped' : ' present (pre-dedup)')
+      : '';
+    el('peek').innerHTML = '<strong>' + esc(tr.name) + '</strong> (' + tr.accepted + ' accepted, ' + tr.nd + ' non-dominated' + tieInfo + ') · best <code title="' + esc(tr.best_gamma_exact) + '">gamma = ' + esc(fmtExactGamma(tr.best_gamma_exact)) + '</code> (' + fmtGamma(tr.best_gamma) + ') by <strong>' + esc(tr.best_solver) + '</strong> · ' + study;
   };
   pane.querySelectorAll('a[data-dim]').forEach(a => {
     const tr = tracksByDim.get(Number(a.dataset.dim));
@@ -402,9 +404,10 @@ function home() {
 }
 
 function frontierView() {
-  const landmarks = maxDim > 256
+  const landmarks = (maxDim > 256
     ? [2, 8, 24, 64, 128, 224, 256, 384, 512, 768, 1024]
-    : [2, 8, 24, 64, 128, 129, 160, 192, 208, 223, 224];
+    : [2, 8, 24, 64, 128, 129, 160, 192, 208, 223, 224]
+  ).filter(d => tracksByDim.has(d));
   const opts = data.tracks.map(tr => '<option value="' + tr.dim + '"' + (tr.dim === activeDim ? ' selected' : '') + '>' + esc(tr.name) + ' (' + tr.nd + ' ND / ' + tr.accepted + ' acc · best γ=' + fmtGamma(tr.best_gamma) + ')</option>').join('');
   return '<div class="eyebrow">' + esc(trackCountLabel) + ' explorer · Edition ' + esc(code) + '</div>' +
     '<h1>3D (W, S, gamma) Pareto frontier explorer</h1>' +
@@ -425,7 +428,7 @@ function renderDim(dim) {
   if (sel) sel.value = String(tr.dim);
   const rows = tr.points.map(p => {
     const idCell = subByShort.has(p.short) ? '<a href="#s/' + esc(p.short) + '"><code>' + esc(p.short) + '</code></a>' : '<code>' + esc(p.short) + '</code>';
-    return '<tr><td>' + idCell + '</td><td>' + esc(p.solver) + '</td><td><code>' + esc(fmtExactGamma(p.gamma)) + '</code><br><span class="muted">(' + fmtGamma(p.gamma_num) + ')</span></td><td><code>' + esc(p.W) + '</code></td><td><code>' + esc(p.S) + '</code></td><td><code>' + esc(p.eval_ref) + '</code></td><td>' + esc(p.created_at) + '</td></tr>';
+    return '<tr><td>' + idCell + '</td><td>' + esc(p.solver) + '</td><td><code style="word-break:break-all">' + esc(p.gamma) + '</code><br><span class="muted">(' + fmtGamma(p.gamma_num) + ')</span></td><td><code>' + esc(p.W) + '</code></td><td><code>' + esc(p.S) + '</code></td><td><code>' + esc(p.eval_ref) + '</code></td><td>' + esc(p.created_at) + '</td></tr>';
   }).join('');
   const tieLegend = data.summary.tieDeduplicated
     ? 'First-submitter-wins rule: exact <code>(W, S, gamma)</code> ties keep only the earliest submission (by <code>created_at</code>, tie-broken by submission ID).' +
@@ -436,7 +439,7 @@ function renderDim(dim) {
     '<div><span>Track</span><b>' + esc(tr.name) + '</b></div>' +
     '<div><span>Accepted</span><b>' + tr.accepted + '</b></div>' +
     '<div><span>' + (data.summary.tieDeduplicated ? 'Unique ND' : 'Non-dominated') + '</span><b>' + tr.nd + (tr.exact_ties ? ' (' + tr.raw_nd + ' raw)' : '') + '</b></div>' +
-    '<div><span>Best certified gamma</span><b>' + esc(fmtExactGamma(tr.best_gamma_exact)) + ' (' + fmtGamma(tr.best_gamma) + ')</b></div>' +
+    '<div><span>Best certified gamma</span><b style="word-break:break-all">' + esc(tr.best_gamma_exact || '—') + ' (' + fmtGamma(tr.best_gamma) + ')</b></div>' +
     '<div><span>Best-gamma solver</span><b>' + esc(tr.best_solver || '—') + '</b></div></div>' +
     '<p class="sidenote">' + tieLegend + '</p>' +
     '<table><thead><tr><th>ID</th><th>Solver</th><th>Exact gamma</th><th>Cycles W</th><th>Space S (bits)</th><th>Eval</th><th>Created (UTC)</th></tr></thead><tbody>' + rows + '</tbody></table>';

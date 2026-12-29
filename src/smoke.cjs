@@ -40,8 +40,17 @@ const assert = require('node:assert/strict');
       // Check negativesCount > 0 and rendered on home card (no stale "(0 entries)")
       check(data.summary.negativesCount > 0, 'negatives-count-positive', data.summary.negativesCount);
       check(homeText.includes('(' + data.summary.negativesCount + ' entries)') && !homeText.includes('(0 entries)'), 'negatives-card-rendered', data.summary.negativesCount);
-      // Check first-submitter-wins / exact-tie legend present on home
-      check(/first-submitter-wins|exact-metric ties/i.test(homeText), 'home-tie-legend');
+      // Check edition-specific first-submitter-wins policy & tie legend on home
+      const edNum = Number(data.edition);
+      if (edNum >= 30) {
+        check(data.summary.tieDeduplicated === true, 'ed30-must-dedup', data.summary.tieDeduplicated);
+        check(/first-submitter-wins/i.test(homeText) && !/predates first-submitter-wins/i.test(homeText), 'home-fsw-legend');
+      } else {
+        check(data.summary.tieDeduplicated === false, 'pre-ed30-raw-nd', data.summary.tieDeduplicated);
+        check(/before first-submitter-wins deduplication/i.test(homeText), 'home-pre-fsw-legend');
+        const peekText = el('peek')?.textContent || '';
+        check(!/\bdeduped\b/i.test(peekText), 'pre-ed30-peek-not-deduped', peekText);
+      }
       // Check SVG y-axis tick labels do not collide vertically (>= 18 px apart)
       const yTickYs = Array.from(document.querySelectorAll('#drawing svg text.ytick')).map(t => Number(t.getAttribute('y'))).sort((a, b) => a - b);
       check(yTickYs.length >= 2, 'ytick-count', yTickYs.length);
@@ -56,8 +65,10 @@ const assert = require('node:assert/strict');
       }
 
       let links = 0;
+      const availDims = new Set(data.tracks.map(t => t.dim));
       const maxDim = data.tracks[data.tracks.length - 1]?.dim || 224;
-      const spotDims = maxDim >= 1024 ? [2, 8, 24, 64, 128, 224, 256, 512, 768, 1024] : [2, 8, 24, 64, 128, 223, 224];
+      const spotDims = (maxDim > 256 ? [2, 8, 24, 64, 128, 224, 256, 512, 768, 1024] : [2, 8, 24, 64, 128, 223, 224]).filter(d => availDims.has(d));
+      const tracksByDim = new Map(data.tracks.map(t => [t.dim, t]));
       for (const [key] of keys) {
         go(key);
         const view = el('view');
@@ -69,7 +80,18 @@ const assert = require('node:assert/strict');
             if (btn) btn.click();
             const dimText = view.querySelector('#dimBody')?.textContent || '';
             check(dimText.includes('dim-' + d), 'frontier-dim', d);
-            check(/first-submitter-wins|exact-metric ties/i.test(dimText), 'frontier-tie-legend', d);
+            if (edNum >= 30) {
+              check(/First-submitter-wins rule/i.test(dimText), 'frontier-fsw-legend', d);
+            } else {
+              check(/predates first-submitter-wins deduplication/i.test(dimText), 'frontier-pre-fsw-legend', d);
+            }
+            // Verify full untruncated exact rational gamma rendered in table cells
+            const trObj = tracksByDim.get(d);
+            const tableGammas = Array.from(view.querySelectorAll('#dimBody table tbody tr td:nth-child(3) code')).map(c => c.textContent.trim());
+            check(tableGammas.length === trObj.points.length, 'frontier-gamma-count', d, tableGammas.length, trObj.points.length);
+            for (let i = 0; i < trObj.points.length; i++) {
+              check(tableGammas[i] === trObj.points[i].gamma, 'frontier-exact-gamma-untruncated', d, i, tableGammas[i], trObj.points[i].gamma);
+            }
           }
         }
         for (const a of view.querySelectorAll('a[href]')) {
@@ -169,19 +191,27 @@ const assert = require('node:assert/strict');
           bg: getComputedStyle(d).backgroundColor,
         })),
       }));
-      // 4. Unaccepted / negative outcome page snapshot (#n/outcome-judge-image-build-fetch if present)
+      // 4. Unaccepted / negative outcome page snapshot (#n/outcome-judge-image-build-fetch)
       const outcomeKey = origData.negatives.find(n => n.id.startsWith('outcome-'))?.id;
-      if (outcomeKey) {
-        await p2.evaluate(k => {
-          history.replaceState(null, '', '#n/' + k);
-          window.dispatchEvent(new HashChangeEvent('hashchange'));
-        }, outcomeKey);
-        snap.unacceptedOutcome = await p2.evaluate(() => ({
+      assert.ok(outcomeKey, 'missing outcome-* negative page');
+      await p2.evaluate(k => {
+        history.replaceState(null, '', '#n/' + k);
+        window.dispatchEvent(new HashChangeEvent('hashchange'));
+      }, outcomeKey);
+      snap.unacceptedOutcome = await p2.evaluate(() => {
+        const uuidRe = /[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}/;
+        const rows = [];
+        for (const tr of document.querySelectorAll('#view table tbody tr')) {
+          const cells = Array.from(tr.querySelectorAll('td')).map(td => td.textContent.trim());
+          const m = tr.textContent.match(uuidRe);
+          if (m) rows.push({id: m[0], cells});
+        }
+        return {
           title: document.querySelector('#view h1')?.textContent.trim(),
           rowCount: document.querySelectorAll('#view table tbody tr').length,
-          uuidRows: Array.from(document.querySelectorAll('#view table tbody tr')).filter(tr => /[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}/.test(tr.textContent)).length,
-        }));
-      }
+          uuidRows: rows,
+        };
+      });
       assert.deepEqual(p2Errors, [], 'swap page errors (' + (isSwapped ? 'swapped' : 'orig') + ')');
       await p2.close();
       return snap;
@@ -238,14 +268,22 @@ const assert = require('node:assert/strict');
       assert.equal(a.label === 'Solver' ? swapHandle(a.value) : a.value, b.value);
     }
 
-    // Unaccepted outcome rendering snapshot check
-    if (sOrig.unacceptedOutcome) {
-      assert.equal(sOrig.unacceptedOutcome.title, sSwap.unacceptedOutcome.title);
-      assert.equal(sOrig.unacceptedOutcome.uuidRows, origData.summary.unacceptedCount || 0, 'unaccepted outcome UUID rows mismatch');
-      assert.equal(sOrig.unacceptedOutcome.rowCount, sSwap.unacceptedOutcome.rowCount);
+    // Unaccepted outcome rendering & credit attribution verification (1-to-1 with data/submission-credits.json)
+    assert.equal(sOrig.unacceptedOutcome.title, sSwap.unacceptedOutcome.title);
+    assert.equal(sOrig.unacceptedOutcome.rowCount, sSwap.unacceptedOutcome.rowCount);
+    assert.equal(sOrig.unacceptedOutcome.uuidRows.length, origData.summary.unacceptedCount, 'unaccepted outcome UUID rows mismatch');
+    const unaccById = new Map(origData.unaccepted.map(u => [u.id, u]));
+    assert.equal(unaccById.size, origData.summary.unacceptedCount);
+    for (const row of sOrig.unacceptedOutcome.uuidRows) {
+      const credit = unaccById.get(row.id);
+      assert.ok(credit, 'rendered UUID missing from embedded credits: ' + row.id);
+      assert.ok(credit.submitter && credit.submitter.trim().length > 0, 'empty submitter credit for ' + row.id);
+      assert.ok(row.cells.includes(credit.submitter), 'rendered row missing credited submitter ' + credit.submitter + ' for ' + row.id + ': ' + JSON.stringify(row.cells));
     }
+    const renderedIds = new Set(sOrig.unacceptedOutcome.uuidRows.map(r => r.id));
+    assert.equal(renderedIds.size, unaccById.size, 'duplicate or missing UUID in rendered outcome table');
 
-    console.log(JSON.stringify({...results, handleSwapNeutrality: 'pass', unacceptedUuidRows: sOrig.unacceptedOutcome ? sOrig.unacceptedOutcome.uuidRows : 0, dotsChecked: sOrig.home.dots.length, errors, browser: browser.version()}));
+    console.log(JSON.stringify({...results, handleSwapNeutrality: 'pass', unacceptedUuidRows: renderedIds.size, creditsVerified: renderedIds.size, dotsChecked: sOrig.home.dots.length, errors, browser: browser.version()}));
     assert.deepEqual(errors, []);
     assert.deepEqual(results.failures, []);
   } finally {

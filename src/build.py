@@ -199,6 +199,7 @@ def compute_frontier_views(tracks_meta, accepted_rows):
         g_frac = Fraction(r["metrics_exact"]["gamma_exact"])
         g_val = float(g_frac)
         require(math.isfinite(g_val) and g_val > 0, f"Invalid float gamma on {r['submission_id']}")
+        raw_ts = r.get("created_at") or ""
         by_track_nd[r["track"]].append({
             "id": r["submission_id"],
             "short": r["submission_id"][:8],
@@ -208,7 +209,8 @@ def compute_frontier_views(tracks_meta, accepted_rows):
             "gamma": r["metrics_exact"]["gamma_exact"],
             "gamma_num": round(g_val, 6),
             "eval_ref": (r.get("evaluation_source_ref") or "")[:8],
-            "created_at": (r.get("created_at") or "")[:19] + "Z" if r.get("created_at") else "",
+            "created_at": raw_ts[:19] + "Z" if raw_ts else "",
+            "_full_ts": raw_ts or "\uffff",
         })
 
     raw_nd_ids = set()
@@ -243,10 +245,12 @@ def compute_frontier_views(tracks_meta, accepted_rows):
                 Fraction(x["gamma"]),
                 int(x["W"]),
                 int(x["S"]),
-                x.get("created_at") or "\uffff",
+                x["_full_ts"],
                 x["id"],
             ),
         )
+        for p_item in pts:
+            p_item.pop("_full_ts", None)
         best = pts[0] if pts else None
         out_tracks.append({
             "dim": dim,
@@ -307,6 +311,8 @@ def verify_build_handle_swap_invariance(tracks_meta, accepted_rows, orig_counts,
 
 
 nd_rows, solvers, nd_counts, tracks_data, raw_nd_total, exact_tie_dups_total, tie_deduplicated = compute_frontier_views(frontier["tracks"], all_rows)
+if ed >= 30:
+    require(tie_deduplicated, f"Edition {code} requires first-submitter-wins deduplicated pareto-frontier labels")
 verify_build_handle_swap_invariance(frontier["tracks"], all_rows, nd_counts, tracks_data, raw_nd_total, exact_tie_dups_total, tie_deduplicated)
 
 # Milestone submissions (lineage nodes + all submission case studies)
@@ -431,7 +437,29 @@ for l in leads_doc["leads"]:
 # Negative results from negatives/*.md + negatives.json (yukon-commons-negatives/1) + credits
 neg_entries = negs_doc.get("negatives")
 require(isinstance(neg_entries, list) and len(neg_entries) > 0, "Missing or empty 'negatives' list in data/negatives.json")
-neg_by_page = {e.get("page"): e for e in neg_entries if isinstance(e, dict) and e.get("page")}
+neg_by_page = {}
+for e in neg_entries:
+    require(isinstance(e, dict), "Malformed entry in data/negatives.json")
+    pg = e.get("page")
+    kind = e.get("kind")
+    status = e.get("status")
+    require(
+        isinstance(pg, str) and pg.startswith("negatives/") and pg.endswith(".md") and pg != "negatives/README.md",
+        f"Invalid negative page path in data/negatives.json: {pg!r}",
+    )
+    require(pg not in neg_by_page, f"Duplicate page in data/negatives.json: {pg}")
+    require(isinstance(kind, str) and kind.strip(), f"Missing explicit kind in data/negatives.json for {pg}")
+    require(isinstance(status, str) and status.strip(), f"Missing explicit status in data/negatives.json for {pg}")
+    neg_by_page[pg] = e
+neg_md_pages = {
+    m["path"]
+    for m in inv["files"]
+    if m["path"].startswith("negatives/") and m["path"].endswith(".md") and m["path"] != "negatives/README.md"
+}
+require(
+    set(neg_by_page) == neg_md_pages,
+    f"1-to-1 mismatch between data/negatives.json ({len(neg_by_page)}) and negatives/*.md ({len(neg_md_pages)})",
+)
 negatives = []
 for m in inv["files"]:
     p = m["path"]
@@ -446,14 +474,18 @@ for m in inv["files"]:
                     tp = urn_to_path.get(r.get("target", ""), "")
                     if tp.startswith("concepts/") and tp.endswith(".md"):
                         rel_concepts.append(tp[len("concepts/") : -3])
-        reg = neg_by_page.get(p, {})
+        if p == "negatives/README.md":
+            n_role, n_state = "guide", "index"
+        else:
+            reg = neg_by_page[p]
+            n_role, n_state = reg["kind"], reg["status"]
         negatives.append({
             "id": nid,
             "title": m.get("title") or parse_md_title(body, nid),
             "summary": first_paragraph(raw),
             "path": p,
-            "role": "guide" if p == "negatives/README.md" else (reg.get("kind") or reg.get("source_kind") or "hub-measured"),
-            "state": reg.get("status") or reg.get("state") or "refuted-negative",
+            "role": n_role,
+            "state": n_state,
             "concepts": sorted(set(rel_concepts)),
             "body": body,
         })
@@ -474,18 +506,30 @@ for p in sorted(members):
             "body": body,
         })
 
-credit_map = {r["submission_id"]: r for r in credits_doc.get("rows", [])}
+credit_rows = credits_doc.get("rows")
+unacc_input_rows = unacc_doc.get("rows")
+require(isinstance(credit_rows, list) and isinstance(unacc_input_rows, list), "Missing rows in unaccepted or submission-credits JSON")
+credit_map = {r["submission_id"]: r for r in credit_rows}
+require(len(credit_map) == len(credit_rows), "Duplicate submission_id in data/submission-credits.json")
+require(
+    set(credit_map) == {r["submission_id"] for r in unacc_input_rows},
+    "submission-credits.json IDs do not match data/unaccepted.json 1-to-1",
+)
 unaccepted_rows = []
-for row in unacc_doc.get("rows", []):
-    cr = credit_map.get(row["submission_id"], {})
+for row in unacc_input_rows:
+    cr = credit_map[row["submission_id"]]
+    sub_by = cr.get("submitted_by")
+    require(isinstance(sub_by, str) and sub_by.strip(), f"Missing submitted_by credit for {row['submission_id']}")
+    coauthors = cr.get("coauthors")
+    require(isinstance(coauthors, list), f"Invalid coauthors list for {row['submission_id']}")
     unaccepted_rows.append({
         "id": row["submission_id"],
         "short": row["submission_id"][:8],
         "track": row.get("track", ""),
         "status": row.get("status", ""),
         "outcome_class": row.get("outcome_class", ""),
-        "submitter": cr.get("submitted_by") or cr.get("submitter") or "",
-        "coauthors": cr.get("coauthors") or [],
+        "submitter": sub_by,
+        "coauthors": coauthors,
         "created_at": (row.get("created_at") or "")[:19] + "Z" if row.get("created_at") else "",
     })
 
@@ -555,7 +599,7 @@ assert not leak, f"Leaked forbidden token in built HTML: {leak.group(0)}"
 
 dest = Path(os.environ.get("DEST", here / "publish"))
 dest.mkdir(parents=True, exist_ok=True)
-require(not leak, f"Leaked forbidden token in built HTML: {leak.group(0) if leak else ''}")
+require(not leak, "Forbidden sensitive pattern matched in built HTML")
 (dest / "index.html").write_text(output, encoding="utf-8")
 print(
     f"Built Hermite SVP edition {code}: {len(output.encode('utf-8'))} bytes | "
