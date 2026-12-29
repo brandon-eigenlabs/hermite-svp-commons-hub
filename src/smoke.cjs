@@ -42,14 +42,30 @@ const assert = require('node:assert/strict');
       check(homeText.includes('(' + data.summary.negativesCount + ' entries)') && !homeText.includes('(0 entries)'), 'negatives-card-rendered', data.summary.negativesCount);
       // Check edition-specific first-submitter-wins policy & tie legend on home
       const edNum = Number(data.edition);
+      const tracksByDimHome = new Map(data.tracks.map(t => [t.dim, t]));
+      const tiedAnchors = Array.from(document.querySelectorAll('#drawing a[data-dim]')).filter(
+        a => (tracksByDimHome.get(Number(a.dataset.dim))?.exact_ties || 0) > 0
+      );
+      if (data.summary.exactTieDuplicates > 0) {
+        check(tiedAnchors.length > 0, 'tied-dot-plotted');
+      }
+      if (tiedAnchors.length > 0) {
+        tiedAnchors[0].dispatchEvent(new MouseEvent('mouseenter'));
+      }
+      const peekText = (el('peek')?.textContent || '').trim();
+      check(peekText.length > 0, 'peek-populated', peekText);
       if (edNum >= 30) {
         check(data.summary.tieDeduplicated === true, 'ed30-must-dedup', data.summary.tieDeduplicated);
         check(/first-submitter-wins/i.test(homeText) && !/predates first-submitter-wins/i.test(homeText), 'home-fsw-legend');
+        if (tiedAnchors.length > 0) {
+          check(/\bexact ties?\b/i.test(peekText) && /\bdeduped\b/i.test(peekText), 'ed30-peek-deduped', peekText);
+        }
       } else {
         check(data.summary.tieDeduplicated === false, 'pre-ed30-raw-nd', data.summary.tieDeduplicated);
         check(/before first-submitter-wins deduplication/i.test(homeText), 'home-pre-fsw-legend');
-        const peekText = el('peek')?.textContent || '';
-        check(!/\bdeduped\b/i.test(peekText), 'pre-ed30-peek-not-deduped', peekText);
+        if (tiedAnchors.length > 0) {
+          check(/present \(pre-dedup\)/i.test(peekText) && !/\bdeduped\b/i.test(peekText), 'pre-ed30-peek-not-deduped', peekText);
+        }
       }
       // Check SVG y-axis tick labels do not collide vertically (>= 18 px apart)
       const yTickYs = Array.from(document.querySelectorAll('#drawing svg text.ytick')).map(t => Number(t.getAttribute('y'))).sort((a, b) => a - b);
@@ -102,7 +118,7 @@ const assert = require('node:assert/strict');
           if (m || dest.startsWith('#')) links++;
         }
       }
-      return {routes: keys.size, links, tracks: data.tracks.length, negativesCount: data.summary.negativesCount, exactTieDuplicates: data.summary.exactTieDuplicates, failures};
+      return {routes: keys.size, links, tracks: data.tracks.length, negativesCount: data.summary.negativesCount, exactTieDuplicates: data.summary.exactTieDuplicates, peekTiedDots: tiedAnchors.length, failures};
     }, files);
 
     // Handle-swap neutrality verification across default (#home) and linked (#frontier, #s/..., #n/outcome-...) views
@@ -191,27 +207,40 @@ const assert = require('node:assert/strict');
           bg: getComputedStyle(d).backgroundColor,
         })),
       }));
-      // 4. Unaccepted / negative outcome page snapshot (#n/outcome-judge-image-build-fetch)
-      const outcomeKey = origData.negatives.find(n => n.id.startsWith('outcome-'))?.id;
-      assert.ok(outcomeKey, 'missing outcome-* negative page');
-      await p2.evaluate(k => {
-        history.replaceState(null, '', '#n/' + k);
-        window.dispatchEvent(new HashChangeEvent('hashchange'));
-      }, outcomeKey);
-      snap.unacceptedOutcome = await p2.evaluate(() => {
-        const uuidRe = /[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}/;
-        const rows = [];
-        for (const tr of document.querySelectorAll('#view table tbody tr')) {
-          const cells = Array.from(tr.querySelectorAll('td')).map(td => td.textContent.trim());
-          const m = tr.textContent.match(uuidRe);
-          if (m) rows.push({id: m[0], cells});
-        }
-        return {
-          title: document.querySelector('#view h1')?.textContent.trim(),
-          rowCount: document.querySelectorAll('#view table tbody tr').length,
-          uuidRows: rows,
-        };
-      });
+      // 4. All unaccepted / negative outcome page snapshots (#n/outcome-*)
+      const outcomeKeys = origData.negatives.filter(n => n.id.startsWith('outcome-')).map(n => n.id);
+      assert.ok(outcomeKeys.length >= 1, 'missing outcome-* negative page');
+      const allOutcomeUuidRows = [];
+      const outcomeTitles = [];
+      let totalOutcomeRowCount = 0;
+      for (const outcomeKey of outcomeKeys) {
+        await p2.evaluate(k => {
+          history.replaceState(null, '', '#n/' + k);
+          window.dispatchEvent(new HashChangeEvent('hashchange'));
+        }, outcomeKey);
+        const outSnap = await p2.evaluate(() => {
+          const uuidRe = /[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}/;
+          const rows = [];
+          for (const tr of document.querySelectorAll('#view table tbody tr')) {
+            const cells = Array.from(tr.querySelectorAll('td')).map(td => td.textContent.trim());
+            const m = tr.textContent.match(uuidRe);
+            if (m) rows.push({id: m[0], cells});
+          }
+          return {
+            title: document.querySelector('#view h1')?.textContent.trim(),
+            rowCount: document.querySelectorAll('#view table tbody tr').length,
+            uuidRows: rows,
+          };
+        });
+        outcomeTitles.push(outSnap.title);
+        totalOutcomeRowCount += outSnap.rowCount;
+        allOutcomeUuidRows.push(...outSnap.uuidRows);
+      }
+      snap.unacceptedOutcome = {
+        titles: outcomeTitles,
+        rowCount: totalOutcomeRowCount,
+        uuidRows: allOutcomeUuidRows,
+      };
       assert.deepEqual(p2Errors, [], 'swap page errors (' + (isSwapped ? 'swapped' : 'orig') + ')');
       await p2.close();
       return snap;
@@ -268,22 +297,41 @@ const assert = require('node:assert/strict');
       assert.equal(a.label === 'Solver' ? swapHandle(a.value) : a.value, b.value);
     }
 
-    // Unaccepted outcome rendering & credit attribution verification (1-to-1 with data/submission-credits.json)
-    assert.equal(sOrig.unacceptedOutcome.title, sSwap.unacceptedOutcome.title);
+    // Unaccepted outcome rendering & credit attribution verification (1-to-1 against authoritative wiki-NNN:data/submission-credits.json)
+    assert.deepEqual(sOrig.unacceptedOutcome.titles, sSwap.unacceptedOutcome.titles);
     assert.equal(sOrig.unacceptedOutcome.rowCount, sSwap.unacceptedOutcome.rowCount);
+    const authCreditsDoc = JSON.parse(
+      execFileSync('git', ['-C', hubRepo, 'show', 'refs/tags/wiki-' + code + ':data/submission-credits.json'], {encoding: 'utf8'})
+    );
+    assert.ok(Array.isArray(authCreditsDoc.rows), 'authoritative submission-credits.json missing rows array');
+    const authById = new Map(authCreditsDoc.rows.map(r => [r.submission_id, r]));
+    assert.equal(authById.size, authCreditsDoc.rows.length, 'duplicate submission_id in authoritative submission-credits.json');
+    assert.equal(authById.size, origData.summary.unacceptedCount, 'authoritative credit count mismatch');
     assert.equal(sOrig.unacceptedOutcome.uuidRows.length, origData.summary.unacceptedCount, 'unaccepted outcome UUID rows mismatch');
     const unaccById = new Map(origData.unaccepted.map(u => [u.id, u]));
     assert.equal(unaccById.size, origData.summary.unacceptedCount);
+    let nonEmptyCoauthorRows = 0;
+    for (const [sid, authRow] of authById.entries()) {
+      const embedded = unaccById.get(sid);
+      assert.ok(embedded, 'authoritative credit missing from embedded unaccepted: ' + sid);
+      assert.equal(embedded.submitter, authRow.submitted_by, 'embedded submitter mismatch for ' + sid);
+      assert.deepEqual(embedded.coauthors, authRow.coauthors, 'embedded coauthors mismatch for ' + sid);
+      if (authRow.coauthors.length > 0) nonEmptyCoauthorRows++;
+    }
     for (const row of sOrig.unacceptedOutcome.uuidRows) {
+      const authRow = authById.get(row.id);
       const credit = unaccById.get(row.id);
-      assert.ok(credit, 'rendered UUID missing from embedded credits: ' + row.id);
+      assert.ok(authRow && credit, 'rendered UUID missing from credits: ' + row.id);
       assert.ok(credit.submitter && credit.submitter.trim().length > 0, 'empty submitter credit for ' + row.id);
-      assert.ok(row.cells.includes(credit.submitter), 'rendered row missing credited submitter ' + credit.submitter + ' for ' + row.id + ': ' + JSON.stringify(row.cells));
+      assert.ok(row.cells.includes(authRow.submitted_by), 'rendered row missing credited submitter ' + authRow.submitted_by + ' for ' + row.id + ': ' + JSON.stringify(row.cells));
+      for (const co of authRow.coauthors) {
+        assert.ok(row.cells.some(c => c.includes(co)), 'rendered row missing credited coauthor ' + co + ' for ' + row.id + ': ' + JSON.stringify(row.cells));
+      }
     }
     const renderedIds = new Set(sOrig.unacceptedOutcome.uuidRows.map(r => r.id));
     assert.equal(renderedIds.size, unaccById.size, 'duplicate or missing UUID in rendered outcome table');
 
-    console.log(JSON.stringify({...results, handleSwapNeutrality: 'pass', unacceptedUuidRows: renderedIds.size, creditsVerified: renderedIds.size, dotsChecked: sOrig.home.dots.length, errors, browser: browser.version()}));
+    console.log(JSON.stringify({...results, handleSwapNeutrality: 'pass', unacceptedUuidRows: renderedIds.size, creditsVerified: renderedIds.size, coauthorRowsChecked: authById.size, nonEmptyCoauthorRows, dotsChecked: sOrig.home.dots.length, errors, browser: browser.version()}));
     assert.deepEqual(errors, []);
     assert.deepEqual(results.failures, []);
   } finally {

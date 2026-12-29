@@ -157,7 +157,11 @@ for m in inv["files"]:
 
 # Live multi-track frontier summary & non-dominated points per track
 all_rows = frontier["accepted_submissions"]
-frontier_by_id = {x["submission_id"]: x for x in all_rows}
+frontier_by_id = {}
+for x in all_rows:
+    sid = x["submission_id"]
+    require(sid not in frontier_by_id, f"Duplicate submission_id in data/frontier.json: {sid}")
+    frontier_by_id[sid] = x
 
 
 def _exact_pt(row):
@@ -171,7 +175,7 @@ def _strictly_dominates(a, b):
     return a[0] <= b[0] and a[1] <= b[1] and a[2] <= b[2] and (a[0] < b[0] or a[1] < b[1] or a[2] < b[2])
 
 
-def compute_frontier_views(tracks_meta, accepted_rows):
+def compute_frontier_views(tracks_meta, accepted_rows, require_fsw=False):
     nd_list = [r for r in accepted_rows if r["promotion_status"] == "pareto-frontier"]
     solvers_list = sorted({r["solver"] for r in accepted_rows})
     nd_counter = Counter(r["solver"] for r in nd_list)
@@ -266,21 +270,28 @@ def compute_frontier_views(tracks_meta, accepted_rows):
             "points": pts,
         })
     nd_ids = {r["submission_id"] for r in nd_list}
-    require(
-        nd_ids == fsw_expected_ids or nd_ids == raw_nd_ids,
-        f"Inconsistent pareto-frontier labels: got {len(nd_ids)} IDs (expected FSW {len(fsw_expected_ids)} or raw {len(raw_nd_ids)})",
-    )
-    tie_dedup = (nd_ids == fsw_expected_ids)
+    if require_fsw:
+        require(
+            nd_ids == fsw_expected_ids,
+            f"Edition requires first-submitter-wins deduplicated pareto-frontier labels: got {len(nd_ids)} IDs (expected FSW {len(fsw_expected_ids)})",
+        )
+        tie_dedup = True
+    else:
+        require(
+            nd_ids == fsw_expected_ids or nd_ids == raw_nd_ids,
+            f"Inconsistent pareto-frontier labels: got {len(nd_ids)} IDs (expected FSW {len(fsw_expected_ids)} or raw {len(raw_nd_ids)})",
+        )
+        tie_dedup = exact_tie_dups_total > 0 and nd_ids == fsw_expected_ids
     return nd_list, solvers_list, top_counts, out_tracks, raw_nd_total, exact_tie_dups_total, tie_dedup
 
 
-def verify_build_handle_swap_invariance(tracks_meta, accepted_rows, orig_counts, orig_tracks, orig_raw_nd, orig_tie_dups, orig_tie_dedup):
+def verify_build_handle_swap_invariance(tracks_meta, accepted_rows, orig_counts, orig_tracks, orig_raw_nd, orig_tie_dups, orig_tie_dedup, require_fsw=False):
     """Prove build-layer ordering, selection, and tie diagnostics are invariant under handle permutation."""
     require(len(orig_counts) >= 2, "Need at least two frontier holders to test handle swap")
     a, b = orig_counts[0][0], orig_counts[1][0]
     swap = lambda h: b if h == a else (a if h == b else h)
     swapped_rows = [{**r, "solver": swap(r["solver"])} for r in accepted_rows]
-    _, _, sw_counts, sw_tracks, sw_raw_nd, sw_tie_dups, sw_tie_dedup = compute_frontier_views(tracks_meta, swapped_rows)
+    _, _, sw_counts, sw_tracks, sw_raw_nd, sw_tie_dups, sw_tie_dedup = compute_frontier_views(tracks_meta, swapped_rows, require_fsw=require_fsw)
     require([(swap(s), c) for s, c in orig_counts] == sw_counts, "topHolders order changed under handle swap")
     require(orig_raw_nd == sw_raw_nd and orig_tie_dups == sw_tie_dups and orig_tie_dedup == sw_tie_dedup, "tie counts changed under handle swap")
     require(len(orig_tracks) == len(sw_tracks), "track count changed under handle swap")
@@ -299,21 +310,27 @@ def verify_build_handle_swap_invariance(tracks_meta, accepted_rows, orig_counts,
         {"submission_id": "id-late", "track": "dim-2", "promotion_status": "pareto-frontier", "solver": "aaa-handle", "created_at": "2026-12-21T00:00:00Z", "metrics_exact": {"gamma_exact": "1/2", "W_exact": "20", "S_exact": "10"}},
         {"submission_id": "id-nodate", "track": "dim-2", "promotion_status": "pareto-frontier", "solver": "000-nodate", "created_at": "", "metrics_exact": {"gamma_exact": "2", "W_exact": "5", "S_exact": "10"}},
     ]
-    _, _, tc1, tt1, tr1, td1, tded1 = compute_frontier_views(tie_tracks, tie_rows)
+    _, _, tc1, tt1, tr1, td1, tded1 = compute_frontier_views(tie_tracks, tie_rows, require_fsw=True)
     require([s for s, _ in tc1] == ["zzz-handle", "aaa-handle", "000-nodate"], f"Unexpected tie order: {tc1}")
     require(tr1 == 4 and td1 == 1 and tded1 is True, f"Unexpected synthetic tie diagnostics: raw={tr1}, dups={td1}, dedup={tded1}")
     require([p["id"] for p in tt1[0]["points"]] == ["id-late", "id-early", "id-nodate"], f"Unexpected synthetic track order: {tt1[0]['points']}")
     tie_swap = lambda h: "aaa-handle" if h == "zzz-handle" else ("zzz-handle" if h == "aaa-handle" else h)
-    _, _, tc2, tt2, tr2, td2, tded2 = compute_frontier_views(tie_tracks, [{**r, "solver": tie_swap(r["solver"])} for r in tie_rows])
+    _, _, tc2, tt2, tr2, td2, tded2 = compute_frontier_views(tie_tracks, [{**r, "solver": tie_swap(r["solver"])} for r in tie_rows], require_fsw=True)
     require([s for s, _ in tc2] == ["aaa-handle", "zzz-handle", "000-nodate"], f"Swapped synthetic tie order mismatch: {tc2}")
     require(tr2 == 4 and td2 == 1 and tded2 is True, f"Swapped synthetic tie diagnostics mismatch: raw={tr2}, dups={td2}, dedup={tded2}")
     require([p["id"] for p in tt2[0]["points"]] == ["id-late", "id-early", "id-nodate"], f"Swapped synthetic track order mismatch: {tt2[0]['points']}")
+    # Zero-tie pre-ed30 fixture must report tie_dedup=False (never conflate zero ties with FSW)
+    zero_tie_rows = [
+        {"submission_id": "id-z1", "track": "dim-2", "promotion_status": "pareto-frontier", "solver": "zzz-handle", "created_at": "2026-12-20T00:00:00Z", "metrics_exact": {"gamma_exact": "1/1", "W_exact": "10", "S_exact": "10"}},
+        {"submission_id": "id-z2", "track": "dim-2", "promotion_status": "pareto-frontier", "solver": "aaa-handle", "created_at": "2026-12-21T00:00:00Z", "metrics_exact": {"gamma_exact": "1/2", "W_exact": "20", "S_exact": "10"}},
+    ]
+    _, _, _, _, zr, zd, zded = compute_frontier_views(tie_tracks, zero_tie_rows, require_fsw=False)
+    require(zr == 2 and zd == 0 and zded is False, f"Zero-tie pre-ed30 fixture misclassified: raw={zr}, dups={zd}, dedup={zded}")
 
 
-nd_rows, solvers, nd_counts, tracks_data, raw_nd_total, exact_tie_dups_total, tie_deduplicated = compute_frontier_views(frontier["tracks"], all_rows)
-if ed >= 30:
-    require(tie_deduplicated, f"Edition {code} requires first-submitter-wins deduplicated pareto-frontier labels")
-verify_build_handle_swap_invariance(frontier["tracks"], all_rows, nd_counts, tracks_data, raw_nd_total, exact_tie_dups_total, tie_deduplicated)
+require_fsw = ed >= 30
+nd_rows, solvers, nd_counts, tracks_data, raw_nd_total, exact_tie_dups_total, tie_deduplicated = compute_frontier_views(frontier["tracks"], all_rows, require_fsw=require_fsw)
+verify_build_handle_swap_invariance(frontier["tracks"], all_rows, nd_counts, tracks_data, raw_nd_total, exact_tie_dups_total, tie_deduplicated, require_fsw=require_fsw)
 
 # Milestone submissions (lineage nodes + all submission case studies)
 sub_nodes = []
@@ -509,10 +526,18 @@ for p in sorted(members):
 credit_rows = credits_doc.get("rows")
 unacc_input_rows = unacc_doc.get("rows")
 require(isinstance(credit_rows, list) and isinstance(unacc_input_rows, list), "Missing rows in unaccepted or submission-credits JSON")
-credit_map = {r["submission_id"]: r for r in credit_rows}
-require(len(credit_map) == len(credit_rows), "Duplicate submission_id in data/submission-credits.json")
+credit_map = {}
+for r in credit_rows:
+    sid = r["submission_id"]
+    require(sid not in credit_map, f"Duplicate submission_id in data/submission-credits.json: {sid}")
+    credit_map[sid] = r
+unacc_seen = set()
+for r in unacc_input_rows:
+    sid = r["submission_id"]
+    require(sid not in unacc_seen, f"Duplicate submission_id in data/unaccepted.json: {sid}")
+    unacc_seen.add(sid)
 require(
-    set(credit_map) == {r["submission_id"] for r in unacc_input_rows},
+    set(credit_map) == unacc_seen,
     "submission-credits.json IDs do not match data/unaccepted.json 1-to-1",
 )
 unaccepted_rows = []
@@ -521,7 +546,10 @@ for row in unacc_input_rows:
     sub_by = cr.get("submitted_by")
     require(isinstance(sub_by, str) and sub_by.strip(), f"Missing submitted_by credit for {row['submission_id']}")
     coauthors = cr.get("coauthors")
-    require(isinstance(coauthors, list), f"Invalid coauthors list for {row['submission_id']}")
+    require(
+        isinstance(coauthors, list) and all(isinstance(c, str) and c.strip() for c in coauthors),
+        f"Invalid coauthors list for {row['submission_id']}",
+    )
     unaccepted_rows.append({
         "id": row["submission_id"],
         "short": row["submission_id"][:8],
@@ -595,11 +623,10 @@ leak = re.search(
     r"/Users/|/private/|PRIVATE KEY|YUKON_API_TOKEN|api-dev\.ecdsa\.fail|solverAccountId|@@[A-Z]+@@",
     output,
 )
-assert not leak, f"Leaked forbidden token in built HTML: {leak.group(0)}"
+require(not leak, "Forbidden sensitive pattern matched in built HTML")
 
 dest = Path(os.environ.get("DEST", here / "publish"))
 dest.mkdir(parents=True, exist_ok=True)
-require(not leak, "Forbidden sensitive pattern matched in built HTML")
 (dest / "index.html").write_text(output, encoding="utf-8")
 print(
     f"Built Hermite SVP edition {code}: {len(output.encode('utf-8'))} bytes | "
