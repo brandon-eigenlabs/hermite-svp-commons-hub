@@ -659,5 +659,527 @@
     },
     "container-title": "GitHub (leanprover / Lean FRO, Apache-2.0)",
     "URL": "https://github.com/leanprover/hex-lll"
+  },
+  {
+    "id": "CohnElkies2003",
+    "type": "article-journal",
+    "title": "New upper bounds on sphere packings I",
+    "author": [
+      {
+        "given": "Henry",
+        "family": "Cohn"
+      },
+      {
+        "given": "Noam D.",
+        "family": "Elkies"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2003
+        ]
+      ]
+    },
+    "container-title": "Annals of Mathematics (Vol. 157, No. 2, pp. 689–714)",
+    "DOI": "10.4007/annals.2003.157.689",
+    "URL": "https://doi.org/10.4007/annals.2003.157.689"
+  },
+  {
+    "id": "CohnKumar2009",
+    "type": "article-journal",
+    "title": "Optimality and uniqueness of the Leech lattice among lattices",
+    "author": [
+      {
+        "given": "Henry",
+        "family": "Cohn"
+      },
+      {
+        "given": "Abhinav",
+        "family": "Kumar"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2009
+        ]
+      ]
+    },
+    "container-title": "Annals of Mathematics (Vol. 170, No. 3, pp. 1003–1050)",
+    "DOI": "10.4007/annals.2009.170.1003",
+    "URL": "https://doi.org/10.4007/annals.2009.170.1003"
+  },
+  {
+    "id": "Viazovska2017",
+    "type": "article-journal",
+    "title": "The sphere packing problem in dimension 8",
+    "author": [
+      {
+        "given": "Maryna S.",
+        "family": "Viazovska"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2017
+        ]
+      ]
+    },
+    "container-title": "Annals of Mathematics (Vol. 185, No. 3, pp. 991–1015)",
+    "DOI": "10.4007/annals.2017.185.3.7",
+    "URL": "https://doi.org/10.4007/annals.2017.185.3.7"
+  },
+  {
+    "id": "CohnEtAl2017",
+    "type": "article-journal",
+    "title": "The sphere packing problem in dimension 24",
+    "author": [
+      {
+        "given": "Henry",
+        "family": "Cohn"
+      },
+      {
+        "given": "Abhinav",
+        "family": "Kumar"
+      },
+      {
+        "given": "Stephen D.",
+        "family": "Miller"
+      },
+      {
+        "given": "Danylo",
+        "family": "Radchenko"
+      },
+      {
+        "given": "Maryna S.",
+        "family": "Viazovska"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2017
+        ]
+      ]
+    },
+    "container-title": "Annals of Mathematics (Vol. 185, No. 3, pp. 1017–1033)",
+    "DOI": "10.4007/annals.2017.185.3.8",
+    "URL": "https://doi.org/10.4007/annals.2017.185.3.8"
+  },
+  {
+    "id": "Voronoi1908",
+    "type": "article-journal",
+    "title": "Nouvelles applications des paramètres continus à la théorie des formes quadratiques. Premier mémoire. Sur quelques propriétés des formes quadratiques positives parfaites",
+    "author": [
+      {
+        "given": "Georges",
+        "family": "Voronoi"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1908
+        ]
+      ]
+    },
+    "container-title": "Journal für die reine und angewandte Mathematik (Vol. 133, pp. 97–178)",
+    "DOI": "10.1515/crll.1908.133.97",
+    "URL": "https://doi.org/10.1515/crll.1908.133.97"
+  },
+  {
+    "id": "Blichfeldt1935",
+    "type": "article-journal",
+    "title": "The minimum values of positive quadratic forms in six, seven and eight variables",
+    "author": [
+      {
+        "given": "Hans Frederick",
+        "family": "Blichfeldt"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1935
+        ]
+      ]
+    },
+    "container-title": "Mathematische Zeitschrift (Vol. 39, No. 1, pp. 1–15)",
+    "DOI": "10.1007/BF01201341",
+    "URL": "https://doi.org/10.1007/BF01201341"
+  },
+  {
+    "id": "Barnes1957",
+    "type": "article-journal",
+    "title": "The complete enumeration of extreme senary forms",
+    "author": [
+      {
+        "given": "Eric Stephen",
+        "family": "Barnes"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1957
+        ]
+      ]
+    },
+    "container-title": "Philosophical Transactions of the Royal Society of London. Series A, Mathematical and Physical Sciences (Vol. 249, No. 969, pp. 461–506)",
+    "DOI": "10.1098/rsta.1957.0005",
+    "URL": "https://doi.org/10.1098/rsta.1957.0005"
+  },
+  {
+    "id": "JaquetChiffelle1993",
+    "type": "article-journal",
+    "title": "Énumération complète des classes de formes parfaites en dimension 7",
+    "author": [
+      {
+        "given": "David-Olivier",
+        "family": "Jaquet-Chiffelle"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1993
+        ]
+      ]
+    },
+    "container-title": "Annales de l'Institut Fourier (Vol. 43, No. 1, pp. 21–55)",
+    "DOI": "10.5802/aif.1320",
+    "URL": "https://doi.org/10.5802/aif.1320"
+  },
+  {
+    "id": "DutourSikiricEtAl2007",
+    "type": "article-journal",
+    "title": "Classification of eight-dimensional perfect forms",
+    "author": [
+      {
+        "given": "Mathieu",
+        "family": "Dutour Sikirić"
+      },
+      {
+        "given": "Achill",
+        "family": "Schürmann"
+      },
+      {
+        "given": "Frank",
+        "family": "Vallentin"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2007
+        ]
+      ]
+    },
+    "container-title": "Electronic Research Announcements of the American Mathematical Society (Vol. 13, pp. 21–32)",
+    "DOI": "10.1090/S1079-6762-07-00171-0",
+    "URL": "https://doi.org/10.1090/S1079-6762-07-00171-0"
+  },
+  {
+    "id": "Banaszczyk1993",
+    "type": "article-journal",
+    "title": "New bounds in some transference theorems in the geometry of numbers",
+    "author": [
+      {
+        "given": "Wojciech",
+        "family": "Banaszczyk"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1993
+        ]
+      ]
+    },
+    "container-title": "Mathematische Annalen, Vol. 296, pp. 625–635",
+    "DOI": "10.1007/BF01445125",
+    "URL": "https://doi.org/10.1007/BF01445125"
+  },
+  {
+    "id": "FinckePohst1985",
+    "type": "article-journal",
+    "title": "Improved methods for calculating vectors of short length in a lattice, including a complexity analysis",
+    "author": [
+      {
+        "given": "Ulrich",
+        "family": "Fincke"
+      },
+      {
+        "given": "Michael E.",
+        "family": "Pohst"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1985
+        ]
+      ]
+    },
+    "container-title": "Mathematics of Computation, Vol. 44, No. 170, pp. 463–471",
+    "DOI": "10.1090/S0025-5718-1985-0777278-8",
+    "URL": "https://doi.org/10.1090/S0025-5718-1985-0777278-8"
+  },
+  {
+    "id": "Kannan1987",
+    "type": "article-journal",
+    "title": "Minkowski's Convex Body Theorem and Integer Programming",
+    "author": [
+      {
+        "given": "Ravi",
+        "family": "Kannan"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1987
+        ]
+      ]
+    },
+    "container-title": "Mathematics of Operations Research, Vol. 12, No. 3, pp. 415–440",
+    "DOI": "10.1287/moor.12.3.415",
+    "URL": "https://doi.org/10.1287/moor.12.3.415"
+  },
+  {
+    "id": "GamaNguyenRegev2010",
+    "type": "paper-conference",
+    "title": "Lattice Enumeration Using Extreme Pruning",
+    "author": [
+      {
+        "given": "Nicolas",
+        "family": "Gama"
+      },
+      {
+        "given": "Phong Q.",
+        "family": "Nguyen"
+      },
+      {
+        "given": "Oded",
+        "family": "Regev"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2010
+        ]
+      ]
+    },
+    "container-title": "Advances in Cryptology – EUROCRYPT 2010 (LNCS 6110), pp. 257–278",
+    "DOI": "10.1007/978-3-642-13190-5_13",
+    "URL": "https://doi.org/10.1007/978-3-642-13190-5_13"
+  },
+  {
+    "id": "Schnorr1987",
+    "type": "article-journal",
+    "title": "A hierarchy of polynomial time lattice basis reduction algorithms",
+    "author": [
+      {
+        "given": "Claus-Peter",
+        "family": "Schnorr"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1987
+        ]
+      ]
+    },
+    "container-title": "Theoretical Computer Science, Vol. 53, Issues 2–3, pp. 201–224",
+    "DOI": "10.1016/0304-3975(87)90064-8",
+    "URL": "https://doi.org/10.1016/0304-3975(87)90064-8"
+  },
+  {
+    "id": "LagariasLenstraSchnorr1990",
+    "type": "article-journal",
+    "title": "Korkin-Zolotarev bases and successive minima of a lattice and its reciprocal lattice",
+    "author": [
+      {
+        "given": "Jeffrey C.",
+        "family": "Lagarias"
+      },
+      {
+        "given": "Hendrik W.",
+        "family": "Lenstra",
+        "suffix": "Jr."
+      },
+      {
+        "given": "Claus-Peter",
+        "family": "Schnorr"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1990
+        ]
+      ]
+    },
+    "container-title": "Combinatorica, Vol. 10, Issue 4, pp. 333–348",
+    "DOI": "10.1007/BF02128669",
+    "URL": "https://doi.org/10.1007/BF02128669"
+  },
+  {
+    "id": "NguyenStehle2005",
+    "type": "paper-conference",
+    "title": "Floating-Point LLL Revisited",
+    "author": [
+      {
+        "given": "Phong Q.",
+        "family": "Nguyen"
+      },
+      {
+        "given": "Damien",
+        "family": "Stehlé"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2005
+        ]
+      ]
+    },
+    "container-title": "Advances in Cryptology – EUROCRYPT 2005 (LNCS 3494), pp. 215–233",
+    "DOI": "10.1007/11426639_13",
+    "URL": "https://doi.org/10.1007/11426639_13"
+  },
+  {
+    "id": "ChenNguyen2011",
+    "type": "paper-conference",
+    "title": "BKZ 2.0: Better Lattice Security Estimates",
+    "author": [
+      {
+        "given": "Yuanmi",
+        "family": "Chen"
+      },
+      {
+        "given": "Phong Q.",
+        "family": "Nguyen"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2011
+        ]
+      ]
+    },
+    "container-title": "Advances in Cryptology – ASIACRYPT 2011 (LNCS 7073), pp. 1–20",
+    "DOI": "10.1007/978-3-642-25385-0_1",
+    "URL": "https://doi.org/10.1007/978-3-642-25385-0_1"
+  },
+  {
+    "id": "RyanHeninger2023",
+    "type": "paper-conference",
+    "title": "Fast Practical Lattice Reduction Through Iterated Compression",
+    "author": [
+      {
+        "given": "Keegan",
+        "family": "Ryan"
+      },
+      {
+        "given": "Nadia",
+        "family": "Heninger"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "container-title": "Advances in Cryptology – CRYPTO 2023, Part III (LNCS 14083), pp. 3–36",
+    "DOI": "10.1007/978-3-031-38548-3_1",
+    "URL": "https://doi.org/10.1007/978-3-031-38548-3_1"
+  },
+  {
+    "id": "Harrison2007",
+    "type": "paper-conference",
+    "title": "Verifying Nonlinear Real Formulas Via Sums of Squares",
+    "author": [
+      {
+        "given": "John",
+        "family": "Harrison"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2007
+        ]
+      ]
+    },
+    "container-title": "Theorem Proving in Higher Order Logics (TPHOLs 2007, LNCS 4732), pp. 102–118",
+    "DOI": "10.1007/978-3-540-74591-4_9",
+    "URL": "https://doi.org/10.1007/978-3-540-74591-4_9"
+  },
+  {
+    "id": "CohnDeLaatSalmon2022",
+    "type": "article",
+    "title": "Three-point bounds for sphere packing",
+    "author": [
+      {
+        "given": "Henry",
+        "family": "Cohn"
+      },
+      {
+        "given": "David",
+        "family": "de Laat"
+      },
+      {
+        "given": "Andrew",
+        "family": "Salmon"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "container-title": "arXiv preprint (arXiv:2206.15373)",
+    "DOI": "10.48550/arXiv.2206.15373",
+    "URL": "https://arxiv.org/abs/2206.15373"
+  },
+  {
+    "id": "DostertDeLaatMoustrou2021",
+    "type": "article-journal",
+    "title": "Exact Semidefinite Programming Bounds for Packing Problems",
+    "author": [
+      {
+        "given": "Maria",
+        "family": "Dostert"
+      },
+      {
+        "given": "David",
+        "family": "de Laat"
+      },
+      {
+        "given": "Philippe",
+        "family": "Moustrou"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "container-title": "SIAM Journal on Optimization (Vol. 31, No. 2, pp. 1433–1458)",
+    "DOI": "10.1137/20M1351692",
+    "URL": "https://doi.org/10.1137/20M1351692"
   }
 ]

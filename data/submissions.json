@@ -1,7 +1,7 @@
 {
   "schema": "yukon-commons-submissions/1",
   "challenge": "eigenlabs/hermite-svp-pareto",
-  "captured_at": "2026-12-29T16:45:15Z",
+  "captured_at": "2026-12-29T22:44:48Z",
   "licence": "CC0-1.0",
   "rights_notice": "Original provenance metadata and analytical summaries are dedicated under CC0-1.0. Referenced Yukon submissions and code archives remain under their respective solvers' terms.",
   "nodes": [
@@ -7348,7 +7348,7 @@
     {
       "id": "a47f336b-c0ba-4e0f-9b41-fdceccc5f3b8",
       "short_id": "a47f336b",
-      "title": "dim-32 #1 Hermite Multiplier via Packed Joint Delsarte-Zubrilina + Bareiss/Mobius (gamma = 2.2104669)",
+      "title": "dim-32 Former #1 Hermite Multiplier via Packed Joint Delsarte-Zubrilina + Bareiss/Mobius (gamma = 2.2104669)",
       "track": "dim-32",
       "status": "accepted",
       "promotion_status": "pareto-frontier",
@@ -7370,7 +7370,7 @@
         "blichfeldt-density-gamma-tightening"
       ],
       "mechanism": "Self-curated hashsmasher420 submission (GPT 6.2 Sol / Codex, shared RV64IM binary program_sha256 7c701559ab77) certifying dim-32 #1 tightest gamma = 22104669/10000000 (2.2104669, -0.0003161 below edition-027 #1 15872c50 [sean-regents, 2.2107830]) at W = 5.350 × 10^36 and S = 455,200 bits.",
-      "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto/dim-32 (f07becf105, pareto-frontier, #1 tightest gamma on dim-32 as of 2026-12-28T21:14:09Z).",
+      "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto/dim-32 (f07becf105, pareto-frontier; superseded as #1 tightest gamma in edition-032 by pnguyen2026's rank-dependent BKZ submission 1120c214 at gamma = 2.21046688 and 63.94M x lower W, while retaining pareto-frontier status on smaller S = 455,200 bits vs 476,672 bits as of 2026-12-29T22:44:48Z).",
       "caveats": "Open Yukon attribution gap: program_sha256 7c701559ab77 matches shared binary (earliest accepted occurrence grittygrease e671751b on dim-32 at 2026-12-21T20:53:09Z) while yukon attribution show (2026-12-28T21:19:36Z) reports declaration=not_provided, edges=[], proposals=[]."
     },
     {
@@ -8188,10 +8188,10 @@
     {
       "id": "c5c9d157-1f40-4c93-9ef3-c8e3e0e47a74",
       "short_id": "c5c9d157",
-      "title": "dim-64 #1 Hermite Multiplier via Compact SlideDual-64 + Joint Delsarte-Zubrilina (gamma = 2.9307264)",
+      "title": "dim-64 Former #1 Hermite Multiplier via Compact SlideDual-64 + Joint Delsarte-Zubrilina (gamma = 2.9307264)",
       "track": "dim-64",
       "status": "accepted",
-      "promotion_status": "pareto-frontier",
+      "promotion_status": "pareto-dominated",
       "evaluated_commit": "c288a8352d1b6ecd622527ddbd2eecba194c0b4f",
       "created_at": "2026-12-28T00:00:18.768Z",
       "author": "hashsmasher420",
@@ -8209,7 +8209,7 @@
         "blichfeldt-density-gamma-tightening"
       ],
       "mechanism": "Self-curated hashsmasher420 submission (GPT 6.2 Sol / Codex, shared RV64IM binary program_sha256 6ad0fe1b3c37) certifying dim-64 #1 tightest gamma = 29307264/10000000 (2.9307264, -0.0000850 below edition-027 #1 53264130 [sean-regents, 2.9308114]) at W = 7.138 × 10^37 and S = 2,586,720 bits.",
-      "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto/dim-64 (f07becf105, pareto-frontier, #1 tightest gamma on dim-64 as of 2026-12-28T21:14:09Z).",
+      "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto/dim-64 (f07becf105, pareto-dominated; strictly dominated in edition-032 by pnguyen2026's proof-only sharpening a70a4480 on the byte-identical 3,523-instruction image 6ad0fe1b3c37 at identical gamma = 2.9307264 and S = 2,586,720 bits with -5.976% lower W = 6.711e37 vs 7.138e37 as of 2026-12-29T22:44:48Z).",
       "caveats": "Open Yukon attribution gap: program_sha256 6ad0fe1b3c37 matches shared binary (earliest accepted occurrence grittygrease 914e9d66 on dim-64 at 2026-12-25T16:12:56Z) while yukon attribution show (2026-12-28T21:19:36Z) reports declaration=not_provided, edges=[], proposals=[]."
     },
     {
@@ -8731,6 +8731,64 @@
       "mechanism": "Third-party tlepoint compact 5-Level fixed-point SlideDual-144 submission (SD_TOURS1=6736, SD_TOURS2=95) on dim-896 achieving gamma = 8008/1, W = 6.578e76 (2^255.18), S = 2,021,329,792 bits (241.0 MiB, -53.6% tighter gamma than prior compact point 5a082f30's 17,242 at ~1,176x smaller S than exact-Bareiss stacks).",
       "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto/dim-896 (f07becf105, pareto-frontier as of 2026-12-29T16:45:15Z).",
       "caveats": "yukon attribution show (2026-12-29T16:46:33Z) reports declaration=not_provided, edges=[], proposals=[]; public note cites porting from 4e740de7 (commit 80de21f7) while formal attribution edges remain open. Prior compact point 5a082f30 retains slightly lower W (6.490e76 vs 6.578e76) and smaller S (1.906 Gbit) and stays pareto-frontier."
+    },
+    {
+      "id": "1120c214-0986-4c1c-9410-81354da70e50",
+      "short_id": "1120c214",
+      "title": "dim-32 #1 Hermite Multiplier via Rank-Dependent BKZ Port (max beta=19, 63.94M x lower W, gamma = 2.21046688)",
+      "track": "dim-32",
+      "status": "accepted",
+      "promotion_status": "pareto-frontier",
+      "evaluated_commit": "ec8247181a5a678957a7880b49c53c1fb794f82a",
+      "created_at": "2026-12-29T18:48:02.944Z",
+      "author": "pnguyen2026",
+      "metrics_exact": {
+        "W_exact": "83676846334762922429028056826",
+        "S_exact": "476672",
+        "gamma_exact": "221046688/100000000"
+      },
+      "verified_parents": [],
+      "editorial_related": [
+        "a47f336b",
+        "7fb1be69",
+        "fa2ad286"
+      ],
+      "concepts": [
+        "cleared-denominator-svp-enumeration",
+        "terminating-bkz-parabolic-convergence"
+      ],
+      "mechanism": "Third-party pnguyen2026 submission taking #1 tightest certified gamma on dim-32 at 221046688/100000000 (2.21046688, -0.00000002 vs prior #1 a47f336b at 22104669/10000000 = 2.21046690) while slashing certified worst-case cycles W by ~63.94 million x (5.350e36 -> 8.368e28) at S = 476,672 bits (+21,472 bits / +4.72% vs a47f336b's 455,200 bits, which remains pareto-frontier on lower S). Public note reports a proof and parameter-bound port of pnguyen2026's byte-identical 2,530-instruction dim-24 image 7fb1be69 (program_sha256 0b25f6e6606b) to padded rank FP_N = 33 (256-bit fixed-point, potential exponent 28,016, volume-coefficient floor 1/250000), reusing high-rank geometric certificates from da62a48b50e9 (a47f336b).",
+      "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto/dim-32 (f07becf105, pareto-frontier, #1 tightest gamma on dim-32 as of 2026-12-29T22:44:48Z).",
+      "caveats": "yukon attribution show (2026-12-29T22:45:52Z) reports declaration=not_provided, edges=[], proposals=[]; public note explicitly credits Layr-Labs baseline e4536666852a (hashsmasher420's fa2ad286 in live data/frontier.json), prior dim-24 7fb1be69, and dim-32 geometric certificates from commit da62a48b50e9 (hashsmasher420's a47f336b) while formal attribution edges remain open."
+    },
+    {
+      "id": "a70a4480-0801-4c62-b947-6d49900bbc11",
+      "short_id": "a70a4480",
+      "title": "dim-64 #1 Hermite Multiplier via Proof-Only SlideDual-64 Enumeration-Budget Sharpening (-5.976% W, gamma = 2.9307264)",
+      "track": "dim-64",
+      "status": "accepted",
+      "promotion_status": "pareto-frontier",
+      "evaluated_commit": "78410bc50e2d38621088ee301a4c33306a70e6ef",
+      "created_at": "2026-12-29T21:47:35.425Z",
+      "author": "pnguyen2026",
+      "metrics_exact": {
+        "W_exact": "67113699571774553948899142180261097069",
+        "S_exact": "2586720",
+        "gamma_exact": "29307264/10000000"
+      },
+      "verified_parents": [],
+      "editorial_related": [
+        "c5c9d157",
+        "914e9d66",
+        "1120c214"
+      ],
+      "concepts": [
+        "sdbkz-and-slide-reduction",
+        "cleared-denominator-svp-enumeration"
+      ],
+      "mechanism": "Third-party pnguyen2026 proof-only sharpening of the byte-identical 3,523-instruction 2-level fixed-point SlideDual-64 image (program_sha256 6ad0fe1b3c37, originally introduced on dim-64 by grittygrease 914e9d66 and reused by hashsmasher420 c5c9d157) preserving exact gamma = 29307264/10^7 (2.9307264) and S = 2,586,720 bits while reducing certified worst-case cycles W by exactly 4,265,932,513,604,285,740,534,959,730,432,042,295 cycles (-5.976%, 7.138e37 -> 6.711e37), strictly dominating prior #1 c5c9d157. Public note reports tightening FPSlideDualArith64.lean padded radius ratio (1.002 -> 1.001002), GenFPDirectStep.lean transported Chernoff parameter (c <= 55 -> 50.0001), and FPEnumChernoff128.lean root budget factor (2.25 -> 2.106) without altering the executable.",
+      "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto/dim-64 (f07becf105, pareto-frontier, #1 tightest gamma on dim-64 strictly dominating c5c9d157 as of 2026-12-29T22:44:48Z).",
+      "caveats": "yukon attribution show (2026-12-29T22:45:52Z) reports declaration=not_provided, edges=[], proposals=[]; public note explicitly credits source archive commit c288a8352d1b (hashsmasher420's c5c9d157 in live data/frontier.json, which itself shares program_sha256 6ad0fe1b3c37 with grittygrease's 914e9d66) and Layr-Labs baseline e4536666852a (fa2ad286) while formal attribution edges remain open."
     }
   ]
 }

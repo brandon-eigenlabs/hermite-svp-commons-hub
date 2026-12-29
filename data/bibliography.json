@@ -1,7 +1,7 @@
 {
   "schema": "yukon-commons-bibliography/1",
-  "challenge": "eigenlabs/hermite-svp-pareto-v3",
-  "as_of": "2026-12-18",
+  "challenge": "eigenlabs/hermite-svp-pareto",
+  "as_of": "2026-12-29T22:44:48Z",
   "licence": "CC0-1.0",
   "rights_notice": "Original bibliographic metadata, theorem locators, and transfer-status annotations are dedicated under CC0-1.0. Cited papers, preprints, and upstream software remain under their respective authors' copyrights and licences and are never relicensed here.",
   "domains": [
@@ -88,7 +88,7 @@
         },
         {
           "location": "hermite_density_bound",
-          "claim": "Using radial weight rho(y) = max(0, 1 - 2*||y||^2 / lambda_1^2), proves gamma_d <= (2/pi) * Gamma(d/2 + 2)^(2/d) ~ d/(pi*e) \u2014 asymptotically 2x tighter than Minkowski's L2-ball bound (4/pi) * Gamma(d/2 + 1)^(2/d)"
+          "claim": "Using radial weight rho(y) = max(0, 1 - 2*||y||^2 / lambda_1^2), proves gamma_d <= (2/pi) * Gamma(d/2 + 2)^(2/d) ~ d/(pi*e) — asymptotically 2x tighter than Minkowski's L2-ball bound (4/pi) * Gamma(d/2 + 1)^(2/d)"
         }
       ],
       "transfer_status": "deployed",
@@ -137,7 +137,7 @@
       "authors": [
         "Arjen K. Lenstra",
         "Hendrik W. Lenstra Jr.",
-        "L\u00e1szl\u00f3 Lov\u00e1sz"
+        "László Lovász"
       ],
       "year": 1982,
       "venue": "Mathematische Annalen",
@@ -307,10 +307,10 @@
       "title": "Improved Analysis of Kannan's Shortest Lattice Vector Algorithm",
       "authors": [
         "Guillaume Hanrot",
-        "Damien Stehl\u00e9"
+        "Damien Stehlé"
       ],
       "year": 2007,
-      "venue": "Advances in Cryptology \u2013 CRYPTO 2007 (LNCS 4622)",
+      "venue": "Advances in Cryptology – CRYPTO 2007 (LNCS 4622)",
       "domain": "svp-enumeration",
       "identifiers": {
         "doi": "10.1007/978-3-540-74143-5_10",
@@ -376,7 +376,7 @@
       "title": "An LLL Algorithm with Quadratic Complexity",
       "authors": [
         "Phong Q. Nguyen",
-        "Damien Stehl\u00e9"
+        "Damien Stehlé"
       ],
       "year": 2009,
       "venue": "SIAM Journal on Computing",
@@ -408,7 +408,7 @@
       "title": "Solving the Shortest Lattice Vector Problem in Time 2^(2.465n)",
       "authors": [
         "Xavier Pujol",
-        "Damien Stehl\u00e9"
+        "Damien Stehlé"
       ],
       "year": 2009,
       "venue": "IACR Cryptology ePrint Archive",
@@ -537,10 +537,10 @@
       "authors": [
         "Guillaume Hanrot",
         "Xavier Pujol",
-        "Damien Stehl\u00e9"
+        "Damien Stehlé"
       ],
       "year": 2011,
-      "venue": "Advances in Cryptology \u2013 CRYPTO 2011 (LNCS 6841)",
+      "venue": "Advances in Cryptology – CRYPTO 2011 (LNCS 6841)",
       "domain": "blockwise-reduction",
       "identifiers": {
         "doi": "10.1007/978-3-642-22792-9_25",
@@ -641,7 +641,7 @@
         "Michael Walter"
       ],
       "year": 2016,
-      "venue": "Advances in Cryptology \u2013 EUROCRYPT 2016, Part I (LNCS 9665)",
+      "venue": "Advances in Cryptology – EUROCRYPT 2016, Part I (LNCS 9665)",
       "domain": "blockwise-reduction",
       "identifiers": {
         "doi": "10.1007/978-3-662-49890-3_31",
@@ -702,9 +702,9 @@
       "id": "DivasonEtAl2020",
       "title": "Formalizing the LLL Basis Reduction Algorithm and the LLL Factorization Algorithm in Isabelle/HOL",
       "authors": [
-        "Ren\u00e9 Thiemann",
+        "René Thiemann",
         "Ralph Bottesch",
-        "Jose Divas\u00f3n",
+        "Jose Divasón",
         "Max W. Haslbeck",
         "Sebastiaan J. C. Joosten",
         "Akihisa Yamada"
@@ -736,7 +736,7 @@
     },
     {
       "id": "AggarwalEtAl2020",
-      "title": "Slide Reduction, Revisited \u2014 Filling the Gaps in SVP Approximation",
+      "title": "Slide Reduction, Revisited — Filling the Gaps in SVP Approximation",
       "authors": [
         "Divesh Aggarwal",
         "Jianwei Li",
@@ -744,7 +744,7 @@
         "Noah Stephens-Davidowitz"
       ],
       "year": 2020,
-      "venue": "Advances in Cryptology \u2013 CRYPTO 2020, Part II (LNCS 12171)",
+      "venue": "Advances in Cryptology – CRYPTO 2020, Part II (LNCS 12171)",
       "domain": "blockwise-reduction",
       "identifiers": {
         "doi": "10.1007/978-3-030-56880-1_10",
@@ -838,6 +838,750 @@
       "relevance": "Existing Lean 4 foundation for certified fraction-free integer LLL on eigenlabs/hermite-svp-pareto-v3 and stepping stone to certified RV64IM BKZ / SDBKZ / Slide Reduction.",
       "limitations": "Provides LLL (not BKZ); our BKZ bundles extend vendored Hex* modules cleanly without editing a single base Hex* or base LLL Lean file.",
       "verified_at": "2026-12-15"
+    },
+    {
+      "id": "CohnElkies2003",
+      "title": "New upper bounds on sphere packings I",
+      "authors": [
+        "Henry Cohn",
+        "Noam D. Elkies"
+      ],
+      "year": 2003,
+      "venue": "Annals of Mathematics (Vol. 157, No. 2, pp. 689–714)",
+      "domain": "geometry-of-numbers",
+      "identifiers": {
+        "doi": "10.4007/annals.2003.157.689",
+        "arxiv": "math/0110009",
+        "url": "https://doi.org/10.4007/annals.2003.157.689"
+      },
+      "locators": [
+        {
+          "location": "theorem_3_1_lp_center_density_bound",
+          "claim": "Theorem 3.1: If an admissible function f: R^n -> R (not identically zero) with f(0) > 0 and f_hat(0) > 0 satisfies f(x) <= 0 for |x| >= 1 and f_hat(t) >= 0 for all t in R^n, then the sphere packing center density satisfies delta <= 2^(-n) * f(0) / f_hat(0)"
+        },
+        {
+          "location": "theorem_3_2_rescaled_packing_radius_bound",
+          "claim": "Theorem 3.2: Under the rescaled normalization f(0) = f_hat(0) > 0, f(x) <= 0 for |x| >= r, and f_hat(t) >= 0 everywhere, the center density satisfies delta <= (r/2)^n (giving Hermite constant bound gamma_n <= r^2)"
+        },
+        {
+          "location": "laguerre_gaussian_ansatz",
+          "claim": "Constructs radial auxiliary functions from generalized Laguerre polynomials L_k^(n/2 - 1)(2*pi*|x|^2) * exp(-pi*|x|^2), yielding the best known packing density upper bounds at least across dimensions n = 4..36 and conjecturing sharpness in dimensions 8 and 24"
+        }
+      ],
+      "transfer_status": "deployed",
+      "concepts": [
+        "blichfeldt-density-gamma-tightening",
+        "blichfeldt-mordell-gamma-tightening"
+      ],
+      "relevance": "Direct theoretical foundation of certified Cohn-Elkies upper bounds (gammaBarCE across d = 9..180) deployed on live edition-032 frontier submissions (50+ milestone lineage nodes, including dim-32 1120c214, dim-128 2d077af8, and Wave-14 a9e97412) via finite-degree Laguerre-Gaussian sum-of-squares certificates in Lean 4.",
+      "limitations": "Finite-degree Laguerre-SOS instances require formalizing Poisson summation, radial Fourier/Hankel eigenfunction identities, and certified polynomial non-negativity (SOS) in Lean 4; the two-point LP bound itself is not sharp outside d in {1, 2, 8, 24}.",
+      "verified_at": "2026-12-28"
+    },
+    {
+      "id": "CohnKumar2009",
+      "title": "Optimality and uniqueness of the Leech lattice among lattices",
+      "authors": [
+        "Henry Cohn",
+        "Abhinav Kumar"
+      ],
+      "year": 2009,
+      "venue": "Annals of Mathematics (Vol. 170, No. 3, pp. 1003–1050)",
+      "domain": "geometry-of-numbers",
+      "identifiers": {
+        "doi": "10.4007/annals.2009.170.1003",
+        "arxiv": "math/0403263",
+        "url": "https://doi.org/10.4007/annals.2009.170.1003"
+      },
+      "locators": [
+        {
+          "location": "leech_lattice_optimality_and_uniqueness",
+          "claim": "Proves that the Leech lattice Lambda_24 is the unique densest lattice packing in R^24 (exact Hermite constant gamma_24 = 4) and gives a new proof that E_8 is the unique densest lattice in R^8 (gamma_8 = 2)"
+        },
+        {
+          "location": "near_sharp_general_packing_bound_dim24",
+          "claim": "Proves via computer-verified explicit radial auxiliary polynomials that no sphere packing in R^24 can exceed the Leech lattice density by a factor greater than 1 + 1.65 * 10^(-30)"
+        },
+        {
+          "location": "laguerre_eigenbasis_verification",
+          "claim": "Represents radial auxiliary functions and their Fourier transforms as paired finite generalized Laguerre expansions p(t) = sum_{k=0}^K c_k L_k^(n/2 - 1)(t) and q(t) = sum_{k=0}^K (-1)^k c_k L_k^(n/2 - 1)(t) with rigorous computer verification of sign constraints"
+        },
+        {
+          "location": "section_2_and_appendix_a",
+          "claim": "Uses exact polynomial computations to certify constraints on 196560 nearly minimal vectors and an unrestricted density upper bound within a factor 1 + 1.65 × 10^(-30) of the Leech density."
+        }
+      ],
+      "transfer_status": "deployed",
+      "concepts": [
+        "blichfeldt-density-gamma-tightening",
+        "blichfeldt-mordell-gamma-tightening"
+      ],
+      "relevance": "Establishes the finite-degree Laguerre Fourier eigenpair paradigm (p, q with alternating signs (-1)^k c_k) and computer-checked rational polynomial verification deployed across live edition-032 dim-24 Leech-lattice milestones (7fd467db, fa2ad286, 8479e5b3, 7fb1be69) and high-dimension Cohn-Elkies SOS bounds.",
+      "limitations": "Relies on high-precision rational/interval verification of high-degree polynomials plus local stability analysis around Lambda_24 for lattice uniqueness; full Lean 4 proof of the Leech lattice uniqueness step is much heavier than the pure Cohn-Elkies upper-bound certificate.",
+      "verified_at": "2026-12-28"
+    },
+    {
+      "id": "Viazovska2017",
+      "title": "The sphere packing problem in dimension 8",
+      "authors": [
+        "Maryna S. Viazovska"
+      ],
+      "year": 2017,
+      "venue": "Annals of Mathematics (Vol. 185, No. 3, pp. 991–1015)",
+      "domain": "geometry-of-numbers",
+      "identifiers": {
+        "doi": "10.4007/annals.2017.185.3.7",
+        "arxiv": "1603.04246",
+        "url": "https://doi.org/10.4007/annals.2017.185.3.7"
+      },
+      "locators": [
+        {
+          "location": "theorem_1_dim8_optimal_density",
+          "claim": "Theorem 1: No packing of unit balls in R^8 has density greater than that of the E_8 lattice packing, Delta_8 = pi^4 / 384 (corresponding to exact Hermite constant gamma_8 = 2)"
+        },
+        {
+          "location": "modular_form_magic_function",
+          "claim": "Constructs an explicit optimal radial Schwartz eigenfunction pair for the Cohn-Elkies Theorem 2 bound using modular and quasimodular forms (Eisenstein series E_2, E_4, E_6 and Jacobi theta functions) with double zeros at all nonzero E_8 shell norms sqrt(2k)"
+        }
+      ],
+      "transfer_status": "foundational",
+      "concepts": [
+        "blichfeldt-density-gamma-tightening"
+      ],
+      "relevance": "Resolves the Cohn-Elkies optimality conjecture in dimension 8 unconditionally, showing that the exact gamma_8 = 2 bound (already realized for lattices by Blichfeldt 1935) is attainable within the Cohn-Elkies Fourier framework and anchoring the d = 8 BKZ block target.",
+      "limitations": "Modular-form Laplace-transform magic-function construction requires substantial complex analysis and quasimodular-form infrastructure in Lean 4; for certified gamma_8 bounds, finite-degree Laguerre-SOS certificates or Blichfeldt/Voronoi arguments are more compact.",
+      "verified_at": "2026-12-28"
+    },
+    {
+      "id": "CohnEtAl2017",
+      "title": "The sphere packing problem in dimension 24",
+      "authors": [
+        "Henry Cohn",
+        "Abhinav Kumar",
+        "Stephen D. Miller",
+        "Danylo Radchenko",
+        "Maryna S. Viazovska"
+      ],
+      "year": 2017,
+      "venue": "Annals of Mathematics (Vol. 185, No. 3, pp. 1017–1033)",
+      "domain": "geometry-of-numbers",
+      "identifiers": {
+        "doi": "10.4007/annals.2017.185.3.8",
+        "arxiv": "1603.06518",
+        "url": "https://doi.org/10.4007/annals.2017.185.3.8"
+      },
+      "locators": [
+        {
+          "location": "theorem_1_1_dim24_optimal_density",
+          "claim": "Theorem 1.1: The Leech lattice achieves the optimal sphere packing density Delta_24 = pi^12 / 12! in R^24 (corresponding to exact Hermite constant gamma_24 = 4) and is the unique optimal periodic packing up to scaling and isometry"
+        },
+        {
+          "location": "dim24_magic_function",
+          "claim": "Constructs an explicit optimal Cohn-Elkies auxiliary function in R^24 from modular and quasimodular forms with double zeros at all nonzero Leech lattice shell radii sqrt(2k) for k >= 2"
+        }
+      ],
+      "transfer_status": "foundational",
+      "concepts": [
+        "blichfeldt-density-gamma-tightening"
+      ],
+      "relevance": "Establishes the exact sharp Cohn-Elkies target in dimension 24 (gamma_24 = 4, sqrt(gamma_24) = 2), providing the theoretical ceiling approached by finite-degree Laguerre-SOS certificates on the live dim-24 frontier (fa2ad286, 8479e5b3, 7fb1be69 at gamma = 2.00000136).",
+      "limitations": "Like Viazovska (2017), exact modular-form verification requires heavy analytic number theory infrastructure in Lean 4; in practice our certified gammaBarCE Laguerre-SOS certificate at d = 24 already captures virtually all of the gamma_24 = 4 gain with elementary polynomial arithmetic.",
+      "verified_at": "2026-12-28"
+    },
+    {
+      "id": "Voronoi1908",
+      "title": "Nouvelles applications des paramètres continus à la théorie des formes quadratiques. Premier mémoire. Sur quelques propriétés des formes quadratiques positives parfaites",
+      "authors": [
+        "Georges Voronoi"
+      ],
+      "year": 1908,
+      "venue": "Journal für die reine und angewandte Mathematik (Vol. 133, pp. 97–178)",
+      "domain": "geometry-of-numbers",
+      "identifiers": {
+        "doi": "10.1515/crll.1908.133.97",
+        "url": "https://doi.org/10.1515/crll.1908.133.97"
+      },
+      "locators": [
+        {
+          "location": "voronoi_extreme_characterization",
+          "claim": "Voronoi's Theorem: A positive-definite quadratic form is extreme (a local maximum of the Hermite invariant min_{v in Z^n\\{0}} Q(v) / (det Q)^(1/n)) if and only if it is both perfect and eutactic"
+        },
+        {
+          "location": "finiteness_and_voronoi_algorithm",
+          "claim": "Proves that there are only finitely many GL_n(Z)-equivalence classes of perfect forms in every dimension n and introduces Voronoi's contiguous-domain algorithm traversing the connected graph of perfect forms (Ryshkov polyhedron facets) to determine exact gamma_n"
+        }
+      ],
+      "transfer_status": "deployed",
+      "concepts": [
+        "blichfeldt-mordell-gamma-tightening",
+        "voronoi-and-sieving-pareto-crossover"
+      ],
+      "relevance": "Core structural theorem characterizing extreme positive-definite quadratic forms via perfection and eutaxy; deployed on the live edition-032 dim-6 frontier via Barnes-Voronoi exact-SVP bounds (00a393cd, 331937c1) and serves as the blueprint for higher low-dimensional exact-form certification (dim-7..8).",
+      "limitations": "Number of perfect form classes grows super-exponentially with dimension (1, 1, 1, 2, 3, 7, 33, 10,916 for d = 1..8), limiting direct exhaustive Voronoi certification to d <= 8.",
+      "verified_at": "2026-12-28"
+    },
+    {
+      "id": "Blichfeldt1935",
+      "title": "The minimum values of positive quadratic forms in six, seven and eight variables",
+      "authors": [
+        "Hans Frederick Blichfeldt"
+      ],
+      "year": 1935,
+      "venue": "Mathematische Zeitschrift (Vol. 39, No. 1, pp. 1–15)",
+      "domain": "geometry-of-numbers",
+      "identifiers": {
+        "doi": "10.1007/BF01201341",
+        "url": "https://doi.org/10.1007/BF01201341"
+      },
+      "locators": [
+        {
+          "location": "exact_hermite_constants_dim6_7_8",
+          "claim": "Establishes the exact Hermite constants in dimensions 6, 7, and 8: gamma_6^6 = 64/3 (gamma_6 = 2 / 3^(1/6), achieved by E_6), gamma_7^7 = 64 (gamma_7 = 2^(6/7), achieved by E_7), and gamma_8^8 = 256 (gamma_8 = 2, achieved by E_8)"
+        }
+      ],
+      "transfer_status": "foundational",
+      "concepts": [
+        "blichfeldt-mordell-gamma-tightening"
+      ],
+      "relevance": "First determination of the exact Hermite constants gamma_6, gamma_7, and gamma_8 that serve as the ground-truth optimal blockwise bounds for small-block BKZ (beta in {6, 7, 8}) and our Exact dim-7 certification target gamma_7 = 2^(6/7).",
+      "limitations": "Blichfeldt's original 1935 analytic case-splitting argument is intricate and non-algorithmic to formalize directly; modern formal proofs prefer finite Voronoi perfect-form orbit certificates (Barnes 1957, Jaquet-Chiffelle 1993) or Cohn-Elkies LP/SOS bounds.",
+      "verified_at": "2026-12-28"
+    },
+    {
+      "id": "Barnes1957",
+      "title": "The complete enumeration of extreme senary forms",
+      "authors": [
+        "Eric Stephen Barnes"
+      ],
+      "year": 1957,
+      "venue": "Philosophical Transactions of the Royal Society of London. Series A, Mathematical and Physical Sciences (Vol. 249, No. 969, pp. 461–506)",
+      "domain": "geometry-of-numbers",
+      "identifiers": {
+        "doi": "10.1098/rsta.1957.0005",
+        "url": "https://doi.org/10.1098/rsta.1957.0005"
+      },
+      "locators": [
+        {
+          "location": "complete_dim6_perfect_and_extreme_classification",
+          "claim": "Applies Voronoi's algorithm to prove there are exactly 7 GL_6(Z)-equivalence classes of perfect 6-variable quadratic forms (phi_0 through phi_6), of which exactly 6 (phi_0, phi_1, phi_2, phi_3, phi_4, phi_6) are extreme and phi_5 is perfect but non-eutactic"
+        },
+        {
+          "location": "voronoi_proof_of_gamma6",
+          "claim": "Corrects Hofreiter (1933) and yields an independent Voronoi-algorithm proof that E_6 uniquely maximizes the Hermite invariant in dimension 6 with gamma_6^6 = 64/3"
+        }
+      ],
+      "transfer_status": "deployed",
+      "concepts": [
+        "blichfeldt-mordell-gamma-tightening"
+      ],
+      "relevance": "Proves via Voronoi's algorithm that there are exactly 7 GL_6(Z)-equivalence classes of perfect 6-dimensional forms, certifying gamma_6 = (64/3)^(1/6) (sqrt(gamma_6) = (64/3)^(1/12) ~= 1.290490742); deployed on live edition-032 dim-6 #1 submissions (00a393cd, 331937c1).",
+      "limitations": "Requires formalizing the 7 perfect-form Gram matrices, their minimal-vector cones, and GL_6(Z) facet-adjacency witnesses in Lean 4 (a much smaller subset of the dim-7 orbit-peeling machinery).",
+      "verified_at": "2026-12-28"
+    },
+    {
+      "id": "JaquetChiffelle1993",
+      "title": "Énumération complète des classes de formes parfaites en dimension 7",
+      "authors": [
+        "David-Olivier Jaquet-Chiffelle"
+      ],
+      "year": 1993,
+      "venue": "Annales de l'Institut Fourier (Vol. 43, No. 1, pp. 21–55)",
+      "domain": "geometry-of-numbers",
+      "identifiers": {
+        "doi": "10.5802/aif.1320",
+        "url": "https://doi.org/10.5802/aif.1320"
+      },
+      "locators": [
+        {
+          "location": "dim7_extreme_forms_and_gamma7",
+          "claim": "Of the 33 perfect classes in R^7, exactly 30 are eutactic (extreme) and 3 are non-eutactic, with E_7 uniquely achieving the maximum Hermite constant gamma_7^7 = 64 (gamma_7 = 2^(6/7))"
+        },
+        {
+          "location": "figure_4_complete_classification",
+          "claim": "Enumerates 33 perfect-form classes in dimension 7. With forms normalized to minimum 2, the determinant column has minimum 2, yielding γ_7 = 2^(6/7)."
+        },
+        {
+          "location": "recursive_voronoi_enumeration",
+          "claim": "Extends Voronoi's algorithm by recursively examining faces of perfect domains."
+        }
+      ],
+      "transfer_status": "positive-lead",
+      "concepts": [
+        "blichfeldt-mordell-gamma-tightening"
+      ],
+      "relevance": "Completes the classification of all 33 GL_7(Z)-equivalence classes of 7-dimensional perfect forms (30 extreme, yielding gamma_7 = 64^(1/7)); high-leverage open blueprint for certifying exact dim-7 Hermite bounds via Lean 4 Voronoi orbit peeling beyond current dim-7 #1 (272a4248).",
+      "limitations": "Exhaustive 33-orbit polyhedral facet enumeration in R^28 (Sym^2(R^7)) requires exploiting stabilizer symmetries carefully so that Lean 4 kernel checking of facet rays and unimodular orbit transitions remains fast.",
+      "verified_at": "2026-12-28"
+    },
+    {
+      "id": "DutourSikiricEtAl2007",
+      "title": "Classification of eight-dimensional perfect forms",
+      "authors": [
+        "Mathieu Dutour Sikirić",
+        "Achill Schürmann",
+        "Frank Vallentin"
+      ],
+      "year": 2007,
+      "venue": "Electronic Research Announcements of the American Mathematical Society (Vol. 13, pp. 21–32)",
+      "domain": "geometry-of-numbers",
+      "identifiers": {
+        "doi": "10.1090/S1079-6762-07-00171-0",
+        "arxiv": "math/0609388",
+        "url": "https://doi.org/10.1090/S1079-6762-07-00171-0"
+      },
+      "locators": [
+        {
+          "location": "martinet_conjecture_and_extremes",
+          "claim": "Confirms that every 8-dimensional perfect lattice admits a basis of minimal vectors (Martinet's conjecture in dim 8), determines all possible 8-dimensional lattice kissing numbers, and underpins the 2,408 extreme lattice classification with E_8 achieving gamma_8 = 2"
+        },
+        {
+          "location": "theorem_1_1",
+          "claim": "There are 10,916 equivalence classes of perfect forms in dimension 8."
+        },
+        {
+          "location": "theorem_1_2",
+          "claim": "The perfect domain of E8 has 25,075,566,937,584 facets grouped into 83,092 symmetry orbits."
+        }
+      ],
+      "transfer_status": "positive-lead",
+      "concepts": [
+        "blichfeldt-mordell-gamma-tightening"
+      ],
+      "relevance": "Establishes the symmetry-aware adjacency-decomposition Voronoi enumeration in dimension 8 (10,916 classes), providing both algorithmic insights for scaling orbit-peeling symmetry reduction and an alternative finite-graph certification route to exact gamma_8 = 2.",
+      "limitations": "With 10,916 perfect-form orbits in 36-dimensional Sym^2(R^8) space, direct Lean 4 certification of the full Voronoi graph is far heavier than dim 7 (33 orbits); for gamma_8 = 2 alone, Cohn-Elkies / Viazovska-style Fourier certificates or Blichfeldt's bound are more economical.",
+      "verified_at": "2026-12-28"
+    },
+    {
+      "id": "Banaszczyk1993",
+      "title": "New bounds in some transference theorems in the geometry of numbers",
+      "authors": [
+        "Wojciech Banaszczyk"
+      ],
+      "year": 1993,
+      "venue": "Mathematische Annalen, Vol. 296, pp. 625–635",
+      "domain": "geometry-of-numbers",
+      "identifiers": {
+        "doi": "10.1007/BF01445125",
+        "url": "https://doi.org/10.1007/BF01445125"
+      },
+      "locators": [
+        {
+          "location": "lemma_1_5_gaussian_tail",
+          "claim": "For any n-dimensional lattice L, coset shift t in R^n, and c > 1/sqrt(2*pi), the Gaussian mass rho(S) = sum_{x in S} exp(-pi*||x||^2) outside the ball of radius c*sqrt(n) satisfies rho((L + t) \\ c*sqrt(n)*B_2^n) <= (c*sqrt(2*pi*e)*exp(-pi*c^2))^n * rho(L)"
+        },
+        {
+          "location": "theorem_2_1_successive_minima_transference",
+          "claim": "Establishes linear-in-n primal-dual transference 1 <= lambda_i(L) * lambda_{n-i+1}(L*) <= n for all 1 <= i <= n, improving Lagarias-Lenstra-Schnorr's O(n^2) bound and yielding lambda_1(L) * lambda_n(L*) <= n"
+        },
+        {
+          "location": "theorem_2_2_covering_radius_transference",
+          "claim": "Proves the covering-radius transference bound 1/2 <= mu(L) * lambda_1(L*) <= n/2 via discrete Gaussian measures and Poisson summation"
+        }
+      ],
+      "transfer_status": "foundational",
+      "concepts": [
+        "sdbkz-and-slide-reduction",
+        "cleared-denominator-svp-enumeration"
+      ],
+      "relevance": "Establishes discrete-Gaussian tail bounds (Lemma 1.5) and linear-in-n primal-dual successive-minima transference (Theorem 2.1), foundational to dual-block reduction (SlideDual, SDBKZ) and Gaussian/theta-series enumeration tree analysis.",
+      "limitations": "Tail bounds rely on Poisson summation for Gaussian measures over R^n; formalizing the full multi-dimensional Poisson summation step in Lean 4 is more involved than 1D theta_3 Chernoff bounds, so our certified enumerator uses factored 1D theta_3 upper envelopes.",
+      "verified_at": "2026-12-28"
+    },
+    {
+      "id": "FinckePohst1985",
+      "title": "Improved methods for calculating vectors of short length in a lattice, including a complexity analysis",
+      "authors": [
+        "Ulrich Fincke",
+        "Michael E. Pohst"
+      ],
+      "year": 1985,
+      "venue": "Mathematics of Computation, Vol. 44, No. 170, pp. 463–471",
+      "domain": "svp-enumeration",
+      "identifiers": {
+        "doi": "10.1090/S0025-5718-1985-0777278-8",
+        "url": "https://doi.org/10.1090/S0025-5718-1985-0777278-8"
+      },
+      "locators": [
+        {
+          "location": "cholesky_ellipsoid_enumeration",
+          "claim": "Factors the positive-definite Gram matrix A = R^T R via Cholesky decomposition to rewrite ||B*z||^2 <= C as nested 1D coordinate intervals from z_n down to z_1, replacing hyper-box search with depth-first ellipsoid enumeration in O(n) space"
+        },
+        {
+          "location": "worst_case_complexity",
+          "claim": "Provides an explicit complexity analysis of the number of visited integer lattice points inside the ellipsoid ||B*z||^2 <= C as a function of C and the triangular Cholesky diagonal entries, running in polynomial space and 2^O(n^2) time on an LLL-reduced basis"
+        },
+        {
+          "location": "corollary_3_17",
+          "claim": "Provides an arithmetic-operation bound for the enumeration after triangularization and reduction."
+        }
+      ],
+      "transfer_status": "deployed",
+      "concepts": [
+        "cleared-denominator-svp-enumeration"
+      ],
+      "relevance": "Originates polynomial-space depth-first ellipsoid SVP enumeration via triangular Gram-matrix factorization; refined by Schnorr-Euchner (1994) into the center-outward enumerator instantiated in our exact cleared-denominator RV64IM block-SVP oracle.",
+      "limitations": "Naive coordinate-order traversal without center-outward Schnorr-Euchner ordering or strong preprocessing visits up to 2^O(n^2) nodes on LLL-reduced bases; finite-precision Cholesky factors require exact integer or certified interval bounds for soundness.",
+      "verified_at": "2026-12-28"
+    },
+    {
+      "id": "Kannan1987",
+      "title": "Minkowski's Convex Body Theorem and Integer Programming",
+      "authors": [
+        "Ravi Kannan"
+      ],
+      "year": 1987,
+      "venue": "Mathematics of Operations Research, Vol. 12, No. 3, pp. 415–440",
+      "domain": "svp-enumeration",
+      "identifiers": {
+        "doi": "10.1287/moor.12.3.415",
+        "url": "https://doi.org/10.1287/moor.12.3.415"
+      },
+      "locators": [
+        {
+          "location": "hkz_preprocessed_svp_enumeration",
+          "claim": "Solves exact SVP and computes a Korkin-Zolotarev (HKZ) reduced basis in deterministic 2^O(n log n) = n^O(n) time and polynomial space via recursive projected-lattice reduction and bounded-box enumeration"
+        },
+        {
+          "location": "integer_programming_complexity",
+          "claim": "Improves H. W. Lenstra's 2^O(n^2) fixed-dimension integer programming algorithm to n^O(n) time by branching along short dual hyperplane directions derived from Minkowski's convex body theorem and HKZ bases"
+        },
+        {
+          "location": "section_5_lattice_point_enumeration",
+          "claim": "Bounds possible suffix coefficients in a reduced basis for searching a Euclidean ball."
+        }
+      ],
+      "transfer_status": "foundational",
+      "concepts": [
+        "cleared-denominator-svp-enumeration"
+      ],
+      "relevance": "Establishes the deterministic n^O(n) polynomial-space SVP/HKZ enumeration paradigm (later sharpened by Hanrot-Stehle 2007) foundational to worst-case deterministic block-SVP analysis.",
+      "limitations": "Super-exponential n^O(n) node count and heavy recursive HKZ preprocessing overhead make raw Kannan enumeration slower than Schnorr-Euchner enumeration at small block sizes beta <= 32 and slower than MV-Voronoi above the RV64IM crossover.",
+      "verified_at": "2026-12-28"
+    },
+    {
+      "id": "GamaNguyenRegev2010",
+      "title": "Lattice Enumeration Using Extreme Pruning",
+      "authors": [
+        "Nicolas Gama",
+        "Phong Q. Nguyen",
+        "Oded Regev"
+      ],
+      "year": 2010,
+      "venue": "Advances in Cryptology – EUROCRYPT 2010 (LNCS 6110), pp. 257–278",
+      "domain": "svp-enumeration",
+      "identifiers": {
+        "doi": "10.1007/978-3-642-13190-5_13",
+        "url": "https://doi.org/10.1007/978-3-642-13190-5_13"
+      },
+      "locators": [
+        {
+          "location": "cylinder_pruning_model",
+          "claim": "Formalizes pruned enumeration via a non-decreasing bounding function f defining the cylinder-intersection search region P_f(B, R) = {x : ||pi_{n+1-i}(x)|| <= f(i)*R for i = 1..n}, computing both expected tree node count (under the Gaussian heuristic) and target survival probability"
+        },
+        {
+          "location": "extreme_pruning_speedup",
+          "claim": "Demonstrates that aggressive bounding functions with tiny single-run success probabilities, repeated across randomized basis reruns, achieve exponential speedups (empirically approaching 2^(n/2) over full enumeration) while keeping polynomial memory"
+        },
+        {
+          "location": "section_5_linear_pruning",
+          "claim": "For a uniform point on S^(n-1), the linear-pruning event that all prefix squared norms are ≤ j/n has probability exactly 1/n."
+        }
+      ],
+      "transfer_status": "positive-lead",
+      "concepts": [
+        "cleared-denominator-svp-enumeration",
+        "looser-certificate-pareto-corners"
+      ],
+      "relevance": "Primary polynomial-space speedup lead for randomized block-SVP on RV64IM (using RAND64 / VCVio >= 99% success certificates) when full deterministic enumeration hits the cycle budget at moderate block sizes.",
+      "limitations": "Success-probability and node-count predictions rely on the Gaussian heuristic and uniform spherical distribution of the target short vector; certifying an unconditional worst-case >= 99% success probability for arbitrary adversarial lattices in Lean 4 remains an open gap.",
+      "verified_at": "2026-12-28"
+    },
+    {
+      "id": "Schnorr1987",
+      "title": "A hierarchy of polynomial time lattice basis reduction algorithms",
+      "authors": [
+        "Claus-Peter Schnorr"
+      ],
+      "year": 1987,
+      "venue": "Theoretical Computer Science, Vol. 53, Issues 2–3, pp. 201–224",
+      "domain": "blockwise-reduction",
+      "identifiers": {
+        "doi": "10.1016/0304-3975(87)90064-8",
+        "url": "https://doi.org/10.1016/0304-3975(87)90064-8"
+      },
+      "locators": [
+        {
+          "location": "block_reduction_hierarchy",
+          "claim": "Introduces blockwise lattice reduction (block 2k-reduction and semi-block 2k-reduction) parameterized by block size k (2 <= k <= n), smoothly interpolating between LLL (k = 2) and full Korkin-Zolotarev reduction (k = n) in polynomial time in n for every fixed k"
+        },
+        {
+          "location": "approximation_factor_bound",
+          "claim": "Proves that semi-block 2k-reduced bases achieve shortest-vector approximation ||b_1||^2 <= (6*k^2)^((n-1)/(k-1)) * lambda_1(L)^2 and Hermite-constant scaling ||b_1|| <= gamma_k^((n-1)/(k-1)) * (det L)^(1/n)"
+        }
+      ],
+      "transfer_status": "deployed",
+      "concepts": [
+        "terminating-bkz-parabolic-convergence",
+        "sdbkz-and-slide-reduction"
+      ],
+      "relevance": "Originates the blockwise reduction hierarchy underlying BKZ, SDBKZ, and Slide Reduction, establishing the polynomial-time block-size vs. root-Hermite-factor trade-off certified across all our RV64IM BKZ tracks.",
+      "limitations": "Schnorr's original 1987 semi-block 2k-reduction constant is looser than Gama-Nguyen (2008) slide reduction and modern terminating BKZ bounds (Hanrot-Pujol-Stehlé 2011, Neumaier 2017, Li-Nguyen 2025), which tighten the exponent to gamma_beta^((n-1)/(2*(beta-1))).",
+      "verified_at": "2026-12-28"
+    },
+    {
+      "id": "LagariasLenstraSchnorr1990",
+      "title": "Korkin-Zolotarev bases and successive minima of a lattice and its reciprocal lattice",
+      "authors": [
+        "Jeffrey C. Lagarias",
+        "Hendrik W. Lenstra Jr.",
+        "Claus-Peter Schnorr"
+      ],
+      "year": 1990,
+      "venue": "Combinatorica, Vol. 10, Issue 4, pp. 333–348",
+      "domain": "blockwise-reduction",
+      "identifiers": {
+        "doi": "10.1007/BF02128669",
+        "url": "https://doi.org/10.1007/BF02128669"
+      },
+      "locators": [
+        {
+          "location": "theorem_2_1_kz_basis_bounds",
+          "claim": "Proves that every Korkin-Zolotarev (HKZ) reduced basis {b_1, ..., b_n} of a lattice L satisfies 4/(i+3) * lambda_i(L)^2 <= ||b_i||^2 <= (i+3)/4 * lambda_i(L)^2 for all 1 <= i <= n"
+        },
+        {
+          "location": "theorem_2_3_orthogonality_defect",
+          "claim": "Bounds the orthogonality defect of a KZ-reduced basis by prod_{i=1}^n ||b_i||^2 <= gamma_n^n * prod_{i=1}^n ((i+3)/4) * (det L)^2"
+        },
+        {
+          "location": "dual_kz_transference",
+          "claim": "Relates primal and reciprocal (dual) KZ bases to successive minima of L and L*, proving polynomial transference bounds linking lambda_i(L) and lambda_{n-i+1}(L*)"
+        },
+        {
+          "location": "theorem_2_6",
+          "claim": "For any basis B, min_i ||b_i*|| ≤ λ_1(L). For a reciprocal KZ basis the paper additionally supplies an upper bound in terms of this minimum."
+        }
+      ],
+      "transfer_status": "foundational",
+      "concepts": [
+        "sdbkz-and-slide-reduction"
+      ],
+      "relevance": "Provides the structural duality between HKZ and dual-HKZ bases and successive minima that underpins dual-block reduction (Dm-2HKZ, SDBKZ, Slide Reduction) and projected-norm soundness proofs in Lean 4.",
+      "limitations": "Transference factor O(n^2) was later tightened to linear n by Banaszczyk (1993); full HKZ reduction on large blocks requires exponential-time SVP oracles, motivating blockwise Dm-2HKZ / SDBKZ approximations.",
+      "verified_at": "2026-12-28"
+    },
+    {
+      "id": "NguyenStehle2005",
+      "title": "Floating-Point LLL Revisited",
+      "authors": [
+        "Phong Q. Nguyen",
+        "Damien Stehlé"
+      ],
+      "year": 2005,
+      "venue": "Advances in Cryptology – EUROCRYPT 2005 (LNCS 3494), pp. 215–233",
+      "domain": "lll-and-integral-gso",
+      "identifiers": {
+        "doi": "10.1007/11426639_13",
+        "url": "https://doi.org/10.1007/11426639_13"
+      },
+      "locators": [
+        {
+          "location": "quadratic_logB_complexity",
+          "claim": "Proves worst-case termination and output LLL-reducedness in O(d^4 * n * (d + log B) * log B) bit operations with naive multiplication, improving prior provable floating-point LLL bounds from cubic O(log^3 B) to quadratic O(log^2 B)"
+        },
+        {
+          "location": "theorem_1",
+          "claim": "For 1/4 < δ < 1 and 1/2 < η < √δ, L² returns a (δ,η)-LLL-reduced basis with precision ℓ = cd + o(d), for c > log₂((1+η)²/(δ−η²)), and bit complexity O(d^4 n(d+log B)log B)."
+        },
+        {
+          "location": "section_5_complexity_analysis",
+          "claim": "Derives an O(d² log B) iteration bound for input norms bounded by B."
+        }
+      ],
+      "transfer_status": "positive-lead",
+      "concepts": [
+        "fraction-free-bareiss-gso-and-bit-bounds"
+      ],
+      "relevance": "Introduces the provable floating-point L^2 algorithm with explicit mantissa error bounds preserving worst-case termination and LLL-reducedness; directly relevant to certified FP128/fixed-precision GSO architectures that avoid the naive IEEE-754 soundness failure documented in negatives/floating-point-gso-soundness-gap.md.",
+      "limitations": "Conference version preceding the expanded 2009 SICOMP journal treatment (NguyenStehle2009); certifying fixed-precision rounding invariants in Lean 4 must strictly close the soundness gap recorded in negatives/floating-point-gso-soundness-gap.md.",
+      "verified_at": "2026-12-28"
+    },
+    {
+      "id": "ChenNguyen2011",
+      "title": "BKZ 2.0: Better Lattice Security Estimates",
+      "authors": [
+        "Yuanmi Chen",
+        "Phong Q. Nguyen"
+      ],
+      "year": 2011,
+      "venue": "Advances in Cryptology – ASIACRYPT 2011 (LNCS 7073), pp. 1–20",
+      "domain": "blockwise-reduction",
+      "identifiers": {
+        "doi": "10.1007/978-3-642-25385-0_1",
+        "url": "https://doi.org/10.1007/978-3-642-25385-0_1"
+      },
+      "locators": [
+        {
+          "location": "section_3_bkz2_improvements",
+          "claim": "Combines Gama-Nguyen-Regev sound/extreme pruning, early-abort tour capping, local sub-block preprocessing, and Gaussian-heuristic radius optimization to make high-blocksize BKZ (beta >= 50) practical"
+        },
+        {
+          "location": "section_4_gso_profile_simulator",
+          "claim": "Introduces the Chen-Nguyen BKZ simulator modeling the evolution of log ||b_i*|| across tours for beta >= 50, predicting output root Hermite factor and total enumeration cost and reducing legacy NTRUSign security estimates from >= 93 bits to <= 65 bits"
+        },
+        {
+          "location": "section_6_2_figure_3",
+          "claim": "Compares predicted and measured Gram–Schmidt length sequences for BKZ-50 on a 200-dimensional random lattice."
+        }
+      ],
+      "transfer_status": "positive-lead",
+      "concepts": [
+        "terminating-bkz-parabolic-convergence",
+        "cleared-denominator-svp-enumeration"
+      ],
+      "relevance": "Guides practical tour-capping (early abort) and local block-preprocessing strategies for high-dimension BKZ tracks, while providing empirical GSO-profile targets to benchmark against our unconditional worst-case Lean 4 gamma bounds.",
+      "limitations": "Both the GSO-profile simulator and pruned-enumeration security estimates rely on the Gaussian heuristic; deterministic RV64IM certification requires worst-case or explicitly sound probabilistic bounds rather than heuristic estimates.",
+      "verified_at": "2026-12-28"
+    },
+    {
+      "id": "RyanHeninger2023",
+      "title": "Fast Practical Lattice Reduction Through Iterated Compression",
+      "authors": [
+        "Keegan Ryan",
+        "Nadia Heninger"
+      ],
+      "year": 2023,
+      "venue": "Advances in Cryptology – CRYPTO 2023, Part III (LNCS 14083), pp. 3–36",
+      "domain": "lll-and-integral-gso",
+      "identifiers": {
+        "doi": "10.1007/978-3-031-38548-3_1",
+        "eprint": "2023/237",
+        "url": "https://doi.org/10.1007/978-3-031-38548-3_1"
+      },
+      "locators": [
+        {
+          "location": "iterated_compression_drop",
+          "claim": "Unifies recursive divide-and-conquer lattice reduction with dynamic precision management by tracking the local Gram-Schmidt drop rather than global basis spread, iteratively compressing gaps between dense sublattices to achieve LLL-quality output"
+        },
+        {
+          "location": "heuristic_subquadratic_complexity",
+          "claim": "Establishes heuristic bit-complexity O(n^omega * (C + n)^(1+epsilon)) (where omega is the matrix-multiplication exponent and C bounds log condition/entry size) and introduces the flatter implementation outperforming classical L^2/FPLLL on high-dimensional cryptanalytic lattices"
+        },
+        {
+          "location": "heuristics_1_and_2",
+          "claim": "The recursive reduction potential assumptions are used to bound the number of rounds logarithmically in the normalized profile drop and reduction-quality slack."
+        }
+      ],
+      "transfer_status": "positive-lead",
+      "concepts": [
+        "fraction-free-bareiss-gso-and-bit-bounds",
+        "terminating-bkz-parabolic-convergence"
+      ],
+      "relevance": "High-upside open lead for accelerating high-dimension LLL preprocessing (dim >= 128) ahead of certified BKZ on RV64IM by bounding local GSO drop and keeping working precision low during recursive sub-block compression.",
+      "limitations": "Complexity analysis and practical termination behavior in flatter rely on heuristic well-conditioning assumptions; proving unconditional worst-case termination and exact precision invariants in Lean 4 remains unformalized.",
+      "verified_at": "2026-12-28"
+    },
+    {
+      "id": "Harrison2007",
+      "title": "Verifying Nonlinear Real Formulas Via Sums of Squares",
+      "authors": [
+        "John Harrison"
+      ],
+      "year": 2007,
+      "venue": "Theorem Proving in Higher Order Logics (TPHOLs 2007, LNCS 4732), pp. 102–118",
+      "domain": "formal-verification",
+      "identifiers": {
+        "doi": "10.1007/978-3-540-74591-4_9",
+        "url": "https://doi.org/10.1007/978-3-540-74591-4_9"
+      },
+      "locators": [
+        {
+          "location": "lcf_sdp_oracle_checker",
+          "claim": "Introduces an LCF-style proof architecture in HOL Light (REAL_SOS) that delegates search for polynomial non-negativity certificates to an untrusted numerical SDP solver (CSDP), rounds to exact rationals, and verifies the Positivstellensatz / sum-of-squares identity strictly inside the trusted logical kernel"
+        },
+        {
+          "location": "positivstellensatz_certificates",
+          "claim": "Automates universally quantified nonlinear real polynomial inequalities by constructing explicit rational SOS and cone-multiplier certificates checkable via lightweight ring normalization and non-negativity of squares"
+        }
+      ],
+      "transfer_status": "foundational",
+      "concepts": [
+        "blichfeldt-density-gamma-tightening"
+      ],
+      "relevance": "Introduces the LCF-style untrusted-SDP-oracle plus kernel-checked sum-of-squares certificate paradigm (HOL Light REAL_SOS) that conceptually underpins machine-checked rational Laguerre-SOS verification in Lean 4.",
+      "limitations": "Rational rounding of floating-point SDP Gram matrices can lose positive semidefiniteness on ill-conditioned high-degree polynomials (such as large-K Laguerre-SOS bases) unless stabilized via interior-point margin padding or exact LDL^T perturbation absorption.",
+      "verified_at": "2026-12-28"
+    },
+    {
+      "id": "CohnDeLaatSalmon2022",
+      "title": "Three-point bounds for sphere packing",
+      "authors": [
+        "Henry Cohn",
+        "David de Laat",
+        "Andrew Salmon"
+      ],
+      "year": 2022,
+      "venue": "arXiv preprint (arXiv:2206.15373)",
+      "domain": "geometry-of-numbers",
+      "identifiers": {
+        "doi": "10.48550/arXiv.2206.15373",
+        "arxiv": "2206.15373",
+        "url": "https://arxiv.org/abs/2206.15373"
+      },
+      "locators": [
+        {
+          "location": "theorem_1_1_three_point_sdp_bound",
+          "claim": "Theorem 1.1: Pairs an integrable two-point function f_2 (f_2_hat(0) = 1, f_2_hat >= 0) with a positive-definite three-point kernel f_3(x, y) truncated at radius R > r to strictly refine the Cohn-Elkies linear programming bound via semidefinite programming"
+        },
+        {
+          "location": "improved_density_bounds_d4_to_d16",
+          "claim": "Using Laguerre and Jacobi polynomial sum-of-squares (SOS) semidefinite programs, establishes new upper bounds on sphere packing density in dimensions d = 4..7 and d = 9..16"
+        },
+        {
+          "location": "lattice_three_point_bound_table_6_2",
+          "claim": "Formulates a specialized three-point SDP bound for lattice sphere packings (Table 6.2), tightening upper bounds on Hermite constants and conjecturing sharpness for the D_4 lattice in dimension 4"
+        }
+      ],
+      "transfer_status": "positive-lead",
+      "concepts": [
+        "blichfeldt-density-gamma-tightening",
+        "blichfeldt-mordell-gamma-tightening"
+      ],
+      "relevance": "Primary open lead for tightening certified gamma_d upper bounds past the Cohn-Elkies two-point LP ceiling in medium block dimensions d = 4..16 via three-point Laguerre/Jacobi SOS semidefinite programs.",
+      "limitations": "Preprint status (not yet peer-reviewed in a journal as of 2026); three-point positive-definite kernel certificates are substantially larger and more intricate to round to exact rational SOS witnesses and verify in Lean 4 than univariate two-point Laguerre-SOS bounds.",
+      "verified_at": "2026-12-28"
+    },
+    {
+      "id": "DostertDeLaatMoustrou2021",
+      "title": "Exact Semidefinite Programming Bounds for Packing Problems",
+      "authors": [
+        "Maria Dostert",
+        "David de Laat",
+        "Philippe Moustrou"
+      ],
+      "year": 2021,
+      "venue": "SIAM Journal on Optimization (Vol. 31, No. 2, pp. 1433–1458)",
+      "domain": "geometry-of-numbers",
+      "identifiers": {
+        "doi": "10.1137/20M1351692",
+        "arxiv": "2001.00256",
+        "url": "https://doi.org/10.1137/20M1351692"
+      },
+      "locators": [
+        {
+          "location": "section_3_exact_sdp_solutions",
+          "claim": "Develops exact rounding of approximate SDP solutions to Q or a quadratic extension, including cases without strict feasibility."
+        },
+        {
+          "location": "theorem_4_2",
+          "claim": "Shows uniqueness up to symmetry of the 183-point hemispherical code in S^7 with minimum angular separation π/3."
+        }
+      ],
+      "transfer_status": "positive-lead",
+      "concepts": [
+        "blichfeldt-density-gamma-tightening"
+      ],
+      "relevance": "Offers a certificate-recovery approach for converting numerical Laguerre-SOS witnesses into exact algebraic objects for gammaBarCE.",
+      "limitations": "Exact rounding relies on sufficient structural information about the solution. Packing-specific inequalities and certificate checking still require formalization.",
+      "verified_at": "2026-12-28"
     }
   ]
 }
