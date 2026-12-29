@@ -12,6 +12,22 @@ const link = (url, label) => /^(https:\/\/|#)/.test(url) ? '<a href="' + esc(url
 const norm = t => String(t ?? '').normalize('NFKD').replace(/[\u0300-\u036f]/g, '').toLowerCase().trim();
 const tname = id => data.topics[id]?.title || id;
 const tracksByDim = new Map(data.tracks.map(t => [t.dim, t]));
+const minDim = data.summary.minDim ?? (data.tracks[0]?.dim || 2);
+const maxDim = data.summary.maxDim ?? (data.tracks[data.tracks.length - 1]?.dim || 224);
+const maxBestGamma = Math.max(...data.tracks.map(tr => tr.best_gamma || 0), 0);
+const useLogScale = maxBestGamma > 50;
+const trackSpanLabel = 'dim-' + minDim + '..' + maxDim;
+const trackCountLabel = data.summary.tracks.toLocaleString('en-US') + '-track';
+const fmtGamma = g => {
+  if (g == null || !Number.isFinite(g)) return '—';
+  if (g >= 1e6) return g.toExponential(2);
+  if (g >= 1000) return g.toLocaleString('en-US', {maximumFractionDigits: 4});
+  return String(g);
+};
+const fmtExactGamma = raw => {
+  const s = String(raw ?? '—');
+  return s.length > 36 ? s.slice(0, 18) + '…' + s.slice(-14) : s;
+};
 
 const index = new Map();
 const rtype = r => ({s:'Submission', p:'Paper', c:'Concept', q:'Open lead', n:'Negative result', o:'Overview'}[r.kind]);
@@ -277,30 +293,53 @@ function plotBestGammaOverview() {
   if (!pane || !pane.clientWidth) return;
   const w = pane.clientWidth, h = w < 480 ? 235 : 265;
   const l = 58, r = w - 24, t = 22, b = h - 40;
-  const xMin = 2, xMax = 224;
   const valid = data.tracks.filter(tr => tr.best_gamma > 0);
-  const yMax = Math.ceil(Math.max(...valid.map(tr => tr.best_gamma), 14));
-  const sx = d => l + (r - l) * (d - xMin) / (xMax - xMin);
-  const sy = g => b - Math.min(g, yMax) / yMax * (b - t);
+  if (!valid.length) return;
+  const xMin = minDim, xMax = maxDim;
+  const maxG = Math.max(...valid.map(tr => tr.best_gamma), 14);
+  const useLog = useLogScale;
+  const yMaxLin = Math.ceil(maxG);
+  const rawLog = Math.max(2, Math.ceil(Math.log10(maxG)));
+  const logStep = rawLog > 10 ? 4 : (rawLog > 5 ? 2 : 1);
+  const yMaxLog = Math.ceil(rawLog / logStep) * logStep;
+  const sx = d => l + (r - l) * (d - xMin) / Math.max(1, xMax - xMin);
+  const sy = g => useLog
+    ? b - (Math.log10(Math.max(g, 1)) / yMaxLog) * (b - t)
+    : b - Math.min(g, yMaxLin) / yMaxLin * (b - t);
 
-  const svg = ['<svg viewBox="0 0 ' + w + ' ' + h + '" role="group" aria-label="Best certified gamma across dim-2 through dim-224. Lower is better.">'];
-  for (let y = 0; y <= yMax; y += Math.max(2, Math.round(yMax / 6))) {
-    svg.push('<path d="M' + l + ' ' + sy(y) + 'H' + r + '" stroke="#28514e" stroke-width="1"/>');
-    svg.push('<text x="' + (l - 10) + '" y="' + (sy(y) + 4) + '" text-anchor="end">' + y + '</text>');
+  const svg = ['<svg viewBox="0 0 ' + w + ' ' + h + '" role="group" aria-label="Best certified gamma across dim-' + xMin + ' through dim-' + xMax + (useLog ? ' on a log10 vertical scale' : '') + '. Lower is better.">'];
+  if (useLog) {
+    for (let e = 0; e <= yMaxLog; e += logStep) {
+      const yPos = b - (e / yMaxLog) * (b - t);
+      svg.push('<path d="M' + l + ' ' + yPos.toFixed(1) + 'H' + r + '" stroke="#28514e" stroke-width="1"/>');
+      const lbl = e === 0 ? '1' : '10^' + e;
+      svg.push('<text class="ytick" x="' + (l - 10) + '" y="' + (yPos + 4).toFixed(1) + '" text-anchor="end">' + lbl + '</text>');
+    }
+  } else {
+    for (let y = 0; y <= yMaxLin; y += Math.max(2, Math.round(yMaxLin / 6))) {
+      svg.push('<path d="M' + l + ' ' + sy(y) + 'H' + r + '" stroke="#28514e" stroke-width="1"/>');
+      svg.push('<text class="ytick" x="' + (l - 10) + '" y="' + (sy(y) + 4) + '" text-anchor="end">' + y + '</text>');
+    }
   }
-  for (const x of [2, 32, 64, 96, 128, 160, 192, 224]) {
-    svg.push('<path d="M' + sx(x) + ' ' + t + 'V' + b + '" stroke="#1d4443" stroke-width="1" stroke-dasharray="2 3"/>');
-    svg.push('<text x="' + sx(x) + '" y="' + (b + 17) + '" text-anchor="middle">d=' + x + '</text>');
+  const xTicks = xMax > 256
+    ? [2, 128, 256, 384, 512, 640, 768, 896, 1024].filter(x => x >= xMin && x <= xMax)
+    : [2, 32, 64, 96, 128, 160, 192, 224].filter(x => x >= xMin && x <= xMax);
+  for (const x of xTicks) {
+    svg.push('<path d="M' + sx(x).toFixed(1) + ' ' + t + 'V' + b + '" stroke="#1d4443" stroke-width="1" stroke-dasharray="2 3"/>');
+    svg.push('<text x="' + sx(x).toFixed(1) + '" y="' + (b + 17) + '" text-anchor="middle">d=' + x + '</text>');
   }
-  svg.push('<text class="axis" x="' + ((l + r) / 2) + '" y="' + (h - 5) + '" text-anchor="middle">Tracked dimension n (dim-2 .. dim-224) — click a landmark to inspect its 3D Pareto frontier</text>');
+  svg.push('<text class="axis" x="' + ((l + r) / 2) + '" y="' + (h - 5) + '" text-anchor="middle">Tracked dimension n (' + trackSpanLabel + (useLog ? ', log10 gamma' : '') + ') — click a landmark to inspect its 3D Pareto frontier</text>');
   const pathD = valid.map((tr, idx) => (idx ? 'L' : 'M') + sx(tr.dim).toFixed(1) + ' ' + sy(tr.best_gamma).toFixed(1)).join(' ');
   svg.push('<path d="' + pathD + '" fill="none" stroke="#9fe4ba" stroke-width="2" stroke-linejoin="round"/>');
-  const landmarks = [2, 8, 24, 64, 128, 160, 192, 208, 224];
+  const landmarks = xMax > 256
+    ? [2, 8, 24, 64, 128, 224, 256, 384, 512, 768, 1024]
+    : [2, 8, 24, 64, 128, 160, 192, 208, 224];
+  const sampleMod = xMax > 256 ? 16 : 4;
   valid.forEach((tr, idx) => {
     const isLm = landmarks.includes(tr.dim);
-    if (!isLm && tr.dim % 4 !== 0) return;
+    if (!isLm && tr.dim % sampleMod !== 0) return;
     const cx = sx(tr.dim), cy = sy(tr.best_gamma);
-    svg.push('<a href="#frontier" data-dim="' + tr.dim + '" data-idx="' + idx + '" aria-label="dim-' + tr.dim + ' best gamma ' + tr.best_gamma + ' by ' + esc(tr.best_solver) + '">' +
+    svg.push('<a href="#frontier" data-dim="' + tr.dim + '" data-idx="' + idx + '" aria-label="dim-' + tr.dim + ' best gamma ' + fmtGamma(tr.best_gamma) + ' by ' + esc(tr.best_solver) + '">' +
       '<circle class="point' + (isLm ? ' landmark' : '') + '" cx="' + cx.toFixed(1) + '" cy="' + cy.toFixed(1) + '" r="' + (isLm ? 5 : 3) + '"/>' +
       '<circle cx="' + cx.toFixed(1) + '" cy="' + cy.toFixed(1) + '" r="10" fill="transparent"/></a>');
   });
@@ -308,7 +347,8 @@ function plotBestGammaOverview() {
   pane.innerHTML = svg.join('');
   const peek = tr => {
     const study = subByShort.has(tr.best_short) ? link('#s/' + tr.best_short, tr.best_short) : '<code>' + esc(tr.best_short) + '</code>';
-    el('peek').innerHTML = '<strong>' + esc(tr.name) + '</strong> (' + tr.accepted + ' accepted, ' + tr.nd + ' non-dominated) · best <code>gamma = ' + esc(tr.best_gamma_exact) + '</code> (' + tr.best_gamma + ') by <strong>' + esc(tr.best_solver) + '</strong> · ' + study;
+    const tieInfo = tr.exact_ties ? ', ' + tr.exact_ties + ' exact ' + (tr.exact_ties === 1 ? 'tie' : 'ties') + ' deduped' : '';
+    el('peek').innerHTML = '<strong>' + esc(tr.name) + '</strong> (' + tr.accepted + ' accepted, ' + tr.nd + ' non-dominated' + tieInfo + ') · best <code>gamma = ' + esc(fmtExactGamma(tr.best_gamma_exact)) + '</code> (' + fmtGamma(tr.best_gamma) + ') by <strong>' + esc(tr.best_solver) + '</strong> · ' + study;
   };
   pane.querySelectorAll('a[data-dim]').forEach(a => {
     const tr = tracksByDim.get(Number(a.dataset.dim));
@@ -329,36 +369,46 @@ function home() {
     ['q', data.questions.length + ' open leads'],
     ['n', data.negatives.length + ' negative pages']
   ];
-  const holders = s.topHolders.slice(0, 8).map(h => '<tr><td><code>' + esc(h.solver) + '</code></td><td>' + h.nd + '</td><td>' + (100 * h.nd / s.nonDominated).toFixed(1) + '%</td></tr>').join('');
+  const holders = s.topHolders.slice(0, 8).map(h => '<tr><td><code>' + esc(h.solver) + '</code></td><td>' + h.nd.toLocaleString('en-US') + '</td><td>' + (s.nonDominated ? (100 * h.nd / s.nonDominated).toFixed(1) : '0.0') + '%</td></tr>').join('');
+  const lmText = maxDim > 256
+    ? 'dim-2, 8, 24, 64, 128, 224, 256, 384, 512, 768, 1024'
+    : 'dim-2, 8, 24, 64, 128, 160, 192, 208, 224';
+  const sampleText = (maxDim > 256 ? 'every sixteenth dimension' : 'every fourth dimension') + (useLogScale ? ' (log10 gamma vertical scale)' : '');
+  const tieNote = s.tieDeduplicated
+    ? 'Exact <code>(W, S, gamma)</code> ties are deduplicated under the <strong>first-submitter-wins</strong> rule (earliest <code>created_at</code>, deterministic tie-break by submission ID), trimming ' + s.rawNonDominated.toLocaleString('en-US') + ' raw non-dominated rows by ' + s.exactTieDuplicates.toLocaleString('en-US') + ' later exact-tie duplicates to <strong>' + s.nonDominated.toLocaleString('en-US') + ' unique Pareto points</strong>.'
+    : 'Frontier counts reflect signed <code>data/frontier.json</code> (' + s.nonDominated.toLocaleString('en-US') + ' non-dominated rows, including ' + (s.exactTieDuplicates || 0).toLocaleString('en-US') + ' exact-metric ties before first-submitter-wins deduplication).';
   return '<div class="welcome"><div class="eyebrow">Research Commons · Edition ' + esc(code) + '</div>' +
     '<h1>Certified Hermite-SVP solvers on RV64IM &amp; Lean 4</h1>' +
-    '<p class="lede">An independent Research Commons synthesis tracking formally verified 3D <code>(W, S, gamma)</code> Pareto frontiers for <code>' + esc(data.challenge) + '</code> across ' + s.tracks + ' tracked dimensions (<code>dim-2..224</code>), primary lattice-reduction literature, open leads, and measured dead ends.</p>' +
+    '<p class="lede">An independent Research Commons synthesis tracking formally verified 3D <code>(W, S, gamma)</code> Pareto frontiers for <code>' + esc(data.challenge) + '</code> across ' + s.tracks.toLocaleString('en-US') + ' tracked dimensions (<code>' + esc(trackSpanLabel) + '</code>), primary lattice-reduction literature, open leads, and measured dead ends.</p>' +
     '<div class="notice"><strong>Unsigned reader rendering:</strong> this GitHub Pages site is an unsigned convenience view built deterministically from verified <code>wiki-' + esc(code) + '</code> blobs. Use the signed store tag ' + link(gh + '/tree/edition-' + code, 'edition-' + code) + ' and matching ' + link(gh + '/tree/wiki-' + code, 'wiki-' + code) + ' as cryptographic evidence.</div></div>' +
     '<div class="navlinks">' + nav.map(([k, lbl]) => '<button data-kind="' + k + '">' + esc(lbl) + '</button>').join('') + '</div>' +
-    '<section class="plate" aria-label="Best certified gamma across dim-2..224"><div class="curveHeader"><div>' +
+    '<section class="plate" aria-label="Best certified gamma across ' + esc(trackSpanLabel) + '"><div class="curveHeader"><div>' +
     '<div class="keynum">Live production capture (' + esc(data.snapshot) + ')</div>' +
-    '<div class="num">' + s.accepted.toLocaleString('en-US') + ' <small>accepted · </small>' + s.nonDominated.toLocaleString('en-US') + ' <small>Pareto · </small>' + s.solvers + ' <small>solvers</small></div></div>' +
+    '<div class="num">' + s.accepted.toLocaleString('en-US') + ' <small>accepted · </small>' + s.nonDominated.toLocaleString('en-US') + ' <small>' + (s.tieDeduplicated ? 'unique Pareto · ' : 'Pareto · ') + '</small>' + s.solvers + ' <small>solvers</small></div></div>' +
     '<div class="tabs"><button id="openExplorer" type="button" aria-pressed="true">Inspect per-track 3D frontier →</button></div></div>' +
     '<div class="chart" id="drawing"></div><div id="peek"></div></section>' +
-    '<p class="sidenote">Larger dots mark landmark dimensions (<code>dim-2, 8, 24, 64, 128, 160, 192, 208, 224</code>); smaller dots sample every fourth dimension. All participants share identical point styling. Hover or focus any point to inspect its #1 certified <code>gamma</code> and submitter, or open the <a href="#frontier">223-track frontier explorer</a>.</p>' +
+    '<p class="sidenote">Larger dots mark landmark dimensions (<code>' + lmText + '</code>); smaller dots sample ' + sampleText + '. All participants share identical point styling. Hover or focus any point to inspect its #1 certified <code>gamma</code> and submitter, or open the <a href="#frontier">' + esc(trackCountLabel) + ' frontier explorer</a>.</p>' +
     '<h2>Where to start</h2>' + menu([
-      route('#frontier', 'Interactive 223-track 3D (W, S, gamma) frontier explorer', 'Inspect exact rational gamma, worst-case cycles W, peak space S, and evaluator commits for every non-dominated submission across dim-2..224.'),
-      route('#o/01-frontier-chronicle', 'Frontier chronicle (Editions 001–' + code + ')', 'How copy baselines, exact Gauss/Pell descent, LLL, Blichfeldt Primal BKZ, SlideDual-132, and degree-127 Cohn-Elkies SOS reshaped the 3D frontier.'),
+      route('#frontier', 'Interactive ' + trackCountLabel + ' 3D (W, S, gamma) frontier explorer', 'Inspect exact rational gamma, worst-case cycles W, peak space S, and evaluator commits for every non-dominated submission across ' + trackSpanLabel + '.'),
+      route('#o/01-frontier-chronicle', 'Frontier chronicle (Editions 001–' + code + ')', 'How copy baselines, exact Gauss/Pell descent, LLL, Blichfeldt Primal BKZ, SlideDual-132, Wave-14 5-Level BKZ-168, and Cohn-Elkies SOS reshaped the 3D frontier.'),
       route('#o/02-reproducing-this-campaign', 'How to reproduce this campaign', 'of_le restriction, shared per-family buildDir batching, looser-certificate corners, and multi-core Linux prover host pipelining.'),
       route('#c/rented-multicore-lean-docker-pipelining', 'Saturating a rented multi-core Linux prover host', 'Incremental host lake build, concurrent Docker verifier slots, and thread-pinned parallel LP synthesis.'),
       route('#n/index', 'Negative results & unaccepted outcomes (' + s.negativesCount + ' entries)', 'Quantified dead ends, soundness counterexamples, and recorded failed runs with verified public credits.')
     ]) +
-    '<h2>Top Pareto frontier holders (dim-2..224)</h2>' +
+    '<h2>Top Pareto frontier holders (' + esc(trackSpanLabel) + ')</h2>' +
+    '<p class="sidenote">' + tieNote + '</p>' +
     '<table><thead><tr><th>Solver</th><th>Non-dominated points</th><th>Share of ' + s.nonDominated.toLocaleString('en-US') + '</th></tr></thead><tbody>' + holders + '</tbody></table>' +
     foot();
 }
 
 function frontierView() {
-  const landmarks = [2, 8, 24, 64, 128, 129, 160, 192, 208, 223, 224];
-  const opts = data.tracks.map(tr => '<option value="' + tr.dim + '"' + (tr.dim === activeDim ? ' selected' : '') + '>' + esc(tr.name) + ' (' + tr.nd + ' ND / ' + tr.accepted + ' acc · best γ=' + tr.best_gamma + ')</option>').join('');
-  return '<div class="eyebrow">223-track explorer · Edition ' + esc(code) + '</div>' +
+  const landmarks = maxDim > 256
+    ? [2, 8, 24, 64, 128, 224, 256, 384, 512, 768, 1024]
+    : [2, 8, 24, 64, 128, 129, 160, 192, 208, 223, 224];
+  const opts = data.tracks.map(tr => '<option value="' + tr.dim + '"' + (tr.dim === activeDim ? ' selected' : '') + '>' + esc(tr.name) + ' (' + tr.nd + ' ND / ' + tr.accepted + ' acc · best γ=' + fmtGamma(tr.best_gamma) + ')</option>').join('');
+  return '<div class="eyebrow">' + esc(trackCountLabel) + ' explorer · Edition ' + esc(code) + '</div>' +
     '<h1>3D (W, S, gamma) Pareto frontier explorer</h1>' +
-    '<p class="lede">Select any tracked dimension from <code>dim-2</code> through <code>dim-224</code> to inspect every non-dominated submission recorded in signed <code>data/frontier.json</code> (' + esc(data.snapshot) + ').</p>' +
+    '<p class="lede">Select any tracked dimension from <code>dim-' + minDim + '</code> through <code>dim-' + maxDim + '</code> to inspect every non-dominated submission recorded in signed <code>data/frontier.json</code> (' + esc(data.snapshot) + ').</p>' +
     '<div class="bench">' +
     '<div class="presets" id="dimPresets">' + landmarks.map(d => '<button type="button" data-pick="' + d + '" aria-pressed="' + String(d === activeDim) + '">dim-' + d + '</button>').join('') + '</div>' +
     '<label>Choose dimension: <select id="dimSelect">' + opts + '</select></label>' +
@@ -375,15 +425,20 @@ function renderDim(dim) {
   if (sel) sel.value = String(tr.dim);
   const rows = tr.points.map(p => {
     const idCell = subByShort.has(p.short) ? '<a href="#s/' + esc(p.short) + '"><code>' + esc(p.short) + '</code></a>' : '<code>' + esc(p.short) + '</code>';
-    return '<tr><td>' + idCell + '</td><td>' + esc(p.solver) + '</td><td><code>' + esc(p.gamma) + '</code><br><span class="muted">(' + p.gamma_num + ')</span></td><td><code>' + esc(p.W) + '</code></td><td><code>' + esc(p.S) + '</code></td><td><code>' + esc(p.eval_ref) + '</code></td><td>' + esc(p.created_at) + '</td></tr>';
+    return '<tr><td>' + idCell + '</td><td>' + esc(p.solver) + '</td><td><code>' + esc(fmtExactGamma(p.gamma)) + '</code><br><span class="muted">(' + fmtGamma(p.gamma_num) + ')</span></td><td><code>' + esc(p.W) + '</code></td><td><code>' + esc(p.S) + '</code></td><td><code>' + esc(p.eval_ref) + '</code></td><td>' + esc(p.created_at) + '</td></tr>';
   }).join('');
+  const tieLegend = data.summary.tieDeduplicated
+    ? 'First-submitter-wins rule: exact <code>(W, S, gamma)</code> ties keep only the earliest submission (by <code>created_at</code>, tie-broken by submission ID).' +
+      (tr.exact_ties ? ' On <code>' + esc(tr.name) + '</code>, ' + tr.exact_ties + ' later exact-tie ' + (tr.exact_ties === 1 ? 'duplicate is' : 'duplicates are') + ' excluded from ' + tr.raw_nd + ' raw non-dominated rows.' : ' Zero exact-tie duplicates on <code>' + esc(tr.name) + '</code>.')
+    : 'Exact-metric ties on <code>' + esc(tr.name) + '</code>: ' + (tr.exact_ties || 0) + ' (signed edition ' + esc(code) + ' predates first-submitter-wins deduplication).';
   el('dimBody').innerHTML =
     '<div class="stats">' +
     '<div><span>Track</span><b>' + esc(tr.name) + '</b></div>' +
     '<div><span>Accepted</span><b>' + tr.accepted + '</b></div>' +
-    '<div><span>Non-dominated</span><b>' + tr.nd + '</b></div>' +
-    '<div><span>Best certified gamma</span><b>' + esc(tr.best_gamma_exact || '—') + ' (' + esc(tr.best_gamma) + ')</b></div>' +
+    '<div><span>' + (data.summary.tieDeduplicated ? 'Unique ND' : 'Non-dominated') + '</span><b>' + tr.nd + (tr.exact_ties ? ' (' + tr.raw_nd + ' raw)' : '') + '</b></div>' +
+    '<div><span>Best certified gamma</span><b>' + esc(fmtExactGamma(tr.best_gamma_exact)) + ' (' + fmtGamma(tr.best_gamma) + ')</b></div>' +
     '<div><span>Best-gamma solver</span><b>' + esc(tr.best_solver || '—') + '</b></div></div>' +
+    '<p class="sidenote">' + tieLegend + '</p>' +
     '<table><thead><tr><th>ID</th><th>Solver</th><th>Exact gamma</th><th>Cycles W</th><th>Space S (bits)</th><th>Eval</th><th>Created (UTC)</th></tr></thead><tbody>' + rows + '</tbody></table>';
 }
 
@@ -410,7 +465,7 @@ function submissionView(r) {
     pills(r.concepts) +
     actions([
       r.study_path ? link(wiki + r.study_path, 'Markdown study on wiki-' + code + ' ↗') : '',
-      link('#frontier', 'Open 223-track frontier')
+      link('#frontier', 'Open ' + trackCountLabel + ' frontier')
     ].filter(Boolean)) +
     (r.body ? '<div class="mdbody">' + renderMd(r.body, 'submissions') + '</div>' : '') +
     section('Related submissions', relSubs) +
@@ -442,7 +497,7 @@ function conceptView(r) {
   const relTopics = (r.neighbors || []).map(id => index.get('c/' + id));
   return '<div class="eyebrow">Concept · Semantic wiki</div>' +
     '<h1>' + esc(r.title) + '</h1>' +
-    actions([link(wiki + r.path, 'Markdown page on wiki-' + code + ' ↗'), link('#frontier', '223-track frontier')]) +
+    actions([link(wiki + r.path, 'Markdown page on wiki-' + code + ' ↗'), link('#frontier', trackCountLabel + ' frontier')]) +
     '<div class="mdbody">' + renderMd(r.body, 'concepts') + '</div>' +
     section('Connected concepts', relTopics) +
     section('Submissions using this concept', relSubs) +
@@ -492,7 +547,7 @@ function show() {
   else html = genericDocView(r, 'Overview & contract', r.path.includes('/') ? r.path.split('/')[0] : '');
 
   el('view').innerHTML = html;
-  document.title = (key === 'frontier' ? '223-track frontier · ' : r ? r.title + ' · ' : '') + 'Hermite-SVP on RISC-V · Research library · ' + code;
+  document.title = (key === 'frontier' ? trackCountLabel + ' frontier · ' : r ? r.title + ' · ' : '') + 'Hermite-SVP on RISC-V · Research library · ' + code;
   if (key === 'frontier') {
     document.querySelectorAll('#dimPresets button').forEach(b => { b.onclick = () => renderDim(Number(b.dataset.pick)); });
     el('dimSelect').onchange = e => renderDim(Number(e.target.value));

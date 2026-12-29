@@ -7,7 +7,7 @@
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'; connect-src 'none'">
   <meta name="theme-color" content="#f8f7f2">
   <title>Hermite-SVP on RISC-V · Research library</title>
-  <meta name="description" content="Unsigned offline research library linking lattice-reduction papers, RV64IM & Lean 4 concepts, 223-track 3D (W, S, gamma) Pareto standings, milestone studies, open leads, and negative results for eigenlabs/hermite-svp-pareto.">
+  <meta name="description" content="Unsigned offline research library linking lattice-reduction papers, RV64IM & Lean 4 concepts, multi-track 3D (W, S, gamma) Pareto standings, milestone studies, open leads, and negative results for eigenlabs/hermite-svp-pareto.">
   <style>@@CSS@@</style>
 </head>
 <body>
@@ -32,7 +32,7 @@
       </a>
       <button id="libraryBtn" aria-controls="catalog" aria-expanded="false">Browse</button>
       <div class="toplinks">
-        <a href="#frontier">223-track frontier</a>
+        <a href="#frontier">3D Pareto frontier</a>
         <a id="readWiki" href="https://github.com/brandon-eigenlabs/hermite-svp-commons-hub/tree/wiki-@@CODE@@">Read the wiki ↗</a>
         <a href="https://github.com/brandon-eigenlabs/hermite-svp-commons-hub/tree/edition-@@CODE@@">Signed edition ↗</a>
       </div>

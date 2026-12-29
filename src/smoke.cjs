@@ -37,22 +37,39 @@ const assert = require('node:assert/strict');
       // Check home unsigned disclaimer & wiki/edition links (docs/03 §7.5)
       const homeText = el('view').textContent;
       check(/unsigned/i.test(homeText) && homeText.includes('edition-' + data.edition) && homeText.includes('wiki-' + data.edition), 'disclaimer');
+      // Check negativesCount > 0 and rendered on home card (no stale "(0 entries)")
+      check(data.summary.negativesCount > 0, 'negatives-count-positive', data.summary.negativesCount);
+      check(homeText.includes('(' + data.summary.negativesCount + ' entries)') && !homeText.includes('(0 entries)'), 'negatives-card-rendered', data.summary.negativesCount);
+      // Check first-submitter-wins / exact-tie legend present on home
+      check(/first-submitter-wins|exact-metric ties/i.test(homeText), 'home-tie-legend');
+      // Check SVG y-axis tick labels do not collide vertically (>= 18 px apart)
+      const yTickYs = Array.from(document.querySelectorAll('#drawing svg text.ytick')).map(t => Number(t.getAttribute('y'))).sort((a, b) => a - b);
+      check(yTickYs.length >= 2, 'ytick-count', yTickYs.length);
+      for (let i = 1; i < yTickYs.length; i++) {
+        check(yTickYs[i] - yTickYs[i - 1] >= 18, 'ytick-spacing', yTickYs[i - 1], yTickYs[i]);
+      }
       // Check no handle-specific chart class or legend prominence (2026-12-26 owner neutrality check)
       check(document.querySelectorAll('.ours').length === 0, 'no-ours-class');
       const sidenoteText = el('view').querySelector('.sidenote')?.textContent || '';
-      check(!/hashsmasher420/i.test(sidenoteText), 'sidenote-no-handle', sidenoteText);
+      for (const h of data.summary.topHolders.slice(0, 4)) {
+        check(!sidenoteText.toLowerCase().includes(h.solver.toLowerCase()), 'sidenote-no-handle', h.solver, sidenoteText);
+      }
 
       let links = 0;
+      const maxDim = data.tracks[data.tracks.length - 1]?.dim || 224;
+      const spotDims = maxDim >= 1024 ? [2, 8, 24, 64, 128, 224, 256, 512, 768, 1024] : [2, 8, 24, 64, 128, 223, 224];
       for (const [key] of keys) {
         go(key);
         const view = el('view');
         const title = view.querySelector('h1')?.textContent;
         check(Boolean(title && title.trim()), 'title', key);
         if (key === 'frontier') {
-          for (const d of [2, 8, 24, 64, 128, 223, 224]) {
+          for (const d of spotDims) {
             const btn = view.querySelector('[data-pick="' + d + '"]');
             if (btn) btn.click();
-            check(view.querySelector('#dimBody')?.textContent.includes('dim-' + d), 'frontier-dim', d);
+            const dimText = view.querySelector('#dimBody')?.textContent || '';
+            check(dimText.includes('dim-' + d), 'frontier-dim', d);
+            check(/first-submitter-wins|exact-metric ties/i.test(dimText), 'frontier-tie-legend', d);
           }
         }
         for (const a of view.querySelectorAll('a[href]')) {
@@ -63,16 +80,18 @@ const assert = require('node:assert/strict');
           if (m || dest.startsWith('#')) links++;
         }
       }
-      return {routes: keys.size, links, tracks: data.tracks.length, failures};
+      return {routes: keys.size, links, tracks: data.tracks.length, negativesCount: data.summary.negativesCount, exactTieDuplicates: data.summary.exactTieDuplicates, failures};
     }, files);
 
-    // Handle-swap neutrality verification across default (#home) and linked (#frontier, #s/...) views
+    // Handle-swap neutrality verification across default (#home) and linked (#frontier, #s/..., #n/outcome-...) views
     const fs = require('node:fs');
     const origHtml = fs.readFileSync(htmlPath, 'utf8');
     const dataMatch = origHtml.match(/(<script id="data" type="application\/json">)(.*?)(<\/script>)/s);
     assert.ok(dataMatch, 'embedded JSON data script present');
     const origData = JSON.parse(dataMatch[2]);
-    const swapA = 'hashsmasher420', swapB = 'sean-regents';
+    assert.ok(origData.summary.topHolders.length >= 2, 'need >=2 top holders');
+    const swapA = origData.summary.topHolders[0].solver;
+    const swapB = origData.summary.topHolders[1].solver;
     const swapHandle = h => (h === swapA ? swapB : h === swapB ? swapA : h);
     const swappedData = JSON.parse(JSON.stringify(origData));
     for (const h of swappedData.summary.topHolders) h.solver = swapHandle(h.solver);
@@ -150,6 +169,19 @@ const assert = require('node:assert/strict');
           bg: getComputedStyle(d).backgroundColor,
         })),
       }));
+      // 4. Unaccepted / negative outcome page snapshot (#n/outcome-judge-image-build-fetch if present)
+      const outcomeKey = origData.negatives.find(n => n.id.startsWith('outcome-'))?.id;
+      if (outcomeKey) {
+        await p2.evaluate(k => {
+          history.replaceState(null, '', '#n/' + k);
+          window.dispatchEvent(new HashChangeEvent('hashchange'));
+        }, outcomeKey);
+        snap.unacceptedOutcome = await p2.evaluate(() => ({
+          title: document.querySelector('#view h1')?.textContent.trim(),
+          rowCount: document.querySelectorAll('#view table tbody tr').length,
+          uuidRows: Array.from(document.querySelectorAll('#view table tbody tr')).filter(tr => /[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}/.test(tr.textContent)).length,
+        }));
+      }
       assert.deepEqual(p2Errors, [], 'swap page errors (' + (isSwapped ? 'swapped' : 'orig') + ')');
       await p2.close();
       return snap;
@@ -206,7 +238,14 @@ const assert = require('node:assert/strict');
       assert.equal(a.label === 'Solver' ? swapHandle(a.value) : a.value, b.value);
     }
 
-    console.log(JSON.stringify({...results, handleSwapNeutrality: 'pass', dotsChecked: sOrig.home.dots.length, errors, browser: browser.version()}));
+    // Unaccepted outcome rendering snapshot check
+    if (sOrig.unacceptedOutcome) {
+      assert.equal(sOrig.unacceptedOutcome.title, sSwap.unacceptedOutcome.title);
+      assert.equal(sOrig.unacceptedOutcome.uuidRows, origData.summary.unacceptedCount || 0, 'unaccepted outcome UUID rows mismatch');
+      assert.equal(sOrig.unacceptedOutcome.rowCount, sSwap.unacceptedOutcome.rowCount);
+    }
+
+    console.log(JSON.stringify({...results, handleSwapNeutrality: 'pass', unacceptedUuidRows: sOrig.unacceptedOutcome ? sOrig.unacceptedOutcome.uuidRows : 0, dotsChecked: sOrig.home.dots.length, errors, browser: browser.version()}));
     assert.deepEqual(errors, []);
     assert.deepEqual(results.failures, []);
   } finally {
