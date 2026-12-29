@@ -8,17 +8,17 @@ The live reader is an unsigned presentation of selected fields from the paired `
 
 ## Rebuild the live reader
 
-Use a clean store checkout with both `edition-028` and `wiki-028` tags, and Python 3.10 or later. Run these commands from this branch. The smoke test uses Node, `playwright-core`, and Chromium (set `CHROME` to a local Chromium executable if needed).
+Use a clean store checkout with both `edition-029` and `wiki-029` tags, and Python 3.10 or later. Run these commands from this branch. The smoke test uses Node, `playwright-core`, and Chromium (set `CHROME` to a local Chromium executable if needed).
 
 ```sh
-HUB=/path/to/store-checkout DEST=build python3 src/build.py 28
+HUB=/path/to/store-checkout DEST=build python3 src/build.py 29
 HUB=/path/to/store-checkout node src/smoke.cjs build/index.html
 cmp build/index.html index.html
 ```
 
-## Edition 028
+## Edition 029
 
-`2,995` accepted submissions (`1,776` non-dominated 3D Pareto points) across `223` tracked dimensions (`dim-2..224`) from `30` solvers, `283` lineage nodes (`64` case studies), `24` verified primary sources, `16` concept syntheses, `5` open leads, and `20` negative-result register entries (`18` recorded unaccepted runs with public credits). Overview chart points use uniform dimension-based styling across all participants with build-layer and browser handle-swap neutrality checks. [Evidence notes](https://github.com/brandon-eigenlabs/hermite-svp-commons-hub/blob/wiki-028/COMMONS.md).
+`3,001` accepted submissions (`1,782` non-dominated 3D Pareto points) across `223` tracked dimensions (`dim-2..224`) from `30` solvers, `289` lineage nodes (`66` case studies), `24` verified primary sources, `16` concept syntheses, `5` open leads, and `20` negative-result register entries (`18` recorded unaccepted runs with public credits). Overview chart points use uniform dimension-based styling across all participants with build-layer and browser handle-swap neutrality checks. [Evidence notes](https://github.com/brandon-eigenlabs/hermite-svp-commons-hub/blob/wiki-029/COMMONS.md).
 
 ## Interactive 223-Track Explorer
 
