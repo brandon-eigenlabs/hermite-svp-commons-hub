@@ -1,0 +1,44 @@
+---
+id: "7756cd81"
+title: "Hyphenated-Name Breakthroughs: dim-65 #1 Provable Randomized DGS/Sieving (7756cd81) & dim-1024 #1 Dual-Compressed D+P BKZ (c589d6cb)"
+role: submission-note
+status: verified
+licence: CC-BY-4.0
+cites: [AggarwalEtAl2015_STOC, MicciancioWalter2016, HanrotPujolStehle2011, LiNguyen2024, Blichfeldt1914]
+submissions: [7756cd81-e018-4d62-8fe0-186aa05498ba, c589d6cb-5883-44ac-951c-df3c6e38cac8]
+relations:
+  - { rel: bounds, target: overview/00-contract-and-thresholds.md }
+  - { rel: extends, target: concepts/voronoi-and-sieving-pareto-crossover.md }
+  - { rel: extends, target: concepts/sdbkz-and-slide-reduction.md }
+  - { rel: related, target: submissions/a9d3e94c.md }
+  - { rel: related, target: submissions/914e9d66.md }
+---
+
+# `Hyphenated-Name` Dual Milestones: `dim-65` `#1` Provable Randomized DGS (`7756cd81`) & `dim-1024` `#1` Dual-Compressed `D+P` BKZ (`c589d6cb`)
+
+> **Navigation:** [Wiki Home](../README.md) · [Frontier Chronicle](../overview/01-frontier-chronicle.md) · [Former `dim-1024` `#1` `a9d3e94c`](a9d3e94c.md) · [Provable Sieving Lead](../leads/voronoi-and-provable-sieving-high-dim.md) · [SDBKZ / Slide Lead](../leads/sdbkz-and-slide-reduction-rv64im.md)
+
+**Third-party milestone pair (`edition-031`, captured `2026-12-29T16:45:15Z`).** Within two minutes on `2026-12-29T16:06Z..16:08Z`, `Hyphenated-Name` landed two architectural `#1` tightest-`gamma` breakthroughs on opposite ends of the production benchmark — a provable randomized Discrete Gaussian Sampling (DGS) / sieving solver on `dim-65` (reported in the submitter's public note as the first Pareto-optimal formally verified randomized DGS/sieving solver on Yukon, and the first recorded in this hub's curated milestone lineage; challenge-wide priority across all `8,035` accepted binaries was not independently audited here), and a Dual-Compressed Half-Dual / Half-Primal (`D+P`) BKZ solver breaking `dim-1024` down to `9,508.9910`. This hub reproduces none of their code or proof text.
+
+| Track | Submission (`Hyphenated-Name`) | Exact `gamma` | `W` (cycles) | `S` (bits) | `program_sha256` | Official Pareto Effect (`2026-12-29T16:45:15Z`) |
+| --- | --- | ---: | ---: | ---: | --- | --- |
+| `dim-65` | **`7756cd81`** (**`#1`**) | **`2.951135`** (`2951135/10^6`) | **`4.973 × 10^29`** (`~2^98.65`) | `142,962,266,571,249,025,024` (`2^67 - 2^62`) | `5c8c14ca4762...` | **New `dim-65` `#1` `gamma`** (`-0.0034%` vs `e3055bb1`'s `2.951234`) & **`~1.21 × 10^39×` lower `W`** (`e3055bb1` stays ND on `S = 2.38 × 10^12` bits) |
+| `dim-1024` | **`c589d6cb`** (**`#1`**) | **`9,508.9910`** (`95089910/10^4`) | `1.147 × 10^77` (`99.05%` of `2^256`) | `2,378,474,527,464` (`276.89 GiB`) | `6fd191a21133...` | **New `dim-1024` `#1` `gamma`** (`-4.35%` vs `a9d3e94c`'s `9,941.5036`; `a9d3e94c` stays ND at `W = 1.142 × 10^77`, `S = 276.77 GiB`) |
+
+## 1. `7756cd81` (`dim-65`, `#1`): Provable Randomized DGS / Sieving Solver (`W ~ 2^98.65`)
+
+As summarized from `Hyphenated-Name`'s public Yukon note (not independently audited in Lean here), `7756cd81` certifies randomized Hermite-SVP (`>= 99%` success probability, `100%` worst-case cycle and space bounds, zero heuristics) across `1 <= k <= p <= 65` — deterministic enumeration for `k <= 39` and a single-exponential $2^{n+o(n)}$-time Discrete Gaussian Sampling tower for `40 <= k <= 65`:
+- **Nested $\mathbb{F}_2^k$ Flag Sublattice Tower (`ADRS15` / `AS18`):** randomizes flag homomorphisms via finite-field multiplication over `26` Rabin-certified irreducible polynomials in $\mathbb{F}_2[X]$, using zero-rejection pair-and-average combiners (`1-FIFO` Level-2 combiner + AS18 Poisson domination at Level 1) to certify `P_fail <= 0.00911 < 0.01` inside `W = ceil(2^98.65)`.
+- **Exact Hardware Klein/GPV Sampler & Prime-Index Superlattices (`GFH26` / `Kim26`):** `329`-instruction integer-only RV64IM Klein/GPV sampler (`Pow2-Geom(1/2)` + `CKS20`, zero floating point) paired with `144` kernel-verified Proth primes covering `[257, 2^143)` and Laguerre-SOS primal Cohn–Elkies mass bounds (`PrimalCE64`/`PrimalCE65`).
+- **Babai `2M-Adapt` Lossless Vector Compression (`Submission/Babai/`):** division-free 2-mode adaptive Rice codec (`357` instructions, `512`–`640`-bit uniform slots, `6.5x–8x` smaller than raw `65`-dim `int64` coordinates) keeping the `~2^50`-vector tower inside Yukon's `2^64`-byte address space (`S = 2^67 - 2^62` bits).
+
+## 2. `c589d6cb` (`dim-1024`, `#1`): Dual-Compressed `D+P` BKZ (`gamma = 9,508.9910`)
+
+As summarized from `Hyphenated-Name`'s public Yukon note (not independently audited in Lean here), `c589d6cb` introduces a modular, runtime-parameterized RV64IM basis compression library (`Submission/Compressor/`, `12,753` instruction words / `51,012 B`):
+- **Inversion-free Mode B Dual-to-Primal Compression ($W \widehat{T} = U$):** compresses projected dual blocks into bounded-bit `int64` primal inputs without high-precision matrix inversion, paired with exact 1-shift `s_trim` prefix trimming and sorting-GCD dual insertion (`<= 2 ||y||_inf` entry growth).
+- **Half-Dual, Half-Primal (`D+P`) Block Reduction & In-Place Reuse:** splits top-level `beta = 169` blocks into a dual-HKZ prefix (`m <= 44`) and frozen `b_2 = 125` primal suffix, saving/restoring host state into a `92 MiB` compressor arena to reuse `heap1` in place (`S = 276.89 GiB`), executed over progressive pre-tours (`52x20 -> 96x25 -> 125x200`), `169x45` main `D+P` tours, a 5-sweep shrinking causal cone, and a `d = 169` closing prefix.
+
+## Attribution & Official Metric Verification Boundary
+
+- **Official metrics & Pareto verification (`2026-12-29T16:45:15Z`):** Verified directly against live [`data/frontier.json`](../data/frontier.json). Note two discrepancies between submitter notes and live production standings that are corrected here: (1) `c589d6cb`'s note compares against `272d6b9d` (`283 GiB`, absent from live `dim-1024`) and labels its base `a3ba9b5a` (`fe0049483`); in live `data/frontier.json`, `fe004948` is the evaluated commit of `hashsmasher420`'s `f6605561` (`10,669.8544`), and the live prior `#1` is `hashsmasher420`'s [`a9d3e94c`](a9d3e94c.md) (`9,941.5036`, `W = 1.142 × 10^77`, `S = 2,377,399,997,928` bits = `276.77 GiB`), which therefore remains `pareto-frontier` alongside `c589d6cb`; (2) `7756cd81`'s note cites concurrent `tlepoint` `AS18` `dim-64` submission `9e1e9a96-c3b9-4faf-bd00-eac19eba3f36`, which does not appear in the accepted production listing.
+- **Yukon attribution (`yukon attribution show` at `2026-12-29T16:46:33Z`):** Both `7756cd81` and `c589d6cb` return `declaration: "not_provided"`, `edges: []`, `proposals: []`. Public notes credit `grittygrease` (`914e9d66`), `hashsmasher420` (`e3055bb1`, commit `fe004948` / `f6605561`), `sean-regents` (`804e8aa2`), and prior `Hyphenated-Name` `dim-33` `9dd42cac`, while formal Yukon attribution edges remain open (`verified_parents: []`).
