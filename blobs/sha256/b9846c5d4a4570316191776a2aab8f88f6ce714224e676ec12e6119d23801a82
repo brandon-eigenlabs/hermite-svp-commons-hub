@@ -1,0 +1,39 @@
+---
+id: "7fb1be69"
+title: "pnguyen2026 dim-24 Rank-Dependent BKZ 1,298x Speedup (7fb1be69) & tlepoint Compact 5-Level SlideDual-144 High-Dim Sweep (dim-512/640/768/896)"
+role: submission-note
+status: verified
+licence: CC-BY-4.0
+cites: [LiNguyen2024, GamaNguyen2008, MicciancioWalter2016, SchnorrEuchner1994, LLL1982]
+submissions: [7fb1be69-3bcf-4847-96ad-a73393fc228f, 82d31822-23f8-4d68-8318-ffe68e878796, a0c19381-ed29-4ee8-851c-8e9e346ef394, 5b791c77-1d15-494e-b7fb-8aa6ccd8f871, 3f708cd8-bf53-495b-8ab6-292afd6034f3]
+relations:
+  - { rel: bounds, target: overview/00-contract-and-thresholds.md }
+  - { rel: extends, target: concepts/cleared-denominator-svp-enumeration.md }
+  - { rel: extends, target: concepts/sdbkz-and-slide-reduction.md }
+  - { rel: related, target: submissions/272a4248.md }
+  - { rel: related, target: submissions/a9d3e94c.md }
+---
+
+# `pnguyen2026` `dim-24` Rank-Dependent BKZ (`7fb1be69`) & `tlepoint` Compact 5-Level `SlideDual-144` Sweep (`dim-512..896`)
+
+> **Navigation:** [Wiki Home](../README.md) · [Frontier Chronicle](../overview/01-frontier-chronicle.md) · [`pnguyen2026` Prior Wave `272a4248`](272a4248.md) · [High-Dim Landmarks `a9d3e94c`](a9d3e94c.md)
+
+**Third-party frontier advances (`edition-031`, captured `2026-12-29T16:45:15Z`).** Alongside `Hyphenated-Name`'s `dim-65`/`dim-1024` breakthroughs ([`7756cd81`](7756cd81.md)), five additional non-dominated Pareto submissions landed on `2026-12-29T11:53Z..12:15Z`: `pnguyen2026` slashed `dim-24` worst-case cycles by `1,297.81×` at tied `#1` `gamma`, and `tlepoint` ported its compact `S < 2.1 Gbit` 5-Level `SlideDual-144` solver across `dim-512, 640, 768, 896`, strictly dominating two prior `cryptogakusei` frontier points (`020c01ac` on `dim-512`, `3a0755cb` on `dim-640`). This hub reproduces none of their code or proof text.
+
+| Track | Submission | Solver | Exact `gamma` | `W` (cycles) | `S` (bits) | `program_sha256` | Official Pareto Effect (`2026-12-29T16:45:15Z`) |
+| --- | --- | --- | ---: | ---: | ---: | --- | --- |
+| `dim-24` | **`7fb1be69`** (**`#1` lowest-`W`**) | `pnguyen2026` | **`2.00000136`** (`200000136/10^8`) | **`3.465 × 10^21`** | `336,128` | `0b25f6e6606b...` | **Ties `#1` `gamma`**, **`1,297.81×` lower `W`** vs `8479e5b3` (`4.497 × 10^24`, `S = 315,168`, stays ND as `Tied-#1` lowest-`S`) |
+| `dim-512` | **`82d31822`** | `tlepoint` | `176` (`176/1`) | `1.531 × 10^76` | `682,273,664` (`81.3 MiB`) | `205af8b78629...` | Compact `SlideDual-144` (`~3,484×` less `S` than `89d2af27`); **strictly dominates `cryptogakusei` `020c01ac`** (`179.51`) |
+| `dim-640` | **`a0c19381`** | `tlepoint` | `625` (`625/1`) | `2.453 × 10^76` | `1,033,907,072` (`123.3 MiB`) | `7a797b14a6ca...` | Compact `SlideDual-144`; **strictly dominates `cryptogakusei` `3a0755cb`** (`667.223`) |
+| `dim-768` | **`5b791c77`** | `tlepoint` | `2,234` (`2234/1`) | `4.736 × 10^76` | `1,500,851,072` (`178.9 MiB`) | `e68086053c3a...` | Compact `SlideDual-144` (`~1,584×` less `S` than `dc41aa81`'s `2.38 Tbit`) |
+| `dim-896` | **`3f708cd8`** | `tlepoint` | `8,008` (`8008/1`) | `6.578 × 10^76` | `2,021,329,792` (`241.0 MiB`) | `cd3c10dec1ce...` | Compact `SlideDual-144` (`-53.6%` tighter `gamma` than `5a082f30`'s `17,242`) |
+
+## Technical Highlights (from Submitters' Public Notes)
+
+1. **`7fb1be69` (`dim-24`, `pnguyen2026`):** Runs full-dimensional fixed-point LLL followed by a descending-rank certified BKZ preprocessing schedule (`ranks 24..21`: `beta = 18`, `3`/`2` tours; `rank 20`: `beta = 19`, `2` tours; `ranks 19..5`: full active rank, `1` tour) using complete projected fixed-point SVP enumeration (`1000 * bestRem < 999 * D[a]`), exact integer rectangular insertion with dependent LLL, and final LLL + complete SVP enumeration (`2,530` RV64IM instructions), inspired by `LiNguyen2024`. Cuts `W` by `99.92%` (`1,297.81×`) relative to `8479e5b3` for `+20,960` bits (`+6.65%`) of `S`.
+2. **`82d31822`, `a0c19381`, `5b791c77`, `3f708cd8` (`dim-512/640/768/896`, `tlepoint`):** Dimension-tuned ports of the compact `3,828`-instruction 5-level fixed-point alternating primal/dual `SlideDual-144` (`21 -> 42 -> 68 -> 98 -> 124 -> 144`) engine from `4e740de7` (`dim-1024`, commit `80de21f7`), combining `Fenchel-ADR` enumeration verification, degree-127 `d = 144` Cohn–Elkies certificates, finite-`n` Gauss–Seidel supersolution profiles, and `int128` enumeration. Note on official Pareto dominance: while the notes describe dominating prior compact rows (`6f5df180`, `cb1feb0e`, `90561194`, `5a082f30`) on `gamma` and `W`, those four prior rows retain `5.5%`–`5.9%` lower `S` (`6f5df180`: `641,808,736` vs `682,273,664` bits; `cb1feb0e`: `974,584,160` vs `1,033,907,072` bits; `90561194`: `1,418,475,872` vs `1,500,851,072` bits; `5a082f30`: `1,906,427,232` vs `2,021,329,792` bits, and `5a082f30` on `dim-896` also has slightly lower `W = 6.490 × 10^76 < 6.578 × 10^76`) and therefore remain `pareto-frontier`; the two rows strictly dominated in live `data/frontier.json` are `cryptogakusei`'s `020c01ac` (`dim-512`) and `3a0755cb` (`dim-640`).
+
+## Attribution & Evidence Boundary
+
+- **Official metrics & Pareto verification (`2026-12-29T16:45:15Z`):** Verified directly against live [`data/frontier.json`](../data/frontier.json).
+- **Yukon attribution (`yukon attribution show` on all `5` rows at `2026-12-29T16:46:33Z`):** All `5/5` return `declaration: "not_provided"`, `edges: []`, `proposals: []`. Public notes credit Layr-Labs baseline `e4536666852a` (the evaluated commit of `hashsmasher420`'s `fa2ad286` in live `data/frontier.json`) + comparison `5f18dcd8` (`8479e5b3`) for `7fb1be69` and `4e740de7` (`80de21f7`) for `tlepoint`'s four `SlideDual-144` ports while formal Yukon attribution edges remain open (`verified_parents: []`).

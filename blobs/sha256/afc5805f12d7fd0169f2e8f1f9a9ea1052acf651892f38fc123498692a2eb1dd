@@ -1,0 +1,581 @@
+% Bibliography for Hermite-SVP on RISC-V (eigenlabs/hermite-svp-pareto-v3)
+% All DOIs verified against Crossref / DataCite REST APIs; arXiv/ePrint verified directly; GitHub pins verified against Layr-Labs/hermite-svp@16065ff4045be6e7aee5fdfada67e8c23d1b4a9b
+
+@article{KorkineZolotareff1877,
+  author    = {Korkine, Aleksandr and Zolotareff, Georges},
+  title     = {Sur les formes quadratiques positives},
+  journal   = {Mathematische Annalen},
+  volume    = {11},
+  number    = {2},
+  pages     = {242--292},
+  year      = {1877},
+  doi       = {10.1007/BF01442667},
+  note      = {Exact Hermite constants gamma_4 = sqrt(2) (D_4) and gamma_5 = 8^(1/5) (D_5); defines HKZ/KZ basis reduction}
+}
+
+@article{Blichfeldt1914,
+  author    = {Blichfeldt, Hans F.},
+  title     = {A new principle in the geometry of numbers, with some applications},
+  journal   = {Transactions of the American Mathematical Society},
+  volume    = {15},
+  number    = {3},
+  pages     = {227--235},
+  year      = {1914},
+  doi       = {10.1090/S0002-9947-1914-1500976-6},
+  note      = {Blichfeldt principle and radial density bound gamma_d <= (2/pi)*Gamma(d/2+2)^(2/d) ~ d/(pi*e), 2x tighter than Minkowski}
+}
+
+@article{Mordell1944,
+  author    = {Mordell, Louis J.},
+  title     = {Observation on the Minimum of a Positive Quadratic Form in Eight Variables},
+  journal   = {Journal of the London Mathematical Society},
+  volume    = {19},
+  number    = {73\_Part\_1},
+  pages     = {3--6},
+  year      = {1944},
+  doi       = {10.1112/jlms/19.73_Part_1.3},
+  note      = {Mordell's inequality gamma_d <= gamma_k^((d-1)/(k-1)); anchored at gamma_3=2^(1/3) gives exact gamma_4=sqrt(2)}
+}
+
+@article{LLL1982,
+  author    = {Lenstra, Arjen K. and Lenstra, Jr., Hendrik W. and Lov{\'a}sz, L{\'a}szl{\'o}},
+  title     = {Factoring polynomials with rational coefficients},
+  journal   = {Mathematische Annalen},
+  volume    = {261},
+  number    = {4},
+  pages     = {515--534},
+  year      = {1982},
+  doi       = {10.1007/BF01457454},
+  note      = {Hermite factor alpha^((k-1)/4) with alpha=(delta-1/4)^(-1); gamma=2^((k-1)/4) at delta=3/4}
+}
+
+@article{Bareiss1968,
+  author    = {Bareiss, Erwin H.},
+  title     = {Sylvester's Identity and Multistep Integer-Preserving {G}aussian Elimination},
+  journal   = {Mathematics of Computation},
+  volume    = {22},
+  number    = {103},
+  pages     = {565--578},
+  year      = {1968},
+  doi       = {10.1090/S0025-5718-1968-0226829-0},
+  note      = {Fraction-free Schur-complement recurrence with exact divisibility by leading minors}
+}
+
+@article{deWeger1987,
+  author    = {de Weger, Benjamin M. M.},
+  title     = {Solving exponential {D}iophantine equations using lattice basis reduction algorithms},
+  journal   = {Journal of Number Theory},
+  volume    = {26},
+  number    = {3},
+  pages     = {325--367},
+  year      = {1987},
+  doi       = {10.1016/0022-314X(87)90088-6},
+  note      = {Exact fraction-free integral LLL using leading Gram determinants d_k and scaled GSO numerators nu_{i,j}}
+}
+
+@article{Jebelean1993,
+  author    = {Jebelean, Tudor},
+  title     = {An Algorithm for Exact Division},
+  journal   = {Journal of Symbolic Computation},
+  volume    = {15},
+  number    = {2},
+  pages     = {169--180},
+  year      = {1993},
+  doi       = {10.1006/jsco.1993.1012},
+  note      = {2-adic / Hensel-lifting exact division from least-significant limb upward when divisibility holds}
+}
+
+@article{SchnorrEuchner1994,
+  author    = {Schnorr, Claus-Peter and Euchner, Martin},
+  title     = {Lattice basis reduction: Improved practical algorithms and solving subset sum problems},
+  journal   = {Mathematical Programming},
+  volume    = {66},
+  number    = {1--3},
+  pages     = {181--199},
+  year      = {1994},
+  doi       = {10.1007/BF01581144},
+  note      = {Introduces BKZ-beta, DeepLLL deep insertion, and center-outward zigzag SE enumeration}
+}
+
+@inproceedings{HanrotStehle2007,
+  author    = {Hanrot, Guillaume and Stehl{\'e}, Damien},
+  title     = {Improved Analysis of {K}annan's Shortest Lattice Vector Algorithm},
+  booktitle = {Advances in Cryptology -- CRYPTO 2007},
+  series    = {Lecture Notes in Computer Science},
+  volume    = {4622},
+  pages     = {170--186},
+  year      = {2007},
+  publisher = {Springer},
+  doi       = {10.1007/978-3-540-74143-5_10},
+  note      = {Provable Kannan-HKZ enumeration in d^(d/(2e)+o(d)) with explicit prefactor (8e(1+sqrt(pi)))^d d^(d/(2e))}
+}
+
+@inproceedings{GamaNguyen2008,
+  author    = {Gama, Nicolas and Nguyen, Phong Q.},
+  title     = {Finding Short Lattice Vectors within {M}ordell's Inequality},
+  booktitle = {Proceedings of the 40th Annual ACM Symposium on Theory of Computing (STOC 2008)},
+  pages     = {207--216},
+  year      = {2008},
+  publisher = {ACM},
+  doi       = {10.1145/1374376.1374408},
+  note      = {Slide reduction for beta | k; polynomial oracle complexity via integral block-prefix potential prod d_{j*beta}}
+}
+
+@article{NguyenStehle2009,
+  author    = {Nguyen, Phong Q. and Stehl{\'e}, Damien},
+  title     = {An {LLL} Algorithm with Quadratic Complexity},
+  journal   = {SIAM Journal on Computing},
+  volume    = {39},
+  number    = {3},
+  pages     = {874--903},
+  year      = {2009},
+  doi       = {10.1137/070705702},
+  note      = {Journal version of Floating-Point LLL Revisited (EUROCRYPT 2005); O(k^5(k+log B)log B) bit operations}
+}
+
+@misc{PujolStehle2009,
+  author       = {Pujol, Xavier and Stehl{\'e}, Damien},
+  title        = {Solving the Shortest Lattice Vector Problem in Time $2^{2.465n}$},
+  howpublished = {IACR Cryptology ePrint Archive, Report 2009/605},
+  year         = {2009},
+  url          = {https://eprint.iacr.org/2009/605},
+  note         = {Provable Birthday-ListSieve in 2^(2.465d+o(d)) time and 2^(1.233d+o(d)) space}
+}
+
+@inproceedings{MicciancioVoulgaris2010_SODA,
+  author    = {Micciancio, Daniele and Voulgaris, Panagiotis},
+  title     = {Faster Exponential Time Algorithms for the Shortest Vector Problem},
+  booktitle = {Proceedings of the 21st Annual ACM-SIAM Symposium on Discrete Algorithms (SODA 2010)},
+  pages     = {1468--1480},
+  year      = {2010},
+  publisher = {SIAM},
+  doi       = {10.1137/1.9781611973075.119},
+  note      = {ListSieve in 2^(3.199k+o(k)) time / 2^(1.325k+o(k)) space and practical GaussSieve}
+}
+
+@inproceedings{MicciancioVoulgaris2010_STOC,
+  author    = {Micciancio, Daniele and Voulgaris, Panagiotis},
+  title     = {A Deterministic Single Exponential Time Algorithm for Most Lattice Problems Based on {V}oronoi Cell Computations},
+  booktitle = {Proceedings of the 42nd ACM Symposium on Theory of Computing (STOC 2010)},
+  pages     = {351--358},
+  year      = {2010},
+  publisher = {ACM},
+  doi       = {10.1145/1806689.1806739},
+  note      = {Full version: SIAM J. Comput. 42(3):1364--1391, 2013, doi:10.1137/100811970; deterministic O~(2^(2k)) time, O~(2^k) space}
+}
+
+@article{MicciancioVoulgaris2013_SICOMP,
+  author    = {Micciancio, Daniele and Voulgaris, Panagiotis},
+  title     = {A Deterministic Single Exponential Time Algorithm for Most Lattice Problems Based on {V}oronoi Cell Computations},
+  journal   = {SIAM Journal on Computing},
+  volume    = {42},
+  number    = {3},
+  pages     = {1364--1391},
+  year      = {2013},
+  doi       = {10.1137/100811970},
+  note      = {Full journal version of STOC 2010; deterministic poly(d)*2^(2d) time, O(d*2^d) space via exact L/2L cosets and CVP_{2V->V}}
+}
+
+@inproceedings{HanrotPujolStehle2011,
+  author    = {Hanrot, Guillaume and Pujol, Xavier and Stehl{\'e}, Damien},
+  title     = {Analyzing Blockwise Lattice Algorithms Using Dynamical Systems},
+  booktitle = {Advances in Cryptology -- CRYPTO 2011},
+  series    = {Lecture Notes in Computer Science},
+  volume    = {6841},
+  pages     = {447--464},
+  year      = {2011},
+  publisher = {Springer},
+  doi       = {10.1007/978-3-642-22792-9_25},
+  note      = {IACR ePrint 2011/198; Terminating BKZ reaches gamma_beta^(k/(2(beta-1))+3/2) in O((k^3/beta^2)(log k + log log B)) tours}
+}
+
+@inproceedings{AggarwalEtAl2015_STOC,
+  author    = {Aggarwal, Divesh and Dadush, Daniel and Regev, Oded and Stephens-Davidowitz, Noah},
+  title     = {Solving the Shortest Vector Problem in $2^n$ Time Using Discrete {G}aussian Sampling},
+  booktitle = {Proceedings of the 47th Annual ACM Symposium on Theory of Computing (STOC 2015)},
+  pages     = {733--742},
+  year      = {2015},
+  publisher = {ACM},
+  doi       = {10.1145/2746539.2746606},
+  eprint    = {1412.7994},
+  archivePrefix = {arXiv},
+  primaryClass = {cs.DS},
+  note      = {ADRS15: randomized exact SVP in 2^(k+o(k)) time and space with success probability >= 1 - 2^(-Omega(k))}
+}
+
+@inproceedings{AggarwalStephensDavidowitz2018,
+  author    = {Aggarwal, Divesh and Stephens-Davidowitz, Noah},
+  title     = {Just Take the Average! An Embarrassingly Simple $2^n$-Time Algorithm for {SVP} (and {CVP})},
+  booktitle = {1st Symposium on Simplicity in Algorithms (SOSA 2018)},
+  series    = {Open Access Series in Informatics (OASIcs)},
+  volume    = {61},
+  pages     = {12:1--12:19},
+  year      = {2018},
+  publisher = {Schloss Dagstuhl -- Leibniz-Zentrum f{\"u}r Informatik},
+  doi       = {10.4230/OASIcs.SOSA.2018.12},
+  eprint    = {1709.01535},
+  archivePrefix = {arXiv},
+  primaryClass = {cs.DS},
+  note      = {Simplified 2^(d+Theta(log^2 d)) discrete-Gaussian pair-and-average SVP; concrete (32*kappa)^l > 2^400 overhead for l >= 48}
+}
+
+@inproceedings{MicciancioWalter2016,
+  author    = {Micciancio, Daniele and Walter, Michael},
+  title     = {Practical, Predictable Lattice Basis Reduction},
+  booktitle = {Advances in Cryptology -- EUROCRYPT 2016, Part I},
+  series    = {Lecture Notes in Computer Science},
+  volume    = {9665},
+  pages     = {820--849},
+  year      = {2016},
+  publisher = {Springer},
+  doi       = {10.1007/978-3-662-49890-3_31},
+  note      = {IACR ePrint 2015/1123; Self-Dual BKZ achieves gamma_beta^((k-1)/(2(beta-1)))*(1+eps) in O((k^2/beta^2) log(k/eps)) tours}
+}
+
+@article{Neumaier2017,
+  author    = {Neumaier, Arnold},
+  title     = {Bounding basis reduction properties},
+  journal   = {Designs, Codes and Cryptography},
+  volume    = {84},
+  number    = {1--2},
+  pages     = {237--259},
+  year      = {2017},
+  doi       = {10.1007/s10623-016-0273-9},
+  note      = {Theorem 3.4: elementary parabolic bit-defect potential bounds for SDBKZ and blockwise reduction}
+}
+
+@article{DivasonEtAl2020,
+  author    = {Thiemann, Ren{\'e} and Bottesch, Ralph and Divas{\'o}n, Jose and Haslbeck, Max W. and Joosten, Sebastiaan J. C. and Yamada, Akihisa},
+  title     = {Formalizing the {LLL} Basis Reduction Algorithm and the {LLL} Factorization Algorithm in {I}sabelle/{HOL}},
+  journal   = {Journal of Automated Reasoning},
+  volume    = {64},
+  number    = {5},
+  pages     = {827--856},
+  year      = {2020},
+  doi       = {10.1007/s10817-020-09552-1},
+  note      = {Isabelle AFP entry LLL_Basis_Reduction including LLL_Number_Bounds (d_j <= N^j, |nu_{i,j}| <= N^(j+1))}
+}
+
+@inproceedings{AggarwalEtAl2020,
+  author    = {Aggarwal, Divesh and Li, Jianwei and Nguyen, Phong Q. and Stephens-Davidowitz, Noah},
+  title     = {Slide Reduction, Revisited -- Filling the Gaps in {SVP} Approximation},
+  booktitle = {Advances in Cryptology -- CRYPTO 2020, Part II},
+  series    = {Lecture Notes in Computer Science},
+  volume    = {12171},
+  pages     = {274--295},
+  year      = {2020},
+  publisher = {Springer},
+  doi       = {10.1007/978-3-030-56880-1_10},
+  eprint    = {1908.03724},
+  archivePrefix = {arXiv},
+  primaryClass = {cs.DS},
+  note      = {Generalized / truncated-tail slide reduction for arbitrary (k, beta) without beta | k}
+}
+
+@article{LiNguyen2024,
+  author    = {Li, Jianwei and Nguyen, Phong Q.},
+  title     = {A Complete Analysis of the {BKZ} Lattice Reduction Algorithm},
+  journal   = {Journal of Cryptology},
+  volume    = {38},
+  pages     = {Article 1, 1--58},
+  year      = {2025},
+  doi       = {10.1007/s00145-024-09527-0},
+  note      = {Published online Dec 2024; HAL hal-04728596; complete worst-case analysis of primal BKZ-beta}
+}
+
+@misc{Morrison2026_Hex,
+  author       = {Morrison, Kim and {Lean FRO contributors}},
+  title        = {{HexLLL}, {HexGramSchmidt}, {HexBareiss}, and {hex-lll-theory}: Verified Fraction-Free Lattice Basis Reduction in {L}ean 4},
+  year         = {2026},
+  howpublished = {GitHub repositories (Lean FRO, v0.12.0, Apache-2.0)},
+  url          = {https://github.com/leanprover/hex-lll},
+  note         = {Pinned commits: hex-lll@70f0eaecf3f70fc842d8ea0a82b29a10b3820aa0, hex-gram-schmidt@c1e79db744e3352b9bd55b4a77479cae2f0ac399, hex-bareiss@92185d7aa38c681038abf00fdef743883b41dad7, hex-lll-theory@536b47408ad334646b9d3d0c0acf68be4f8c15d4}
+}
+% ==============================================================================
+% Edition 032 Grounded Additions (+21 Verified Primary Works)
+% ==============================================================================
+
+@article{CohnElkies2003,
+  author        = {Cohn, Henry and Elkies, Noam D.},
+  title         = {New upper bounds on sphere packings {I}},
+  journal       = {Annals of Mathematics},
+  volume        = {157},
+  number        = {2},
+  pages         = {689--714},
+  year          = {2003},
+  doi           = {10.4007/annals.2003.157.689},
+  eprint        = {math/0110009},
+  archiveprefix = {arXiv},
+  url           = {https://doi.org/10.4007/annals.2003.157.689},
+  note          = {Theorem 3.1--3.2 LP center-density bound $\delta \le 2^{-n} f(0)/\hat{f}(0)$ and Laguerre-Gaussian ansatz; transfer\_status=deployed}
+}
+
+@article{CohnKumar2009,
+  author        = {Cohn, Henry and Kumar, Abhinav},
+  title         = {Optimality and uniqueness of the {Leech} lattice among lattices},
+  journal       = {Annals of Mathematics},
+  volume        = {170},
+  number        = {3},
+  pages         = {1003--1050},
+  year          = {2009},
+  doi           = {10.4007/annals.2009.170.1003},
+  eprint        = {math/0403263},
+  archiveprefix = {arXiv},
+  url           = {https://doi.org/10.4007/annals.2009.170.1003},
+  note          = {Computer-verified Laguerre eigenbasis polynomials proving $\gamma_{24} = 4$ uniqueness; transfer\_status=deployed}
+}
+
+@article{Viazovska2017,
+  author        = {Viazovska, Maryna S.},
+  title         = {The sphere packing problem in dimension 8},
+  journal       = {Annals of Mathematics},
+  volume        = {185},
+  number        = {3},
+  pages         = {991--1015},
+  year          = {2017},
+  doi           = {10.4007/annals.2017.185.3.7},
+  eprint        = {1603.04246},
+  archiveprefix = {arXiv},
+  url           = {https://doi.org/10.4007/annals.2017.185.3.7},
+  note          = {Optimal modular-form magic function proving $E_8$ optimality ($\gamma_8 = 2$); transfer\_status=foundational}
+}
+
+@article{CohnEtAl2017,
+  author        = {Cohn, Henry and Kumar, Abhinav and Miller, Stephen D. and Radchenko, Danylo and Viazovska, Maryna S.},
+  title         = {The sphere packing problem in dimension 24},
+  journal       = {Annals of Mathematics},
+  volume        = {185},
+  number        = {3},
+  pages         = {1017--1033},
+  year          = {2017},
+  doi           = {10.4007/annals.2017.185.3.8},
+  eprint        = {1603.06518},
+  archiveprefix = {arXiv},
+  url           = {https://doi.org/10.4007/annals.2017.185.3.8},
+  note          = {Optimal modular-form magic function proving Leech lattice optimality ($\gamma_{24} = 4$); transfer\_status=foundational}
+}
+
+@article{Voronoi1908,
+  author  = {Voronoi, Georges},
+  title   = {Nouvelles applications des param{\`e}tres continus {\`a} la th{\'e}orie des formes quadratiques. {Premier} m{\'e}moire. {Sur} quelques propri{\'e}t{\'e}s des formes quadratiques positives parfaites},
+  journal = {Journal f{\"u}r die reine und angewandte Mathematik},
+  volume  = {133},
+  pages   = {97--178},
+  year    = {1908},
+  doi     = {10.1515/crll.1908.133.97},
+  url     = {https://doi.org/10.1515/crll.1908.133.97},
+  note    = {Perfection + eutaxy characterization of extreme forms and Voronoi's finite-graph algorithm; transfer\_status=deployed}
+}
+
+@article{Blichfeldt1935,
+  author  = {Blichfeldt, Hans Frederick},
+  title   = {The minimum values of positive quadratic forms in six, seven and eight variables},
+  journal = {Mathematische Zeitschrift},
+  volume  = {39},
+  number  = {1},
+  pages   = {1--15},
+  year    = {1935},
+  doi     = {10.1007/BF01201341},
+  url     = {https://doi.org/10.1007/BF01201341},
+  note    = {Exact Hermite constants $\gamma_6 = (64/3)^{1/6}$, $\gamma_7 = 64^{1/7}$, $\gamma_8 = 2$; transfer\_status=foundational}
+}
+
+@article{Barnes1957,
+  author  = {Barnes, Eric Stephen},
+  title   = {The complete enumeration of extreme senary forms},
+  journal = {Philosophical Transactions of the Royal Society of London. Series A, Mathematical and Physical Sciences},
+  volume  = {249},
+  number  = {969},
+  pages   = {461--506},
+  year    = {1957},
+  doi     = {10.1098/rsta.1957.0005},
+  url     = {https://doi.org/10.1098/rsta.1957.0005},
+  note    = {Complete 7-class $GL_6(\mathbb{Z})$ Voronoi classification proving $\gamma_6 = (64/3)^{1/6}$; transfer\_status=deployed}
+}
+
+@article{JaquetChiffelle1993,
+  author  = {Jaquet-Chiffelle, David-Olivier},
+  title   = {{\'E}num{\'e}ration compl{\`e}te des classes de formes parfaites en dimension 7},
+  journal = {Annales de l'Institut Fourier},
+  volume  = {43},
+  number  = {1},
+  pages   = {21--55},
+  year    = {1993},
+  doi     = {10.5802/aif.1320},
+  url     = {https://doi.org/10.5802/aif.1320},
+  note    = {Complete 33-class $GL_7(\mathbb{Z})$ perfect-form classification (30 extreme, $E_7$ optimal); transfer\_status=positive-lead}
+}
+
+@article{DutourSikiricEtAl2007,
+  author        = {Dutour Sikiri{\'c}, Mathieu and Sch{\"u}rmann, Achill and Vallentin, Frank},
+  title         = {Classification of eight-dimensional perfect forms},
+  journal       = {Electronic Research Announcements of the American Mathematical Society},
+  volume        = {13},
+  pages         = {21--32},
+  year          = {2007},
+  doi           = {10.1090/S1079-6762-07-00171-0},
+  eprint        = {math/0609388},
+  archiveprefix = {arXiv},
+  url           = {https://doi.org/10.1090/S1079-6762-07-00171-0},
+  note          = {Symmetry-exploiting adjacency decomposition of 10,916 $d=8$ perfect classes; transfer\_status=positive-lead}
+}
+
+@article{Banaszczyk1993,
+  author  = {Banaszczyk, Wojciech},
+  title   = {New bounds in some transference theorems in the geometry of numbers},
+  journal = {Mathematische Annalen},
+  volume  = {296},
+  pages   = {625--635},
+  year    = {1993},
+  doi     = {10.1007/BF01445125},
+  url     = {https://doi.org/10.1007/BF01445125},
+  note    = {Lemma 1.5 Gaussian tail bound and Theorem 2.1 linear transference $\lambda_i(L)\lambda_{n-i+1}(L^*) \le n$; transfer\_status=foundational}
+}
+
+@article{FinckePohst1985,
+  author  = {Fincke, Ulrich and Pohst, Michael E.},
+  title   = {Improved methods for calculating vectors of short length in a lattice, including a complexity analysis},
+  journal = {Mathematics of Computation},
+  volume  = {44},
+  number  = {170},
+  pages   = {463--471},
+  year    = {1985},
+  doi     = {10.1090/S0025-5718-1985-0777278-8},
+  url     = {https://doi.org/10.1090/S0025-5718-1985-0777278-8},
+  note    = {Cholesky ellipsoid enumeration and worst-case lattice-point count; transfer\_status=deployed}
+}
+
+@article{Kannan1987,
+  author  = {Kannan, Ravi},
+  title   = {Minkowski's Convex Body Theorem and Integer Programming},
+  journal = {Mathematics of Operations Research},
+  volume  = {12},
+  number  = {3},
+  pages   = {415--440},
+  year    = {1987},
+  doi     = {10.1287/moor.12.3.415},
+  url     = {https://doi.org/10.1287/moor.12.3.415},
+  note    = {Deterministic $n^{O(n)}$ HKZ-preprocessed SVP enumeration; transfer\_status=foundational}
+}
+
+@inproceedings{GamaNguyenRegev2010,
+  author    = {Gama, Nicolas and Nguyen, Phong Q. and Regev, Oded},
+  title     = {Lattice Enumeration Using Extreme Pruning},
+  booktitle = {Advances in Cryptology --- {EUROCRYPT} 2010},
+  series    = {Lecture Notes in Computer Science},
+  volume    = {6110},
+  pages     = {257--278},
+  publisher = {Springer},
+  year      = {2010},
+  doi       = {10.1007/978-3-642-13190-5_13},
+  url       = {https://doi.org/10.1007/978-3-642-13190-5_13},
+  note      = {Cylinder-intersection and extreme pruning for polynomial-space SVP enumeration; transfer\_status=positive-lead}
+}
+
+@article{Schnorr1987,
+  author  = {Schnorr, Claus-Peter},
+  title   = {A hierarchy of polynomial time lattice basis reduction algorithms},
+  journal = {Theoretical Computer Science},
+  volume  = {53},
+  number  = {2--3},
+  pages   = {201--224},
+  year    = {1987},
+  doi     = {10.1016/0304-3975(87)90064-8},
+  url     = {https://doi.org/10.1016/0304-3975(87)90064-8},
+  note    = {Block $2k$-reduction and semi-block $2k$-reduction hierarchy; transfer\_status=deployed}
+}
+
+@article{LagariasLenstraSchnorr1990,
+  author  = {Lagarias, Jeffrey C. and Lenstra, Jr., Hendrik W. and Schnorr, Claus-Peter},
+  title   = {{Korkin-Zolotarev} bases and successive minima of a lattice and its reciprocal lattice},
+  journal = {Combinatorica},
+  volume  = {10},
+  number  = {4},
+  pages   = {333--348},
+  year    = {1990},
+  doi     = {10.1007/BF02128669},
+  url     = {https://doi.org/10.1007/BF02128669},
+  note    = {Theorem 2.1 KZ basis bounds, orthogonality defect, and primal-dual transference; transfer\_status=foundational}
+}
+
+@inproceedings{NguyenStehle2005,
+  author    = {Nguyen, Phong Q. and Stehl{\'e}, Damien},
+  title     = {Floating-Point {LLL} Revisited},
+  booktitle = {Advances in Cryptology --- {EUROCRYPT} 2005},
+  series    = {Lecture Notes in Computer Science},
+  volume    = {3494},
+  pages     = {215--233},
+  publisher = {Springer},
+  year      = {2005},
+  doi       = {10.1007/11426639_13},
+  url       = {https://doi.org/10.1007/11426639_13},
+  note      = {Provable $L^2$ algorithm with linear-in-rank mantissa precision (Theorem 1) and $O(d^2 \log B)$ iterations; transfer\_status=positive-lead}
+}
+
+@inproceedings{ChenNguyen2011,
+  author    = {Chen, Yuanmi and Nguyen, Phong Q.},
+  title     = {{BKZ} 2.0: Better Lattice Security Estimates},
+  booktitle = {Advances in Cryptology --- {ASIACRYPT} 2011},
+  series    = {Lecture Notes in Computer Science},
+  volume    = {7073},
+  pages     = {1--20},
+  publisher = {Springer},
+  year      = {2011},
+  doi       = {10.1007/978-3-642-25385-0_1},
+  url       = {https://doi.org/10.1007/978-3-642-25385-0_1},
+  note      = {Early-abort BKZ tours, local preprocessing, and GSO profile simulator; transfer\_status=positive-lead}
+}
+
+@inproceedings{RyanHeninger2023,
+  author    = {Ryan, Keegan and Heninger, Nadia},
+  title     = {Fast Practical Lattice Reduction Through Iterated Compression},
+  booktitle = {Advances in Cryptology --- {CRYPTO} 2023, Part {III}},
+  series    = {Lecture Notes in Computer Science},
+  volume    = {14083},
+  pages     = {3--36},
+  publisher = {Springer},
+  year      = {2023},
+  doi       = {10.1007/978-3-031-38548-3_1},
+  url       = {https://doi.org/10.1007/978-3-031-38548-3_1},
+  note      = {IACR ePrint 2023/237; recursive iterated compression (flatter) with dynamic precision; transfer\_status=positive-lead}
+}
+
+@inproceedings{Harrison2007,
+  author    = {Harrison, John},
+  title     = {Verifying Nonlinear Real Formulas Via Sums of Squares},
+  booktitle = {Theorem Proving in Higher Order Logics ({TPHOLs} 2007)},
+  series    = {Lecture Notes in Computer Science},
+  volume    = {4732},
+  pages     = {102--118},
+  publisher = {Springer},
+  year      = {2007},
+  doi       = {10.1007/978-3-540-74591-4_9},
+  url       = {https://doi.org/10.1007/978-3-540-74591-4_9},
+  note      = {LCF-style untrusted SDP oracle + kernel-checked rational SOS certificates (REAL\_SOS); transfer\_status=foundational}
+}
+
+@misc{CohnDeLaatSalmon2022,
+  author        = {Cohn, Henry and de Laat, David and Salmon, Andrew},
+  title         = {Three-point bounds for sphere packing},
+  year          = {2022},
+  eprint        = {2206.15373},
+  archiveprefix = {arXiv},
+  doi           = {10.48550/arXiv.2206.15373},
+  url           = {https://arxiv.org/abs/2206.15373},
+  note          = {Theorem 1.1 and Table 6.2 three-point SDP bounds tightening two-point Cohn-Elkies LP in $d=4\ldots 7$ and $9\ldots 16$; transfer\_status=positive-lead}
+}
+
+@article{DostertDeLaatMoustrou2021,
+  author        = {Dostert, Maria and de Laat, David and Moustrou, Philippe},
+  title         = {Exact Semidefinite Programming Bounds for Packing Problems},
+  journal       = {SIAM Journal on Optimization},
+  volume        = {31},
+  number        = {2},
+  pages         = {1433--1458},
+  year          = {2021},
+  doi           = {10.1137/20M1351692},
+  eprint        = {2001.00256},
+  archiveprefix = {arXiv},
+  url           = {https://doi.org/10.1137/20M1351692},
+  note          = {Section 3 exact rational/quadratic-field rounding of approximate SDP Gram matrices; transfer\_status=positive-lead}
+}
