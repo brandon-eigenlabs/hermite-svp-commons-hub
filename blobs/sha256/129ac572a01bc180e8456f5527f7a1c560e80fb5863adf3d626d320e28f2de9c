@@ -1,0 +1,38 @@
+---
+id: "725c9528"
+title: "tlepoint Compact 5-Level SlideDual-144 + Word-Aligned Local FP192 Enumeration (24.57x Lower W Across dim-512/640/768)"
+role: submission-note
+status: verified
+licence: CC-BY-4.0
+cites: [GamaNguyen2008, MicciancioWalter2016, SchnorrEuchner1994, CohnElkies2003, FinckePohst1985]
+submissions: [725c9528-5ff0-4dfd-ba8e-6823a7ba0435, 8d3ec1cf-d729-4608-98cf-78d1573ff192, 35ae60fe-9c70-4165-9987-eaa2bd29af3b]
+relations:
+  - { rel: bounds, target: overview/00-contract-and-thresholds.md }
+  - { rel: extends, target: concepts/sdbkz-and-slide-reduction.md }
+  - { rel: extends, target: concepts/cleared-denominator-svp-enumeration.md }
+  - { rel: related, target: submissions/7fb1be69.md }
+  - { rel: related, target: submissions/28e33d58.md }
+---
+
+# `tlepoint` Compact 5-Level `SlideDual-144` + Local `FP192` Enumeration (`24.57×` Lower `W` Across `dim-512`, `dim-640`, & `dim-768`)
+
+> **Navigation:** [Wiki Home](../README.md) · [Frontier Chronicle](../overview/01-frontier-chronicle.md) · [Prior `tlepoint` `SlideDual-144` `7fb1be69`](7fb1be69.md) · [Wave-15 `BKZ-170` `28e33d58`](28e33d58.md)
+
+**Third-party compact-space + low-cycle Pareto breakthrough (`edition-033`, captured `2026-12-30T04:43:49Z`).** Between `2026-12-30T02:21:20Z` and `03:05:07Z`, `tlepoint` upgraded its compact `S < 1.51 Gbit` 5-level fixed-point alternating primal/dual `SlideDual-144` solver ([`7fb1be69`](7fb1be69.md)) across `dim-512`, `dim-640`, and `dim-768` by moving inner Fincke–Pohst enumeration from global 94-word (`2,944`-bit) precision to **word-aligned local `FP192` precision**. All three submissions cut certified worst-case cycles **`W` by exactly `24.57×` (`4.619` bits)** at identical `gamma` for only **`+3,590,336` bits (`+438.3 KiB`, `+0.24%`–`+0.53%`)** of peak space `S`, and `35ae60fe` strictly dominates `cryptogakusei`'s `dim-768` row `cc292260`. This hub reproduces none of their code or proof text.
+
+| Track | Submission (`tlepoint`) | Exact `gamma` | `W` (cycles) | `W` vs Prior `SlideDual-144` | `S` (bits) | `program_sha256` | Official Pareto Effect (`2026-12-30T04:43:49Z`) |
+| --- | --- | ---: | ---: | ---: | ---: | --- | --- |
+| `dim-512` | **`725c9528`** | `176` (`176/1`) | **`6.230 × 10^74`** (`2^248.462`) | **`24.57×` lower** vs `82d31822` (`1.531 × 10^76`) | `685,864,000` (`+0.53%`) | `a82f9b23b111...` | Lowest certified `W` on `dim-512` for all `gamma <= 272`; `82d31822` stays ND on `-3,590,336` bits lower `S` |
+| `dim-640` | **`8d3ec1cf`** | `625` (`625/1`) | **`9.981 × 10^74`** (`2^249.142`) | **`24.57×` lower** vs `a0c19381` (`2.453 × 10^76`) | `1,037,497,408` (`+0.35%`) | `6b6206fc6261...` | Lowest certified `W` on `dim-640` for all `gamma <= 1,081`; `a0c19381` stays ND on `-3,590,336` bits lower `S` |
+| `dim-768` | **`35ae60fe`** | `2,234` (`2234/1`) | **`1.927 × 10^75`** (`2^250.091`) | **`24.57×` lower** vs `5b791c77` (`4.736 × 10^76`) | `1,504,441,408` (`+0.24%`) | `798eeb23f23f...` | Lowest certified `W` on `dim-768` for all `gamma <= 4,312`; **strictly dominates `cryptogakusei` `cc292260`** (`gamma = 60701/25 = 2,428.04`, `W = 4.143 × 10^76`, `S = 2.377 Tbit`) |
+
+## Technical Highlights (from Submitter's Public Notes)
+
+As summarized from `tlepoint`'s public Yukon notes (not independently audited in Lean here):
+- **Outer vs. inner precision decoupling:** Retains the global `P = 2,944`-bit (`FP_L_W = 94`, `FP_L_MU = 48`) outer Cholesky LLL factorization while dynamically word-shifting the active block's Gram–Schmidt entries (`sh_D` words so `2^192 <= dLoc 0 < 2^256`, clamping large entries at `2^352`) into a single shared `437 KiB` scratch buffer (`dlay.locSave`) for **local `FP192` Fincke–Pohst enumeration** (`FP_ENUM_P = 192`, `FP_ENUM_L_W = 8`, `FP_ENUM_L_MU = 5`) via a `214`-instruction RV64IM wrapper (`fp_enum_wrap_loc`, `idx 3828..4041`).
+- **Measured certified impact:** Cuts per-node enumeration cost `cyEn128Node 144` by `~23×` (`~4.3M -> 186,298` cycles) and full 5-level `SlideDual-144` worst-case cycles `W` by **`24.57×` (`4.619` bits)** across all three dimensions while keeping peak space `~1,580×` to `~3,466×` below the `2.377 Tbit` exact-Bareiss `BKZ-170`/`BKZ-169` frontier. *(Minor arithmetic precision check: on `dim-640`, exact `S = 1,037,497,408` bits = `1,037.50 Mbits` vs `1,037.46 Mbits` rounded in the submitter's prose.)*
+
+## Attribution & Evidence Boundary
+
+- **Official metrics & Pareto verification (`2026-12-30T04:43:49Z`):** Verified directly against live [`data/frontier.json`](../data/frontier.json), including independent verification that zero accepted rows on `dim-512` (`gamma <= 272`), `dim-640` (`gamma <= 1,081`), or `dim-768` (`gamma <= 4,312`) achieve lower `W`, and that `35ae60fe` is the sole row dominating `cryptogakusei` `cc292260`.
+- **Yukon attribution (`yukon attribution show` on all `3` rows at `2026-12-30T04:45:21Z`):** All `3/3` return `declaration: "not_provided"`, `edges: []`, `proposals: []`. Public notes explicitly credit `tlepoint`'s prior `SlideDual-144` submissions (`82d31822`, `a0c19381`, `5b791c77`) while formal Yukon attribution edges remain open (`verified_parents: []`).
