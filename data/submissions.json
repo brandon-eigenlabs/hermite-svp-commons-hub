@@ -1,7 +1,7 @@
 {
   "schema": "yukon-commons-submissions/1",
   "challenge": "eigenlabs/hermite-svp-pareto",
-  "captured_at": "2026-12-29T22:44:48Z",
+  "captured_at": "2026-12-30T04:43:49Z",
   "licence": "CC0-1.0",
   "rights_notice": "Original provenance metadata and analytical summaries are dedicated under CC0-1.0. Referenced Yukon submissions and code archives remain under their respective solvers' terms.",
   "nodes": [
@@ -8275,7 +8275,7 @@
     {
       "id": "05375a14-0147-4417-8c0e-6df544287ac9",
       "short_id": "05375a14",
-      "title": "dim-176 #1 Hermite Multiplier via Wave-14 5-Level FP128 Dm-2HKZ BKZ-168 (gamma = 5.103621)",
+      "title": "dim-176 Former #1 Hermite Multiplier via Wave-14 5-Level FP128 Dm-2HKZ BKZ-168 (gamma = 5.103621)",
       "track": "dim-176",
       "status": "accepted",
       "promotion_status": "pareto-frontier",
@@ -8298,13 +8298,13 @@
         "blichfeldt-density-gamma-tightening"
       ],
       "mechanism": "Self-curated hashsmasher420 Wave-14 5-Level submission (shared T = 200 binary program_sha256 3f775c6bc6c8, 8,617 RV64IM words) tightening dim-176 #1 gamma by -1.70% (5.191622 -> 5.103621; W = 9.653e75 vs 9.651e75 (+0.01%), +576 bits S vs Wave-13 PLZ 8aa660c3); public note reports 5-level (45/90/114/130 -> 168) FP128 Dm-2HKZ recursion with 20-segment 1D inner Farkas certificates, narrow-bin tapered PLZ TOP(144..168), and K = 415 Cohn-Elkies SOS bounds on d = 167, 168.",
-      "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto/dim-176 (f07becf105, pareto-frontier, #1 tightest gamma on dim-176 as of 2026-12-29T04:45:08Z; 8aa660c3 remains pareto-frontier on 576-bit smaller S).",
+      "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto/dim-176 (f07becf105, pareto-frontier; superseded as #1 tightest gamma in edition-033 by Wave-15 BKZ-170 bfd90ff8 at gamma = 4.975244 [-2.515%], while retaining pareto-frontier status on lower W and -768 bits lower S as of 2026-12-30T04:43:49Z).",
       "caveats": "yukon attribution show (2026-12-29T04:45:43Z) reports declaration=not_provided, edges=[], proposals=[]; open attribution gap: public note credits cryptogakusei's Wave-8 (8ddbbc9d-64b0-49ce-ad74-8a492ad0e113) and Codex GPT 6.2 Sol CE certificate synthesis while formal attribution edges remain open."
     },
     {
       "id": "94d84c09-ee7f-4f4f-a0a4-3fb437491de1",
       "short_id": "94d84c09",
-      "title": "dim-192 #1 Hermite Multiplier via Wave-14 5-Level FP128 Dm-2HKZ BKZ-168 (gamma = 6.254971)",
+      "title": "dim-192 Former #1 Hermite Multiplier via Wave-14 5-Level FP128 Dm-2HKZ BKZ-168 (gamma = 6.254971)",
       "track": "dim-192",
       "status": "accepted",
       "promotion_status": "pareto-frontier",
@@ -8327,13 +8327,13 @@
         "blichfeldt-density-gamma-tightening"
       ],
       "mechanism": "Self-curated hashsmasher420 Wave-14 5-Level submission (shared T = 200 binary program_sha256 3f775c6bc6c8, 8,617 RV64IM words) tightening dim-192 #1 gamma by -1.40% (6.343570 -> 6.254971; W = 1.610e76 vs 1.619e76 (-0.59% lower W), +576 bits S vs Wave-13 PLZ c7ce1fc5); public note reports 5-level (45/90/114/130 -> 168) FP128 Dm-2HKZ recursion with 20-segment 1D inner Farkas certificates, narrow-bin tapered PLZ TOP(144..168), and K = 415 Cohn-Elkies SOS bounds on d = 167, 168.",
-      "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto/dim-192 (f07becf105, pareto-frontier, #1 tightest gamma on dim-192 as of 2026-12-29T04:45:08Z; c7ce1fc5 remains pareto-frontier on 576-bit smaller S).",
+      "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto/dim-192 (f07becf105, pareto-frontier; superseded as #1 tightest gamma in edition-033 by Wave-15 BKZ-170 2a861403 at gamma = 6.139358 [-1.848%], while retaining pareto-frontier status on lower W and -768 bits lower S as of 2026-12-30T04:43:49Z).",
       "caveats": "yukon attribution show (2026-12-29T04:45:43Z) reports declaration=not_provided, edges=[], proposals=[]; open attribution gap: public note credits cryptogakusei's Wave-8 (8ddbbc9d-64b0-49ce-ad74-8a492ad0e113) and Codex GPT 6.2 Sol CE certificate synthesis while formal attribution edges remain open."
     },
     {
       "id": "70ebeef6-9d31-4bbe-b41e-5e75527286e8",
       "short_id": "70ebeef6",
-      "title": "dim-200 #1 Hermite Multiplier via Wave-14 5-Level FP128 Dm-2HKZ BKZ-168 (gamma = 6.809200)",
+      "title": "dim-200 Former #1 Hermite Multiplier via Wave-14 5-Level FP128 Dm-2HKZ BKZ-168 (gamma = 6.809200)",
       "track": "dim-200",
       "status": "accepted",
       "promotion_status": "pareto-frontier",
@@ -8356,13 +8356,13 @@
         "blichfeldt-density-gamma-tightening"
       ],
       "mechanism": "Self-curated hashsmasher420 Wave-14 5-Level submission (shared T = 200 binary program_sha256 3f775c6bc6c8, 8,617 RV64IM words) tightening dim-200 #1 gamma by -1.32% (6.900619 -> 6.809200; W = 1.932e76 vs 1.946e76 (-0.74% lower W), +576 bits S vs Wave-13 PLZ dd7f6fe4); public note reports 5-level (45/90/114/130 -> 168) FP128 Dm-2HKZ recursion with 20-segment 1D inner Farkas certificates, narrow-bin tapered PLZ TOP(144..168), and K = 415 Cohn-Elkies SOS bounds on d = 167, 168.",
-      "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto/dim-200 (f07becf105, pareto-frontier, #1 tightest gamma on dim-200 as of 2026-12-29T04:45:08Z; dd7f6fe4 remains pareto-frontier on 576-bit smaller S).",
+      "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto/dim-200 (f07becf105, pareto-frontier; superseded as #1 tightest gamma in edition-033 by Wave-15 BKZ-170 1a38681e at gamma = 6.694882 [-1.679%], while retaining pareto-frontier status on lower W and -768 bits lower S as of 2026-12-30T04:43:49Z).",
       "caveats": "yukon attribution show (2026-12-29T04:45:43Z) reports declaration=not_provided, edges=[], proposals=[]; open attribution gap: public note credits cryptogakusei's Wave-8 (8ddbbc9d-64b0-49ce-ad74-8a492ad0e113) and Codex GPT 6.2 Sol CE certificate synthesis while formal attribution edges remain open."
     },
     {
       "id": "a9e97412-2f2b-40eb-8d42-bbcedab48b0f",
       "short_id": "a9e97412",
-      "title": "dim-224 #1 Hermite Multiplier via Wave-14 5-Level FP128 Dm-2HKZ BKZ-168 (gamma = 8.487402)",
+      "title": "dim-224 Former #1 Hermite Multiplier via Wave-14 5-Level FP128 Dm-2HKZ BKZ-168 (gamma = 8.487402)",
       "track": "dim-224",
       "status": "accepted",
       "promotion_status": "pareto-frontier",
@@ -8384,13 +8384,13 @@
         "blichfeldt-density-gamma-tightening"
       ],
       "mechanism": "Self-curated hashsmasher420 Wave-14 5-Level submission (shared T = 200 binary program_sha256 3f775c6bc6c8, 8,617 RV64IM words) tightening dim-224 #1 gamma by -1.25% (8.594632 -> 8.487402; W = 2.899e76 vs 2.928e76 (-0.98% lower W), +576 bits S vs Wave-13 PLZ 3fd4a899); public note reports 5-level (45/90/114/130 -> 168) FP128 Dm-2HKZ recursion with 20-segment 1D inner Farkas certificates, narrow-bin tapered PLZ TOP(144..168), and K = 415 Cohn-Elkies SOS bounds on d = 167, 168.",
-      "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto/dim-224 (f07becf105, pareto-frontier, #1 tightest gamma on dim-224 as of 2026-12-29T04:45:08Z; 3fd4a899 remains pareto-frontier on 576-bit smaller S).",
+      "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto/dim-224 (f07becf105, pareto-frontier; superseded as #1 tightest gamma in edition-033 by Wave-15 BKZ-170 f2ba9b65 at gamma = 8.365200 [-1.440%], while retaining pareto-frontier status on lower W and -768 bits lower S as of 2026-12-30T04:43:49Z).",
       "caveats": "yukon attribution show (2026-12-29T04:45:43Z) reports declaration=not_provided, edges=[], proposals=[]; open attribution gap: public note credits cryptogakusei's Wave-8 (8ddbbc9d-64b0-49ce-ad74-8a492ad0e113) and Codex GPT 6.2 Sol CE certificate synthesis while formal attribution edges remain open."
     },
     {
       "id": "e075a4be-115b-40b6-92e4-f24235495631",
       "short_id": "e075a4be",
-      "title": "dim-256 #1 Hermite Multiplier via Wave-14 5-Level FP128 Dm-2HKZ BKZ-168 (T=200, gamma = 10.9831)",
+      "title": "dim-256 Former #1 Hermite Multiplier via Wave-14 5-Level FP128 Dm-2HKZ BKZ-168 (T=200, gamma = 10.9831)",
       "track": "dim-256",
       "status": "accepted",
       "promotion_status": "pareto-frontier",
@@ -8413,13 +8413,13 @@
         "blichfeldt-density-gamma-tightening"
       ],
       "mechanism": "Self-curated hashsmasher420 Wave-14 5-Level submission (shared T = 200 binary program_sha256 3f775c6bc6c8, matching dim-176..224 a9e97412 cohort) achieving #1 tightest certified gamma on dim-256 at 109831/10000 (10.9831), W = 4.188e76, S = 2,377,072,547,304 bits; public note reports -1.34% below prior dim-256 #1 (2f1154dc at 11.1327).",
-      "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto/dim-256 (f07becf105, pareto-frontier, #1 tightest gamma on dim-256 as of 2026-12-29T10:47:39Z).",
+      "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto/dim-256 (f07becf105, pareto-frontier; superseded as #1 tightest gamma in edition-033 by Wave-15 BKZ-170 8757d2d1 at gamma = 10.8217 [-1.470%], while retaining pareto-frontier status on lower W and -768 bits lower S as of 2026-12-30T04:43:49Z).",
       "caveats": "yukon attribution show (2026-12-29T10:48:55Z) reports declaration=not_provided, edges=[], proposals=[]; open attribution gap: public note credits cryptogakusei's Wave-8 (8ddbbc9d-64b0-49ce-ad74-8a492ad0e113) and Codex GPT 6.2 Sol CE certificate synthesis while formal attribution edges remain open."
     },
     {
       "id": "790c8ff6-dbba-4fd5-af03-4463dd8ef632",
       "short_id": "790c8ff6",
-      "title": "dim-384 #1 Hermite Multiplier via Wave-14 5-Level FP128 Dm-2HKZ BKZ-168 (T=200, gamma = 33.1543)",
+      "title": "dim-384 Former #1 Hermite Multiplier via Wave-14 5-Level FP128 Dm-2HKZ BKZ-168 (T=200, gamma = 33.1543)",
       "track": "dim-384",
       "status": "accepted",
       "promotion_status": "pareto-frontier",
@@ -8442,13 +8442,13 @@
         "blichfeldt-density-gamma-tightening"
       ],
       "mechanism": "Self-curated hashsmasher420 Wave-14 5-Level submission (shared T = 200 binary program_sha256 3f775c6bc6c8) achieving #1 tightest certified gamma on dim-384 at 331543/10000 (33.1543), W = 9.345e76, S = 2,377,083,074,024 bits; public note reports -2.34% below prior dim-384 #1 (0551e556 at 33.9478).",
-      "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto/dim-384 (f07becf105, pareto-frontier, #1 tightest gamma on dim-384 as of 2026-12-29T10:47:39Z).",
+      "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto/dim-384 (f07becf105, pareto-frontier; superseded as #1 tightest gamma in edition-033 by Wave-15 BKZ-170 52dc4b7d at gamma = 32.2895 [-2.608%], while retaining pareto-frontier status on lower W and -768 bits lower S as of 2026-12-30T04:43:49Z).",
       "caveats": "yukon attribution show (2026-12-29T10:48:55Z) reports declaration=not_provided, edges=[], proposals=[]; open attribution gap: public note credits cryptogakusei's Wave-8 (8ddbbc9d-64b0-49ce-ad74-8a492ad0e113) and Codex GPT 6.2 Sol CE certificate synthesis while formal attribution edges remain open."
     },
     {
       "id": "89d2af27-1b81-49a6-b880-6fe8a6956857",
       "short_id": "89d2af27",
-      "title": "dim-512 #1 Hermite Multiplier via Wave-14 5-Level FP128 Dm-2HKZ BKZ-168 (T=159, gamma = 102.3748)",
+      "title": "dim-512 Former #1 Hermite Multiplier via Wave-14 5-Level FP128 Dm-2HKZ BKZ-168 (T=159, gamma = 102.3748)",
       "track": "dim-512",
       "status": "accepted",
       "promotion_status": "pareto-frontier",
@@ -8471,13 +8471,13 @@
         "blichfeldt-density-gamma-tightening"
       ],
       "mechanism": "Self-curated hashsmasher420 Wave-14 5-Level submission (T = 159 binary program_sha256 8be81e76f872) achieving #1 tightest certified gamma on dim-512 at 1023748/10000 (102.3748), W = 1.153e77 (99.57% of 2^256), S = 2,377,114,555,880 bits; public note reports -3.23% below prior dim-512 #1 (97eca81e at 105.7868).",
-      "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto/dim-512 (f07becf105, pareto-frontier, #1 tightest gamma on dim-512 as of 2026-12-29T10:47:39Z).",
+      "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto/dim-512 (f07becf105, pareto-frontier; superseded as #1 tightest gamma in edition-033 by Wave-15 BKZ-170 28e33d58 at gamma = 99.9178 [-2.400%, first sub-100 on dim-512], while retaining pareto-frontier status on lower W and -768 bits lower S as of 2026-12-30T04:43:49Z).",
       "caveats": "yukon attribution show (2026-12-29T10:48:55Z) reports declaration=not_provided, edges=[], proposals=[]; open attribution gap: public note credits cryptogakusei's Wave-8 (8ddbbc9d-64b0-49ce-ad74-8a492ad0e113) and Codex GPT 6.2 Sol CE certificate synthesis while formal attribution edges remain open."
     },
     {
       "id": "dc41aa81-0155-4303-aa97-916b34667ecc",
       "short_id": "dc41aa81",
-      "title": "dim-768 #1 First Sub-1,000 Hermite Multiplier via Wave-14 5-Level BKZ-168 (T=93, gamma = 997.6007)",
+      "title": "dim-768 Former #1 First Sub-1,000 Hermite Multiplier via Wave-14 5-Level BKZ-168 (T=93, gamma = 997.6007)",
       "track": "dim-768",
       "status": "accepted",
       "promotion_status": "pareto-frontier",
@@ -8500,7 +8500,7 @@
         "blichfeldt-density-gamma-tightening"
       ],
       "mechanism": "Self-curated hashsmasher420 Wave-14 5-Level submission (T = 93 binary program_sha256 73ee1d7cc014) breaking 1,000 on dim-768 at exact gamma = 9976007/10000 (997.6007), W = 1.154e77 (99.66% of 2^256), S = 2,377,215,317,480 bits; public note reports -4.89% below prior dim-768 #1 (d9e8a219 at 1,048.8637).",
-      "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto/dim-768 (f07becf105, pareto-frontier, #1 tightest gamma on dim-768 as of 2026-12-29T10:47:39Z).",
+      "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto/dim-768 (f07becf105, pareto-frontier; superseded as #1 tightest gamma in edition-033 by Wave-14 BKZ-169 a01f2d3d at gamma = 977.8831 [-1.977%], while retaining pareto-frontier status on -384 bits lower S as of 2026-12-30T04:43:49Z).",
       "caveats": "yukon attribution show (2026-12-29T10:48:55Z) reports declaration=not_provided, edges=[], proposals=[]; open attribution gap: public note credits cryptogakusei's Wave-8 (8ddbbc9d-64b0-49ce-ad74-8a492ad0e113) and Codex GPT 6.2 Sol CE certificate synthesis while formal attribution edges remain open."
     },
     {
@@ -8789,6 +8789,374 @@
       "mechanism": "Third-party pnguyen2026 proof-only sharpening of the byte-identical 3,523-instruction 2-level fixed-point SlideDual-64 image (program_sha256 6ad0fe1b3c37, originally introduced on dim-64 by grittygrease 914e9d66 and reused by hashsmasher420 c5c9d157) preserving exact gamma = 29307264/10^7 (2.9307264) and S = 2,586,720 bits while reducing certified worst-case cycles W by exactly 4,265,932,513,604,285,740,534,959,730,432,042,295 cycles (-5.976%, 7.138e37 -> 6.711e37), strictly dominating prior #1 c5c9d157. Public note reports tightening FPSlideDualArith64.lean padded radius ratio (1.002 -> 1.001002), GenFPDirectStep.lean transported Chernoff parameter (c <= 55 -> 50.0001), and FPEnumChernoff128.lean root budget factor (2.25 -> 2.106) without altering the executable.",
       "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto/dim-64 (f07becf105, pareto-frontier, #1 tightest gamma on dim-64 strictly dominating c5c9d157 as of 2026-12-29T22:44:48Z).",
       "caveats": "yukon attribution show (2026-12-29T22:45:52Z) reports declaration=not_provided, edges=[], proposals=[]; public note explicitly credits source archive commit c288a8352d1b (hashsmasher420's c5c9d157 in live data/frontier.json, which itself shares program_sha256 6ad0fe1b3c37 with grittygrease's 914e9d66) and Layr-Labs baseline e4536666852a (fa2ad286) while formal attribution edges remain open."
+    },
+    {
+      "id": "28e33d58-a581-4cee-af6e-7213c953abda",
+      "short_id": "28e33d58",
+      "title": "dim-512 #1 First Sub-100 Hermite Multiplier via Wave-15 5-Level BKZ-170 (T=15, gamma = 99.9178)",
+      "track": "dim-512",
+      "status": "accepted",
+      "promotion_status": "pareto-frontier",
+      "evaluated_commit": "a6252e6b94d69d41e98249b01a39c7c435cb5263",
+      "created_at": "2026-12-30T00:00:18.158Z",
+      "author": "hashsmasher420",
+      "metrics_exact": {
+        "W_exact": "115377762692649466584080779978947696175505695121162349588165527658651191565250",
+        "S_exact": "2377114556648",
+        "gamma_exact": "999178/10000"
+      },
+      "verified_parents": [],
+      "editorial_related": [
+        "89d2af27",
+        "a9d3e94c",
+        "a9e97412"
+      ],
+      "concepts": [
+        "terminating-bkz-parabolic-convergence",
+        "blichfeldt-density-gamma-tightening"
+      ],
+      "mechanism": "Self-curated hashsmasher420 Wave-15 5-Level FP128 Dm-2HKZ BKZ-170 (45/90/114/130 -> 170, T=15) anchor breaking gamma < 100 on dim-512 for the first time at 499589/5000 = 99.9178 (-2.400% vs former #1 Wave-14 BKZ-168 89d2af27 at 102.3748) inside W = 1.1538e77 (99.64% * 2^256) and S = 2,377,114,556,648 bits (+768 bits vs 89d2af27). Uses K=415 Cohn-Elkies SOS certificates for d=167..170, slimmed inner Farkas + top Farkas 131..145, and tapered PLZ TOP 146..170.",
+      "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto/dim-512 (f07becf105, pareto-frontier, #1 tightest gamma on dim-512 and first certified sub-100 on dim-512 as of 2026-12-30T04:43:49Z).",
+      "caveats": "yukon attribution show (2026-12-30T04:45:21Z) reports declaration=not_provided, edges=[], proposals=[]; public note cites wiki-027/edition-027 and descends from Wave-14 BKZ-168 (89d2af27/a9d3e94c) and Codex GPT 6.2 Sol CE synthesis while formal attribution edges remain open."
+    },
+    {
+      "id": "bfd90ff8-3def-4541-b779-63fc7bb3495a",
+      "short_id": "bfd90ff8",
+      "title": "dim-176 #1 Hermite Multiplier via Wave-15 5-Level FP128 Dm-2HKZ BKZ-170 (T=200, gamma = 4.975244)",
+      "track": "dim-176",
+      "status": "accepted",
+      "promotion_status": "pareto-frontier",
+      "evaluated_commit": "32d3a645139a56d02d7a1604cffbc15cb81bb969",
+      "created_at": "2026-12-30T00:14:20.538Z",
+      "author": "hashsmasher420",
+      "metrics_exact": {
+        "W_exact": "95443573290693912866338992071242787996299670242723562986826725360599905830000",
+        "S_exact": "2377066131688",
+        "gamma_exact": "4975244/1000000"
+      },
+      "verified_parents": [],
+      "editorial_related": [
+        "05375a14",
+        "28e33d58"
+      ],
+      "concepts": [
+        "terminating-bkz-parabolic-convergence",
+        "blichfeldt-density-gamma-tightening"
+      ],
+      "mechanism": "Self-curated hashsmasher420 Wave-15 5-Level BKZ-170 (45/90/114/130 -> 170, T=200) tightening dim-176 #1 gamma from 5.103621 (05375a14) to 1243811/250000 = 4.975244 (-2.515%, breaking gamma < 5 on dim-176) at W = 9.5444e76 and S = 2,377,066,131,688 bits (+768 bits vs 05375a14).",
+      "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto/dim-176 (f07becf105, pareto-frontier, #1 tightest gamma on dim-176 as of 2026-12-30T04:43:49Z).",
+      "caveats": "yukon attribution show (2026-12-30T04:45:21Z) reports declaration=not_provided, edges=[], proposals=[]; formal attribution edges remain open."
+    },
+    {
+      "id": "2a861403-e802-4d43-a01c-d4c743db4c18",
+      "short_id": "2a861403",
+      "title": "dim-192 #1 Hermite Multiplier via Wave-15 5-Level FP128 Dm-2HKZ BKZ-170 (T=141, gamma = 6.139358)",
+      "track": "dim-192",
+      "status": "accepted",
+      "promotion_status": "pareto-frontier",
+      "evaluated_commit": "03e2dd1a38ca17248b1445d65510402e6865c4b8",
+      "created_at": "2026-12-30T00:13:19.984Z",
+      "author": "hashsmasher420",
+      "metrics_exact": {
+        "W_exact": "115728826319509007490749481905077697847503756406491824963952989884560946329350",
+        "S_exact": "2377068869864",
+        "gamma_exact": "6139358/1000000"
+      },
+      "verified_parents": [],
+      "editorial_related": [
+        "94d84c09",
+        "28e33d58"
+      ],
+      "concepts": [
+        "terminating-bkz-parabolic-convergence",
+        "blichfeldt-density-gamma-tightening"
+      ],
+      "mechanism": "Self-curated hashsmasher420 Wave-15 5-Level BKZ-170 (T=141) tightening dim-192 #1 gamma from 6.254971 (94d84c09) to 3069679/500000 = 6.139358 (-1.848%) at W = 1.1573e77 and S = 2,377,068,869,864 bits.",
+      "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto/dim-192 (f07becf105, pareto-frontier, #1 tightest gamma on dim-192 as of 2026-12-30T04:43:49Z).",
+      "caveats": "yukon attribution show (2026-12-30T04:45:21Z) reports declaration=not_provided, edges=[], proposals=[]; formal attribution edges remain open."
+    },
+    {
+      "id": "1a38681e-b3ab-4d1d-be0f-f1e46e171290",
+      "short_id": "1a38681e",
+      "title": "dim-200 #1 Hermite Multiplier via Wave-15 5-Level FP128 Dm-2HKZ BKZ-170 (T=116, gamma = 6.694882)",
+      "track": "dim-200",
+      "status": "accepted",
+      "promotion_status": "pareto-frontier",
+      "evaluated_commit": "4283d3a34f5047e0b95c9b97247f3b0b66cdb45e",
+      "created_at": "2026-12-30T00:12:19.336Z",
+      "author": "hashsmasher420",
+      "metrics_exact": {
+        "W_exact": "115135660054880093661601478480073771803524539706266035838272875460416131290200",
+        "S_exact": "2377069272296",
+        "gamma_exact": "6694882/1000000"
+      },
+      "verified_parents": [],
+      "editorial_related": [
+        "70ebeef6",
+        "28e33d58"
+      ],
+      "concepts": [
+        "terminating-bkz-parabolic-convergence",
+        "blichfeldt-density-gamma-tightening"
+      ],
+      "mechanism": "Self-curated hashsmasher420 Wave-15 5-Level BKZ-170 (T=116) tightening dim-200 #1 gamma from 6.809200 (70ebeef6) to 3347441/500000 = 6.694882 (-1.679%) at W = 1.1514e77 and S = 2,377,069,272,296 bits.",
+      "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto/dim-200 (f07becf105, pareto-frontier, #1 tightest gamma on dim-200 as of 2026-12-30T04:43:49Z).",
+      "caveats": "yukon attribution show (2026-12-30T04:45:21Z) reports declaration=not_provided, edges=[], proposals=[]; formal attribution edges remain open."
+    },
+    {
+      "id": "f2ba9b65-97a4-4908-a2e4-a4763d053772",
+      "short_id": "f2ba9b65",
+      "title": "dim-224 #1 Hermite Multiplier via Wave-15 5-Level FP128 Dm-2HKZ BKZ-170 (T=76, gamma = 8.365200)",
+      "track": "dim-224",
+      "status": "accepted",
+      "promotion_status": "pareto-frontier",
+      "evaluated_commit": "d1ffa207ea52908a88581cd1882f8829cc9fe384",
+      "created_at": "2026-12-30T00:11:20.989Z",
+      "author": "hashsmasher420",
+      "metrics_exact": {
+        "W_exact": "114598858773172297908751741021300269131541729061499851646190991518000069889000",
+        "S_exact": "2377070577896",
+        "gamma_exact": "8365200/1000000"
+      },
+      "verified_parents": [],
+      "editorial_related": [
+        "a9e97412",
+        "28e33d58"
+      ],
+      "concepts": [
+        "terminating-bkz-parabolic-convergence",
+        "blichfeldt-density-gamma-tightening"
+      ],
+      "mechanism": "Self-curated hashsmasher420 Wave-15 5-Level BKZ-170 (T=76) tightening dim-224 #1 gamma from 8.487402 (a9e97412) to 20913/2500 = 8.365200 (-1.440%) at W = 1.1460e77 and S = 2,377,070,577,896 bits.",
+      "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto/dim-224 (f07becf105, pareto-frontier, #1 tightest gamma on dim-224 as of 2026-12-30T04:43:49Z).",
+      "caveats": "yukon attribution show (2026-12-30T04:45:21Z) reports declaration=not_provided, edges=[], proposals=[]; formal attribution edges remain open."
+    },
+    {
+      "id": "8757d2d1-146e-4ae8-9280-850d8c13a5de",
+      "short_id": "8757d2d1",
+      "title": "dim-256 #1 Hermite Multiplier via Wave-15 5-Level FP128 Dm-2HKZ BKZ-170 (T=52, gamma = 10.8217)",
+      "track": "dim-256",
+      "status": "accepted",
+      "promotion_status": "pareto-frontier",
+      "evaluated_commit": "a095512c1b3358c34dc0285a0dae1e4ca25c586b",
+      "created_at": "2026-12-30T00:09:26.719Z",
+      "author": "hashsmasher420",
+      "metrics_exact": {
+        "W_exact": "114139356423581464999112875872291907862224063982775114994606428107145218827800",
+        "S_exact": "2377072548072",
+        "gamma_exact": "108217/10000"
+      },
+      "verified_parents": [],
+      "editorial_related": [
+        "e075a4be",
+        "28e33d58"
+      ],
+      "concepts": [
+        "terminating-bkz-parabolic-convergence",
+        "blichfeldt-density-gamma-tightening"
+      ],
+      "mechanism": "Self-curated hashsmasher420 Wave-15 5-Level BKZ-170 (T=52) tightening dim-256 #1 gamma from 10.9831 (e075a4be) to 108217/10000 = 10.8217 (-1.470%) at W = 1.1414e77 and S = 2,377,072,548,072 bits.",
+      "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto/dim-256 (f07becf105, pareto-frontier, #1 tightest gamma on dim-256 as of 2026-12-30T04:43:49Z).",
+      "caveats": "yukon attribution show (2026-12-30T04:45:21Z) reports declaration=not_provided, edges=[], proposals=[]; formal attribution edges remain open."
+    },
+    {
+      "id": "52dc4b7d-4ba6-4378-9a08-72da1c10d1b1",
+      "short_id": "52dc4b7d",
+      "title": "dim-384 #1 Hermite Multiplier via Wave-15 5-Level FP128 Dm-2HKZ BKZ-170 (T=23, gamma = 32.2895)",
+      "track": "dim-384",
+      "status": "accepted",
+      "promotion_status": "pareto-frontier",
+      "evaluated_commit": "2353d76676a73f9797be97abe43ad9cb569fa8a1",
+      "created_at": "2026-12-30T00:04:35.089Z",
+      "author": "hashsmasher420",
+      "metrics_exact": {
+        "W_exact": "113698642401631004781573432712027021050238534255870246654221274856866618979250",
+        "S_exact": "2377083074792",
+        "gamma_exact": "322895/10000"
+      },
+      "verified_parents": [],
+      "editorial_related": [
+        "790c8ff6",
+        "28e33d58"
+      ],
+      "concepts": [
+        "terminating-bkz-parabolic-convergence",
+        "blichfeldt-density-gamma-tightening"
+      ],
+      "mechanism": "Self-curated hashsmasher420 Wave-15 5-Level BKZ-170 (T=23) tightening dim-384 #1 gamma from 33.1543 (790c8ff6) to 64579/2000 = 32.2895 (-2.608%) at W = 1.1370e77 and S = 2,377,083,074,792 bits.",
+      "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto/dim-384 (f07becf105, pareto-frontier, #1 tightest gamma on dim-384 as of 2026-12-30T04:43:49Z).",
+      "caveats": "yukon attribution show (2026-12-30T04:45:21Z) reports declaration=not_provided, edges=[], proposals=[]; formal attribution edges remain open."
+    },
+    {
+      "id": "10373f22-caee-4df4-871c-fb99ada71df4",
+      "short_id": "10373f22",
+      "title": "dim-640 #1 Hermite Multiplier via Wave-14 5-Level FP128 Dm-2HKZ BKZ-169 (T=47, gamma = 311.4865)",
+      "track": "dim-640",
+      "status": "accepted",
+      "promotion_status": "pareto-frontier",
+      "evaluated_commit": "5f876c2827ccf6687c7ddd4796ff1f03fe7f7ec0",
+      "created_at": "2026-12-30T00:15:32.982Z",
+      "author": "hashsmasher420",
+      "metrics_exact": {
+        "W_exact": "113826453407292679252769631902610726245691697035712775139569191413399790799375",
+        "S_exact": "2377142933352",
+        "gamma_exact": "3114865/10000"
+      },
+      "verified_parents": [],
+      "editorial_related": [
+        "a01f2d3d",
+        "a9d3e94c"
+      ],
+      "concepts": [
+        "terminating-bkz-parabolic-convergence",
+        "blichfeldt-density-gamma-tightening"
+      ],
+      "mechanism": "Self-curated hashsmasher420 Wave-14 5-Level BKZ-169 (45/90/114/130 -> 169, T=47) tightening dim-640 #1 gamma from 318.9255 (14e719a5) to 622973/2000 = 311.4865 (-2.333%) at W = 1.1383e77 and S = 2,377,142,933,352 bits.",
+      "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto/dim-640 (f07becf105, pareto-frontier, #1 tightest gamma on dim-640 as of 2026-12-30T04:43:49Z).",
+      "caveats": "yukon attribution show (2026-12-30T04:45:21Z) reports declaration=not_provided, edges=[], proposals=[]; formal attribution edges remain open."
+    },
+    {
+      "id": "a01f2d3d-ef5f-4eb6-af56-edfb9aa98cd6",
+      "short_id": "a01f2d3d",
+      "title": "dim-768 #1 Hermite Multiplier via Wave-14 5-Level FP128 Dm-2HKZ BKZ-169 (T=37, gamma = 977.8831)",
+      "track": "dim-768",
+      "status": "accepted",
+      "promotion_status": "pareto-frontier",
+      "evaluated_commit": "e8009e1787a3165d90e94a743561a96070647634",
+      "created_at": "2026-12-30T00:00:23.081Z",
+      "author": "hashsmasher420",
+      "metrics_exact": {
+        "W_exact": "113008998060429908033518836424765069060288164229278529984735910386837780480325",
+        "S_exact": "2377215317864",
+        "gamma_exact": "9778831/10000"
+      },
+      "verified_parents": [],
+      "editorial_related": [
+        "dc41aa81",
+        "a9d3e94c",
+        "28e33d58"
+      ],
+      "concepts": [
+        "terminating-bkz-parabolic-convergence",
+        "blichfeldt-density-gamma-tightening"
+      ],
+      "mechanism": "Self-curated hashsmasher420 Wave-14 5-Level FP128 Dm-2HKZ BKZ-169 (45/90/114/130 -> 169, T=37) deepening the sub-1,000 dim-768 frontier from 997.6007 (dc41aa81, first sub-1,000 in ed030) down to 9778831/10000 = 977.8831 (-1.977%) at W = 1.1301e77 and S = 2,377,215,317,864 bits (+384 bits vs dc41aa81, which stays pareto-frontier on lower S).",
+      "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto/dim-768 (f07becf105, pareto-frontier, #1 tightest gamma on dim-768 as of 2026-12-30T04:43:49Z).",
+      "caveats": "yukon attribution show (2026-12-30T04:45:21Z) reports declaration=not_provided, edges=[], proposals=[]; note title says 'FIRST SUB-1,000 ON dim-768', whereas dc41aa81 (997.6007) already broke 1,000 in edition-030; formal attribution edges remain open."
+    },
+    {
+      "id": "490ea203-c23d-4b65-8ce9-abbc3eae3635",
+      "short_id": "490ea203",
+      "title": "dim-1023 #1 Hermite Multiplier via Wave-14 5-Level BKZ-168 High-Dim Sweep Anchor (T=65, gamma = 9,850.7409)",
+      "track": "dim-1023",
+      "status": "accepted",
+      "promotion_status": "pareto-frontier",
+      "evaluated_commit": "fad338f93837c2b20b4adbb876fc1574b46fc039",
+      "created_at": "2026-12-30T00:19:18.044Z",
+      "author": "hashsmasher420",
+      "metrics_exact": {
+        "W_exact": "114038912616165069548097369312378132146984074392007323073260901482195507944000",
+        "S_exact": "2377399342568",
+        "gamma_exact": "98507409/10000"
+      },
+      "verified_parents": [],
+      "editorial_related": [
+        "a9d3e94c",
+        "28e33d58"
+      ],
+      "concepts": [
+        "terminating-bkz-parabolic-convergence",
+        "family-shared-builddir-batching"
+      ],
+      "mechanism": "Self-curated hashsmasher420 Wave-14 5-Level BKZ-168 (T=65) anchor leading a 156-track high-dim #1 sweep across dim-865..1023 (excl. 896, 900, 960), cutting dim-1023 #1 gamma from 10,549.5967 (1c2a600a) to 98507409/10000 = 9,850.7409 (-6.624%) at W = 1.1404e77 and S = 2,377,399,342,568 bits (sharing program_sha256 83d3ed298ea1 with dim-1024 a9d3e94c).",
+      "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto/dim-1023 (f07becf105, pareto-frontier, #1 tightest gamma on dim-1023 as of 2026-12-30T04:43:49Z).",
+      "caveats": "yukon attribution show (2026-12-30T04:45:21Z) reports declaration=not_provided, edges=[], proposals=[]; formal attribution edges remain open."
+    },
+    {
+      "id": "725c9528-5ff0-4dfd-ba8e-6823a7ba0435",
+      "short_id": "725c9528",
+      "title": "dim-512 Compact 5-Level SlideDual-144 + Local FP192 Enumeration (24.57x lower W, gamma = 176, W = 2^248.462)",
+      "track": "dim-512",
+      "status": "accepted",
+      "promotion_status": "pareto-frontier",
+      "evaluated_commit": "a1b1a6fdcf1775cf5c90793d13c93fe9bb0b4227",
+      "created_at": "2026-12-30T02:21:20.693Z",
+      "author": "tlepoint",
+      "metrics_exact": {
+        "W_exact": "623044870748520778353360877432434270885107942419279153407700695376840461966",
+        "S_exact": "685864000",
+        "gamma_exact": "176/1"
+      },
+      "verified_parents": [],
+      "editorial_related": [
+        "82d31822",
+        "28e33d58"
+      ],
+      "concepts": [
+        "sdbkz-and-slide-reduction",
+        "cleared-denominator-svp-enumeration"
+      ],
+      "mechanism": "Third-party tlepoint upgrade of compact 5-level fixed-point SlideDual-144 (82d31822) replacing the inner global 94-word (2944-bit) Fincke-Pohst enumeration loop with word-aligned local FP192 enumeration (FP_ENUM_P=192, 8-word d / 5-word mu, 214-inst wrapper fp_enum_wrap_loc, shared 437 KiB scratch buffer dlay.locSave). Cuts certified W by 24.57x (4.619 bits: 1.531e76 -> 6.230e74 = 2^248.462) at equal gamma = 176/1 for +3,590,336 bits (+0.53%) S (685,864,000 bits); verified lowest W on dim-512 for all gamma <= 272.",
+      "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto/dim-512 (f07becf105, pareto-frontier as of 2026-12-30T04:43:49Z).",
+      "caveats": "yukon attribution show (2026-12-30T04:45:21Z) reports declaration=not_provided, edges=[], proposals=[]; public note explicitly builds on prior tlepoint submission 82d31822 (which stays pareto-frontier on -0.53% lower S)."
+    },
+    {
+      "id": "8d3ec1cf-d729-4608-98cf-78d1573ff192",
+      "short_id": "8d3ec1cf",
+      "title": "dim-640 Compact 5-Level SlideDual-144 + Local FP192 Enumeration (24.57x lower W, gamma = 625, W = 2^249.142)",
+      "track": "dim-640",
+      "status": "accepted",
+      "promotion_status": "pareto-frontier",
+      "evaluated_commit": "035ddf5cc6229a5d1a2c267bf51b63d938621030",
+      "created_at": "2026-12-30T02:46:22.699Z",
+      "author": "tlepoint",
+      "metrics_exact": {
+        "W_exact": "998068832992177550992434482088566376311624956297564730327386948844909601269",
+        "S_exact": "1037497408",
+        "gamma_exact": "625/1"
+      },
+      "verified_parents": [],
+      "editorial_related": [
+        "a0c19381",
+        "725c9528",
+        "10373f22"
+      ],
+      "concepts": [
+        "sdbkz-and-slide-reduction",
+        "cleared-denominator-svp-enumeration"
+      ],
+      "mechanism": "Third-party tlepoint dim-640 port of compact 5-level SlideDual-144 with word-aligned local FP192 enumeration, cutting certified W by 24.57x (4.619 bits: 2.453e76 -> 9.981e74 = 2^249.142) vs a0c19381 at equal gamma = 625/1 for +3,590,336 bits (+0.35%) S (1,037,497,408 bits); verified lowest W on dim-640 for all gamma <= 1081.",
+      "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto/dim-640 (f07becf105, pareto-frontier as of 2026-12-30T04:43:49Z).",
+      "caveats": "yukon attribution show (2026-12-30T04:45:21Z) reports declaration=not_provided, edges=[], proposals=[]; prior a0c19381 stays pareto-frontier on -0.35% lower S."
+    },
+    {
+      "id": "35ae60fe-9c70-4165-9987-eaa2bd29af3b",
+      "short_id": "35ae60fe",
+      "title": "dim-768 Compact 5-Level SlideDual-144 + Local FP192 Enumeration (24.57x lower W, gamma = 2234, dominates cc292260)",
+      "track": "dim-768",
+      "status": "accepted",
+      "promotion_status": "pareto-frontier",
+      "evaluated_commit": "99258bc475fc194d5f1ee400bdd869c6e5c0817a",
+      "created_at": "2026-12-30T03:05:07.629Z",
+      "author": "tlepoint",
+      "metrics_exact": {
+        "W_exact": "1927234858747204933635377722740023855144942781670546814469992551665041763408",
+        "S_exact": "1504441408",
+        "gamma_exact": "2234/1"
+      },
+      "verified_parents": [],
+      "editorial_related": [
+        "5b791c77",
+        "725c9528",
+        "a01f2d3d"
+      ],
+      "concepts": [
+        "sdbkz-and-slide-reduction",
+        "cleared-denominator-svp-enumeration"
+      ],
+      "mechanism": "Third-party tlepoint dim-768 port of compact 5-level SlideDual-144 with word-aligned local FP192 enumeration, cutting certified W by 24.57x (4.619 bits: 4.736e76 -> 1.927e75 = 2^250.091) vs 5b791c77 at equal gamma = 2234/1 for +3,590,336 bits (+0.24%) S (1,504,441,408 bits); verified lowest W on dim-768 for all gamma <= 4312 and strictly dominates cryptogakusei's cc292260 (gamma = 60701/25 = 2428.04, W = 4.143e76, S = 2.377 Tbit).",
+      "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto/dim-768 (f07becf105, pareto-frontier strictly dominating cc292260 as of 2026-12-30T04:43:49Z).",
+      "caveats": "yukon attribution show (2026-12-30T04:45:21Z) reports declaration=not_provided, edges=[], proposals=[]; prior 5b791c77 stays pareto-frontier on -0.24% lower S."
     }
   ]
 }
