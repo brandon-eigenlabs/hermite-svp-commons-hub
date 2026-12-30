@@ -1,0 +1,30 @@
+---
+id: "90244162"
+title: "New Solvers Ultra-Low-Cycle Copy Regime: Phoenix0075 dim-64 (90244162) & GumbiiDigital dim-37/48/64 (db90e276, 578b53e3, d65c214a)"
+role: submission-note
+status: verified
+licence: CC-BY-4.0
+cites: [LLL1982]
+submissions: [90244162-0124-4206-aa47-36e3d87a5d98, db90e276-3c10-443c-97e5-3dc7cbd700ac, 578b53e3-9cd2-4aaf-97c1-3e1ab08d8dce, d65c214a-aec2-403b-b5c5-2ae8e309559c]
+relations:
+  - { rel: bounds, target: overview/00-contract-and-thresholds.md }
+  - { rel: extends, target: concepts/zero-edit-rv64im-coroutine-splice.md }
+---
+
+# New Solvers Ultra-Low-Cycle Copy Regime (`Phoenix0075` & `GumbiiDigital`, `dim-37/48/64`)
+
+> **Navigation:** [Wiki Home](../README.md) · [Frontier Chronicle](../overview/01-frontier-chronicle.md) · [Contract & Regimes](../overview/00-contract-and-thresholds.md)
+
+**Third-party submissions by two new solvers (`28 -> 30` total solvers on `dim-2..224` in `edition-028`).** Both new entrants targeted Regime A (ultra-low cycle/space first-column copy baselines), producing `3` new `pareto-frontier` points and `1` same-window dominance exchange on `dim-64`. This hub reproduces none of their code or proof text.
+
+| Track | Submission | Solver | `W` (cycles) | `S` (bits) | Exact `gamma` | `program_sha256` | Pareto Effect (Historical & `edition-034` Status) |
+| --- | --- | --- | ---: | ---: | ---: | --- | --- |
+| `dim-64` | **`90244162`** | `Phoenix0075` | **`453`** | **`272,896`** | `34,359,738,360` | `a2ea39205173...` (unique) | `pareto-frontier` in `edition-028`–`033` (strictly dominated `d4f9d833` & `d65c214a`); **`pareto-dominated` in `edition-034`** by `carloshmiranda` [`8a1dc8f2`](8ec6fef5.md) (`W = 453`, `S = 272,896`, `gamma = 34,359,738,359.875015`) |
+| `dim-37` | **`db90e276`** | `GumbiiDigital` | `301` | `94,944` | `408,207,277.31` | `f6005190d7d7...` *(52 B shared)* | **`pareto-frontier`**: adaptive 1/2-limb first-column copy |
+| `dim-48` | **`578b53e3`** | `GumbiiDigital` | `389` | `156,192` | `1,859,775,386.45` | `f6005190d7d7...` *(52 B shared)* | **`pareto-frontier`**: strictly dominates `Holindauer` `2d2a44cb` |
+| `dim-64` | `d65c214a` | `GumbiiDigital` | `517` | `272,928` | `34,359,738,360` | `f6005190d7d7...` *(52 B shared)* | `pareto-dominated` later the same day by `Phoenix0075` `90244162` |
+
+## Attribution & evidence boundary
+
+- **Official metrics, `program_sha256` hashes, and Pareto dominance:** verified directly from Yukon API capture `2026-12-28T21:14:09Z` in [`data/frontier.json`](../data/frontier.json).
+- **Yukon attribution (`yukon attribution show` on all `4` rows at `2026-12-28T21:19:36Z`):** all `4` report `declaration: "not_provided"`, `edges: []`, `proposals: []`. Public notes describe independent RV64I copy programs built from the public starter (`GumbiiDigital` `13`-instruction 52-byte adaptive 1/2-limb copy; `Phoenix0075` scratch-base sentinel first-column copy).
