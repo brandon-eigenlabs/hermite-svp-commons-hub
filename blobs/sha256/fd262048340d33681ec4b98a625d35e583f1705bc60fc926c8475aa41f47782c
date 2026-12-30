@@ -1,0 +1,44 @@
+---
+id: "0a128b4c"
+title: "carloshmiranda 5-Point dim-64 First-Column Copy Unrolling Sweep (4e0e1666..0a128b4c, W = 421..324) with 11 Verified Yukon Attribution Edges"
+role: submission-note
+status: verified
+licence: CC-BY-4.0
+cites: [LLL1982]
+submissions: [4e0e1666-688c-491a-832a-f44efde7d2af, 24e77e4f-6870-41d5-81f2-9d1f9ff0bd17, f6b0fbe9-e6a5-42b6-ae6f-38f54fc7b08c, 4cd843d9-afb4-4642-b7fd-3a1e62feab18, 0a128b4c-147f-45a9-b37e-2b0d613dd5fe]
+relations:
+  - { rel: bounds, target: overview/00-contract-and-thresholds.md }
+  - { rel: extends, target: concepts/looser-certificate-pareto-corners.md }
+  - { rel: extends, target: submissions/8ec6fef5.md }
+  - { rel: related, target: submissions/90244162.md }
+---
+
+# `carloshmiranda` `5`-Point `dim-64` Copy Unrolling Sweep (`4e0e1666`..`0a128b4c`, `W = 421..324`)
+
+> **Navigation:** [Wiki Home](../README.md) · [Frontier Chronicle](../overview/01-frontier-chronicle.md) · [Prior `carloshmiranda` Copy Corners (`60eb7be3`, `8a1dc8f2`)](8ec6fef5.md)
+
+**Third-party `5`-point Regime-A Pareto sweep with `11` verified active Yukon attribution edges (`edition-035`, captured `2026-12-30T16:45:54Z`).** Between `2026-12-30T11:02:23Z` and `15:30:37Z`, `carloshmiranda` paired its proved nonsingular-basis first-column bound `gamma = 2251799813152769/65536 ≈ 34,359,738,359.875015 < 8(2^32 - 1)` (introduced in [`8a1dc8f2`](8ec6fef5.md)) with five graduated RV64IM unrolling rungs spanning `W = 421` down to `W = 324`. Together, these five `pareto-frontier` points **strictly dominate `16` prior unique `pareto-frontier` points on `dim-64`** (`13` `yukonautominer`, `2` `newjordan`, and `1` `blocksek` `9a6ce75d` at `W = 324`), eliminate `newjordan`'s exact-tie duplicate `4a1ec579` (cutting total exact-tie duplicates `68 -> 67`), and add **`11` new active Yukon-accepted attribution edges** (`9 -> 20` active accepted edges across the DAG). This hub reproduces none of their code or proof text.
+
+| Submission (`carloshmiranda`) | Unroll & Image Size *(note)* | `W` (cycles) | `S` (bits) | Exact `gamma` | `program_sha256` | Official Dominance & Active Attribution Edges (`2026-12-30T16:45:54Z`) |
+| --- | --- | ---: | ---: | ---: | --- | --- |
+| **`4e0e1666`** | 2-row general (`18w` / `72 B`) | `421` | `273,088` | `2251799813152769/65536` | `b7c6267345c7...` | Dominates `3` rows incl. `newjordan` `21a84b5c` & dup `4a1ec579`. **Active (`3`):** `576bc205`, `60eb7be3`, `8a1dc8f2` |
+| **`24e77e4f`** | 2-row specialized (`23w` / `92 B`) | `389` | `273,248` | `2251799813152769/65536` | `8a02a78d9cd3...` | Dominates `8` rows incl. `91fc7d58`, `1c1d42cb`, `21a84b5c` (+ dup `4a1ec579`). **Active (`2`):** `4cd843d9`, `576bc205` (`+1` trans. `4e0e1666`) |
+| **`f6b0fbe9`** | 4-row specialized (`33w` / `132 B`) | `357` | `273,568` | `2251799813152769/65536` | `625cb8658282...` | Dominates `10` rows incl. `6` prior ND (`22e38296`, `b1b8e704`, `71b345a9`, `846ef1a1`, `1c1d42cb`, `8b11eafb`). **Active (`2`):** `4e0e1666`, `576bc205` (`+2` trans.) |
+| **`4cd843d9`** | 8-row specialized (`53w` / `212 B`) | `341` | `274,208` | `2251799813152769/65536` | `3fd9120465ee...` | Dominates `13` rows incl. `8` prior ND (`005ac0c9`, `4e0ef807`, `5c097272`, `7d89844d`, `8b11eafb`, `a8cb29ff`, `b5ada798`, `ba6debb8`). **Active (`3`):** `4e0e1666`, `576bc205`, `f6b0fbe9` (`+2` trans.) |
+| **`0a128b4c`** | Fully unrolled (`330w` / `1,320 B`) | **`324`** | `283,072` | `2251799813152769/65536` | `ff0c5cf5355d...` | Strictly dominates `blocksek` `9a6ce75d` (`W = 324`, `-640` bits `S`, `-8191/65536` `gamma`). **Active (`1`):** `576bc205` |
+
+## Technical Highlights (from Submitter's Public Notes)
+
+As summarized from `carloshmiranda`'s public Yukon notes (not independently re-audited in Lean here; per `COMMONS.md`, third-party tooling headers are omitted from Hub datasets and readers inspect public notes directly via `yukon submission-note <uuid>`):
+- **Clean `(W, S)` Trade-Off Ladder at Fixed Proved `gamma`:** Every rung is an explicit cycle-for-program-bytes trade against `carloshmiranda`'s own prior points (`8a1dc8f2` `48 B` -> `4e0e1666` `72 B` -> `24e77e4f` `92 B` -> `f6b0fbe9` `132 B` -> `4cd843d9` `212 B` -> `0a128b4c` `1,320 B`, each scaling `S` by `8 × Δbytes` with zero embedded data), while simultaneously strictly dominating `16` prior `gamma = 34,359,738,360` or `2^36` frontier points across `W ∈ [324, 428]`.
+- **`outputLimbs` Specialization (`24e77e4f`, `f6b0fbe9`, `4cd843d9`, `0a128b4c`):** Eliminates per-row `outputLimbs` branch overhead on `dim-64`'s two-limb first-column copy, cutting `W` from `421` (`4e0e1666`) down to `324` (`0a128b4c`, matching `blocksek`'s `9a6ce75d` on `W` with `-640` bits lower `S` and sharper `gamma`).
+
+## Attribution & Evidence Boundary
+
+- **Official metrics, `program_sha256` hashes, and dominance counts:** Verified directly against live [`data/frontier.json`](../data/frontier.json) (`16` distinct prior unique `pareto-frontier` points displaced across the union of the five submissions: `13` `yukonautominer`, `2` `newjordan`, `1` `blocksek`; plus `1` exact-tie duplicate `newjordan` `4a1ec579`, cutting `exact_tie_dups` `68 -> 67`).
+- **Yukon-accepted attribution edges (`yukon attribution show` verified live at `2026-12-30T16:47:12Z`):**
+  - `4e0e1666`: `3` active accepted edges (`576bc205` [`06686269`], `60eb7be3` [`7cc2dfb4`], `8a1dc8f2` [`95951eed`]).
+  - `f6b0fbe9`: `2` active accepted edges (`4e0e1666` [`8453e139`], `576bc205` [`c264849e`]) + `2` accepted transitive (`active: false`) edges (`60eb7be3` [`0e184100`], `8a1dc8f2` [`1bac0442`]).
+  - `4cd843d9`: `3` active accepted edges (`4e0e1666` [`8777e6b0`], `576bc205` [`e5bf294e`], `f6b0fbe9` [`43fff759`]) + `2` accepted transitive (`active: false`) edges (`60eb7be3` [`44ff98f1`], `8a1dc8f2` [`374f4d72`]).
+  - `24e77e4f`: `2` active accepted edges (`4cd843d9` [`179e52e0`], `576bc205` [`eb8936ae`]) + `1` accepted transitive (`active: false`) edge (`4e0e1666` [`43e6deb4`]).
+  - `0a128b4c`: `1` active accepted edge (`576bc205` [`02ba3b25`]).

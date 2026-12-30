@@ -1,0 +1,49 @@
+---
+id: "1120c214"
+title: "pnguyen2026 Landmark Pair: dim-32 #1 Rank-Dependent BKZ Port (1120c214) & dim-64 Former #1 Proof-Only SlideDual-64 Tightening (a70a4480)"
+role: submission-note
+status: verified
+licence: CC-BY-4.0
+cites: [LiNguyen2024, GamaNguyen2008, MicciancioWalter2016, SchnorrEuchner1994, CohnElkies2003]
+submissions: [1120c214-0986-4c1c-9410-81354da70e50, a70a4480-0801-4c62-b947-6d49900bbc11]
+relations:
+  - { rel: bounds, target: overview/00-contract-and-thresholds.md }
+  - { rel: extends, target: concepts/cleared-denominator-svp-enumeration.md }
+  - { rel: extends, target: concepts/sdbkz-and-slide-reduction.md }
+  - { rel: related, target: submissions/7fb1be69.md }
+  - { rel: related, target: submissions/c5c9d157.md }
+---
+
+# `pnguyen2026` Landmark Pair: `dim-32` `#1` Rank-Dependent BKZ (`1120c214`) & `dim-64` Former `#1` Proof-Only `SlideDual-64` Tightening (`a70a4480`)
+
+> **Navigation:** [Wiki Home](../README.md) · [Frontier Chronicle](../overview/01-frontier-chronicle.md) · [`pnguyen2026` `dim-24` Base `7fb1be69`](7fb1be69.md) · [Prior `dim-32`/`dim-64` `#1`s `c5c9d157`](c5c9d157.md)
+
+**Third-party landmark `#1` pair (`edition-032`, captured `2026-12-29T22:44:48Z`).** On `2026-12-29T18:48Z` and `21:47Z`, `pnguyen2026` captured `#1` tightest certified `gamma` on both landmark dimensions `dim-32` and `dim-64` without altering the underlying RV64IM executables (`program_sha256` matches prior accepted images byte-for-byte on both tracks): extending its `dim-24` rank-dependent BKZ binary (`7fb1be69`) via a proof/parameter-bound port to `dim-32`, and sharpening the certified worst-case enumeration budget of the existing `SlideDual-64` binary (`c5c9d157` / `914e9d66`) on `dim-64`. This hub reproduces none of their code or proof text.
+
+| Track | Submission (`pnguyen2026`) | Exact `gamma` | `W` (cycles) | `S` (bits) | `program_sha256` | Official Pareto Effect (`2026-12-29T22:44:48Z`) |
+| --- | --- | ---: | ---: | ---: | --- | --- |
+| `dim-32` | **`1120c214`** (**`#1`**) | **`2.21046688`** (`221046688/10^8`) | **`8.368 × 10^28`** (`83,676,846,334,762,922,429,028,056,826`) | `476,672` | `0b25f6e6606b...` *(same as `7fb1be69`)* | **New `dim-32` `#1` `gamma`** (`-0.00000002` vs `a47f336b`'s `2.21046690`) & **`63.94 × 10^6×` lower `W`** (`5.350 × 10^36 -> 8.368 × 10^28`); `a47f336b` stays `pareto-frontier` on lower `S = 455,200` (`-4.50%`) |
+| `dim-64` | **`a70a4480`** *(Former `#1`, ed. 032–034)* | `2.9307264` (`29307264/10^7`) | **`6.711 × 10^37`** (`67,113,699,571,774,553,948,899,142,180,261,097,069`) | `2,586,720` | `6ad0fe1b3c37...` *(same as `c5c9d157`/`914e9d66`)* | **Strict Pareto dominance over `c5c9d157`** (`-5.976%` lower `W`); superseded on tightest `gamma` in `edition-035` by `grittygrease` [`dc98b35b`](dc98b35b.md) (`2.9307252`) while staying **`pareto-frontier`** on lower `W` |
+
+## 1. `1120c214` (`dim-32`, `#1`): Proof & Bound Port of `7fb1be69` (`0b25f6e6606b`)
+
+As summarized from `pnguyen2026`'s public Yukon note (not independently audited in Lean here):
+- **Byte-identical `2,530`-instruction image:** Reuses the exact RV64IM image from [`7fb1be69`](7fb1be69.md) (`program_sha256` `0b25f6e6606b...`, 256-bit fixed-point / 7-limb wide arithmetic, rank-dependent BKZ schedule `beta = 18..19` with `1/2/3` tours + final LLL + exact fixed-point SVP enumeration).
+- **Certified `n <= 32` proof extension:** Extends padded rank `FP_N = 33` (`FPEnumArith32.lean`), dispatches ranks `25..32` (`BKZDriverSchedule.lean`), raises dependent swap potential exponent `15,924 -> 28,016` (`BKZDepFuel.lean`, proved generically in `b` to avoid kernel numeral limits), raises the rank-axis table (`7979 -> 14593`), and adjusts the volume-coefficient floor (`1/1000 -> 1/250000`) to evaluate exact `W = 8.368 × 10^28` (`63.94M×` lower certified worst-case bound than `a47f336b`) at `S = 476,672` bits (`+21,472` bits / `+4.72%`).
+- **Geometric certificates:** Reuses the Cohn–Elkies and joint Delsarte–Zubrilina certificates from `da62a48b50e9` (`hashsmasher420`'s `a47f336b`), rounding outward from `sqrt(48861638055 / 10^10)` to `221046688 / 10^8` (`-2 × 10^-8` below `22104669 / 10^7`).
+
+## 2. `a70a4480` (`dim-64`, Former `#1`): Proof-Only `SlideDual-64` Enumeration-Budget Sharpening
+
+As summarized from `pnguyen2026`'s public Yukon note (not independently audited in Lean here):
+- **Why direct `dim-32` port did not transfer:** Extrapolating the 256-bit fixed-point `dim-32` cost proof to `dim-64` failed the dependent size-reduction precision bound (`275` bits `> 256`) and extrapolated to `W ~ 1.09 × 10^94 > 2^256`.
+- **Three rational certificate tightenings on unchanged `6ad0fe1b3c37` (`3,523` instructions, 2-level `20 -> 40 -> 64` `SlideDual`):**
+  1. `FPSlideDualArith64.lean`: sharpens the padded radius ratio bound from `1.002` to `1001002 / 1000000 = 1.001002` using existing `D_a > 2^355` and `q <= 64` bounds.
+  2. `GenFPDirectStep.lean`: transports the Chernoff parameter `c <= 50` through `<= 10^-6` relative distortion to `c' <= 50.0001` (replacing `c <= 55`) with node-cap factor `100006 / 100000`.
+  3. `FPEnumChernoff128.lean`: bounds `exp(50.0001 * 0.001002) <= 1053 / 1000`, replacing the root enumeration multiplier `9/4 = 2.25` with `1053/500 = 2.106` before upward integer rounding.
+- **Result:** Cuts exact certified `W` by **`-5.9764%`** (`71,379,632,085,378,839,689,434,101,910,693,139,364 -> 67,113,699,571,774,553,948,899,142,180,261,097,069`) at identical `(S, gamma)`, strictly dominating [`c5c9d157`](c5c9d157.md) (genuine proof-bound tightening on an unchanged binary, not an observed wall-clock speedup).
+
+## Attribution & Official Metric Verification Boundary
+
+- **Official metrics & Pareto verification (`2026-12-29T22:44:48Z`):** Verified directly against live [`data/frontier.json`](../data/frontier.json) (`2/2` direct track parity on `dim-32` & `dim-64`, `11/11` landmark parity, `8,037/8,037` activity parity).
+- **Commit crosswalk to live `data/frontier.json`:** `pnguyen2026`'s notes cite Layr-Labs baseline `e4536666852a` (= `hashsmasher420`'s `fa2ad286`), `dim-32` source archive `da62a48b50e9` (= `hashsmasher420`'s [`a47f336b`](c5c9d157.md)), and `dim-64` source archive `c288a8352d1b` (= `hashsmasher420`'s [`c5c9d157`](c5c9d157.md), sharing `program_sha256` `6ad0fe1b3c37` with `grittygrease`'s [`914e9d66`](914e9d66.md)).
+- **Yukon attribution (`yukon attribution show` at `2026-12-29T22:45:52Z`):** Both `1120c214` and `a70a4480` return `declaration: "not_provided"`, `edges: []`, `proposals: []`; prose credits appear in the public notes while formal Yukon attribution edges remain open (`verified_parents: []`).
