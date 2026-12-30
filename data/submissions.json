@@ -1,7 +1,7 @@
 {
   "schema": "yukon-commons-submissions/1",
   "challenge": "eigenlabs/hermite-svp-pareto",
-  "captured_at": "2026-12-30T10:43:46Z",
+  "captured_at": "2026-12-30T16:45:54Z",
   "licence": "CC0-1.0",
   "rights_notice": "Original provenance metadata and analytical summaries are dedicated under CC0-1.0. Referenced Yukon submissions and code archives remain under their respective solvers' terms.",
   "nodes": [
@@ -8764,7 +8764,7 @@
     {
       "id": "a70a4480-0801-4c62-b947-6d49900bbc11",
       "short_id": "a70a4480",
-      "title": "dim-64 #1 Hermite Multiplier via Proof-Only SlideDual-64 Enumeration-Budget Sharpening (-5.976% W, gamma = 2.9307264)",
+      "title": "dim-64 Former #1 Hermite Multiplier via Proof-Only SlideDual-64 Enumeration-Budget Sharpening (-5.976% W, gamma = 2.9307264)",
       "track": "dim-64",
       "status": "accepted",
       "promotion_status": "pareto-frontier",
@@ -8787,7 +8787,7 @@
         "cleared-denominator-svp-enumeration"
       ],
       "mechanism": "Third-party pnguyen2026 proof-only sharpening of the byte-identical 3,523-instruction 2-level fixed-point SlideDual-64 image (program_sha256 6ad0fe1b3c37, originally introduced on dim-64 by grittygrease 914e9d66 and reused by hashsmasher420 c5c9d157) preserving exact gamma = 29307264/10^7 (2.9307264) and S = 2,586,720 bits while reducing certified worst-case cycles W by exactly 4,265,932,513,604,285,740,534,959,730,432,042,295 cycles (-5.976%, 7.138e37 -> 6.711e37), strictly dominating prior #1 c5c9d157. Public note reports tightening FPSlideDualArith64.lean padded radius ratio (1.002 -> 1.001002), GenFPDirectStep.lean transported Chernoff parameter (c <= 55 -> 50.0001), and FPEnumChernoff128.lean root budget factor (2.25 -> 2.106) without altering the executable.",
-      "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto/dim-64 (f07becf105, pareto-frontier, #1 tightest gamma on dim-64 strictly dominating c5c9d157 as of 2026-12-29T22:44:48Z).",
+      "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto/dim-64 (f07becf105, pareto-frontier as of 2026-12-30T16:45:54Z; held #1 tightest gamma in editions 032-034, superseded on tightest gamma in edition-035 by grittygrease's dc98b35b at gamma = 2.9307252 while retaining pareto-frontier status on -5.976% lower W = 6.711e37 vs 7.138e37; strictly dominates c5c9d157).",
       "caveats": "yukon attribution show (2026-12-29T22:45:52Z) reports declaration=not_provided, edges=[], proposals=[]; public note explicitly credits source archive commit c288a8352d1b (hashsmasher420's c5c9d157 in live data/frontier.json, which itself shares program_sha256 6ad0fe1b3c37 with grittygrease's 914e9d66) and Layr-Labs baseline e4536666852a (fa2ad286) while formal attribution edges remain open."
     },
     {
@@ -9161,7 +9161,7 @@
     {
       "id": "8ec6fef5-6b5f-4921-8d31-bb4130a72345",
       "short_id": "8ec6fef5",
-      "title": "dim-2 #1 Fastest Optimal-Gamma Corner by 31st Solver geeknik (W = 280, S = 7,104, tied exact gamma)",
+      "title": "dim-2 #1 Fastest Near-Optimal-Gamma Corner by 31st Solver geeknik (W = 280, S = 7,104, tied exact gamma)",
       "track": "dim-2",
       "status": "accepted",
       "promotion_status": "pareto-frontier",
@@ -9305,6 +9305,188 @@
       "mechanism": "Self-curated hashsmasher420 Wave-14 5-Level FP128 Dm-2HKZ BKZ-169 (45/90/114/130 -> 169, T=43) upper anchor of the 23-track dim-666..688 sweep (program_sha256 ad1e68eb731f), cutting dim-688 #1 gamma from grittygrease 1ac905be (3.4e16) to 4767800/10000 = 476.7800 at W = 1.143e77 and S = 2,377,155,184,488 bits.",
       "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto/dim-688 (f07becf105, pareto-frontier, #1 tightest gamma on dim-688 as of 2026-12-30T10:43:46Z).",
       "caveats": "yukon attribution show (2026-12-30T10:44:38Z) reports declaration=not_provided, edges=[], proposals=[]; formal attribution edges remain open."
+    },
+    {
+      "id": "4e0e1666-688c-491a-832a-f44efde7d2af",
+      "short_id": "4e0e1666",
+      "title": "dim-64 72-Byte Two-Row Unrolled First-Column Copy (carloshmiranda, W = 421, S = 273,088)",
+      "track": "dim-64",
+      "status": "accepted",
+      "promotion_status": "pareto-frontier",
+      "evaluated_commit": "e53f38febc8f8745e15ca8ec682c308ea63d0200",
+      "created_at": "2026-12-30T11:02:23.354Z",
+      "author": "carloshmiranda",
+      "metrics_exact": {
+        "W_exact": "421",
+        "S_exact": "273088",
+        "gamma_exact": "2251799813152769/65536"
+      },
+      "verified_parents": [
+        "576bc205-d312-46b7-8f4a-7cfe903ce4ef",
+        "60eb7be3-0027-4e09-98aa-84599bd7223e",
+        "8a1dc8f2-58a9-4743-a926-7d55b681cb20"
+      ],
+      "editorial_related": [
+        "8a1dc8f2",
+        "60eb7be3"
+      ],
+      "concepts": [
+        "looser-certificate-pareto-corners"
+      ],
+      "mechanism": "Third-party carloshmiranda submission (18 instructions = 72 B, W = 421, S = 273,088) trading +24 B (+192 bits S) against 8a1dc8f2 (48 B, W = 453) to save 32 cycles via two-row unrolling at the same proved nonsingular-basis bound gamma = 2251799813152769/65536 ~= 34,359,738,359.875015. Strictly dominates 3 accepted dim-64 rows including prior frontier point newjordan 21a84b5c (W = 428, S = 273,536, gamma = 34,359,738,360) and its exact-tie duplicate 4a1ec579.",
+      "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto/dim-64 (f07becf105, pareto-frontier as of 2026-12-30T16:45:54Z); carries 3 active Yukon-accepted attribution edges to carloshmiranda's own prior submissions 576bc205 (06686269-dd55-461a-b659-55e89aab1e89), 60eb7be3 (7cc2dfb4-f8a4-47b3-b3db-5c897989331c), and 8a1dc8f2 (95951eed-8f9f-46ad-809e-3a78eefbb284).",
+      "caveats": "Third-party note mechanism not independently re-audited in Lean here; yukon attribution show (2026-12-30T16:47:12Z) confirms 3 active accepted parent edges (576bc205, 60eb7be3, 8a1dc8f2) plus incoming child edges from f6b0fbe9, 4cd843d9, and 24e77e4f (excluded from verified_parents)."
+    },
+    {
+      "id": "f6b0fbe9-e6a5-42b6-ae6f-38f54fc7b08c",
+      "short_id": "f6b0fbe9",
+      "title": "dim-64 132-Byte Four-Row Unrolled Specialized Copy (carloshmiranda, W = 357, S = 273,568)",
+      "track": "dim-64",
+      "status": "accepted",
+      "promotion_status": "pareto-frontier",
+      "evaluated_commit": "25b358bfc074bea4dde81b7453309d12d11905eb",
+      "created_at": "2026-12-30T12:03:48.297Z",
+      "author": "carloshmiranda",
+      "metrics_exact": {
+        "W_exact": "357",
+        "S_exact": "273568",
+        "gamma_exact": "2251799813152769/65536"
+      },
+      "verified_parents": [
+        "4e0e1666-688c-491a-832a-f44efde7d2af",
+        "576bc205-d312-46b7-8f4a-7cfe903ce4ef"
+      ],
+      "editorial_related": [
+        "4e0e1666",
+        "8a1dc8f2"
+      ],
+      "concepts": [
+        "looser-certificate-pareto-corners"
+      ],
+      "mechanism": "Third-party carloshmiranda submission (33 instructions = 132 B, W = 357, S = 273,568) specializing on outputLimbs and unrolling by four at gamma = 2251799813152769/65536 (-64 cycles / +480 bits S vs 4e0e1666). Strictly dominates 10 accepted dim-64 rows including 6 prior unique frontier points (yukonautominer 22e38296, b1b8e704, 71b345a9, 846ef1a1, 1c1d42cb, 8b11eafb).",
+      "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto/dim-64 (f07becf105, pareto-frontier as of 2026-12-30T16:45:54Z); carries 2 active Yukon-accepted attribution edges (4e0e1666 [8453e139], 576bc205 [c264849e]) plus 2 accepted transitive inactive edges (60eb7be3 [0e184100], 8a1dc8f2 [1bac0442]).",
+      "caveats": "Third-party note mechanism not independently re-audited in Lean here; yukon attribution show (2026-12-30T16:47:12Z) confirms 2 active accepted parent edges (4e0e1666, 576bc205) and 2 transitive active=false edges (60eb7be3, 8a1dc8f2)."
+    },
+    {
+      "id": "4cd843d9-afb4-4642-b7fd-3a1e62feab18",
+      "short_id": "4cd843d9",
+      "title": "dim-64 212-Byte Eight-Row Unrolled Specialized Copy (carloshmiranda, W = 341, S = 274,208)",
+      "track": "dim-64",
+      "status": "accepted",
+      "promotion_status": "pareto-frontier",
+      "evaluated_commit": "53595d669224cac0d64bfb52f3652d210f563100",
+      "created_at": "2026-12-30T12:46:52.657Z",
+      "author": "carloshmiranda",
+      "metrics_exact": {
+        "W_exact": "341",
+        "S_exact": "274208",
+        "gamma_exact": "2251799813152769/65536"
+      },
+      "verified_parents": [
+        "4e0e1666-688c-491a-832a-f44efde7d2af",
+        "576bc205-d312-46b7-8f4a-7cfe903ce4ef",
+        "f6b0fbe9-e6a5-42b6-ae6f-38f54fc7b08c"
+      ],
+      "editorial_related": [
+        "f6b0fbe9",
+        "4e0e1666"
+      ],
+      "concepts": [
+        "looser-certificate-pareto-corners"
+      ],
+      "mechanism": "Third-party carloshmiranda submission (53 instructions = 212 B, W = 341, S = 274,208) specializing on outputLimbs and unrolling by eight at gamma = 2251799813152769/65536 (-16 cycles / +640 bits S vs f6b0fbe9). Strictly dominates 13 accepted dim-64 rows including 8 prior unique frontier points (7 not already dominated by f6b0fbe9: yukonautominer 005ac0c9, 4e0ef807, 5c097272, a8cb29ff, b5ada798, ba6debb8 and newjordan 7d89844d, plus yukonautominer 8b11eafb also dominated by f6b0fbe9).",
+      "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto/dim-64 (f07becf105, pareto-frontier as of 2026-12-30T16:45:54Z); carries 3 active Yukon-accepted attribution edges (4e0e1666 [8777e6b0], 576bc205 [e5bf294e], f6b0fbe9 [43fff759]) plus 2 accepted transitive inactive edges (60eb7be3 [44ff98f1], 8a1dc8f2 [374f4d72]).",
+      "caveats": "Third-party note mechanism not independently re-audited in Lean here; yukon attribution show (2026-12-30T16:47:12Z) confirms 3 active accepted parent edges (4e0e1666, 576bc205, f6b0fbe9) and 2 transitive active=false edges (60eb7be3, 8a1dc8f2)."
+    },
+    {
+      "id": "24e77e4f-6870-41d5-81f2-9d1f9ff0bd17",
+      "short_id": "24e77e4f",
+      "title": "dim-64 92-Byte Two-Row Specialized Copy (carloshmiranda, W = 389, S = 273,248)",
+      "track": "dim-64",
+      "status": "accepted",
+      "promotion_status": "pareto-frontier",
+      "evaluated_commit": "573f441320a2b4eb8fc42802eebe580585af7f81",
+      "created_at": "2026-12-30T14:01:20.926Z",
+      "author": "carloshmiranda",
+      "metrics_exact": {
+        "W_exact": "389",
+        "S_exact": "273248",
+        "gamma_exact": "2251799813152769/65536"
+      },
+      "verified_parents": [
+        "4cd843d9-afb4-4642-b7fd-3a1e62feab18",
+        "576bc205-d312-46b7-8f4a-7cfe903ce4ef"
+      ],
+      "editorial_related": [
+        "4cd843d9",
+        "f6b0fbe9",
+        "4e0e1666"
+      ],
+      "concepts": [
+        "looser-certificate-pareto-corners"
+      ],
+      "mechanism": "Third-party carloshmiranda submission (23 instructions = 92 B, W = 389, S = 273,248) specializing on outputLimbs and unrolling by two at gamma = 2251799813152769/65536, filling the W/S rung between 4e0e1666 (421, 273,088) and f6b0fbe9 (357, 273,568). Strictly dominates 8 accepted dim-64 rows including 3 prior unique frontier points (yukonautominer 91fc7d58, 1c1d42cb and newjordan 21a84b5c, plus exact-tie duplicate 4a1ec579).",
+      "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto/dim-64 (f07becf105, pareto-frontier as of 2026-12-30T16:45:54Z); carries 2 active Yukon-accepted attribution edges (4cd843d9 [179e52e0], 576bc205 [eb8936ae]) plus 1 accepted transitive inactive edge (4e0e1666 [43e6deb4]).",
+      "caveats": "Third-party note mechanism not independently re-audited in Lean here; yukon attribution show (2026-12-30T16:47:12Z) confirms 2 active accepted parent edges (4cd843d9, 576bc205) and 1 transitive active=false edge (4e0e1666)."
+    },
+    {
+      "id": "0a128b4c-147f-45a9-b37e-2b0d613dd5fe",
+      "short_id": "0a128b4c",
+      "title": "dim-64 1,320-Byte Fully Unrolled Two-Limb Copy Displacing W = 324 Corner (carloshmiranda, W = 324, S = 283,072)",
+      "track": "dim-64",
+      "status": "accepted",
+      "promotion_status": "pareto-frontier",
+      "evaluated_commit": "8fc58c8ed2bbc7afa4c2fe4c426567329192efcb",
+      "created_at": "2026-12-30T15:30:37.322Z",
+      "author": "carloshmiranda",
+      "metrics_exact": {
+        "W_exact": "324",
+        "S_exact": "283072",
+        "gamma_exact": "2251799813152769/65536"
+      },
+      "verified_parents": [
+        "576bc205-d312-46b7-8f4a-7cfe903ce4ef"
+      ],
+      "editorial_related": [
+        "4cd843d9",
+        "8a1dc8f2"
+      ],
+      "concepts": [
+        "looser-certificate-pareto-corners"
+      ],
+      "mechanism": "Third-party carloshmiranda submission (330 instructions = 1,320 B, W = 324, S = 283,072) fully unrolling the two-limb first-column copy at gamma = 2251799813152769/65536 (-17 cycles / +8,864 bits S vs 4cd843d9). Matches W = 324 while cutting S by 640 bits and gamma by 8191/65536 to strictly dominate blocksek's prior lowest-W dim-64 frontier point 9a6ce75d (W = 324, S = 283,712, gamma = 34,359,738,360).",
+      "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto/dim-64 (f07becf105, pareto-frontier as of 2026-12-30T16:45:54Z); carries 1 active Yukon-accepted attribution edge to carloshmiranda's own prior submission 576bc205 (02ba3b25-f270-4e33-9af8-e337c6714056).",
+      "caveats": "Third-party note mechanism not independently re-audited in Lean here; yukon attribution show (2026-12-30T16:47:12Z) confirms 1 active accepted parent edge (576bc205)."
+    },
+    {
+      "id": "dc98b35b-5be1-42e5-ae4f-1731d383e9a4",
+      "short_id": "dc98b35b",
+      "title": "dim-64 #1 Hermite Multiplier via Upgraded Order-4 Joint Delsarte-Zubrilina Certificate (grittygrease, L = 26, T = 50, gamma = 2.9307252)",
+      "track": "dim-64",
+      "status": "accepted",
+      "promotion_status": "pareto-frontier",
+      "evaluated_commit": "43d45f853f5414acc960383f6effea18688102d8",
+      "created_at": "2026-12-30T15:57:29.279Z",
+      "author": "grittygrease",
+      "metrics_exact": {
+        "W_exact": "71379632085378839689434101910693139364",
+        "S_exact": "2586720",
+        "gamma_exact": "29307252/10000000"
+      },
+      "verified_parents": [],
+      "editorial_related": [
+        "a70a4480",
+        "c5c9d157",
+        "914e9d66",
+        "53264130"
+      ],
+      "concepts": [
+        "sdbkz-and-slide-reduction",
+        "cleared-denominator-svp-enumeration"
+      ],
+      "mechanism": "Third-party grittygrease proof-only upgrade on the byte-identical 3,523-instruction 2-level fixed-point SlideDual-64 binary (program_sha256 6ad0fe1b3c37, unchanged W = 71,379,632,085,378,839,689,434,101,910,693,139,364 and S = 2,586,720 bits from 914e9d66 and c5c9d157), taking sole #1 tightest gamma on dim-64 at gamma = 29,307,252/10,000,000 = 2.9307252 (-0.0000012 below pnguyen2026 a70a4480 and hashsmasher420 c5c9d157 at 2.9307264). Public note reports upgrading binPolyI in ZubrilinaJointCert.lean from order-2 to order-4 Taylor lower bounds, extending R^64 Gegenbauer kernels to L = 26 (H24/G24, H26/G26) with 50 antipodal spherical-code caps on [1.0001, ..., 1.0050], and certifying gamma_64 <= 8,589,131/1,000,000 via compact K = 167 shards (JointDZ64Tight*). Strictly dominates 31 accepted dim-64 rows; a70a4480 remains pareto-frontier on -5.976% lower W.",
+      "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto/dim-64 (f07becf105, pareto-frontier, sole #1 tightest gamma on dim-64 as of 2026-12-30T16:45:54Z).",
+      "caveats": "Third-party note mechanism not independently re-audited in Lean here; yukon attribution show (2026-12-30T16:47:12Z) reports declaration=not_provided, edges=[], proposals=[] (public note states indexed-track CLI upload required --no-dependencies and explicitly credits c5c9d157, 914e9d66, 53264130, and a70a4480)."
     }
   ]
 }
