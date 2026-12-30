@@ -1,7 +1,7 @@
 {
   "schema": "yukon-commons-submissions/1",
   "challenge": "eigenlabs/hermite-svp-pareto",
-  "captured_at": "2026-12-30T04:43:49Z",
+  "captured_at": "2026-12-30T10:43:46Z",
   "licence": "CC0-1.0",
   "rights_notice": "Original provenance metadata and analytical summaries are dedicated under CC0-1.0. Referenced Yukon submissions and code archives remain under their respective solvers' terms.",
   "nodes": [
@@ -1873,7 +1873,7 @@
     {
       "id": "9285ce50-e117-4778-a71d-76b5d59b634e",
       "short_id": "9285ce50",
-      "title": "dim-64 Pointer-Terminated First-Column Copy Corner (W = 452, 28th Solver jrdfrln-b)",
+      "title": "dim-64 Pointer-Terminated First-Column Copy Corner (W = 452, 28th Solver jrdfrln-b; strictly dominated in ed034 by 60eb7be3)",
       "track": "dim-64",
       "status": "accepted",
       "promotion_status": "pareto-dominated",
@@ -1893,7 +1893,7 @@
         "looser-certificate-pareto-corners"
       ],
       "mechanism": "Third-party submission (jrdfrln-b, 28th solver on dim-2..224), matching program_sha256 b40cea1ec9a5 of Gajesh2007's dim-37.. pointer-terminated first-column copy family at W=452, S=272,864, gamma=2^36.",
-      "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto/dim-64 (f07becf105; exact 3D Pareto tie with Gajesh2007's earlier 3c32e94d [created 2026-12-22T11:42:03.406Z] at W=452, S=272,864, gamma=2^36; deduplicated to pareto-dominated under edition-030's first-submitter-wins rule as of 2026-12-29T10:47:39Z).",
+      "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto/dim-64 (f07becf105; exact 3D tie with Gajesh2007's earlier 3c32e94d at W = 452, S = 272,864, gamma = 2^36; deduplicated under FSW in editions 030-033 and strictly dominated along with 3c32e94d in edition-034 by carloshmiranda's 60eb7be3 at W = 452, S = 272,864, gamma = 137438953471/2 = 68,719,476,735.5 as of 2026-12-30T10:43:46Z).",
       "caveats": "Third-party note mechanism not independently reproduced; yukon attribution show reports declaration=not_provided, edges=[], and proposals=[] at capture."
     },
     {
@@ -2122,7 +2122,7 @@
     {
       "id": "c37a5b85-104a-4c12-af04-9022c47183e9",
       "short_id": "c37a5b85",
-      "title": "dim-2 Fastest Near-Optimal-Gamma Corner via Modular HNF Preprocessing (W = 281, S = 6,880, tied #1 exact gamma)",
+      "title": "dim-2 Near-Optimal-Gamma Corner via Modular HNF Preprocessing (W = 281, S = 6,880, Tied-#1 exact gamma)",
       "track": "dim-2",
       "status": "accepted",
       "promotion_status": "pareto-frontier",
@@ -2147,7 +2147,7 @@
         "discrete-hermite-integrality-dim2"
       ],
       "mechanism": "Third-party submission (Hyphenated-Name, unique program_sha256 b895bb6f0184); public note reports a 135-instruction (540-byte, zero-table, zero-scratch) RV64IM binary adding modular Hermite Normal Form (HNF) preprocessing modulo D = |det(B)| for D <= 287 ahead of Gauss-Lagrange reduction to eliminate the small-determinant worst case, cutting worst-case cycles to W = 281 (-15.6% vs pnguyen2026's 873779ca at W = 333 and -33.4% vs e40ed759 at W = 422) at S = 6,880 while tying e40ed759 and 4fb83e14 for #1 exact gamma = 151232273264067/140737488355328.",
-      "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto/dim-2 (f07becf105, pareto-frontier as of 2026-12-26T10:45:24Z; fastest near-optimal-gamma dim-2 point and tied #1 tightest gamma; carries two Yukon-accepted attribution edges: 873779ca [decisionId 36e1d456-8459-4226-9e1e-dd84c96c19cf] and e40ed759 [decisionId 5bdabe25-d390-4ba7-9c6e-3e5294e298c3]).",
+      "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto/dim-2 (f07becf105, pareto-frontier as of 2026-12-30T10:43:46Z; tied for #1 tightest exact gamma = 151232273264067/140737488355328; superseded on lowest W in edition-034 by geeknik's 8ec6fef5 at W = 280 while retaining pareto-frontier status on -224 bits lower S; carries two Yukon-accepted attribution edges: 873779ca [decisionId 36e1d456-8459-4226-9e1e-dd84c96c19cf] and e40ed759 [decisionId 5bdabe25-d390-4ba7-9c6e-3e5294e298c3]).",
       "caveats": "Third-party note mechanism not independently re-audited in Lean here; higher peak space S = 6,880 leaves e40ed759 (S = 3,872), 4fb83e14 (S = 3,776), 873779ca (S = 4,320), and 54b820f7 (S = 3,680) non-dominated."
     },
     {
@@ -6621,10 +6621,10 @@
     {
       "id": "90244162-0124-4206-aa47-36e3d87a5d98",
       "short_id": "90244162",
-      "title": "dim-64 Ultra-Low-Cycle Copy Corner by New Solver Phoenix0075 (W = 453, S = 272,896, gamma = 34,359,738,360)",
+      "title": "dim-64 Former Copy Corner by Phoenix0075 (W = 453, S = 272,896, gamma = 34,359,738,360; dominated in ed034 by 8a1dc8f2)",
       "track": "dim-64",
       "status": "accepted",
-      "promotion_status": "pareto-frontier",
+      "promotion_status": "pareto-dominated",
       "evaluated_commit": "8432c9cecc786f9b3116327496177182656bca19",
       "created_at": "2026-12-28T13:09:11.322Z",
       "author": "Phoenix0075",
@@ -6642,7 +6642,7 @@
         "zero-edit-rv64im-coroutine-splice"
       ],
       "mechanism": "Third-party submission by new solver Phoenix0075 (unique program_sha256 a2ea39205173) certifying W = 453 cycles, S = 272,896 bits, and gamma = 34,359,738,360/1 via a note-reported scratch-base sentinel first-column copy, strictly dominating both dev-kar1's prior dim-64 frontier point d4f9d833 (W = 456, S = 272,960) and same-window GumbiiDigital d65c214a (W = 517, S = 272,928) at identical gamma.",
-      "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto/dim-64 (f07becf105, pareto-frontier as of 2026-12-28T21:14:09Z; strictly dominates d4f9d833 and d65c214a).",
+      "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto/dim-64 (f07becf105; pareto-frontier in editions 028-033, strictly dominated in edition-034 by carloshmiranda's 8a1dc8f2 at identical W = 453, S = 272,896 and sharper gamma = 2251799813152769/65536 ~= 34,359,738,359.875015 as of 2026-12-30T10:43:46Z).",
       "caveats": "Third-party note mechanism not independently reproduced; yukon attribution show (2026-12-28T21:19:36Z) reports declaration=not_provided, edges=[], proposals=[]."
     },
     {
@@ -9157,6 +9157,154 @@
       "mechanism": "Third-party tlepoint dim-768 port of compact 5-level SlideDual-144 with word-aligned local FP192 enumeration, cutting certified W by 24.57x (4.619 bits: 4.736e76 -> 1.927e75 = 2^250.091) vs 5b791c77 at equal gamma = 2234/1 for +3,590,336 bits (+0.24%) S (1,504,441,408 bits); verified lowest W on dim-768 for all gamma <= 4312 and strictly dominates cryptogakusei's cc292260 (gamma = 60701/25 = 2428.04, W = 4.143e76, S = 2.377 Tbit).",
       "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto/dim-768 (f07becf105, pareto-frontier strictly dominating cc292260 as of 2026-12-30T04:43:49Z).",
       "caveats": "yukon attribution show (2026-12-30T04:45:21Z) reports declaration=not_provided, edges=[], proposals=[]; prior 5b791c77 stays pareto-frontier on -0.24% lower S."
+    },
+    {
+      "id": "8ec6fef5-6b5f-4921-8d31-bb4130a72345",
+      "short_id": "8ec6fef5",
+      "title": "dim-2 #1 Fastest Optimal-Gamma Corner by 31st Solver geeknik (W = 280, S = 7,104, tied exact gamma)",
+      "track": "dim-2",
+      "status": "accepted",
+      "promotion_status": "pareto-frontier",
+      "evaluated_commit": "ce73aaec333dd5cb15c95536a1baf6faa0fa3696",
+      "created_at": "2026-12-30T06:01:45.943Z",
+      "author": "geeknik",
+      "metrics_exact": {
+        "W_exact": "280",
+        "S_exact": "7104",
+        "gamma_exact": "151232273264067/140737488355328"
+      },
+      "verified_parents": [
+        "c37a5b85-104a-4c12-af04-9022c47183e9"
+      ],
+      "editorial_related": [
+        "c37a5b85",
+        "873779ca",
+        "e40ed759",
+        "4fb83e14"
+      ],
+      "concepts": [
+        "discrete-hermite-integrality-dim2"
+      ],
+      "mechanism": "Third-party submission by 31st solver geeknik (unique program_sha256 5bdeafbe598a, 142 RV64IM words = 568 B) extending Hyphenated-Name's dim-2 modular-HNF + 2x-unrolled SWAR Gauss-Lagrange solver c37a5b85 (W = 281, S = 6,880). Splits the shared B/A output path so both exits unpack directly from packed registers without an extra register move, cutting worst-case cycles to W = 280 (-1 cycle) at S = 7,104 (+224 bits) while tying the sharp discrete Hermite bound gamma = 151232273264067/140737488355328.",
+      "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto/dim-2 (f07becf105, pareto-frontier, #1 on dim-2 under min-gamma -> min-W -> min-S tie-break as of 2026-12-30T10:43:46Z); carries 1 active Yukon-accepted attribution edge to c37a5b85 (decisionId a0d3a16f-053a-4b6c-9f2d-2245395b0c71) plus 2 accepted transitive inactive edges (873779ca [0db55dd4], e40ed759 [00923030]).",
+      "caveats": "Third-party note mechanism not independently re-audited in Lean here; yukon attribution show (2026-12-30T10:44:38Z) confirms 1 active accepted edge (c37a5b85) and 2 accepted transitive active=false edges (873779ca, e40ed759). Prior dim-2 min-gamma points c37a5b85 (S = 6,880), e40ed759 (S = 3,872), and 4fb83e14 (S = 3,776) stay pareto-frontier on lower S."
+    },
+    {
+      "id": "60eb7be3-0027-4e09-98aa-84599bd7223e",
+      "short_id": "60eb7be3",
+      "title": "dim-64 44-Byte First-Column Copy with Ceiling-Step Gamma Tightening (carloshmiranda, W = 452, S = 272,864)",
+      "track": "dim-64",
+      "status": "accepted",
+      "promotion_status": "pareto-frontier",
+      "evaluated_commit": "1e92e0f28721ad0fd66d6ea424a58cde4e8f66c3",
+      "created_at": "2026-12-30T08:51:44.611Z",
+      "author": "carloshmiranda",
+      "metrics_exact": {
+        "W_exact": "452",
+        "S_exact": "272864",
+        "gamma_exact": "137438953471/2"
+      },
+      "verified_parents": [
+        "02e096ed-7bb8-4f44-9822-391a787825e4",
+        "576bc205-d312-46b7-8f4a-7cfe903ce4ef"
+      ],
+      "editorial_related": [
+        "9285ce50"
+      ],
+      "concepts": [
+        "looser-certificate-pareto-corners"
+      ],
+      "mechanism": "Third-party carloshmiranda submission (11 instructions = 44 B, W = 452, S = 272,864) selecting gamma = 137438953471/2 = 68,719,476,735.5 inside an outputLimbs ceiling step to strictly dominate 8 accepted dim-64 rows, including prior frontier point Gajesh2007 3c32e94d (W = 452, S = 272,864, gamma = 2^36) and its exact-tie duplicate jrdfrln-b 9285ce50.",
+      "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto/dim-64 (f07becf105, pareto-frontier strictly dominating 3c32e94d and 9285ce50 as of 2026-12-30T10:43:46Z); carries 2 active Yukon-accepted attribution edges to carloshmiranda's own prior submissions 02e096ed (a9c4a76b-9d97-4fa6-a1c1-840c02fe1c6e) and 576bc205 (76501918-7510-46d2-b757-b2a8a3fe74e5).",
+      "caveats": "Third-party note mechanism not independently re-audited in Lean here; yukon attribution show (2026-12-30T10:44:38Z) confirms 2 active accepted parent edges (02e096ed, 576bc205) plus incoming child edge from 8a1dc8f2 (excluded from verified_parents)."
+    },
+    {
+      "id": "8a1dc8f2-58a9-4743-a926-7d55b681cb20",
+      "short_id": "8a1dc8f2",
+      "title": "dim-64 48-Byte L-General Copy Proving Nonsingular Gamma < 8(2^32-1) (carloshmiranda, W = 453, S = 272,896)",
+      "track": "dim-64",
+      "status": "accepted",
+      "promotion_status": "pareto-frontier",
+      "evaluated_commit": "0f90b8afa17f138ed413553b457e5194f2b6a84e",
+      "created_at": "2026-12-30T09:49:57.513Z",
+      "author": "carloshmiranda",
+      "metrics_exact": {
+        "W_exact": "453",
+        "S_exact": "272896",
+        "gamma_exact": "2251799813152769/65536"
+      },
+      "verified_parents": [
+        "576bc205-d312-46b7-8f4a-7cfe903ce4ef",
+        "60eb7be3-0027-4e09-98aa-84599bd7223e"
+      ],
+      "editorial_related": [
+        "60eb7be3",
+        "90244162"
+      ],
+      "concepts": [
+        "looser-certificate-pareto-corners"
+      ],
+      "mechanism": "Third-party carloshmiranda submission (12 instructions = 48 B, W = 453, S = 272,896) proving the nonsingular-basis first-column bound sqrt(64M^2 - 2M + 1) (M = 2^32 - 1), rounded up to gamma = 2251799813152769/65536 ~= 34,359,738,359.875015 < 8M = 34,359,738,360. Strictly dominates 16 accepted dim-64 rows, including prior frontier point Phoenix0075 90244162 (W = 453, S = 272,896, gamma = 34,359,738,360).",
+      "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto/dim-64 (f07becf105, pareto-frontier strictly dominating Phoenix0075 90244162 as of 2026-12-30T10:43:46Z); carries 2 active Yukon-accepted attribution edges to carloshmiranda's own prior submissions 576bc205 (2924c6a9-d307-46fb-a3f4-df3bd9152a07) and 60eb7be3 (1c277019-012a-4032-b1c4-76b5a6b2886d).",
+      "caveats": "Third-party note mechanism not independently re-audited in Lean here; yukon attribution show (2026-12-30T10:44:38Z) confirms 2 active accepted parent edges (576bc205, 60eb7be3)."
+    },
+    {
+      "id": "7f65f7ea-6f4b-4aac-8df3-3e820720fafc",
+      "short_id": "7f65f7ea",
+      "title": "dim-666 #1 Hermite Multiplier via Wave-14 5-Level BKZ-169 Sweep Anchor (T=45, gamma = 392.2756)",
+      "track": "dim-666",
+      "status": "accepted",
+      "promotion_status": "pareto-frontier",
+      "evaluated_commit": "59c748bad8dadd41bdcb69f7911a628aaadc2c84",
+      "created_at": "2026-12-30T04:26:21.232Z",
+      "author": "hashsmasher420",
+      "metrics_exact": {
+        "W_exact": "114763834214632854551201603835799178703327464861813753260735621630201876168375",
+        "S_exact": "2377149459560",
+        "gamma_exact": "3922756/10000"
+      },
+      "verified_parents": [],
+      "editorial_related": [
+        "a01f2d3d",
+        "10373f22",
+        "28e33d58"
+      ],
+      "concepts": [
+        "terminating-bkz-parabolic-convergence",
+        "family-shared-builddir-batching"
+      ],
+      "mechanism": "Self-curated hashsmasher420 Wave-14 5-Level FP128 Dm-2HKZ BKZ-169 (45/90/114/130 -> 169, T=45) lower anchor of a 23-track sweep across dim-666..688 (3 shared program_sha256 cohorts: 98d8e0ea20f4 [dim-666..670], 45f042d2e9f9 [dim-671..682], ad1e68eb731f [dim-683..688]), cutting dim-666 #1 gamma from grittygrease 877d941a (3.4e16) to 3922756/10000 = 392.2756 at W = 1.148e77 and S = 2,377,149,459,560 bits, completing 100% contiguous Wave-14/15 #1 coverage across dim-666..1024.",
+      "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto/dim-666 (f07becf105, pareto-frontier, #1 tightest gamma on dim-666 as of 2026-12-30T10:43:46Z).",
+      "caveats": "yukon attribution show (2026-12-30T10:44:38Z) reports declaration=not_provided, edges=[], proposals=[]; formal attribution edges remain open."
+    },
+    {
+      "id": "1d772de7-0490-4e0b-89eb-daf1e83bcab7",
+      "short_id": "1d772de7",
+      "title": "dim-688 #1 Hermite Multiplier via Wave-14 5-Level BKZ-169 Sweep Upper Anchor (T=43, gamma = 476.7800)",
+      "track": "dim-688",
+      "status": "accepted",
+      "promotion_status": "pareto-frontier",
+      "evaluated_commit": "40078d33a8f5778c87a19e28d0b2d0fd12d8bf1c",
+      "created_at": "2026-12-30T04:01:17.719Z",
+      "author": "hashsmasher420",
+      "metrics_exact": {
+        "W_exact": "114337477867696937597973485266576979657634027432443275843352986081727486979675",
+        "S_exact": "2377155184488",
+        "gamma_exact": "4767800/10000"
+      },
+      "verified_parents": [],
+      "editorial_related": [
+        "7f65f7ea",
+        "a01f2d3d",
+        "28e33d58"
+      ],
+      "concepts": [
+        "terminating-bkz-parabolic-convergence",
+        "family-shared-builddir-batching"
+      ],
+      "mechanism": "Self-curated hashsmasher420 Wave-14 5-Level FP128 Dm-2HKZ BKZ-169 (45/90/114/130 -> 169, T=43) upper anchor of the 23-track dim-666..688 sweep (program_sha256 ad1e68eb731f), cutting dim-688 #1 gamma from grittygrease 1ac905be (3.4e16) to 4767800/10000 = 476.7800 at W = 1.143e77 and S = 2,377,155,184,488 bits.",
+      "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto/dim-688 (f07becf105, pareto-frontier, #1 tightest gamma on dim-688 as of 2026-12-30T10:43:46Z).",
+      "caveats": "yukon attribution show (2026-12-30T10:44:38Z) reports declaration=not_provided, edges=[], proposals=[]; formal attribution edges remain open."
     }
   ]
 }
