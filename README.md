@@ -8,17 +8,17 @@ The live reader is an unsigned presentation of selected fields from the paired `
 
 ## Rebuild the live reader
 
-Use a clean store checkout with both `edition-032` and `wiki-032` tags, and Python 3.10 or later. Run these commands from this branch. The smoke test uses Node, `playwright-core`, and Chromium (set `CHROME` to a local Chromium executable if needed).
+Use a clean store checkout with both `edition-033` and `wiki-033` tags, and Python 3.10 or later. Run these commands from this branch. The smoke test uses Node, `playwright-core`, and Chromium (set `CHROME` to a local Chromium executable if needed).
 
 ```sh
-HUB=/path/to/store-checkout DEST=build python3 src/build.py 32
+HUB=/path/to/store-checkout DEST=build python3 src/build.py 33
 HUB=/path/to/store-checkout node src/smoke.cjs build/index.html
 cmp build/index.html index.html
 ```
 
-## Edition 032
+## Edition 033
 
-`8,037` accepted submissions (`5,574` unique non-dominated 3D Pareto points after first-submitter-wins deduplication of `69` exact `(W, S, gamma)` ties from `5,643` raw ND rows) across all `1,023` active dimensions (`dim-2..1024`) from `30` solvers, `303` lineage nodes (`70` case studies), `45` verified primary sources, `17` concept syntheses, `8` open leads, and `20` negative-result register entries (`18` recorded unaccepted runs with public credits verified 1-to-1 against `data/submission-credits.json`). Overview chart uses automatic `log10` vertical scaling with uniform dimension-based styling across all participants and build-layer + browser handle-swap neutrality checks. [Evidence notes](https://github.com/brandon-eigenlabs/hermite-svp-commons-hub/blob/wiki-032/COMMONS.md).
+`8,217` accepted submissions (`5,753` unique non-dominated 3D Pareto points after first-submitter-wins deduplication of `69` exact `(W, S, gamma)` ties from `5,822` raw ND rows) across all `1,023` active dimensions (`dim-2..1024`) from `30` solvers, `316` lineage nodes (`72` case studies), `45` verified primary sources, `17` concept syntheses, `8` open leads, and `20` negative-result register entries (`18` recorded unaccepted runs with public credits verified 1-to-1 against `data/submission-credits.json`). Overview chart uses automatic `log10` vertical scaling with uniform dimension-based styling across all participants and build-layer + browser handle-swap neutrality checks. [Evidence notes](https://github.com/brandon-eigenlabs/hermite-svp-commons-hub/blob/wiki-033/COMMONS.md).
 
 ## Interactive 1,023-Track Explorer
 
