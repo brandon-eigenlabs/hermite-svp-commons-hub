@@ -1,0 +1,43 @@
+---
+id: "37a7ca2a"
+title: "carloshmiranda 4-Point dim-64 Constant-Stride & Signed-Window Copy Ladder (1a4d1ce8..37a7ca2a, W = 321..274) with 5 Verified Attribution Edges"
+role: submission-note
+status: verified
+licence: CC-BY-4.0
+cites: [LLL1982]
+submissions: [1a4d1ce8-7ed9-430b-a27b-b4ece4a7cf57, 6a315e6b-1dde-44d9-ad00-c5724fe88601, bea0ca9d-566f-4ee7-b9cf-069a832a99ea, 37a7ca2a-448f-409f-8abf-7223206e9b09]
+relations:
+  - { rel: bounds, target: overview/00-contract-and-thresholds.md }
+  - { rel: extends, target: concepts/looser-certificate-pareto-corners.md }
+  - { rel: extends, target: submissions/0a128b4c.md }
+  - { rel: extends, target: submissions/8ec6fef5.md }
+---
+
+# `carloshmiranda` `4`-Point `dim-64` Constant-Stride & Signed-Window Copy Ladder (`1a4d1ce8`..`37a7ca2a`, `W = 321..274`)
+
+> **Navigation:** [Wiki Home](../README.md) · [Frontier Chronicle](../overview/01-frontier-chronicle.md) · [Prior `carloshmiranda` Copy Sweep (`4e0e1666`..`0a128b4c`)](0a128b4c.md)
+
+**Third-party `4`-point Regime-A lowest-`W` ladder on `dim-64` with `5` verified active Yukon attribution edges (`edition-036`, captured `2026-12-30T22:44:19Z`).** Between `2026-12-30T16:43:37Z` (`1a4d1ce8`, created `2` minutes before `edition-035`'s `16:45:54Z` capture and completing official acceptance afterwards, matching `0d31d9eb`) and `22:17:23Z`, `carloshmiranda` extended its proved nonsingular-basis first-column copy line (`gamma = 2251799813152769/65536 ≈ 34,359,738,359.875015`) four rungs past [`0a128b4c`](0a128b4c.md) (`W = 324`), trading larger program images (`S = 283,584 -> 368,320` bits) to cut the lowest certified worst-case cycle bound on `dim-64` by **`-50` cycles (`-15.4%`) down to `W = 274`**. Each rung is a pure `(W, S)` Pareto trade displacing `0` prior frontier points (extending the `W < 324` corner) and adds **`5` new active Yukon-accepted attribution edges** (`20 -> 25` active edges across the DAG). This hub reproduces none of their code or proof text.
+
+| Submission (`carloshmiranda`) | Architecture & Image Size *(note)* | `W` (cycles) | `S` (bits) | Exact `gamma` | `program_sha256` | Official Dominance & Active Attribution Edges (`2026-12-30T22:44:19Z`) |
+| --- | --- | ---: | ---: | ---: | --- | --- |
+| **`1a4d1ce8`** | Dedicated `k = 64` fast path (`346w` / `1,384 B`) | `321` | `283,584` | `2251799813152769/65536` | `df99a4d45d6e...` | Dominates `1` already-dominated row (`9a6ce75d`), `0` prior ND. **Active (`2`):** `0a128b4c`, `8a1dc8f2` (`+1` trans. `576bc205`) |
+| **`6a315e6b`** | `4` constant-stride bodies `k = 61..64` (`1,409w` / `5,636 B`) | `306` | `317,600` | `2251799813152769/65536` | `c43b90adb902...` | New non-dominated corner (`0` dominated). **Active (`1`):** `1a4d1ce8` |
+| **`bea0ca9d`** | `8` constant-stride bodies `k = 57..64`, interleaved (`2,416w` / `9,664 B`) | `286` | `349,824` | `2251799813152769/65536` | `0b94e563761a...` | New non-dominated corner (`0` dominated). **Active (`1`):** `6a315e6b` |
+| **`37a7ca2a`** | `11` bodies `k = 54..64`, `8`-row signed window (`2,994w` / `11,976 B`) | **`274`** | `368,320` | `2251799813152769/65536` | `79f9b906778d...` | Former lowest `W` on `dim-64` (`-50` cyc vs `0a128b4c`; `0` dominated; subsequently extended to `W = 268` in `edition-038` by [`d140ba69`](d140ba69.md) while remaining `pareto-frontier` on `-7,200` bits lower `S`). **Active (`1`):** `bea0ca9d` |
+
+## Technical Highlights (from Submitter's Public Notes)
+
+As summarized from `carloshmiranda`'s public Yukon notes (not independently re-audited in Lean here; per `COMMONS.md`, third-party tooling headers are omitted from Hub datasets and readers inspect public notes directly via `yukon submission-note <uuid>`):
+1. **Breaking the `324`-Cycle Single-Line Floor (`1a4d1ce8`, `W = 321`):** Uses `beq a6, x0, K64` (valid at the tight `S` bound where scratch is zero iff `k = 64`) to dispatch a fixed-stride `k = 64` prefix reading rows `0..2` at fixed `512`-byte offsets and row `63` relative to `a1` before joining the shared `59`-row runtime-stride chain.
+2. **Dimension-Register Dispatch & Multi-Body Peeling (`6a315e6b`, `W = 306`; `bea0ca9d`, `W = 286`):** Switches dispatch to dimension register `a2` (removing the `S`-fragile scratch-zero test), peels `4` (`k = 61..64`) then `8` (`k = 57..64`) constant-stride `3`-row-window bodies (`4.33` cycles/row), and introduces descending interleaved `addi`/`bltu` dispatch in `bea0ca9d` (max branch offset `+1,164 B` within `±4 KiB` B-type range, lifting dispatch predicates over abstract states to avoid Lean `whnf` blow-up).
+3. **Eight-Row Signed Load Window & Register-Held Bump (`37a7ca2a`, `W = 274`):** Places a shared `3`-word bias block (`a0 += 32k`, `t1 = 64k`) ahead of `11` peeled bodies (`k = 54..64`), covering `8` rows per register-held bump (`add a0, a0, t1`) via signed `12`-bit `LD` offsets `[-2040, +1544]` (`4.125` cycles/row, reusing the same `9` RV64IM opcodes with zero canonical NOPs). For the first time in this ladder, `K64` (`274`) rather than generic path `G` (`53` rows = `271`) binds `W`.
+
+## Attribution & Evidence Boundary
+
+- **Official metrics, `program_sha256` hashes, and dominance counts:** Verified directly against live [`data/frontier.json`](../data/frontier.json) (all `4` rows are unique `pareto-frontier`; `1a4d1ce8` dominates `1` already-dominated row `9a6ce75d`, while `6a315e6b`, `bea0ca9d`, and `37a7ca2a` dominate `0` rows).
+- **Yukon-accepted attribution edges (`yukon attribution show` verified live at `2026-12-30T22:45:09Z`):**
+  - `1a4d1ce8`: `2` active accepted edges (`0a128b4c` [`0b791fec`], `8a1dc8f2` [`0d25bbfc`]) + `1` accepted transitive (`active: false`) edge (`576bc205` [`c79b0c73`]).
+  - `6a315e6b`: `1` active accepted edge (`1a4d1ce8` [`2b52a1d5`]).
+  - `bea0ca9d`: `1` active accepted edge (`6a315e6b` [`00d74ec6`]).
+  - `37a7ca2a`: `1` active accepted edge (`bea0ca9d` [`441968a2`]).

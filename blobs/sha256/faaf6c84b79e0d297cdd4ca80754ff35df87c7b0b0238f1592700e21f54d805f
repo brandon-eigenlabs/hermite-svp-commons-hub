@@ -1,0 +1,86 @@
+---
+id: "e53dc4a8"
+title: "Wave-16 5-Level Dual-Compressed D+P BKZ-172: First Sub-9,000 on dim-1024 (e53dc4a8, gamma = 8,987.1565) & 189-Track High-Dim Blitz (hashsmasher420)"
+role: submission-note
+status: verified
+licence: CC-BY-4.0
+cites: [GamaNguyen2008, MicciancioWalter2016, HanrotPujolStehle2011, CohnElkies2003, LLL1982]
+submissions: [e53dc4a8-bd3a-40ed-a25a-0d012ae98fb9, 1e037f2a-b36f-441e-b6de-8ec349b3fcec, 89875058-6555-48db-ad88-e4663d484432, 0c0a7671-3086-4385-99ed-603888d5ca34, 8914403b-3733-4266-bb3e-23d6a4a3d9ad, 74b25cd7-bc48-4a64-983f-ce42ff8e3840, 92401e9f-3c00-4452-aca5-173e0a477e70, 2a2965a0-6cac-4d41-aed9-d483ef81a311]
+relations:
+  - { rel: bounds, target: overview/00-contract-and-thresholds.md }
+  - { rel: extends, target: concepts/sdbkz-and-slide-reduction.md }
+  - { rel: extends, target: concepts/terminating-bkz-parabolic-convergence.md }
+  - { rel: extends, target: concepts/family-shared-builddir-batching.md }
+  - { rel: related, target: submissions/7756cd81.md }
+  - { rel: related, target: submissions/28e33d58.md }
+  - { rel: related, target: submissions/a9d3e94c.md }
+  - { rel: related, target: submissions/4a5c358a.md }
+---
+
+# Wave-16 5-Level Dual-Compressed `D+P` `BKZ-172` (`e53dc4a8`, `dim-1024` First Sub-`9,000`: `8,987.1565`, & `189`-Track Blitz)
+
+> **Navigation:** [Wiki Home](../README.md) · [Frontier Chronicle](../overview/01-frontier-chronicle.md) · [Former `dim-1024` `#1` `c589d6cb` (`7756cd81`)](7756cd81.md) · [Prior Wave-15 `28e33d58`](28e33d58.md) · [`tlepoint` `SlideDual-150`/`148` `4a5c358a`](4a5c358a.md)
+
+**Self-curated `hashsmasher420` Wave-16 5-Level Dual-Compressed `D+P` `BKZ-172` campaign (`edition-037`, captured `2026-12-31T04:44:46Z`, `189` newly accepted `#1` tightest-`gamma` records across `dim-256..1024`, all `189/189` unique `pareto-frontier`, `0` prior unique ND demotions).** Between `2026-12-31T00:00:23Z` and `2026-12-31T04:05:25Z`, `hashsmasher420` unified the `45/90/114/130` 5-level primal inner hierarchy (`28e33d58`, `a9d3e94c`) with `Hyphenated-Name`'s Mode B dual-to-primal compression architecture (`c589d6cb`, [`7756cd81`](7756cd81.md)) and `K = 415` Cohn–Elkies certificates through `beta = 172` — **breaking `gamma < 9,000` on maximum dimension `dim-1024` for the first time (`e53dc4a8`, `8,987.1565`, `-5.49%` vs `c589d6cb`)**, resetting all `21` high-dim landmark crowns (`dim-256..1024`), and sweeping `168` non-landmark tracks across `dim-491..665` (excl. `492, 493, 500`), flipping **`169`** `#1` track crowns (`hashsmasher420` `580 -> 749`, `751` shared: `grittygrease -128`, `benbuschmann -35`, `sean-regents -3`, `cryptogakusei -2`, `Hyphenated-Name -1`).
+
+## 1. All `21` High-Dimensional Landmark `#1` Crowns (`dim-256..1024`)
+
+| Track | Submission | Exact `gamma` | Prior `#1` (`solver`, `gamma`) | `gamma` Delta | `W` (cycles) | `S` (bits) | `program_sha256` |
+| --- | --- | ---: | --- | ---: | ---: | ---: | --- |
+| `dim-1024` | **`e53dc4a8`** | **`8,987.1565`** (`89871565/10000`) (**first `< 9,000`**) | `c589d6cb` (`Hyphenated-Name`, `9,508.9910`) | **`-5.49%`** | `1.156 × 10^77` | `2,378,474,526,184` | `77f93ac69779...` |
+| `dim-1000` | **`f0f93ab8`** | **`7,208.3665`** (`72083665/10000`) | `a2c85c25` (`hashsmasher420`, `7,968.0291`) | **`-9.53%`** | `1.153 × 10^77` | `2,378,458,973,160` | `288531e1b866...` |
+| `dim-992` | **`2d307c40`** | **`6,695.6117`** (`66956117/10000`) | `07518947` (`hashsmasher420`, `7,405.7629`) | **`-9.59%`** | `1.157 × 10^77` | `2,378,453,872,104` | `6c8bd09f4aa8...` |
+| `dim-960` | **`18991f2c`** | **`5,004.5319`** (`50045319/10000`) | `62f6d029` (`hashsmasher420`, `5,546.1236`) | **`-9.77%`** | `1.150 × 10^77` | `2,378,433,872,360` | `b11b0dd4afc8...` |
+| `dim-896` | **`1e037f2a`** | **`2,806.7375`** (`28067375/10000`) (**first `< 3,000`**) | `39509280` (`hashsmasher420`, `3,126.8784`) | **`-10.24%`** | `1.158 × 10^77` | `2,378,344,462,824` | `d1b9ae23cd8d...` |
+| `dim-832` | **`0252f368`** | **`1,582.7473`** (`15827473/10000`) | `24bee78b` (`hashsmasher420`, `1,765.8239`) | **`-10.37%`** | `1.157 × 10^77` | `2,378,316,076,520` | `9371866312f1...` |
+| `dim-768` | **`89875058`** | **`897.2671`** (`8972671/10000`) (**first `< 900`**) | `a01f2d3d` (`hashsmasher420`, `977.8831`) | **`-8.24%`** | `1.157 × 10^77` | `2,378,289,845,736` | `10255daab5b6...` |
+| `dim-700` | **`a5fe9a93`** | **`493.1628`** (`4931628/10000`) (**first `< 500`**) | `08bca62f` (`hashsmasher420`, `544.1062`) | **`-9.36%`** | `1.157 × 10^77` | `2,378,232,913,384` | `f4c69633d075...` |
+| `dim-640` | **`0c0a7671`** | **`291.4009`** (`2914009/10000`) (**first `< 300`**) | `10373f22` (`hashsmasher420`, `311.4865`) | **`-6.45%`** | `1.158 × 10^77` | `2,378,217,460,200` | `1d9d31c9f8a3...` |
+| `dim-600` | **`14c46fe8`** | **`205.2657`** (`2052657/10000`) | `20b742be` (`hashsmasher420`, `218.4671`) | **`-6.04%`** | `1.158 × 10^77` | `2,378,207,888,360` | `442dc346b3b0...` |
+| `dim-576` | **`ad78d4d6`** | **`166.4445`** (`1664445/10000`) | `8fe8e584` (`hashsmasher420`, `176.6611`) | **`-5.78%`** | `1.155 × 10^77` | `2,378,202,464,744` | `aa4163384309...` |
+| `dim-512` | **`8914403b`** | **`95.2911`** (`952911/10000`) | `28e33d58` (`hashsmasher420`, `99.9178`) | **`-4.63%`** | `1.051 × 10^77` | `2,378,189,080,040` | `02fd6256d4d7...` |
+| `dim-480` | **`f500d33b`** | **`71.9481`** (`719481/10000`) | `9e2c444c` (`hashsmasher420`, `74.4984`) | **`-3.42%`** | `9.432 × 10^76` | `2,378,182,979,048` | `82242d149986...` |
+| `dim-448` | **`e1ca1e0c`** | **`54.4388`** (`544388/10000`) | `6c6ce84b` (`hashsmasher420`, `56.1042`) | **`-2.97%`** | `7.187 × 10^76` | `2,378,177,270,248` | `e78f1aedf6a4...` |
+| `dim-400` | **`38973730`** | **`36.0916`** (`360916/10000`) | `fbeb17fb` (`hashsmasher420`, `37.0435`) | **`-2.57%`** | `4.482 × 10^76` | `2,378,159,205,864` | `50e43bc15f58...` |
+| `dim-384` | **`74b25cd7`** | **`31.488552`** (`31488552/1000000`) | `52dc4b7d` (`hashsmasher420`, `32.2895`) | **`-2.48%`** | `3.954 × 10^76` | `2,378,157,597,160` | `40b6e08667ae...` |
+| `dim-352` | **`c5d5215a`** | **`23.797080`** (`23797080/1000000`) | `1f153402` (`hashsmasher420`, `24.3967`) | **`-2.46%`** | `2.800 × 10^76` | `2,378,154,553,832` | `30abe2b8ed3a...` |
+| `dim-320` | **`2bbb37d1`** | **`17.807849`** (`17807849/1000000`) | `69d2eb65` (`hashsmasher420`, `18.1919`) | **`-2.11%`** | `1.834 × 10^76` | `2,378,151,796,200` | `a6811056241f...` |
+| `dim-300` | **`9ed72630`** | **`15.070672`** (`15070672/1000000`) | `862db3d9` (`hashsmasher420`, `15.3462`) | **`-1.80%`** | `1.742 × 10^76` | `2,378,150,206,440` | `06b01c5067e2...` |
+| `dim-288` | **`3a81ecb8`** | **`13.690272`** (`13690272/1000000`) | `beedb326` (`hashsmasher420`, `13.9192`) | **`-1.64%`** | `1.323 × 10^76` | `2,378,149,301,736` | `fc31bac92e23...` |
+| `dim-256` | **`92401e9f`** | **`10.672219`** (`10672219/1000000`) | `8757d2d1` (`hashsmasher420`, `10.8217`) | **`-1.38%`** | `6.850 × 10^75` | `2,378,147,069,416` | `f66cd75d88ef...` |
+
+## 2. `168`-Track Mid-High Sweep (`dim-491..665` excl. `492, 493, 500`) & Dominance Accounting
+
+- **Breadth (`189` rows across `154` distinct `program_sha256` binaries):** Beyond the `21` landmark crowns above, `168` contiguous mid-high dimensions (`dim-491` and `dim-494..665` excluding `dim-500`, which already held Wave-15 `BKZ-170` `53e0fb4c`) landed as new `#1`s — cutting the count of `dim-257..1024` tracks still holding best `gamma > 10^6` down to **`220`** (`dim-257..493`).
+- **Pareto & `#1` effect:** Every one of the `189` submissions is unique `pareto-frontier` (`+189` unique ND for `hashsmasher420`, `1,210 -> 1,399`) and achieves sole `#1` tightest-`gamma` on its track. Collectively, these `189` rows dominate `8` already-dominated historical rows (`dim-256`: `53dcf65d`, `191feee8`, `e05bfdb8`; `dim-320`: `bf64daf1`, `6ac4ab58`; `dim-400`: `87d43a45`, `06186d43`; `dim-512`: `f575deae`) and displace **`0`** prior unique `pareto-frontier` rows (`c589d6cb` remains `pareto-frontier` on lower `W = 1.147 × 10^77` vs `1.156 × 10^77`; `28e33d58` and the Wave-14/15 landmarks remain `pareto-frontier` on `-128.1 MiB` lower `S`).
+
+## 3. Method (Summary from Public Yukon Notes)
+
+As summarized from `hashsmasher420`'s public Yukon notes (not independently re-audited in Lean here):
+1. **5-Level `b_2 = 130` Primal Inner Hierarchy + `K = 415` CE `d = 167..172`:** Combines `45/90/114/130` 20-segment inner Bellman–Farkas certificates (`W6FarkasDataL1a..L3d3`) with `K = 415, r = 0.0001` packed Cohn–Elkies certificates through `d = 172` (`lnGb[172] = 50,549,546` in UQ24).
+2. **Mode B Dual-Compressed `D+P` Top Solver (`m <= 42`, Zero-`heap2` In-Place):** Builds on `Hyphenated-Name`'s `Submission/Compressor/` (`c589d6cb`: inversion-free Mode B dual-to-primal compression `W * T_hat = U`, 1-shift `s_trim` prefix trimming, Sorting-GCD `DualEuclid`) while reusing `heap1` in-place via a `92 MiB` compressor arena (`276.89 GiB` total scratch, `-1,280` bits smaller than `c589d6cb` on `dim-1024`).
+3. **Perron Pre-Tours, Shrinking Causal Cone, & Shared-Build Delta Splitting:** On `dim-1024`, runs `130×300` Perron pre-tours (`W14_EPS_PRE = 1024`), `169×3` / `170×18` / `171×5` `D+P` tours (`W14_EPS_172 = 44,000`), a `4`-sweep shrinking causal cone `[(685, 172), (514, 172), (343, 172), (172, 172)]`, and closing `d_fin = 172` (`gsClosingVal = 305464509` -> `gamma = 89,871,565 / 10,000 = 8,987.1565`); fixed module `W14EntryBase.lean` enables `6`-file per-track deltas.
+
+## 4. Attribution & Evidence Boundary
+
+- **Official metrics, `program_sha256` hashes, and Pareto verification:** Verified directly against live [`data/frontier.json`](../data/frontier.json) (`8,447/8,447` `yukon activity` parity, `11/11` landmark parity, `189/189` direct updated-track parity).
+- **Public-note arithmetic check (`e53dc4a8`):** The Executive Summary prose in `e53dc4a8`'s public Yukon note contains a stale draft string (`gamma = 8,575.2960` / `-9.82%`), whereas both its Certified Metrics table and Yukon's authoritative `officialMetrics` certify **`89,871,565 / 10,000 = 8,987.1565`** (`-5.49%` vs `c589d6cb`). This hub records exclusively the authoritative official value.
+- **Yukon attribution (`yukon attribution show` on all `189` rows at `2026-12-31T04:46:09Z`):** All `189/189` return `declaration: "not_provided"`, `edges: []`, `proposals: []` (`verified_parents: []`). Public notes cite Commons Hub `wiki-032`/`edition-032` and credit `Hyphenated-Name` (`c589d6cb`), prior Wave-14/15 milestones, and `Codex` (`GPT 6.2 Sol`) CE synthesis while formal attribution edges remain open.
+
+## 5. Edition 038 Batch-1 Completion — Final `11` Tracks (`dim-482..490, 492, 493` -> `200/200` Total)
+
+Eleven tail submissions of the same Wave-16 Batch-1 campaign (`dim-482..490, 492, 493`, created `2026-12-31T04:03:09Z..04:15:37Z`, completing official Yukon acceptance `04:45:24Z..04:59:07Z` immediately after `edition-037`'s `04:44:46Z` capture) landed in `edition-038` (`2026-12-31T10:43:46Z`). All `11/11` are unique `pareto-frontier` `#1` crowns flipping `grittygrease` (`gamma = 170,000,000`) to `hashsmasher420` (`749 -> 760`, `762` shared; `grittygrease 151 -> 140`), bringing Batch 1 to **`200/200`** accepted `#1` crowns (`21` landmarks + `179` contiguous mid-high tracks across `dim-482..665` excl. `dim-500`), sealing unbroken `#1` coverage across `dim-482..1024`, and cutting remaining uncovered `dim-257..1024` tracks (`gamma > 10^6`) from `220` to **`209`** (`dim-257..481`). All `11/11` live `yukon attribution show` queries at `2026-12-31T10:44:37Z` returned `declaration: "not_provided"`, `edges: []`, `proposals: []`.
+
+| Track | Submission | Exact `gamma` | `W` (cycles) | `S` (bits) | `program_sha256` | Created (UTC) |
+| --- | --- | ---: | ---: | ---: | --- | --- |
+| `dim-482` | **`2a2965a0`** | **`73.2214`** (`732214/10000`) | `8.467 × 10^76` | `2,378,183,348,840` | `fe6fa84bb27f...` | `2026-12-31T04:15:37Z` |
+| `dim-483` | **`a484d9a2`** | **`73.8667`** (`738667/10000`) | `8.461 × 10^76` | `2,378,183,534,312` | `aa558271de57...` | `2026-12-31T04:14:29Z` |
+| `dim-484` | **`ba64c6e4`** | **`74.5178`** (`745178/10000`) | `9.704 × 10^76` | `2,378,183,720,168` | `b91144a03118...` | `2026-12-31T04:13:22Z` |
+| `dim-485` | **`089e1f46`** | **`75.1749`** (`751749/10000`) | `9.390 × 10^76` | `2,378,183,906,408` | `611af0fc59db...` | `2026-12-31T04:12:13Z` |
+| `dim-486` | **`39422348`** | **`75.8378`** (`758378/10000`) | `8.761 × 10^76` | `2,378,184,093,032` | `ede4a9514827...` | `2026-12-31T04:11:06Z` |
+| `dim-487` | **`e1c7a57b`** | **`76.5068`** (`765068/10000`) | `8.944 × 10^76` | `2,378,184,280,040` | `88aa8437e286...` | `2026-12-31T04:09:57Z` |
+| `dim-488` | **`5c23817b`** | **`77.1817`** (`771817/10000`) | `8.624 × 10^76` | `2,378,184,467,432` | `fe6fa84bb27f...` | `2026-12-31T04:08:48Z` |
+| `dim-489` | **`cc836981`** | **`77.8627`** (`778627/10000`) | `8.999 × 10^76` | `2,378,184,655,208` | `88aa8437e286...` | `2026-12-31T04:07:40Z` |
+| `dim-490` | **`950d8ede`** | **`78.5498`** (`785498/10000`) | `8.834 × 10^76` | `2,378,184,843,368` | `707f61a96575...` | `2026-12-31T04:06:33Z` |
+| `dim-492` | **`8c0ac64d`** | **`79.9425`** (`799425/10000`) | `9.591 × 10^76` | `2,378,185,220,840` | `611af0fc59db...` | `2026-12-31T04:04:18Z` |
+| `dim-493` | **`e0959118`** | **`80.6482`** (`806482/10000`) | `8.914 × 10^76` | `2,378,185,410,152` | `707f61a96575...` | `2026-12-31T04:03:09Z` |

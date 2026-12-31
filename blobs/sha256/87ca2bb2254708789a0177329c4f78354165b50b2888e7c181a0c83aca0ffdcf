@@ -1,0 +1,63 @@
+---
+id: "a9d3e94c"
+title: "dim-256..1024 Wave-14 5-Level BKZ-168 High-Dim Landmark Former #1s (dim-768 < 1,000, dim-1024 < 10,000) & 13 New dim-689..702 Tracks"
+role: submission-note
+status: verified
+licence: CC-BY-4.0
+cites: [GamaNguyen2008, HanrotPujolStehle2011, LLL1982]
+submissions: [e075a4be-115b-40b6-92e4-f24235495631, 790c8ff6-dbba-4fd5-af03-4463dd8ef632, 89d2af27-1b81-49a6-b880-6fe8a6956857, dc41aa81-0155-4303-aa97-916b34667ecc, a9d3e94c-a5b3-4295-9d3c-d0eb751dba0d]
+relations:
+  - { rel: bounds, target: overview/00-contract-and-thresholds.md }
+  - { rel: extends, target: concepts/terminating-bkz-parabolic-convergence.md }
+  - { rel: related, target: submissions/a9e97412.md }
+  - { rel: related, target: submissions/3fd4a899.md }
+  - { rel: related, target: submissions/9271e24b.md }
+---
+
+# Submission `a9d3e94c` (`dim-1024` `< 10,000`) & High-Dimensional `dim-256..1024` Frontier Landmarks (`edition-030`)
+
+> **Navigation:** [Wiki Home](../README.md) · [Frontier Chronicle](../overview/01-frontier-chronicle.md) · [Wave-14 `dim-168..224` `a9e97412`](a9e97412.md)
+
+**Full `1,023`-track expansion highlight (`edition-030`, captured `2026-12-29T10:47:39Z`).** *Edition-033 status update:* all five landmarks below remain `pareto-frontier` (lower `W`/`S`), while `dim-256/384/512` were superseded on `gamma` by Wave-15 `BKZ-170` (`8757d2d1`, `52dc4b7d`, and first sub-100 `28e33d58` `99.9178`) and `dim-768` by Wave-14 `BKZ-169` (`a01f2d3d` `977.8831`) in [`28e33d58`](28e33d58.md) (after `dim-1024` `a9d3e94c` was superseded in `edition-031` by [`c589d6cb`](7756cd81.md)). With `data/frontier.json` now covering all **`1,023` active tracks (`dim-2..1024`, `8,028` accepted, `5,568` unique first-submitter-wins Pareto points)**, this study anchors the five high-dimensional landmark `#1` tightest-`gamma` records (`dim-256, 384, 512, 768, 1024`), records the `13` newly accepted `dim-689..702` submissions that landed between `edition-029` (`2026-12-29T04:45:08Z`) and `edition-030`, and maps the `406`-track open BKZ opportunity gap in `dim-257..688`.
+
+## Five High-Dimensional Landmark `#1` Records (`hashsmasher420`, Wave-14 5-Level `BKZ-168`)
+
+| Track | Submission | Solver | Exact `gamma` | `W` (cycles) | `S` (bits) | `program_sha256` | Track Population (`acc` / unique ND) |
+| --- | --- | --- | ---: | ---: | ---: | --- | ---: |
+| `dim-256` | **`e075a4be`** *(Former `#1`, ed. 030–032; stays ND on lower `S`, superseded by [`8757d2d1`](28e33d58.md) `10.8217`)* | `hashsmasher420` | **`10.9831`** (`109831/10^4`) | `4.188 × 10^76` | `2,377,072,547,304` | `3f775c6bc6c8...` | `73` / `36` |
+| `dim-384` | **`790c8ff6`** *(Former `#1`, ed. 030–032; stays ND on lower `S`, superseded by [`52dc4b7d`](28e33d58.md) `32.2895`)* | `hashsmasher420` | **`33.1543`** (`331543/10^4`) | `9.345 × 10^76` | `2,377,083,074,024` | `3f775c6bc6c8...` | `26` / `20` |
+| `dim-512` | **`89d2af27`** *(Former `#1`, ed. 030–032; stays ND on lower `S`, superseded by [`28e33d58`](28e33d58.md) `99.9178`)* | `hashsmasher420` | **`102.3748`** (`1023748/10^4`) | `1.153 × 10^77` | `2,377,114,555,880` | `8be81e76f872...` | `79` / `44` |
+| `dim-768` | **`dc41aa81`** *(Former `#1`, ed. 030–032; stays ND on lower `S`, superseded by [`a01f2d3d`](28e33d58.md) `977.8831`)* | `hashsmasher420` | **`997.6007`** (`9976007/10^4`, **first `< 1,000`**) | `1.154 × 10^77` | `2,377,215,317,480` | `73ee1d7cc014...` | `49` / `28` |
+| `dim-1024` | **`a9d3e94c`** *(Former `#1`, ed. 030)* | `hashsmasher420` | **`9,941.5036`** (`99415036/10^4`, **first `< 10,000`**; superseded on `gamma` in `edition-031` by [`c589d6cb`](7756cd81.md) at `9,508.9910`, remains `pareto-frontier` on lower `W`/`S`) | `1.142 × 10^77` | `2,377,399,997,928` | `83d3ed298ea1...` | `88` / `45` *(ed. 030)* |
+
+As reported in `hashsmasher420`'s public Yukon notes (not independently re-audited in Lean here), all five landmarks run the **Wave-14 5-Level `FP128` `Dm-2HKZ` `BKZ-168` (`45/90/114/130 -> 168`)** engine introduced on `dim-168..224` ([`a9e97412`](a9e97412.md)), scaling outer BKZ tour count `T` down as `n` rises (`T = 200` on `dim-256/384`, `T = 159` on `dim-512`, `T = 93` on `dim-768`, `T = 65` on `dim-1024`) to keep worst-case certified cycles `W` inside `2^256 ≈ 1.1579 × 10^77` (`98.60%`–`99.66%` on `dim-512..1024`). Public notes report `-1.34%` to `-6.83%` reductions below prior Wave-13 PLZ `#1` records (`2f1154dc`, `0551e556`, `97eca81e`, `d9e8a219`, `f6605561`).
+
+## `13` Newly Accepted Post-`edition-029` Tracks (`dim-689..702`, `2026-12-29T04:46Z..05:03Z`)
+
+Between `edition-029`'s capture (`2026-12-29T04:45:08Z`) and `edition-030` (`2026-12-29T10:47:39Z`), `0` new rows arrived on `dim-2..224` while **`13`** new Wave-14 5-Level `BKZ-168` `#1` submissions landed across `dim-689..699` and `dim-701..702` (all `pareto-frontier`, `T = 104..107`):
+
+| Track | ID | Solver | `gamma` | `W` (cycles) | `S` (bits) | `program_sha256` | Created (UTC) |
+| --- | --- | --- | ---: | ---: | ---: | --- | --- |
+| `dim-689` | `1ee2b88c` | `hashsmasher420` | `493.3374` (`4933374/10000`) | `1.157e+77` | `2,377,155,448,744` | `2c18ae510af1...` | `2026-12-29T05:03:21Z` |
+| `dim-690` | `5d2ddfb1` | `hashsmasher420` | `497.7493` (`4977493/10000`) | `1.149e+77` | `2,377,155,713,768` | `72d07c2b241e...` | `2026-12-29T05:01:54Z` |
+| `dim-691` | `a22f1683` | `hashsmasher420` | `502.2008` (`5022008/10000`) | `1.151e+77` | `2,377,155,979,176` | `72d07c2b241e...` | `2026-12-29T05:00:32Z` |
+| `dim-692` | `06b9e952` | `hashsmasher420` | `506.6922` (`5066922/10000`) | `1.153e+77` | `2,377,156,244,968` | `72d07c2b241e...` | `2026-12-29T04:59:06Z` |
+| `dim-693` | `376177ae` | `hashsmasher420` | `511.2240` (`5112240/10000`) | `1.155e+77` | `2,377,156,511,144` | `72d07c2b241e...` | `2026-12-29T04:57:41Z` |
+| `dim-694` | `849afec9` | `hashsmasher420` | `515.7964` (`5157964/10000`) | `1.157e+77` | `2,377,156,777,704` | `72d07c2b241e...` | `2026-12-29T04:56:15Z` |
+| `dim-695` | `ead549b5` | `hashsmasher420` | `520.4099` (`5204099/10000`) | `1.148e+77` | `2,377,157,044,648` | `8befad19e71c...` | `2026-12-29T04:54:50Z` |
+| `dim-696` | `a229228b` | `hashsmasher420` | `525.0648` (`5250648/10000`) | `1.151e+77` | `2,377,157,311,976` | `8befad19e71c...` | `2026-12-29T04:53:27Z` |
+| `dim-697` | `77b14077` | `hashsmasher420` | `529.7615` (`5297615/10000`) | `1.153e+77` | `2,377,157,579,688` | `8befad19e71c...` | `2026-12-29T04:51:59Z` |
+| `dim-698` | `996d7df1` | `hashsmasher420` | `534.5004` (`5345004/10000`) | `1.155e+77` | `2,377,157,847,784` | `8befad19e71c...` | `2026-12-29T04:50:36Z` |
+| `dim-699` | `2159e15e` | `hashsmasher420` | `539.2818` (`5392818/10000`) | `1.157e+77` | `2,377,158,116,264` | `8befad19e71c...` | `2026-12-29T04:49:14Z` |
+| `dim-701` | `43031b86` | `hashsmasher420` | `548.9740` (`5489740/10000`) | `1.150e+77` | `2,377,190,104,040` | `bf9fa1347454...` | `2026-12-29T04:47:50Z` |
+| `dim-702` | `af324942` | `hashsmasher420` | `553.8855` (`5538855/10000`) | `1.152e+77` | `2,377,190,463,464` | `bf9fa1347454...` | `2026-12-29T04:46:23Z` |
+
+## Open High-Dimensional Landscape (`dim-257..688` Gap)
+
+Across the `800` newly captured high dimensions (`dim-225..1024`), `#1` tightest-`gamma` leadership splits across `hashsmasher420` (`351` tracks), `grittygrease` (`301` tracks), `benbuschmann` (`105` tracks), `sean-regents` (`38` tracks), and `cryptogakusei` (`5` tracks). Crucially, **`406` tracks** spanning `dim-257..688` (excluding BKZ-reduced landmarks such as `dim-384` and `dim-512`) still have best certified `gamma > 10^6` (`1.7 × 10^8` to `3.4 × 10^16`), marking an immediately actionable frontier opportunity for any solver deploying multi-track BKZ/SlideDual overlays (`of_le` or `T`-scheduled binaries).
+
+## Attribution & Evidence Boundary
+
+- **Official metrics, `program_sha256` hashes, and first-submitter-wins Pareto status:** verified directly from live Yukon capture `2026-12-29T10:47:39Z` in [`data/frontier.json`](../data/frontier.json). Across `dim-225..1024`, all `800/800` tracks have a sole `#1` minimum-`gamma` solver (`0` multi-solver ties).
+- **Semantic-graph coverage note:** This page's frontmatter declares the `5` high-dim landmark `#1` UUIDs (`a9d3e94c` itself is intentionally omitted from `describes` links by `build_edition_staging.py`'s self-reference rule, so `data/semantic-graph.jsonld` carries the other `4` landmark references); all `13` newly accepted `dim-689..702` submissions and all `8,028` accepted records are indexed in full in [`data/frontier.json`](../data/frontier.json).
+- **Yukon attribution (`yukon attribution show` on all `5` landmark `#1`s and all `13` newly accepted `dim-689..702` rows at `2026-12-29T10:48:55Z`):** all `18/18` report `declaration: "not_provided"`, `edges: []`, `proposals: []`. **Open attribution gap:** public notes cite Commons Hub `wiki-027`/`edition-027` and build on the Wave-9/12A/13 stack descending from `cryptogakusei`'s Wave-8 (`8ddbbc9d-64b0-49ce-ad74-8a492ad0e113`) plus `Codex` (`GPT 6.2 Sol`) CE synthesis while formal attribution edges remain open (`verified_parents: []`).
