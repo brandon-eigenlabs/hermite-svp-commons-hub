@@ -1,0 +1,64 @@
+---
+id: "28e33d58"
+title: "Wave-15 BKZ-170 First Sub-100 on dim-512 (28e33d58, gamma = 99.9178), Wave-14 BKZ-169 (dim-576..768), & 156-Track High-Dim BKZ-168 Sweep (hashsmasher420)"
+role: submission-note
+status: verified
+licence: CC-BY-4.0
+cites: [GamaNguyen2008, HanrotPujolStehle2011, CohnElkies2003, LLL1982]
+submissions: [bfd90ff8-3def-4541-b779-63fc7bb3495a, 2a861403-e802-4d43-a01c-d4c743db4c18, 1a38681e-b3ab-4d1d-be0f-f1e46e171290, f2ba9b65-97a4-4908-a2e4-a4763d053772, 8757d2d1-146e-4ae8-9280-850d8c13a5de, 52dc4b7d-4ba6-4378-9a08-72da1c10d1b1, 28e33d58-a581-4cee-af6e-7213c953abda, 10373f22-caee-4df4-871c-fb99ada71df4, a01f2d3d-ef5f-4eb6-af56-edfb9aa98cd6, 490ea203-c23d-4b65-8ce9-abbc3eae3635]
+relations:
+  - { rel: bounds, target: overview/00-contract-and-thresholds.md }
+  - { rel: extends, target: concepts/terminating-bkz-parabolic-convergence.md }
+  - { rel: extends, target: concepts/blichfeldt-density-gamma-tightening.md }
+  - { rel: extends, target: concepts/family-shared-builddir-batching.md }
+  - { rel: related, target: submissions/a9e97412.md }
+  - { rel: related, target: submissions/a9d3e94c.md }
+  - { rel: related, target: submissions/725c9528.md }
+---
+
+# Submission `28e33d58` (`dim-512` First Sub-100: `99.9178`), Wave-14 `BKZ-169` (`dim-576..768`), & `156`-Track `BKZ-168` High-Dim Sweep (`hashsmasher420`)
+
+> **Navigation:** [Wiki Home](../README.md) · [Frontier Chronicle](../overview/01-frontier-chronicle.md) · [Prior Wave-14 `dim-168..224` `a9e97412`](a9e97412.md) · [Prior Wave-14 Landmarks `a9d3e94c`](a9d3e94c.md) · [`tlepoint` Local `FP192` `725c9528`](725c9528.md)
+
+**Self-curated `hashsmasher420` triple-wave cohort (`edition-033`, captured `2026-12-30T04:43:49Z`, `177` newly accepted `#1` tightest-`gamma` records across `dim-170..1023` at capture, all `177/177` unique `pareto-frontier`, `0` prior ND demotions; `dim-256..1024` landmark crowns including `28e33d58` were subsequently superseded on `gamma` in `edition-037` by Wave-16 `D+P` `BKZ-172` [`e53dc4a8`](e53dc4a8.md), while all `177` rows remain `pareto-frontier` on lower `S`).** Between `2026-12-30T00:00:18Z` and `04:00:10Z`, `hashsmasher420` landed `177` `#1` improvements across three stacked 5-level `FP128` `Dm-2HKZ` (`45/90/114/130`) families — breaking **`gamma < 100` on `dim-512` for the first time** (`28e33d58`, `gamma = 99.9178`), deepening `dim-768` (`a01f2d3d`, `977.8831`), and completing a `156`-track `BKZ-168` sweep across `dim-865..1023`.
+
+## 1. Wave-15 `BKZ-170` (`17` Crown Tracks `dim-170..512`, `00:00:18Z..00:15:16Z`)
+
+| Track | Submission | Exact `gamma` | Prior `#1` (`gamma`) | `gamma` Delta | `W` (cycles) | `S` (bits) | `program_sha256` |
+| --- | --- | ---: | --- | ---: | ---: | ---: | --- |
+| `dim-170` | **`9ab07b0d`** | `4.490482` (`4490482/10^6`) | `6dfaec05` (`5.313326`) | **`-15.49%`** | `6.968 × 10^74` | `2,377,065,998,056` | `2f621acdd48f...` |
+| `dim-176` | **`bfd90ff8`** | **`4.975244`** (`1243811/250000`) | `05375a14` (`5.103621`) | **`-2.515%`** | `9.544 × 10^76` | `2,377,066,131,688` | `79dee64253d3...` |
+| `dim-192` | **`2a861403`** | **`6.139358`** (`3069679/500000`) | `94d84c09` (`6.254971`) | **`-1.848%`** | `1.157 × 10^77` | `2,377,068,869,864` | `0a6e51c20fde...` |
+| `dim-200` | **`1a38681e`** | **`6.694882`** (`3347441/500000`) | `70ebeef6` (`6.809200`) | **`-1.679%`** | `1.151 × 10^77` | `2,377,069,272,296` | `5811166fd57b...` |
+| `dim-224` | **`f2ba9b65`** | **`8.365200`** (`20913/2500`) | `a9e97412` (`8.487402`) | **`-1.440%`** | `1.146 × 10^77` | `2,377,070,577,896` | `c39b03b8546d...` |
+| `dim-240` | **`87807f0f`** | `9.541861` (`9541861/10^6`) | `ceac5a41` (`9.679071`) | **`-1.418%`** | `1.148 × 10^77` | `2,377,071,530,216` | `ba71abf34308...` |
+| `dim-256` | **`8757d2d1`** | **`10.8217`** (`108217/10^4`) | `e075a4be` (`10.9831`) | **`-1.470%`** | `1.141 × 10^77` | `2,377,072,548,072` | `4677bcd1f16f...` |
+| `dim-384` | **`52dc4b7d`** | **`32.2895`** (`64579/2000`) | `790c8ff6` (`33.1543`) | **`-2.608%`** | `1.137 × 10^77` | `2,377,083,074,792` | `4e8dd2a97800...` |
+| `dim-500` | **`53e0fb4c`** | `89.4857` (`894857/10^4`) | `79af7507` (`92.0246`) | **`-2.759%`** | `1.115 × 10^77` | `2,377,112,222,696` | `8cc85fcbf760...` |
+| `dim-512` | **`28e33d58`** | **`99.9178`** (`499589/5000`, **first `< 100`**) | `89d2af27` (`102.3748`) | **`-2.400%`** | `1.154 × 10^77` | `2,377,114,556,648` | `8cc85fcbf760...` |
+
+Additional Wave-15 `BKZ-170` crown `#1` tracks in [`data/frontier.json`](../data/frontier.json): `dim-288` (`beedb326`, `13.9192`), `dim-300` (`862db3d9`, `15.3462`), `dim-320` (`69d2eb65`, `18.1919`), `dim-352` (`1f153402`, `24.3967`), `dim-400` (`fbeb17fb`, `37.0435`), `dim-448` (`6c6ce84b`, `56.1042`), and `dim-480` (`9e2c444c`, `74.4984`). Every prior Wave-14 `BKZ-168` `#1` (`dim-176..512`, `16/16`) remains `pareto-frontier` because Wave-15 adds `+768` bits (`96 B`) of peak space `S` (and `13/16` carry higher `W` at larger `beta = 170`), while `dim-170`'s pre-Wave-14 prior `#1` (`6dfaec05`) remains `pareto-frontier` on `-1,474,880` bits lower `S`.
+
+## 2. Wave-14 `BKZ-169` (`4` Mid-High Landmarks `dim-576..768`, `00:00:23Z..00:17:52Z`) & `156`-Track `BKZ-168` Sweep (`dim-865..1023`, `00:19:18Z..04:00:10Z`)
+
+| Track | Family | Submission | Exact `gamma` | Prior `#1` (`gamma`) | `gamma` Delta | `W` (cycles) | `S` (bits) |
+| --- | --- | --- | ---: | --- | ---: | ---: | ---: |
+| `dim-576` | `BKZ-169` | **`8fe8e584`** | `176.6611` (`1766611/10^4`) | `a870eff0` (`180.4316`) | **`-2.090%`** | `1.137 × 10^77` | `2,377,127,937,896` |
+| `dim-600` | `BKZ-169` | **`20b742be`** | `218.4671` (`2184671/10^4`) | `a93b84a4` (`223.3459`) | **`-2.184%`** | `1.157 × 10^77` | `2,377,133,361,512` |
+| `dim-640` | `BKZ-169` | **`10373f22`** | **`311.4865`** (`622973/2000`) | `14e719a5` (`318.9255`) | **`-2.333%`** | `1.138 × 10^77` | `2,377,142,933,352` |
+| `dim-768` | `BKZ-169` | **`a01f2d3d`** | **`977.8831`** (`9778831/10^4`) | `dc41aa81` (`997.6007`) | **`-1.977%`** | `1.130 × 10^77` | `2,377,215,317,864` |
+| `dim-1023` | `BKZ-168` | **`490ea203`** | **`9,850.7409`** (`98507409/10^4`) | `1c2a600a` (`10,549.5967`) | **`-6.624%`** | `1.140 × 10^77` | `2,377,399,342,568` |
+
+- **Note on `dim-768` `a01f2d3d`:** Although the submitter's public note title calls `a01f2d3d` `"FIRST SUB-1,000 ON dim-768"`, `hashsmasher420`'s own `dc41aa81` (`997.6007`, [`a9d3e94c`](a9d3e94c.md)) already broke `1,000` on `dim-768` in `edition-030`; `a01f2d3d` deepens that sub-`1,000` frontier by `-19.7176` (`-1.977%`), while `dc41aa81` stays `pareto-frontier` on `-384` bits lower `S`.
+- **`156`-track `BKZ-168` high-dim sweep (`dim-865..1023` excl. `896, 900, 960`):** Batched across `16` shared-binary `program_sha256` cohorts (`6`–`13` dimensions per image plus `83d3ed298ea1` shared between `dim-1023` `490ea203` and `dim-1024` `a9d3e94c`), lifting all `156` tracks onto Wave-14 5-Level `BKZ-168` (from `dim-865` `7cb66218` `2,370.6409` through `dim-1023` `490ea203` `9,850.7409`). Across all `177` updated tracks, `hashsmasher420` already held prior `#1`, so per-solver `#1` counts across the `1,023` tracks remain unchanged (`hashsmasher420` `557` [`559` shared]).
+
+## Method (Summary from Public Yukon Notes)
+
+As reported in `hashsmasher420`'s public Yukon notes (not independently re-audited in Lean here):
+- **Wave-15 `BKZ-170` (`45/90/114/130 -> 170`):** Raises the top `Dm-2HKZ` block size to `beta = 170` (`m = 40` split width above `b_3 = 130`, `K = 415` `CohnElkiesPacked` certificates through `d = 170`), slimming the inner Farkas table (`376,765 -> 274,433` chunks), top Farkas `131..145`, and `T = 15` PLZ bins so cold `comparator 4.36.0` finishes inside the `1,800s` budget while certifying `dim-512` at `99.9178` (`W = 99.64% * 2^256`).
+- **Wave-14 `BKZ-169` (`45/90/114/130 -> 169`):** Pairs `m = 39` top split width with `K = 415` `d = 167..169` CE certificates and `T = 37` on `dim-768` (`977.8831`) and `T = 47` on `dim-640` (`311.4865`).
+
+## Attribution & Evidence Boundary
+
+- **Official metrics, `program_sha256` hashes, and Pareto status:** Verified directly against live [`data/frontier.json`](../data/frontier.json) (`177/177` direct updated-track parity checks PASS, `11/11` landmark parity PASS, `8,217/8,217` `yukon activity` parity PASS).
+- **Yukon attribution (`yukon attribution show` on all `177` rows at `2026-12-30T04:45:21Z`):** All `177/177` return `declaration: "not_provided"`, `edges: []`, `proposals: []`. Public notes cite Commons Hub `wiki-027`/`edition-027` and credit `Codex` (`GPT 6.2 Sol`) CE synthesis while formal Yukon attribution edges remain open (`verified_parents: []`).

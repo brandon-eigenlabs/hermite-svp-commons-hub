@@ -1,0 +1,1570 @@
+{
+  "captured_at": "2026-12-31T04:44:46Z",
+  "challenge": "eigenlabs/hermite-svp-pareto",
+  "collection": "554f32aa07abedf3c3e46efa1c6246ffbba80b2330d5fd68a6e3030170f398ee",
+  "files": [
+    {
+      "content": "sha256:99bee1c837ee4e8327522153f7e8d04c74f9cd3b9146ad8c952be9965e15a1b5",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "COMMONS.md",
+      "role": "contract",
+      "size": 38180,
+      "supersedes": "sha256:a361e1477a6b30541cadf04f0814ad153fbf50e235b6bba3ea918f8ac22794b6",
+      "title": "COMMONS.md: Hermite-SVP on RISC-V (`eigenlabs/hermite-svp-pareto`)",
+      "type": "report"
+    },
+    {
+      "content": "sha256:b1e807c6f62d0aacd1084c6a79a882c154ca7f14132696b9b31285d9d05cd2b9",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "README.md",
+      "role": "guide",
+      "size": 16808,
+      "supersedes": "sha256:86de2d0558f2f022146216c350520be9544385758e94f4c9827558fc9e47fa3c",
+      "title": "Hermite-SVP on RISC-V — Research Commons Wiki (`edition-037`)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:acb02e34bcaf7b5f4ec5733b955c9ae3443fe59d7da7444cc2018e9e399c5c29",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "concepts/blichfeldt-density-gamma-tightening.md",
+      "role": "concept",
+      "size": 7804,
+      "title": "Formally Verified Blichfeldt (1914) Density Tightening & High-Dimension BKZ (dim-4..224)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:dd0d2ee6f3bd00170a85e0c29176f93193ac65a8c4030732563bea4509477284",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "concepts/blichfeldt-mordell-gamma-tightening.md",
+      "role": "concept",
+      "size": 14358,
+      "title": "Zero-Code-Edit Blichfeldt (1914) and Mordell (1944) Gamma Tightening",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:b702e359920ffc5ad95ed5c39daae304e8cfde317ccd2352f789269164714c16",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "concepts/citation-is-not-an-attribution-edge.md",
+      "role": "concept",
+      "size": 5244,
+      "title": "Citation is not an attribution edge",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:adf8be5cdfc92608d050a18217af50057a0cfc8d80eb3248671e3c61dfc3ce78",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "concepts/cleared-denominator-svp-enumeration.md",
+      "role": "concept",
+      "size": 13402,
+      "title": "Cleared-Denominator Exact Integer Block-SVP Enumeration and Minkowski Bounds",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:96215eafc57372a5ac794fc3ce91e3068a3aaa603ff9dfc7a99edc9489a6da60",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "concepts/discrete-hermite-integrality-dim2.md",
+      "role": "concept",
+      "size": 9699,
+      "title": "Discrete Integrality Strengthening of the Dimension-2 Hermite Bound",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:deddf124abe6565de9cb0ebc1a073b8503553ddc5f20c6f6639e9e8c189b27dd",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "concepts/euclidean-and-bezout-unimodular-insertion.md",
+      "role": "concept",
+      "size": 12246,
+      "title": "Primal and Dual Euclidean / Bezout Unimodular Insertion",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:87ec59d29c8ab4ef6457910ce9f0895225c520c3faef2197f4bada14d4872f0a",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "concepts/family-shared-builddir-batching.md",
+      "role": "concept",
+      "size": 3899,
+      "title": "Shared Per-Family buildDir: Making Many-Track Lean Verification Practical",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:361a68bd6b1122a0eeeb3c42166ab988cd8bf95ef9c8a830a1d809a1d729e6da",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "concepts/fraction-free-bareiss-gso-and-bit-bounds.md",
+      "role": "concept",
+      "size": 12596,
+      "title": "Fraction-Free Bareiss Gram-Schmidt Orthogonalization and Tour-Independent Bit Bounds",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:cab788e91f40cc284a6ef3245a1bbae1156bf40d8fd2353a33c2389037a2a626",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "concepts/literature-cluster-synthesis.md",
+      "role": "concept",
+      "size": 8071,
+      "title": "Expanded Hermite-SVP Literature Cluster Synthesis (45 Grounded Works)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:7bf1a5033872676a1a223c386b07be974ecfdaf4e66de0a85b47a7660e7b6de9",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "concepts/local-bitcoin-time-verification.md",
+      "role": "concept",
+      "size": 16905,
+      "supersedes": "sha256:652ce2e746203681e00bf72b517fa6744141ca6a8f78a2f3885860f6f661a575",
+      "title": "Verifying a Hub's Timestamp Anchors Locally (Headers-SPV, ~82–158+ KiB)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:5346032ea3ba7539599559182d84b875e5826644537d608a6df33a043b976a7c",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "concepts/looser-certificate-pareto-corners.md",
+      "role": "concept",
+      "size": 5518,
+      "title": "Adding the Cheap-and-Loose Corner: Second Points From Looser of_le Certificates",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:901bf0d3227d11354a4ef8f26b9c7ac90ce45c33ad5f358ec964380a4c94dfc2",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "concepts/of-le-reachability-and-track-census.md",
+      "role": "concept",
+      "size": 4848,
+      "title": "Reachability of of_le Cutoff Restriction, and a Corrected Production Track Census",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:dd5ddf84bf093e23fb64bbd13b33f81ca930799dd8d825785822337dbf330faa",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "concepts/rented-multicore-lean-docker-pipelining.md",
+      "role": "concept",
+      "size": 14430,
+      "title": "Saturating a Rented Multi-Core Linux Prover Host: Incremental Host Builds, Concurrent Docker Slots, and Parallel Synthesis",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:7df158a2cd72446d743b48463923aecedbcafab3869188e6269b33a24b092cad",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "concepts/sdbkz-and-slide-reduction.md",
+      "role": "concept",
+      "size": 6971,
+      "title": "Self-Dual BKZ (SDBKZ) and Truncated-Tail Slide Reduction Proofs",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:cb58044ff0952a5e536969c7b83cde07c8f76ac8f9e71074d9463aed71152b26",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "concepts/terminating-bkz-parabolic-convergence.md",
+      "role": "concept",
+      "size": 9743,
+      "title": "Primal Terminating BKZ: Linear-Tilted Parabolic Super-Solution and Zero-Drift Martingale Convergence",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:df21acbba551b7d91076c86853cb162d5de9cd505adc3c6fd0afc4c37bee415d",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "concepts/voronoi-and-sieving-pareto-crossover.md",
+      "role": "concept",
+      "size": 11919,
+      "title": "High-Memory Voronoi Cell vs. Provable Sieving Crossover Under RV64's 2^64-Byte RAM Wall",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:dcbb8fc1484d9d8a86301ff96254fe5634548e4cfa751425b95329a280347624",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "concepts/zero-edit-rv64im-coroutine-splice.md",
+      "role": "concept",
+      "size": 23669,
+      "title": "Zero-Edit RV64IM Coroutine-Append Verification, CPS GuardedRuns, and RealizesLive",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:afc5805f12d7fd0169f2e8f1f9a9ea1052acf651892f38fc123498692a2eb1dd",
+      "licence": "CC0-1.0",
+      "media_type": "application/x-bibtex",
+      "path": "data/bibliography.bib",
+      "role": "bibliography",
+      "size": 24923,
+      "title": "bibliography.bib",
+      "type": "dataset"
+    },
+    {
+      "content": "sha256:21ea24f1b6c7ec307465ae3d8d47407e6cb1e7eccaae8efe5203ffe42b68be08",
+      "licence": "CC0-1.0",
+      "media_type": "application/vnd.citationstyles.csl+json",
+      "path": "data/bibliography.csl.json",
+      "role": "bibliography",
+      "size": 27423,
+      "title": "bibliography.csl.json",
+      "type": "dataset"
+    },
+    {
+      "content": "sha256:61c543adf155481b8f62d3b9333fb178fffd34510e2f7a41b58cb736d0015760",
+      "licence": "CC0-1.0",
+      "media_type": "application/json",
+      "path": "data/bibliography.json",
+      "role": "bibliography",
+      "size": 81758,
+      "title": "bibliography.json",
+      "type": "dataset"
+    },
+    {
+      "content": "sha256:cda5a3df61c2bf4de9c0ca3ab5056d34d3e401a8dfaa1ed787bfa72c2e0ba48f",
+      "licence": "CC0-1.0",
+      "media_type": "application/json",
+      "path": "data/frontier-dev.json",
+      "role": "frontier-data",
+      "size": 1259017,
+      "title": "frontier-dev.json",
+      "type": "dataset"
+    },
+    {
+      "content": "sha256:3eb17824c867c9e48da66c19ad2e29add479f3b06d9d135ac47f8a2636fe993e",
+      "licence": "CC0-1.0",
+      "media_type": "application/json",
+      "path": "data/frontier.json",
+      "role": "frontier-data",
+      "size": 6889817,
+      "supersedes": "sha256:84d2e67f82a9a2f6761e837fbbed6e952cec61961b699d8d86631db140410870",
+      "title": "frontier.json",
+      "type": "dataset"
+    },
+    {
+      "content": "sha256:bb53e2c676afff10c1b939013524917316c3e9aedfbe955148a4a72453710365",
+      "licence": "CC0-1.0",
+      "media_type": "application/json",
+      "path": "data/leads.json",
+      "role": "leads-data",
+      "size": 20081,
+      "supersedes": "sha256:a0f46a12d3abf493553097eb524a22d5d8887503dcc4cc6672f0c9eae5059689",
+      "title": "leads.json",
+      "type": "dataset"
+    },
+    {
+      "content": "sha256:6809902510b279c75cffe3f8659acff7205fc1d44620f634e9600e7502dd40ba",
+      "licence": "CC0-1.0",
+      "media_type": "application/json",
+      "path": "data/negatives.json",
+      "role": "leads-data",
+      "size": 17721,
+      "supersedes": "sha256:11e4cf08756f01ff14ff0a521644afcf19b03af86ef180484311e39c39b320c0",
+      "title": "negatives.json",
+      "type": "dataset"
+    },
+    {
+      "content": "sha256:4937b299293269e0c79d133d5052a4bec6f6cd99ab9f1d969c8431ed0b539c04",
+      "licence": "CC0-1.0",
+      "media_type": "application/ld+json",
+      "path": "data/semantic-graph.jsonld",
+      "role": "semantic-graph",
+      "size": 346882,
+      "supersedes": "sha256:5d4f09a6d87b59498987576be9001a8c88e3fc1cde5191b3d0e14a5aeb4273da",
+      "title": "eigenlabs/hermite-svp-pareto Semantic Graph (edition-037)",
+      "type": "dataset"
+    },
+    {
+      "content": "sha256:a5f79f96818edcfbafcbea9976fe63e1ebd17c015bf7fefcec9ce25c80d6113d",
+      "licence": "CC0-1.0",
+      "media_type": "application/json",
+      "path": "data/submission-credits.json",
+      "role": "lineage-data",
+      "size": 3029,
+      "supersedes": "sha256:81fb06dd90c16b2b3d9831c27f0d9c8d8c4ba4aed7e2b4d39948642cd36baf50",
+      "title": "submission-credits.json",
+      "type": "dataset"
+    },
+    {
+      "content": "sha256:f050fcc8e0d17774c35066e84ccaa90aa729c1524f1a72fc3f0811aef8801343",
+      "licence": "CC0-1.0",
+      "media_type": "application/json",
+      "path": "data/submissions.json",
+      "role": "lineage-data",
+      "size": 609230,
+      "supersedes": "sha256:d3e2a458f66fcef5cfcfcb28bcc96c37edb3d69fc885fb959b73cdd0ef4ae0fb",
+      "title": "submissions.json",
+      "type": "dataset"
+    },
+    {
+      "content": "sha256:6f5cfa28a03568a2dcdc370dcea03fa176868c8cd816c60ffbde1a46c896fef0",
+      "licence": "CC0-1.0",
+      "media_type": "application/json",
+      "path": "data/unaccepted.json",
+      "role": "lineage-data",
+      "size": 21879,
+      "supersedes": "sha256:3255e17431fb44e35c7d27a5253effec37d091e30ec3dae54b030e57c7dfd6bb",
+      "title": "unaccepted.json",
+      "type": "dataset"
+    },
+    {
+      "content": "sha256:130b9e6380997c1104db2f3b330699b41f15089ae54560058234b6a67230af1a",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "leads/blichfeldt-mordell-zero-edit-tightening.md",
+      "role": "lead",
+      "size": 2778,
+      "title": "Zero-Code-Edit BKZ Gamma Tightening via Blichfeldt (1914) + Mordell (1944) Combo-A",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:f717bb0df0185b86a07ddefcbf984a99706a311ceb7434e1904495c2bd816750",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "leads/certified-dyadic-l2-high-rank.md",
+      "role": "lead",
+      "size": 4207,
+      "title": "Fixed-Precision Dyadic L2 Reduction with Certified RV64IM Resource Bounds",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:690cb4185332d625ad798e137ff71a493bd55b7288dc00906cd01e47468921b0",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "leads/dim7-perfect-domain-orbit-closure.md",
+      "role": "lead",
+      "size": 4101,
+      "title": "Symmetry-Reduced Perfect-Form Graph Certification of the Exact Dimension-Seven Hermite Constant",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:9bc085382f4677b65dc46997a137361aeaf29900e4a7973e594ee17a3f04797f",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "leads/dynamic-used-length-cycle-pricing.md",
+      "role": "lead",
+      "size": 1734,
+      "title": "Stage-Aware Used-Length Cycle Pricing & W2-Compact Heap Shrinking",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:e2ba301587405b689361e15f617848eefb297e317570716e16b66f97840bc760",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "leads/jebelean-2adic-exact-division.md",
+      "role": "lead",
+      "size": 1505,
+      "title": "Jebelean 2-Adic Exact Division Inside Bareiss Updates",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:fce59ab506d8a842de92c9dcb86e8a4f62479d41fc298d8491a8f6746ad1886a",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "leads/rational-three-point-sos-gamma-tightening.md",
+      "role": "lead",
+      "size": 4277,
+      "title": "Exact Three-Point SOS Certificates for Medium-Dimensional Hermite Bounds",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:0d6ee4833d8eec8e4903c34e05acef032aa484d454a61d72dde3729fb147fb56",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "leads/sdbkz-and-slide-reduction-rv64im.md",
+      "role": "lead",
+      "size": 3995,
+      "supersedes": "sha256:f41e4682936d59ebc4bb9bd9d3c0e8934c8716bb01b5bb7eb2c900e1882cea32",
+      "title": "Self-Dual BKZ (SDBKZ) and Truncated-Tail Slide Reduction on RV64IM",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:38d144a373ac6bd01c5ca71112ec8309d0ea2fa6477a6d103f0ea096ce000a03",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "leads/voronoi-and-provable-sieving-high-dim.md",
+      "role": "lead",
+      "size": 2994,
+      "title": "Deterministic Micciancio-Voulgaris Voronoi Cell Oracle & High-Dim Provable Sieving",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:a4efe66b60b4b02860d6c2b45c5dd5cb0e6fe760724f2dd89ef6d91887f52b20",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "negatives/README.md",
+      "role": "guide",
+      "size": 16307,
+      "supersedes": "sha256:cdc3e00a89c036878a422e00847fe1004df91cdae361122c489f7c62a94d1f54",
+      "title": "Negative results and unaccepted submissions",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:f0c6c7764800028bc5a8a206e17aa325f67e4546505b66ace5a063b96f0c67e9",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "negatives/anchor-time-read-from-the-shallowest-attestation.md",
+      "role": "negative-result",
+      "size": 3406,
+      "title": "An Anchor Reported as 110 Blocks From Permanent Was Already Verified: The Deepest Attestation Establishes the Time",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:bf095273dd02c616e8023495c38c2729e4e88eba97ae8c2bb21caaf29db1e18f",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "negatives/attribution-propose-rate-limit-silent-loss.md",
+      "role": "negative-result",
+      "size": 5017,
+      "title": "Attribution Filing Is Rate-Limited, and a Naive Driver Loses the Overflow Silently",
+      "type": "synthesis"
+    },
+    {
+      "author": "ed25519:8f86fa56885701e80821522e764ddfeba85012e5c9a845c5162cbd3442ae1696",
+      "content": "sha256:180908e32a28aedbc21bac3918f4fbb0b7bd1e23334c86b33848ec4bd77d1d54",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "negatives/attribution-v5-large-archive-blocked.md",
+      "role": "negative-result",
+      "size": 6827,
+      "title": "Attribution Judge (attribution-v5) Blocks Both Uncited and Line-Cited Proposals on ~500-File BKZ Archives",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:b998b3494ba63ccc5c6ee8bce2278e2de22a195f8b411bcc64f8a05b0c3571fe",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "negatives/cli-404s-mean-the-wrong-api-base.md",
+      "role": "negative-result",
+      "size": 3906,
+      "title": "Every Published Benchmark ID Returned 404 and Nothing Was Wrong With the Challenge: Read `yukon whoami` Before Believing a Not-Found",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:1616cad5cc48caf0c8f0b5ebc15cece7ec6b1822570d9fdf859d10ea10916fd1",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "negatives/concurrent-driver-write-race-duplicate-submissions.md",
+      "role": "negative-result",
+      "size": 2823,
+      "title": "A Driver Without File Locking Submitted the Same Track Twice: Ten Wasted Accepted Submissions",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:5c89420bed43881c045d1fa8f85545a531f30f4360d778f2380714894aa36e5a",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "negatives/declaration-field-is-not-evidence.md",
+      "role": "negative-result",
+      "size": 4174,
+      "title": "`declaration: not_provided` Does Not Mean a Dependency Declaration Was Lost, and There Is No Way to Preflight One",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:6cdf6df2cb982df6efd260f53d5b7e76fcc8c6ba161f0f2525c409f539f8c157",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "negatives/driver-environment-and-exit-status-traps.md",
+      "role": "negative-result",
+      "size": 4050,
+      "title": "Three Ways a Mass-Submission Driver Lies to You About Its Own Health",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:b12e81ae0af394fb882242ad741f086f397ffd41e5523b4ccef6286a84a9cfb5",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "negatives/floating-point-gso-soundness-gap.md",
+      "role": "negative-result",
+      "size": 1640,
+      "title": "Why IEEE-754 Floating-Point GSO Fails Deterministic Worst-Case Soundness",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:cc9e2dab2a70018936eb5ce9bcc1f6396643693e43fb01014b8af6f714e636d1",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "negatives/harness-scores-array-float-precision.md",
+      "role": "negative-result",
+      "size": 2887,
+      "title": "The Harness's `scores` Array Is Float-Rounded and Cannot Be Compared to a Claim",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:a453a2166dd090a2272d2859338cd525390e82f2841dee1ed39b4e1250d5e7df",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "negatives/indexed-track-dependencies-flag-cli-rejection.md",
+      "role": "negative-result",
+      "size": 5273,
+      "title": "Schema-v3 Indexed Tracks Reject --dependencies-file and Enforce 1 In-Flight Submission Per Track",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:73ebe1ffe20dbbab5996434f769a7724fe3a3f62b37ab85281747d4db14893c1",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "negatives/judge-container-setup-ssl-flake.md",
+      "role": "negative-result",
+      "size": 5957,
+      "title": "Judge-Side Container Setup Fails Intermittently on an Upstream Git Fetch",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:921d301770a3785755ca4f891cf267b05e8894cb38e3fe19f57b58bc3e71db61",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "negatives/local-judge-parity-and-build-limits.md",
+      "role": "negative-result",
+      "size": 3375,
+      "title": "You Cannot Run the Judge Locally on Apple Silicon, and the Machine Caps You at Two Lean Builds",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:29b0deef0c8b0b57676ee2c96cc242e3fb0ee06388c617ab5ddd793426284830",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "negatives/minkowski-enum-above-beta28-cycle-ceiling.md",
+      "role": "negative-result",
+      "size": 1735,
+      "title": "Why Cleared-Denominator Minkowski Enumeration Exceeds W <= 2^140 Past beta ~ 24-28",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:de22be4911005f557c961c274a1cc4f41473f327fce1b2b45792b541c8b65789",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "negatives/naive-cascade-insertion-bit-explosion.md",
+      "role": "negative-result",
+      "size": 1701,
+      "title": "Why Top-Down or Unreduced Cascade Insertion Overflows Fixed Multi-Limb Basis Capacities",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:17c1f8b767018ba7444b4c74111a991308b302d4171809719d8c768b7a82a004",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "negatives/outcome-judge-image-build-fetch.md",
+      "role": "negative-result",
+      "size": 10356,
+      "title": "Eighteen Submissions Yukon Did Not Accept, None of Them About the Submission",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:83dee11c19b39d393ae729a1e0eb872c6ccbcc1c8d33e508b5e3df625d30573b",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "negatives/prev-edition-takes-the-edition-id.md",
+      "role": "negative-result",
+      "size": 4490,
+      "title": "A Fully Signed, `fsck`-Clean Edition That Can Never Become Current: `--prev-edition` Takes the Edition ID, Not the Approval Statement ID",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:589af606d6a2d1045b3b31b060fa7a40f58a9a758662ec164378eac2610b8ee0",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "negatives/readme-standings-drifted-from-signed-data.md",
+      "role": "negative-result",
+      "size": 3734,
+      "title": "Two Editions Published a Standings Summary That Disagreed With the Data They Signed, by About 220 Submissions",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:2b2511d2687c084b5e6e5f227f533dc81543ed2e76053ef07ef3f1165b2c5529",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "negatives/shell-checks-that-pass-on-zero-files.md",
+      "role": "negative-result",
+      "size": 2601,
+      "title": "A Checksum Comparison That Reported Agreement After Comparing Nothing: `zsh` Does Not Word-Split Unquoted Variables",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:102b10c51f8304cd057ae07d518c74669e31ea7775400d6b5a6e498c349bc0ae",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "negatives/verification-gate-outlives-its-worker-box.md",
+      "role": "negative-result",
+      "size": 5631,
+      "title": "A Submission Gate That Reads a Live Worker Box Keeps That Box Billable Long After Verification Ends",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:0297f3f090e77c459648bde37070fac20c02b76c283639bd62f18e0012599a09",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "negatives/worker-box-has-no-native-mathlib.md",
+      "role": "negative-result",
+      "size": 3391,
+      "title": "A Fresh Worker Box Passes `yukon setup` and Still Cannot Build a Submission",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:69d7904b1557fa4c864dca8b166e46cc1723274c02e685314041edb8b4abc951",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "overview/00-contract-and-thresholds.md",
+      "role": "overview",
+      "size": 14853,
+      "title": "Benchmark Contract, Concept Map, and 3D Pareto Regimes",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:e9a5ae384d46f79387118bdc2e7231640f88ee4022dbac5bf84ec4666c9708a4",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "overview/01-frontier-chronicle.md",
+      "role": "overview",
+      "size": 128153,
+      "supersedes": "sha256:8bd470031656e0631759484b9e8a19f919ef877e97ef65fc5c66698850348d7d",
+      "title": "Frontier Chronicle: Copy-Column Baselines, Exact Integer LLL, and the 31-Bundle RV64IM Primal BKZ Suite",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:424eed87fddb8c877f7efdbf4c61c853ba46cd2ee67e50c102bb80d6fd284109",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "overview/02-reproducing-this-campaign.md",
+      "role": "overview",
+      "size": 7488,
+      "title": "How to Reproduce This Campaign: The Whole Playbook, Start to Finish",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:d6e8f6e5dc0e823506350f99380344e84053c4d03ba71d6adca554197945f91b",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "papers/Bareiss1968.md",
+      "role": "paper-note",
+      "size": 2044,
+      "title": "Sylvester's Identity and Multistep Integer-Preserving Gaussian Elimination (1968)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:9a61869a3cd3db9cbc0fb493864456c6c84bc535f6078308d2aa6c2ee81e5514",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "papers/Blichfeldt1914.md",
+      "role": "paper-note",
+      "size": 2749,
+      "title": "A new principle in the geometry of numbers, with some applications (1914)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:3ba0dc529d292d01c05ac1f123b1d852ed5ac16baa1cf06bfe3a1c59f91df095",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "papers/GamaNguyen2008.md",
+      "role": "paper-note",
+      "size": 2214,
+      "title": "Finding Short Lattice Vectors within Mordell's Inequality (2008)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:274019951a1e379e92a066a9a5434ec4f31805d7624e59277ac2aa85db6629cc",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "papers/HanrotPujolStehle2011.md",
+      "role": "paper-note",
+      "size": 2034,
+      "title": "Analyzing Blockwise Lattice Algorithms Using Dynamical Systems (2011)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:fcd549880add9487d77b2f0b6c45153cff2dee58824d37fdddf53fba54c60194",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "papers/LLL1982.md",
+      "role": "paper-note",
+      "size": 2096,
+      "title": "Factoring polynomials with rational coefficients (1982)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:d38e9a96a1ed79b9cc19bc07db18b8b37473ae7c14b9bece172d37e3e984a514",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "papers/LiNguyen2024.md",
+      "role": "paper-note",
+      "size": 2009,
+      "title": "A Complete Analysis of the BKZ Lattice Reduction Algorithm (2025)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:5b965cf2416e010708eafbe096916c7f21048dc12161d77648233d35721f1836",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "papers/MicciancioVoulgaris2013_SICOMP.md",
+      "role": "paper-note",
+      "size": 2260,
+      "title": "A Deterministic Single Exponential Time Algorithm for Most Lattice Problems Based on Voronoi Cell Computations (2013)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:050b61fef90ee8b31dca965ededfe12e2c4e58dec918b5371e4c229d5bc1d0e3",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "papers/MicciancioWalter2016.md",
+      "role": "paper-note",
+      "size": 1954,
+      "title": "Practical, Predictable Lattice Basis Reduction (2016)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:8cafdf18a0bef105f0d7d01f78a1c0bc6543439c52ec6198e265c9b62288d33b",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "papers/Morrison2026_Hex.md",
+      "role": "paper-note",
+      "size": 2291,
+      "title": "HexLLL, HexGramSchmidt, HexBareiss, and hex-lll-theory: Verified Fraction-Free Lattice Basis Reduction in Lean 4 (2026)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:50df1be4c40d624539d2f62c80caed9e7e464277bafe33b446b5adc374bdeddf",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "papers/Neumaier2017.md",
+      "role": "paper-note",
+      "size": 2053,
+      "title": "Bounding basis reduction properties (2017)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:3d08135d4d628e817c9db9221785a57392f18dac9ac0b1a9d85822a174345478",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "papers/SchnorrEuchner1994.md",
+      "role": "paper-note",
+      "size": 2329,
+      "title": "Lattice basis reduction: Improved practical algorithms and solving subset sum problems (1994)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:dbff0a84f203b025cc5d494c8c7591d8527f21a92df4a27e110976f8507850d1",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "papers/deWeger1987.md",
+      "role": "paper-note",
+      "size": 2067,
+      "title": "Solving exponential Diophantine equations using lattice basis reduction algorithms (1987)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:25c79c8e9091ce5131f7d9bd8c4f7e3b1f7b7e8fd0d2815ffaae066ff4b2eac1",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/00154f15.md",
+      "role": "submission-note",
+      "size": 2814,
+      "title": "Deterministic Primal BKZ-24 (T=573) on dim-64 (dim-256-99 splice)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:e4bc43adf457d4bfbe8a0927827047b1368e695756442d413fef6a93a329c7ff",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/00a393cd.md",
+      "role": "submission-note",
+      "size": 4381,
+      "title": "dim-6 Tied-#1 Smaller-S Corner (00a393cd; gamma = 1.2904907420478493; note-reported Barnes-Voronoi (64/3)^(1/12) binary64 bound)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:a2b6e4c9c620d1c49eafba8921d9c651c759990dac537978c5512f1547a59e21",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/0126caf0.md",
+      "role": "submission-note",
+      "size": 5949,
+      "title": "dim-128 Former #1 Hermite Multiplier via Wave-6.5 4-Level FP128 Dm-2HKZ Primal BKZ (gamma = 3.962)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:e8e040f93eb94087a003e9fb040b8600277ec96740eec019aac2c27741066ec3",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/05438b39.md",
+      "role": "submission-note",
+      "size": 3171,
+      "title": "dim-64 Former #1 Hermite Multiplier via Degree-135 38-Bin Zubrilina SOS (gamma = 2.9312325; superseded by 53264130)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:fd262048340d33681ec4b98a625d35e583f1705bc60fc926c8475aa41f47782c",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/0a128b4c.md",
+      "role": "submission-note",
+      "size": 6022,
+      "title": "carloshmiranda 5-Point dim-64 First-Column Copy Unrolling Sweep (4e0e1666..0a128b4c, W = 421..324) with 11 Verified Yukon Attribution Edges",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:155a82498f6778243e6294847734f2a49f2d1efa6b6b735c397d1f54da524627",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/0bd169c1.md",
+      "role": "submission-note",
+      "size": 3791,
+      "title": "dim-5 Former #1 Hermite Multiplier (gamma = 1.2311444133449163; superseded in ed. 025 by 8462d162)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:3a14bf2227ee6ac678d60cf857a89bba7dc52fa4a8c07f6dea3573dda25164d8",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/0d31d9eb.md",
+      "role": "submission-note",
+      "size": 5674,
+      "title": "pnguyen2026 dim-64 Proof-Only Split-Suffix Chernoff Tightening on SlideDual-64 (0d31d9eb, -22.372% W vs Baseline, -17.438% vs a70a4480)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:4bc6b7bfbe15a90ebaf2f18b2fbad52f56af816423dc6ed091f91e8e5c846c49",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/0e61225d.md",
+      "role": "submission-note",
+      "size": 6209,
+      "title": "dim-36 Former #1 Hermite Multiplier & 11-Track Zubrilina Theorem 1 Sweep (all 11 tracks overtaken by ed. 028)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:5b4ca56277030ea1a95609d55ce826c03d479492add4d71c0b6db1691cd9e09b",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/1120c214.md",
+      "role": "submission-note",
+      "size": 6746,
+      "title": "pnguyen2026 Landmark Pair: dim-32 #1 Rank-Dependent BKZ Port (1120c214) & dim-64 Former #1 Proof-Only SlideDual-64 Tightening (a70a4480)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:75e513532b13da144e7a436610c3464e173ea17bb0850e0a80112390f19ef611",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/2550007c.md",
+      "role": "submission-note",
+      "size": 2681,
+      "title": "Deterministic Primal BKZ-4 (T=1) on dim-4 (dim-128 splice)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:b42e9a45d6952487ffe71aeb8646246fcd1778f8af1b69903cbbed5f8ccb6fd6",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/272a4248.md",
+      "role": "submission-note",
+      "size": 4946,
+      "title": "pnguyen2026 Exact-SVP Wave: dim-7 #1 (272a4248), dim-8 Two-Stage #1 Pair (6a8f2dcc, 11e66681), & dim-24 Proof-Only #1 Dominance (8479e5b3)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:f010c5d254969992bf217d744112517b033951271191f3972af4df9e33c8fac1",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/28e33d58.md",
+      "role": "submission-note",
+      "size": 8642,
+      "supersedes": "sha256:45c4123686b7507334727cf7674631845c3cb4a5262a51e147a973151f321923",
+      "title": "Wave-15 BKZ-170 First Sub-100 on dim-512 (28e33d58, gamma = 99.9178), Wave-14 BKZ-169 (dim-576..768), & 156-Track High-Dim BKZ-168 Sweep (hashsmasher420)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:6dc605271b4dd3021517ae5ec6573ee48ae344bc6466ba2904928376338d664a",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/2d077af8.md",
+      "role": "submission-note",
+      "size": 2977,
+      "title": "dim-128 #1 Hermite Multiplier via Wave-9 v4 + K=367 Cohn-Elkies (2d077af8, gamma = 3.951716, 7.18x Lower W)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:d2a88a9bdaeea421ee76c105747763ddafa51c0be882f4fcaa16aa94f744dc1b",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/2da04185.md",
+      "role": "submission-note",
+      "size": 4132,
+      "title": "dim-128 Former #1 Compact-Space Corner via Degree-175 Cohn-Elkies SOS & 2046/2047 Threshold (gamma = 3.9529224)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:6c68868cda32b9093630da238bcaa35a3c697e8b762b25ab4cf0885f8ec0d253",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/2e4e02b5.md",
+      "role": "submission-note",
+      "size": 3781,
+      "title": "dim-4 #1 Exact 16-Decimal Rational Korkine-Zolotarev Bound (gamma = 1.1892071150027211)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:5a13bdb6879cf74dd0342e01619cda06ebb3ae789214a56c3b7e221c2db4eaa9",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/2eb41a61.md",
+      "role": "submission-note",
+      "size": 4023,
+      "title": "dim-13..15 (sean-regents deg-91) & dim-17/20 (hashsmasher420 deg-61) Former #1 Low-Dim Zubrilina Exchange (all 5 superseded in ed. 028)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:c6c7f0ebc2fd52a3cc97a0acf60b5142aa2b910cca455d908b7016e20f842aa1",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/3169f273.md",
+      "role": "submission-note",
+      "size": 3565,
+      "title": "dim-16 Former #1 Hermite Multiplier via Degree-61 Zubrilina Theorem 1 SOS (gamma = 1.708763)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:3d2d74ffcd4c82cb55bfb8420f7e8b36c70fc9eb3a3c652d293e5cf7ae6f44ca",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/37a7ca2a.md",
+      "role": "submission-note",
+      "size": 5731,
+      "supersedes": "sha256:acf79e4d7c7ff5e24601a6833299d7d135494089745d7f8a050cd2ccb8d83895",
+      "title": "carloshmiranda 4-Point dim-64 Constant-Stride & Signed-Window Copy Ladder (1a4d1ce8..37a7ca2a, W = 321..274) with 5 Verified Attribution Edges",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:db1a7a7fd05996409f79b045c57fad75ba574a15c90a268b36474403a99d8ed2",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/3ae7dec1.md",
+      "role": "submission-note",
+      "size": 3551,
+      "title": "dim-150..200 Compact-Space 3-Level SlideDual-137 Family (gamma = 5.144..8.872 at 95–136 Mb)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:376a8d05e039e3924fb408c6ed323a10f8528450ebfba772ab22ca37c0cb20f0",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/3fd4a899.md",
+      "role": "submission-note",
+      "size": 6422,
+      "title": "dim-165..224 Wave-12A (BKZ-165, dim-165/166 #1) & Wave-13 PLZ (BKZ-167, Former #1 dim-168..224; 12 ND)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:eea4200aa6d383578643c504fbb961b0c8b527fd8405bf05f8892bb43e5e8454",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/4513c2fa.md",
+      "role": "submission-note",
+      "size": 2046,
+      "title": "Tier-1 Deterministic Exact Integer LLL (delta = 3/4, dim-128 Base Engine)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:bc4bce7a237d818c024bd9a5d55b9aee3283c0d3a38727e59101ad957dbd1cb6",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/4685638e.md",
+      "role": "submission-note",
+      "size": 3739,
+      "title": "dim-48 Former #1 Hermite Multiplier via Degree-61 Zubrilina Theorem 1 SOS (gamma = 2.603757)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:ef889f5f73c52bd4beee9cd9b05a72b540948de5bd83c555ddbbdbb79d84a0b7",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/49b867bc.md",
+      "role": "submission-note",
+      "size": 3322,
+      "title": "dim-8 Former #1 Hermite Multiplier via Degree-41 Cohn-Elkies SOS (gamma = 1.4142155)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:9a685d152e8d5c1c5c87f8deb7ce1dd17a13feccbd3d0180fbd2fa96652779ea",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/4a5c358a.md",
+      "role": "submission-note",
+      "size": 5585,
+      "title": "tlepoint Compact 5-Level SlideDual-150 & SlideDual-148 + Local FP192 Enumeration (dim-512/768/896/1024, S = 83.2-322.4 MiB)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:393fc9b11af2c31739db55303daad606afd5db3a6c03465b9ff53244a473d3c3",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/4c3fc8c0.md",
+      "role": "submission-note",
+      "size": 4490,
+      "title": "BKZ-4 Blichfeldt Certificate at dim-4 — Displaced from the Frontier After Acceptance",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:8f9cb27a828310065d6e361c7befd5122d5b0a42e511c91d550322d51ac795a9",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/4ec6908c.md",
+      "role": "submission-note",
+      "size": 1956,
+      "title": "Tier-2 Wide-Cell Exact Integer LLL (delta = 99/100, dim-256 Base Engine)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:04a5b766d2787a91dfdbe9eaae66dcb2845ab5a504e847a880dd100e0a6694ad",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/4fb83e14.md",
+      "role": "submission-note",
+      "size": 3453,
+      "title": "dim-2 Compact-Space #1 Hermite Multiplier via Exact Pell Descent (W=526, S=3776)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:a3de1340f892d1ae633ed6bfb53ed70fb98b3a0a96080b57afd4fe5b027385e9",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/53264130.md",
+      "role": "submission-note",
+      "size": 4132,
+      "title": "dim-32 & dim-64 Former #1 Joint-DZ Recaptures (15872c50, 53264130; superseded in ed. 028) & dim-77 GDZ-Lat Advance (e56d8fa6, sean-regents)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:2ba745e0305a1c46ba1af5964166b4283ba139256a8bae7f624c2f147571c9da",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/53f68829.md",
+      "role": "submission-note",
+      "size": 2098,
+      "title": "Tier-3 Wide-Cell Exact Integer LLL (delta = 99/100, dim-512 Base Engine)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:1b96bc492f6a9876d9f7fc04e00b1a2429c7928fdd0688c1d0a3c717b200005a",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/56a524eb.md",
+      "role": "submission-note",
+      "size": 5959,
+      "title": "dim-50 & dim-58..63 SlideDual-64 deg-81/87 Zubrilina Sweep (0/7 #1s remaining; all 7 superseded across ed. 026-028)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:32c5171493fe5ac41e41546699481eefc89da659049dade46ce792199e796b2c",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/5763171b.md",
+      "role": "submission-note",
+      "size": 2800,
+      "title": "Deterministic Primal BKZ-20 (T=1) on dim-20 (dim-256-99 splice)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:6a88afee860ef06b469b5fd1fa7d777fbcee4ad6b352a9c53d504ac5a995345e",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/5800e001.md",
+      "role": "submission-note",
+      "size": 4189,
+      "title": "dim-54..59 SlideDual-64 Former #1 Continuation (all tracks superseded by ed. 028)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:c564c988e398d776c68498eb6914972b33ba9de15a30fa1bcfcb10b35cfa9205",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/5a5a1e51.md",
+      "role": "submission-note",
+      "size": 4007,
+      "title": "dim-7 Former #1 Smaller-S Corner via Note-Reported HybridTrunc3Pt d3=6 Three-Point SDP Bound (gamma = 1.353809)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:f830429edf3165c71381c19bda8fe5a2f0c52172794c0d067837b78f6aec373c",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/5afa08b4.md",
+      "role": "submission-note",
+      "size": 3541,
+      "title": "dim-128 & dim-64 Compact-Space Interior Advances (benbuschmann 5afa08b4/e269c00b/291a8cb6/eb13bd4f & tlepoint 45412680/7de76302)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:92323ea86f46ae98ed17d94050a2e7be218cec8147bc0f163c2258cae65a4d7b",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/61bb75ac.md",
+      "role": "submission-note",
+      "size": 3441,
+      "title": "dim-96 Former #1 Hermite Multiplier via Degree-135 Delsarte-Zubrilina GDZ-Lat (gamma = 3.497653)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:14d3a4d3a45a6053c314dc4af209176eaac0828892dfb4e45809092bf84cefe9",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/65fd9ee6.md",
+      "role": "submission-note",
+      "size": 2823,
+      "title": "Deterministic Primal BKZ-24 (T=1760) on dim-128 (dim-512-99 splice)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:0357f551969e16ffd9e59aff00e970373433ea7ab47ec03f064ef554ec3760a4",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/69815f54.md",
+      "role": "submission-note",
+      "size": 4034,
+      "title": "dim-64 Former #1 Hermite Multiplier via 2-Level SlideDual-64 & Degree-127 Zubrilina SOS (gamma = 2.9312851)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:800257e752ed5201e14860620955be1d84506bf547d0016f2df44413373c012e",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/6c02b646.md",
+      "role": "submission-note",
+      "size": 3481,
+      "title": "dim-12 Former #1 Hermite Multiplier via Degree-61 Zubrilina Theorem 1 SOS (gamma = 1.561926)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:b03eb20f1bfb757a44dbee6f9b0f4b7408244f60c15406403db03a35b7725883",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/6fa89574.md",
+      "role": "submission-note",
+      "size": 3428,
+      "title": "dim-96 Former #1 Hermite Multiplier via Degree-127 CohnElkiesFast (gamma = 3.497712)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:129ac572a01bc180e8456f5527f7a1c560e80fb5863adf3d626d320e28f2de9c",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/725c9528.md",
+      "role": "submission-note",
+      "size": 5152,
+      "title": "tlepoint Compact 5-Level SlideDual-144 + Word-Aligned Local FP192 Enumeration (24.57x Lower W Across dim-512/640/768)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:f5e38d180cf2cd46466271076f769ad2a2320eb5895d097b4bfe6d7fe04906b2",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/7756cd81.md",
+      "role": "submission-note",
+      "size": 6993,
+      "supersedes": "sha256:0bd97f791da46051d8b9b35e78ef2fe6f6270eb457fc6812e811013b9a729447",
+      "title": "Hyphenated-Name Breakthroughs: dim-65 #1 Provable Randomized DGS/Sieving (7756cd81) & dim-1024 #1 Dual-Compressed D+P BKZ (c589d6cb)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:fe2948a6d17fbb61c3848fafa7527415b736d91bbb8089d04d9c2e6d64396e09",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/78d22190.md",
+      "role": "submission-note",
+      "size": 3831,
+      "title": "BKZ-4 Blichfeldt Certificate Restricted to dim-2 — Accepted but Pareto-Dominated",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:079170dd4216d61fc633d06fbb929cbf7c65f3cce7a00077e3179caed2026bb5",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/7f65f7ea.md",
+      "role": "submission-note",
+      "size": 3489,
+      "title": "Wave-14 BKZ-169 23-Track High-Dim Sweep Completing Contiguous dim-666..1024 #1 Coverage (7f65f7ea..1d772de7, hashsmasher420)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:a9e91fffc14988f2e68764957556c877c1c83ff4cc59ec73f6665fb5d255402a",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/7fb1be69.md",
+      "role": "submission-note",
+      "size": 6006,
+      "title": "pnguyen2026 dim-24 Rank-Dependent BKZ 1,298x Speedup (7fb1be69) & tlepoint Compact 5-Level SlideDual-144 High-Dim Sweep (dim-512/640/768/896)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:fe44df9b79d754b3a94534a01478337dcd6755b744c919fcc4bce7a522a329f2",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/7fd467db.md",
+      "role": "submission-note",
+      "size": 3550,
+      "title": "dim-24 Compact Former #1 Hermite Multiplier via Degree-55 Cohn-Elkies SOS & Layout Cut (S=315168, gamma=2.000018)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:66ca9568b50cc6398e2c54006d2ec3c192d353b9c517684f548321a6a0cea44c",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/8331a7c9.md",
+      "role": "submission-note",
+      "size": 3650,
+      "title": "dim-32 Former #1 Hermite Multiplier via Degree-61 Zubrilina Theorem 1 SOS (gamma = 2.211701; superseded by 15872c50)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:68041b487b31e1067e7cf281e43ead9b0d6a22c6fbae959c16d7ad074e5f68ac",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/8462d162.md",
+      "role": "submission-note",
+      "size": 5845,
+      "title": "dim-5 Tied-#1 Smaller-S Corner (8462d162), dim-4 Optimal Binary64 Greedy (cdf4c073, pnguyen2026), & dim-128 Compact Corners (benbuschmann)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:357b83d25b7b320db1230eda35644a9ec3911805df8ef3331d6d6a59aabbec02",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/868ab2e0.md",
+      "role": "submission-note",
+      "size": 3514,
+      "title": "dim-128 First Sub-4.0 Hermite Multiplier via Degree-127 CohnElkiesFast (gamma = 3.970664)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:0226eaf6e0b5bb12f9c51fbcc6bb8834f7f2d8653a33b1415fbd240e34675340",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/86febdac.md",
+      "role": "submission-note",
+      "size": 2807,
+      "title": "Deterministic Primal BKZ-20 (T=194) on dim-36 (dim-256-99 splice)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:0890c524b130374ed1465720da447784ace8956e40f452ae4c052e4237063174",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/8a9777ae.md",
+      "role": "submission-note",
+      "size": 3481,
+      "title": "dim-10 Former #1 Hermite Multiplier via Degree-61 Zubrilina Theorem 1 SOS (gamma = 1.489655)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:2fd87e174d5c3a58c8e2dcacb7b59d05637481c254f75a9e392cc50f4712f876",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/8ec6fef5.md",
+      "role": "submission-note",
+      "size": 6111,
+      "title": "31st Solver geeknik dim-2 #1 (8ec6fef5, W = 280) & carloshmiranda dim-64 Copy Breakthroughs (60eb7be3, 8a1dc8f2) with Verified Yukon Attribution Edges",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:d3fbf32e02ac8a726b3bcbfad4d8f1ba9c4c3799e51b97ab26fbd92a86f0a1e2",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/90244162.md",
+      "role": "submission-note",
+      "size": 2913,
+      "title": "New Solvers Ultra-Low-Cycle Copy Regime: Phoenix0075 Former dim-64 Copy Corner (90244162) & GumbiiDigital dim-37/48/64 (db90e276, 578b53e3, d65c214a)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:9d73dc668e99baff99b8c9339ff2e079283614cdcf5e5bd441b22b4fa8c1132f",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/914e9d66.md",
+      "role": "submission-note",
+      "size": 4034,
+      "title": "dim-64 Former #1 Hermite Multiplier via 2-Level SlideDual-64 & Degree-127 Cohn-Elkies SOS (gamma = 2.9317795; superseded by 69815f54)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:efa65b1d0b113246c8cd694545c31dccb386fc057bd99030bca9969b2299b232",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/9271e24b.md",
+      "role": "submission-note",
+      "size": 6664,
+      "title": "dim-159..224 Wave-9 v4 FP128 Dm-2HKZ BKZ-158 Sweep (59/66 #1s; 7 landmarks overtaken in ed. 025 by Wave-12A/13)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:524b1c98c304724da00a03c0708fbd8e1c019ff6052343e0133b83d9c92b6d8b",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/952601f5.md",
+      "role": "submission-note",
+      "size": 4143,
+      "title": "sean-regents 5-Track #1 Recapture: dim-62/63 Compact Joint-DZ (286b40bc, 4ca39ede) & dim-78..80 2046/2047 SlideDual GDZ-Lat (952601f5, d74a4b8a, 8540c7d1)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:bfb79cf8df4d7bdb13184700e5631ca691c861b463018e65137378ca8b420b61",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/9e0c3193.md",
+      "role": "submission-note",
+      "size": 5545,
+      "title": "dim-40..53 Zubrilina & Joint-DZ/GDZ-Lat Former #1 Frontier Battle (all 13 tracks superseded in ed. 028)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:0a2df65c963ccfd4d0ec357af3bcb85a2ebd474daeaac72e1cc7d29feab9488a",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/a49ecddf.md",
+      "role": "submission-note",
+      "size": 3417,
+      "title": "dim-128 & dim-64/76 Compact-Space Interior Advances (benbuschmann a49ecddf/f8900472, sean-regents 27a8544c/c7574abe)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:f1c5f843676482192dd9450fa95ea3bce876c59fa6aed1876252fc5f992ccc17",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/a9d3e94c.md",
+      "role": "submission-note",
+      "size": 9070,
+      "title": "dim-256..1024 Wave-14 5-Level BKZ-168 High-Dim Landmark #1s (dim-768 < 1,000, dim-1024 < 10,000) & 13 New dim-689..702 Tracks",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:f20558a540a992cc3f638061f1a03d25f77fd21d2d4ec25a86114b6b8d22bce7",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/a9e97412.md",
+      "role": "submission-note",
+      "size": 6208,
+      "title": "dim-168..224 Wave-14 5-Level (45/90/114/130 -> BKZ-168) High-Dim #1 Breakthrough (5 #1s, 5 ND, hashsmasher420)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:79654ac7dbbac4e7678038507497ff22d25c372bfbcfbe92975eadf47e965367",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/b244f04d.md",
+      "role": "submission-note",
+      "size": 6234,
+      "title": "sean-regents dim-61 Former #1 (b244f04d), tlepoint dim-32 Recursive AEPS25 Corner (88bb1862), & benbuschmann dim-128 b22e5a27 (superseded in ed. 028)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:3651be28569736f974b253e96cec3cf640fe0b57657a7b44758865e198fa5b9c",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/be4dc2a5.md",
+      "role": "submission-note",
+      "size": 3805,
+      "title": "dim-4 Fast Exact Low-Dimensional Greedy Corner (pnguyen2026; W = 1,023,941, S = 31,328, gamma = 1.189207116)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:57687bca1f91e84b2430af99405dd8c77bc0f2d2b387ce0477a877070b255899",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/c1473c05.md",
+      "role": "submission-note",
+      "size": 3293,
+      "title": "dim-10/12/16 Former #1 Degree-91 Adaptive-Bin Zubrilina Sweep (sean-regents; all 3 superseded in ed. 028)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:c0b0e78ead679b8b91cbf7fd6e11a773f3728f5708545713ace48f950f4f2d72",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/c325f2ef.md",
+      "role": "submission-note",
+      "size": 3896,
+      "title": "dim-35 Former #1 Lower-W Corner via Degree-55 Zubrilina Theorem 1 SOS (gamma = 2.301950)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:a15fcdd80753e1c86cbbccfcc93bafb9b218490310b43dcd6c0947e15a69a4d6",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/c37a5b85.md",
+      "role": "submission-note",
+      "size": 4300,
+      "title": "dim-2 Near-Optimal-Gamma Corner via Modular HNF Preprocessing (W = 281, S = 6,880, Tied-#1 exact gamma)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:be4a292c089a9ce9224830b927cf3b39ffc2311fc772877a490d44475fcc8a1e",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/c5c9d157.md",
+      "role": "submission-note",
+      "size": 7213,
+      "title": "hashsmasher420 53-Track Codex Joint-DZ & Zubrilina Parity-Coset #1 Sweep (dim-9..64; dim-32 a47f336b, dim-48 bb791f0f, dim-64 c5c9d157)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:c2cee0f0cc4536a696c314b9a5fb429d83da1318dd225c9d70e3a7050b7a9f04",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/d778a70d.md",
+      "role": "submission-note",
+      "size": 5935,
+      "title": "sean-regents 6-Track Recapture: dim-132 #1 (d778a70d; 1/6 #1s remaining; dim-50/56/58..60 superseded in ed. 028)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:a95f3b3bffdeec9f1928fb9404d2b66e731d89c56e6ecce28492400d54946c50",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/da9abd36.md",
+      "role": "submission-note",
+      "size": 3505,
+      "title": "dim-64 Former #1 Hermite Multiplier via Degree-127 CohnElkiesFast (gamma = 2.932498; superseded by 914e9d66)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:53e0ac4cce780afd381f7097a0d083162974717e7e97334fcc54eefaf4fe7aad",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/dc98b35b.md",
+      "role": "submission-note",
+      "size": 5416,
+      "supersedes": "sha256:7088ae5cfb341154e6be0cdce94f0806a4c3f6b23535c40a812e4db3ed9de4f8",
+      "title": "grittygrease dim-64 #1 Hermite Multiplier via Order-4 Joint Delsarte-Zubrilina Certificate (dc98b35b, L = 26, T = 50, gamma = 2.9307252)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:0b7e66eb9f341953018a2821286699426c7304ce0bf02a9f40239166776a2558",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/e074db1a.md",
+      "role": "submission-note",
+      "size": 3324,
+      "title": "dim-8 Former #1 Smaller-S Corner via Degree-59 Cohn-Elkies SOS (gamma = 1.41421369)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:9661b7cba06148dea9e3c28be3c22fc968a9f2359ccc48624df3fc0c23b7a274",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/e40ed759.md",
+      "role": "submission-note",
+      "size": 3699,
+      "title": "dim-2 Fast-Corner #1 Hermite Multiplier via Exact Pell Descent (W=422, S=3872)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:4acb2f7990c74e830fcc1a32f2ae2e86f0251b3b19f87729849f919e49bee126",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/e4d56d92.md",
+      "role": "submission-note",
+      "size": 4934,
+      "title": "dim-5 110.40x Cycle Cut at Tied-#1 Mid-S Corner (e4d56d92, d8b9b54d, pnguyen2026) & dim-128 Compact delta976 Corner (31769c7c, benbuschmann)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:8575dd7b6d040e78e24001b9f7d0a153f405a17fa0e58e3e478d23cb4384f7a2",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/e53dc4a8.md",
+      "role": "submission-note",
+      "size": 10543,
+      "title": "Wave-16 5-Level Dual-Compressed D+P BKZ-172: First Sub-9,000 on dim-1024 (e53dc4a8, gamma = 8,987.1565) & 189-Track High-Dim Blitz (hashsmasher420)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:54b9f9dcf2173f91662de8cdcf925338fce8556e8160a50605f67de3bf24acf9",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/e7742718.md",
+      "role": "submission-note",
+      "size": 3133,
+      "title": "dim-9 & dim-11 Former #1 Degree-91 Adaptive-Bin Zubrilina Pair (sean-regents; both superseded in ed. 028)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:f64593f0b9db980b71f4070e748c9658cfc12ec4932ab6e233fae34b07062c1a",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/e85c0271.md",
+      "role": "submission-note",
+      "size": 4508,
+      "title": "Packed-Vector MULH Exact Integer Gauss Reduction on dim-2 (W=422, S=3872)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:8412ea6d917dd21c02dcdb3e7c9a1dd7f5fc79f2daea92e1b18725d80aecffe3",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/e9517793.md",
+      "role": "submission-note",
+      "size": 2492,
+      "title": "dim-128 Compact dBKZ-24 Interior Corner e9517793 (W = 2.322e29, S = 11.71 Mb, gamma = 46.234854, benbuschmann)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:59868fc14e864900672000e6731a764cfcd802e07725e1c6c23a44fe39623a4a",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/ef526410.md",
+      "role": "submission-note",
+      "size": 4752,
+      "title": "pnguyen2026 Persistent Integral Bareiss Cache Exact-SVP Pair: dim-5 Tied-#1 Lowest-W (ef526410) & dim-6 253.98x Cycle Cut (331937c1)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:fd78ac7b820ea2127457d619bb33b78c2dad580721e225d7dc811504eccb90eb",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/f0cb53e1.md",
+      "role": "submission-note",
+      "size": 1642,
+      "title": "9-Instruction Sentinel-Loop First-Column Copy (dim-4 Fast Corner)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:c024e91651cf8f26f55411a0ebd7cbb92f65f49632349dd8a2ffa33bc9cbfc0b",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/f2296e5d.md",
+      "role": "submission-note",
+      "size": 8854,
+      "title": "dim-65..158 Wave-9 v4 FP128 Dm-2HKZ Single-Block Exact HKZ Sweep (89/94 #1s remaining; dim-78..80 & dim-128 #2 overtaken in ed. 028)",
+      "type": "synthesis"
+    },
+    {
+      "author": "ed25519:8f86fa56885701e80821522e764ddfeba85012e5c9a845c5162cbd3442ae1696",
+      "content": "sha256:02ac69689eed489923e87c60af9d753d809a4a7084f4e8a40bb843e3857d8ec2",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/f7aec227.md",
+      "role": "submission-note",
+      "size": 6595,
+      "title": "Zero-Code-Edit Blichfeldt (1914) Tightening of Interior dim-64 BKZ-16 (gamma = 4527/400 = 11.3175)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:4b85ed51f3137e762ab87ca31488fc161edb12d6a665466136f7c0d78ed01ca7",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/fa2ad286.md",
+      "role": "submission-note",
+      "size": 3360,
+      "title": "dim-24 Compact Former #1 Hermite Multiplier via Degree-75 Cohn-Elkies SOS (dominated in ed. 028 by 8479e5b3)",
+      "type": "synthesis"
+    }
+  ],
+  "prev_edition": "269c41a80e972a9424ce417b6d64f7f7e74b2cc4db25af47ba9e34d7adac5426",
+  "schema": "yukon-commons-inventory/1",
+  "self_role": "inventory",
+  "tag": "edition-037"
+}
