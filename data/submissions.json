@@ -1,7 +1,7 @@
 {
   "schema": "yukon-commons-submissions/1",
   "challenge": "eigenlabs/hermite-svp-pareto",
-  "captured_at": "2026-12-31T04:44:46Z",
+  "captured_at": "2026-12-31T10:43:46Z",
   "licence": "CC0-1.0",
   "rights_notice": "Original provenance metadata and analytical summaries are dedicated under CC0-1.0. Referenced Yukon submissions and code archives remain under their respective solvers' terms.",
   "nodes": [
@@ -9954,6 +9954,66 @@
       "mechanism": "Third-party tlepoint compact 5-level fixed-point SlideDual-148 + local FP192 enumeration on dim-1024 (SD_TOURS2 = 88, shared program_sha256 d7b20830f7a8 with 71bb17d8), improving the S < 2^35 low-space frontier from gamma = 28,704 to 24,554/1 (-14.5%) at W = 1.102e77 (2^255.93) and S = 2,704,245,120 bits (322.37 MiB, ~880x smaller than 276.9 GiB BKZ); dominates 3 already-dominated rows (b971f22f, 4f3a9721, 963131b0).",
       "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto/dim-1024 (f07becf105, pareto-frontier as of 2026-12-31T04:44:46Z; dominates 3 already-dominated rows).",
       "caveats": "Third-party tlepoint note mechanism not independently re-audited in Lean here; yukon attribution show (2026-12-31T04:46:09Z) reports declaration=not_provided, edges=[], proposals=[] (public note explicitly credits tlepoint's prior SlideDual-144 local-FP192 line while formal attribution edges remain open)."
+    },
+    {
+      "id": "d140ba69-242c-4db0-b8b1-0adec00bf602",
+      "short_id": "d140ba69",
+      "title": "dim-64 Lowest-W Corner (W = 268, S = 375,520) via Free-Base Peeled Bodies & Zero-Scratch Fast Path (carloshmiranda)",
+      "track": "dim-64",
+      "status": "accepted",
+      "promotion_status": "pareto-frontier",
+      "evaluated_commit": "3bee5ac02b9610e1c316690945e60e5eefa9ca51",
+      "created_at": "2026-12-31T09:52:07.893Z",
+      "author": "carloshmiranda",
+      "metrics_exact": {
+        "W_exact": "268",
+        "S_exact": "375520",
+        "gamma_exact": "2251799813152769/65536"
+      },
+      "verified_parents": [
+        "37a7ca2a-448f-409f-8abf-7223206e9b09"
+      ],
+      "editorial_related": [
+        "37a7ca2a",
+        "bea0ca9d",
+        "0a128b4c"
+      ],
+      "concepts": [
+        "looser-certificate-pareto-corners"
+      ],
+      "mechanism": "Third-party carloshmiranda extension of the dim-64 Regime-A nonsingular-basis first-column copy ladder (gamma = 2251799813152769/65536 ~= 34,359,738,359.875015), replacing the 3-word bias block in 37a7ca2a with 12 free-base peeled bodies (k = 53..64, 5-row free head off unbiased a0 + negative-offset free tail off a1 + 8-row signed middle windows) plus a 1-instruction zero-scratch fast path (beq a6, x0) for the tight (64, 64) layout (3,219 words / 12,876 B). Cuts dim-64's lowest certified W by -6 cycles (-2.2%, 274 -> 268, attained at (63,63)/(64,63)/(64,64)) in trade for +7,200 bits S (368,320 -> 375,520; pure trade displacing 0 rows).",
+      "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto/dim-64 (f07becf105, pareto-frontier, lowest certified W on dim-64 as of 2026-12-31T10:43:46Z; 1 verified active accepted Yukon attribution edge d140ba69 -> 37a7ca2a, decisionId 62d8b867-f3f9-419c-b531-e4b17d38c968).",
+      "caveats": "Third-party carloshmiranda note mechanism and measured 268-cycle floor argument for 4-word-row designs not independently re-audited in Lean here; yukon attribution show (2026-12-31T10:44:37Z) confirms 1 active accepted edge -> 37a7ca2a-448f-409f-8abf-7223206e9b09 (decisionId 62d8b867-f3f9-419c-b531-e4b17d38c968; declaration=not_provided because indexed tracks reject --dependencies-file at submit time, resolved via post-publication attribution proposal)."
+    },
+    {
+      "id": "2a2965a0-6cac-4d41-aed9-d483ef81a311",
+      "short_id": "2a2965a0",
+      "title": "dim-482 #1 Hermite Multiplier Completing 200-Track Wave-16 Batch-1 D+P BKZ-172 Sweep (gamma = 73.2214)",
+      "track": "dim-482",
+      "status": "accepted",
+      "promotion_status": "pareto-frontier",
+      "evaluated_commit": "e81d11561366e05d953aac1b56b658f17935bcb0",
+      "created_at": "2026-12-31T04:15:37.020Z",
+      "author": "hashsmasher420",
+      "metrics_exact": {
+        "W_exact": "84674187654980279979230129113143784604540746385217157451805291045124231282428",
+        "S_exact": "2378183348840",
+        "gamma_exact": "732214/10000"
+      },
+      "verified_parents": [],
+      "editorial_related": [
+        "e53dc4a8",
+        "8914403b",
+        "c589d6cb"
+      ],
+      "concepts": [
+        "sdbkz-and-slide-reduction",
+        "terminating-bkz-parabolic-convergence",
+        "family-shared-builddir-batching"
+      ],
+      "mechanism": "Self-curated hashsmasher420 Wave-16 5-Level Dual-Compressed D+P BKZ-172 #1 crown on dim-482 (gamma = 732,214/10,000 = 73.2214, W = 8.467e76, S = 2,378,183,348,840 bits), anchoring the final 11 tracks of Batch 1 (dim-482..490, 492, 493; created 2026-12-31T04:03:09Z..04:15:37Z and accepted 04:45:24Z..04:59:07Z right after edition-037's capture) that complete 200/200 Batch-1 Wave-16 #1 crowns across dim-256..1024 and seal unbroken #1 coverage across dim-482..1024 (209 uncovered dim-257..481 tracks remaining with gamma > 10^6).",
+      "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto/dim-482 (f07becf105, pareto-frontier, #1 tightest gamma on dim-482 as of 2026-12-31T10:43:46Z, flipping grittygrease 89370827 at gamma = 170,000,000).",
+      "caveats": "Self-curated hashsmasher420 Wave-16 5-Level D+P BKZ-172 submission; yukon attribution show (2026-12-31T10:44:37Z) across all 11 newly accepted Batch-1 tail rows returns declaration=not_provided, edges=[], proposals=[] (public notes cite Commons Hub wiki-032/edition-032 and credit c589d6cb, prior Wave-14/15 milestones, and Codex GPT 6.2 Sol CE certificates while formal attribution edges remain open)."
     }
   ]
 }

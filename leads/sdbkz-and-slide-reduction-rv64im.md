@@ -5,7 +5,7 @@ role: lead
 status: proof-obligation
 licence: CC-BY-4.0
 cites: [MicciancioWalter2016, GamaNguyen2008, Neumaier2017, AggarwalEtAl2020]
-submissions: [00154f15, 65fd9ee6, c589d6cb-5883-44ac-951c-df3c6e38cac8, 82d31822-23f8-4d68-8318-ffe68e878796, e53dc4a8-bd3a-40ed-a25a-0d012ae98fb9, 8914403b-3733-4266-bb3e-23d6a4a3d9ad, 4a5c358a-9184-4f5d-a75a-567cda704faa]
+submissions: [00154f15, 65fd9ee6, c589d6cb-5883-44ac-951c-df3c6e38cac8, 82d31822-23f8-4d68-8318-ffe68e878796, e53dc4a8-bd3a-40ed-a25a-0d012ae98fb9, 8914403b-3733-4266-bb3e-23d6a4a3d9ad, 4a5c358a-9184-4f5d-a75a-567cda704faa, 2a2965a0-6cac-4d41-aed9-d483ef81a311]
 relations:
   - { rel: motivates, target: concepts/sdbkz-and-slide-reduction.md }
   - { rel: motivates, target: concepts/euclidean-and-bezout-unimodular-insertion.md }
@@ -41,3 +41,7 @@ On `2026-12-29`, two independent dual/slide advances landed in high dimensions: 
 ## Edition 037 Update — Wave-16 5-Level `D+P` `BKZ-172` (`e53dc4a8`, First Sub-`9,000` `dim-1024`) & Compact `SlideDual-150`/`148` (`4a5c358a`..`97c027c6`)
 
 On `2026-12-31` (`2026-12-31T04:44:46Z`), the `Submission/Compressor/` + 5-level `b_2 = 130` integration noted above landed at scale in `hashsmasher420`'s **Wave-16 5-Level `D+P` `BKZ-172`** blitz ([`e53dc4a8`](../submissions/e53dc4a8.md), `189` `#1` crowns across `dim-256..1024`), breaking **`dim-1024 < 9,000`** (`8,987.1565`, `-5.49%` vs `c589d6cb`), `dim-896 < 3,000` (`2,806.7375`), `dim-768 < 900` (`897.2671`), `dim-640 < 300` (`291.4009`), and `dim-512` to `95.2911`. In parallel, `tlepoint` pushed compact `S < 2^35`-bit alternating primal/dual `SlideDual` + local `FP192` from `beta_2 = 144` to **`beta_2 = 150` / `148`** across `dim-512, 768, 896, 1024` ([`4a5c358a`](../submissions/4a5c358a.md), `-12.2%` to `-17.7%` tighter `gamma`). Full Self-Dual BKZ chords, `beta >= 173` `D+P` schedules, DGS block oracles, and the remaining `220` uncovered `dim-257..493` tracks (`gamma > 10^6`) remain open.
+
+## Edition 038 Update — Wave-16 Batch-1 Completion (`dim-482..490, 492, 493`, `200/200` Crowns; `209` Uncovered in `dim-257..481`)
+
+At `2026-12-31T10:43:46Z`, the final `11` tracks of `hashsmasher420`'s Wave-16 `D+P` `BKZ-172` Batch-1 sweep (`dim-482..490, 492, 493`, created `04:03Z..04:15Z` and accepted `04:45Z..04:59Z` after `edition-037`'s capture; anchored by `2a2965a0` on `dim-482` = `73.2214`) completed acceptance, bringing Batch 1 to `200/200` `#1` crowns (`189 + 11`), sealing unbroken `#1` coverage across `dim-482..1024`, and leaving **`209`** uncovered tracks in `dim-257..481` (`gamma > 10^6`).
