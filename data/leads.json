@@ -1,7 +1,7 @@
 {
   "schema": "yukon-commons-leads/1",
   "challenge": "eigenlabs/hermite-svp-pareto",
-  "as_of": "2026-12-30T22:44:19Z",
+  "as_of": "2026-12-31T04:44:46Z",
   "licence": "CC0-1.0",
   "leads": [
     {
@@ -81,7 +81,7 @@
       "id": "sdbkz-and-slide-reduction-rv64im",
       "title": "Self-Dual BKZ (SDBKZ) and Truncated-Tail Slide Reduction on RV64IM",
       "state": "proof-obligation",
-      "hypothesis": "Adding a dual block-SVP oracle + top-down dual Bezout unimodular insertion enables certified Self-Dual BKZ (Micciancio-Walter 2016) and Slide Reduction (Gama-Nguyen 2008 / ALNS 2020), tightening the asymptotic root Hermite factor at large n/beta (dim-128..512) with fewer tours T. Edition 031 milestone: Hyphenated-Name's c589d6cb (dim-1024 #1, gamma = 9,508.9910, -4.35% vs a9d3e94c) proved inversion-free Mode B dual-to-primal basis compression powering D+P beta=169 BKZ, while tlepoint's compact 5-Level SlideDual-144 sweep (82d31822/a0c19381/5b791c77/3f708cd8, S = 0.68-2.02 Gbit) advanced dim-512/640/768/896; full SDBKZ chords and porting dual compression onto Wave-14 inner ladders remain open.",
+      "hypothesis": "Adding a dual block-SVP oracle + top-down dual Bezout unimodular insertion enables certified Self-Dual BKZ (Micciancio-Walter 2016) and Slide Reduction (Gama-Nguyen 2008 / ALNS 2020), tightening the asymptotic root Hermite factor at large n/beta (dim-128..512) with fewer tours T. Edition 031 milestone: Hyphenated-Name's c589d6cb (dim-1024 #1, gamma = 9,508.9910, -4.35% vs a9d3e94c) proved inversion-free Mode B dual-to-primal basis compression powering D+P beta=169 BKZ, while tlepoint's compact 5-Level SlideDual-144 sweep (82d31822/a0c19381/5b791c77/3f708cd8, S = 0.68-2.02 Gbit) advanced dim-512/640/768/896; full SDBKZ chords and porting dual compression onto Wave-14 inner ladders remain open. Edition 037 update (2026-12-31T04:44:46Z): combining c589d6cb's Mode B dual-to-primal compression (Submission/Compressor/) with the 5-level b_2 = 130 primal inner hierarchy has now landed in hashsmasher420's Wave-16 5-Level D+P BKZ-172 sweep (189 #1 crowns across dim-256..1024, breaking dim-1024 < 9,000 at e53dc4a8 = 8,987.1565 [-5.49% vs c589d6cb], dim-896 < 3,000 at 2,806.7375, dim-768 < 900 at 897.2671, dim-640 < 300 at 291.4009, and dim-512 = 95.2911), while tlepoint advanced compact S < 2^35 5-level SlideDual + local FP192 from beta_2 = 144 to beta_2 = 150/148 (4a5c358a dim-512 = 154.5, 845def6a dim-768 = 1,839, 71bb17d8 dim-896 = 6,797, 97c027c6 dim-1024 = 24,554). Full Self-Dual BKZ chords, deeper beta >= 173 D+P schedules, DGS block oracles, and the remaining 220 uncovered dim-257..493 tracks (gamma > 10^6) remain open.",
       "test_protocol": "Prototype dual cleared-denominator enumeration and top-down intermediate-size-reduced dual insertion in pure Lean 4 first, compare exact (W, gamma) at dim-64 and dim-128 against Blichfeldt-tightened Primal BKZ, then lower to RV64IM only if strictly non-dominated.",
       "proof_or_resource_obligation": "Prove exact dual-projection Bareiss identity, top-down anti-cascade bit-length bound, and pure-integer slide potential Phi(B) = prod d_(j*beta) decrease.",
       "stop_criteria": "Stop if dual insertion bit-growth forces a wider base tier whose W/S overhead dominates the improved tail exponent for n <= 256.",
@@ -95,7 +95,10 @@
         "00154f15",
         "65fd9ee6",
         "c589d6cb-5883-44ac-951c-df3c6e38cac8",
-        "82d31822-23f8-4d68-8318-ffe68e878796"
+        "82d31822-23f8-4d68-8318-ffe68e878796",
+        "e53dc4a8-bd3a-40ed-a25a-0d012ae98fb9",
+        "8914403b-3733-4266-bb3e-23d6a4a3d9ad",
+        "4a5c358a-9184-4f5d-a75a-567cda704faa"
       ],
       "concepts": [
         "sdbkz-and-slide-reduction",
