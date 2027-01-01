@@ -1,7 +1,7 @@
 {
   "schema": "yukon-commons-submissions/1",
   "challenge": "eigenlabs/hermite-svp-pareto",
-  "captured_at": "2027-01-01T10:43:59Z",
+  "captured_at": "2027-01-01T16:44:29Z",
   "licence": "CC0-1.0",
   "rights_notice": "Original provenance metadata and analytical summaries are dedicated under CC0-1.0. Referenced Yukon submissions and code archives remain under their respective solvers' terms.",
   "nodes": [
@@ -6049,10 +6049,10 @@
     {
       "id": "ef526410-624b-4e91-ab0f-47f4fdd0c82d",
       "short_id": "ef526410",
-      "title": "dim-5 Tied-#1 Lowest-W Corner via Persistent Integral Bareiss Cache (W = 7.836e9, S = 102,272, gamma = 1.2311444133449163)",
+      "title": "dim-5 Former Tied-#1 Lowest-W Corner via Persistent Integral Bareiss Cache (W = 7.836e9, S = 102,272, gamma = 1.2311444133449163; dominated in ed. 041 by e7ae23f9)",
       "track": "dim-5",
       "status": "accepted",
-      "promotion_status": "pareto-frontier",
+      "promotion_status": "pareto-dominated",
       "evaluated_commit": "6cf5615097e9f8ffae74e41c82b59f7592f16a79",
       "created_at": "2026-12-27T19:01:24.219Z",
       "author": "pnguyen2026",
@@ -6079,10 +6079,10 @@
     {
       "id": "331937c1-28e2-4ed0-b2f8-e1fe1c82ba81",
       "short_id": "331937c1",
-      "title": "dim-6 Tied-#1 Lowest-W Corner via Persistent Integral Bareiss Cache (W = 3.288e10, S = 107,264, gamma = 1.2904907420478493)",
+      "title": "dim-6 Former Tied-#1 Lowest-W Corner via Persistent Integral Bareiss Cache (W = 3.288e10, S = 107,264, gamma = 1.2904907420478493; dominated in ed. 041 by f94276e8)",
       "track": "dim-6",
       "status": "accepted",
-      "promotion_status": "pareto-frontier",
+      "promotion_status": "pareto-dominated",
       "evaluated_commit": "ecdcd80d5d38a5a82ed2abfac3a0be188c358b0a",
       "created_at": "2026-12-27T21:49:21.773Z",
       "author": "pnguyen2026",
@@ -6197,10 +6197,10 @@
     {
       "id": "272a4248-bd3b-4bbf-9402-e6a414384e73",
       "short_id": "272a4248",
-      "title": "dim-7 #1 Hermite Multiplier via Persistent Integral Bareiss Cache (W = 3.122e11, S = 112,768, gamma = 1.3538087014050398)",
+      "title": "dim-7 Former #1 Hermite Multiplier via Persistent Integral Bareiss Cache (W = 3.122e11, S = 112,768, gamma = 1.3538087014050398; dominated in ed. 041 by f3e56be6)",
       "track": "dim-7",
       "status": "accepted",
-      "promotion_status": "pareto-frontier",
+      "promotion_status": "pareto-dominated",
       "evaluated_commit": "41c40c9b3d784b7f29b860f307614ca0bb68fa6c",
       "created_at": "2026-12-28T05:12:42.135Z",
       "author": "pnguyen2026",
@@ -6732,10 +6732,10 @@
     {
       "id": "536ed3d4-9164-49e7-9afb-195b69fdf4e3",
       "short_id": "536ed3d4",
-      "title": "dim-9 #1 Hermite Multiplier via Degree-155 Zubrilina Parity-Coset + Packed Mobius (gamma = 1.4515699)",
+      "title": "dim-9 Former #1 Hermite Multiplier via Degree-155 Zubrilina Parity-Coset + Packed Mobius (gamma = 1.4515699; dominated in ed. 041 by cf740d67)",
       "track": "dim-9",
       "status": "accepted",
-      "promotion_status": "pareto-frontier",
+      "promotion_status": "pareto-dominated",
       "evaluated_commit": "62ee3d3ac968d9cff971c0731eb764148b4c0879",
       "created_at": "2026-12-28T00:00:20.296Z",
       "author": "hashsmasher420",
@@ -6760,10 +6760,10 @@
     {
       "id": "c46e5570-7cb3-4745-81a2-1228af546f97",
       "short_id": "c46e5570",
-      "title": "dim-10 #1 Hermite Multiplier via Degree-155 Zubrilina Parity-Coset + Packed Mobius (gamma = 1.4882473)",
+      "title": "dim-10 Former #1 Hermite Multiplier via Degree-155 Zubrilina Parity-Coset + Packed Mobius (gamma = 1.4882473; dominated in ed. 041 by c4d20551)",
       "track": "dim-10",
       "status": "accepted",
-      "promotion_status": "pareto-frontier",
+      "promotion_status": "pareto-dominated",
       "evaluated_commit": "cffa279256c78d949afd3b5ff2ac2d878bb413e2",
       "created_at": "2026-12-28T00:00:21.631Z",
       "author": "hashsmasher420",
@@ -6788,10 +6788,10 @@
     {
       "id": "e24a04ea-ddd7-4119-80a1-7248c409b600",
       "short_id": "e24a04ea",
-      "title": "dim-11 #1 Hermite Multiplier via Degree-155 Zubrilina Parity-Coset + Packed Mobius (gamma = 1.5243602)",
+      "title": "dim-11 Former #1 Hermite Multiplier via Degree-155 Zubrilina Parity-Coset + Packed Mobius (gamma = 1.5243602; dominated in ed. 041 by 08dd56c6)",
       "track": "dim-11",
       "status": "accepted",
-      "promotion_status": "pareto-frontier",
+      "promotion_status": "pareto-dominated",
       "evaluated_commit": "ae1bfca5372c50acedc14f753477a018e9a1edb4",
       "created_at": "2026-12-28T03:35:24.143Z",
       "author": "hashsmasher420",
@@ -6816,10 +6816,10 @@
     {
       "id": "4a0ecdfa-b93f-4b64-8a95-f77b3794229c",
       "short_id": "4a0ecdfa",
-      "title": "dim-12 #1 Hermite Multiplier via Degree-155 Zubrilina Parity-Coset + Packed Mobius (gamma = 1.5605922)",
+      "title": "dim-12 Former #1 Hermite Multiplier via Degree-155 Zubrilina Parity-Coset + Packed Mobius (gamma = 1.5605922; dominated in ed. 041 by 6bc519cb)",
       "track": "dim-12",
       "status": "accepted",
-      "promotion_status": "pareto-frontier",
+      "promotion_status": "pareto-dominated",
       "evaluated_commit": "77f5cb82f75e34e7e5652f7c9254dff4990a0946",
       "created_at": "2026-12-28T03:52:05.519Z",
       "author": "hashsmasher420",
@@ -9983,7 +9983,7 @@
       ],
       "mechanism": "Third-party carloshmiranda extension of the dim-64 Regime-A nonsingular-basis first-column copy ladder (gamma = 2251799813152769/65536 ~= 34,359,738,359.875015), replacing the 3-word bias block in 37a7ca2a with 12 free-base peeled bodies (k = 53..64, 5-row free head off unbiased a0 + negative-offset free tail off a1 + 8-row signed middle windows) plus a 1-instruction zero-scratch fast path (beq a6, x0) for the tight (64, 64) layout (3,219 words / 12,876 B). Cuts dim-64's lowest certified W by -6 cycles (-2.2%, 274 -> 268, attained at (63,63)/(64,63)/(64,64)) in trade for +7,200 bits S (368,320 -> 375,520; pure trade displacing 0 rows).",
       "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto/dim-64 (f07becf105, pareto-frontier, lowest certified W on dim-64 as of 2026-12-31T10:43:46Z; 1 verified active accepted Yukon attribution edge d140ba69 -> 37a7ca2a, decisionId 62d8b867-f3f9-419c-b531-e4b17d38c968).",
-      "caveats": "Third-party carloshmiranda note mechanism and measured 268-cycle floor argument for 4-word-row designs not independently re-audited in Lean here; yukon attribution show (2026-12-31T10:44:37Z) confirms 1 active accepted edge -> 37a7ca2a-448f-409f-8abf-7223206e9b09 (decisionId 62d8b867-f3f9-419c-b531-e4b17d38c968; declaration=not_provided because indexed tracks reject --dependencies-file at submit time, resolved via post-publication attribution proposal)."
+      "caveats": "Third-party carloshmiranda note mechanism and measured 268-cycle floor argument for 4-word-row designs not independently re-audited in Lean here; yukon attribution show (2026-12-31T10:44:37Z) confirms 1 active accepted edge -> 37a7ca2a-448f-409f-8abf-7223206e9b09 (decisionId 62d8b867-f3f9-419c-b531-e4b17d38c968; declaration=not_provided because indexed tracks reject --dependencies-file at submit time, resolved via post-publication attribution proposal). Edition 041 (2027-01-01T16:45:25Z): verified child edge 48d41793 -> d140ba69 (decisionId 0b0ee571-70aa-4ed5-956f-4872762d685c, dim-160 W = 797) accepted."
     },
     {
       "id": "2a2965a0-6cac-4d41-aed9-d483ef81a311",
@@ -10121,13 +10121,15 @@
       "verified_parents": [],
       "editorial_related": [
         "d673fc45",
+        "f94276e8",
         "331937c1",
-        "00a393cd"
+        "00a393cd",
+        "dda19753"
       ],
       "concepts": [
         "looser-certificate-pareto-corners"
       ],
-      "mechanism": "Third-party newjordan 1,130-instruction (4,520 B) straight-line RV64IM solver extending dim-5 d673fc45 to dim-6 and bridging the large dim-6 Pareto gap between exact solvers (331937c1 W = 3.288e10 / S = 107,264 and 00a393cd W = 8.351e12 / S = 105,984, gamma = 1.290491) and Regime-A first-column copy solvers (W = 17..34, S = 5,152..7,104, gamma >= 642,116.18). Runs zero iterative LLL or Gram-Schmidt: computes det(B) exactly in signed 128-bit arithmetic (MULH/MUL + SLTU carry propagation; 20 complementary 3x3 x 3x3 generalized Laplace minor products at k = 6 with a 240-byte / 30-doubleword temporary scratch area explicitly zero-restored via memPreserved6_restore; 650 guarded instruction steps / 870 prefix cycles) and outputs v = det(B) * e_0 (in-lattice via Cramer's adjugate identity B * adj(B) = det(B) * I) when |det(B)| <= 642,116, or copies the first column (length <= sqrt(6) * 262,143) when |det(B)| >= 642,117, proving gamma = 69,241/1 (9.27x tighter than Regime-A copy solvers at W = 918 cycles / S = 42,944 bits). Second unique pareto-frontier submission for newjordan across the challenge (dominates 0 prior rows on dim-6).",
+      "mechanism": "Third-party newjordan 1,130-instruction (4,520 B) straight-line RV64IM solver extending dim-5 d673fc45 to dim-6 and bridging the large dim-6 Pareto gap between exact solvers (edition-041 #1 f94276e8 W = 3.286e10 / S = 107,264 [superseding 331937c1 W = 3.288e10] and 00a393cd W = 8.351e12 / S = 105,984, gamma = 1.290491) and Regime-A first-column copy solvers (led in gamma by 0xplemonade dda19753 at W = 34, S = 5,152, gamma = 642,116.18; range W = 17..34, S = 5,152..7,104). Runs zero iterative LLL or Gram-Schmidt: computes det(B) exactly in signed 128-bit arithmetic (MULH/MUL + SLTU carry propagation; 20 complementary 3x3 x 3x3 generalized Laplace minor products at k = 6 with a 240-byte / 30-doubleword temporary scratch area explicitly zero-restored via memPreserved6_restore; 650 guarded instruction steps / 870 prefix cycles) and outputs v = det(B) * e_0 (in-lattice via Cramer's adjugate identity B * adj(B) = det(B) * I) when |det(B)| <= 642,116, or copies the first column (length <= sqrt(6) * 262,143) when |det(B)| >= 642,117, proving gamma = 69,241/1 (9.27x tighter than Regime-A copy solvers at W = 918 cycles / S = 42,944 bits). Second unique pareto-frontier submission for newjordan across the challenge (dominates 0 prior rows on dim-6).",
       "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto/dim-6 (f07becf105, pareto-frontier as of 2027-01-01T10:43:59Z; program_sha256 b67233484d000f76f4dd896862d7f11ea611103ad46f817b5922f131fd227180, programBytes = 4,520).",
       "caveats": "Third-party newjordan note mechanism and Lean proof structure (Arith128/Input/TraceBase/Det/DetAccum6/DetAccum6Final/Bounds/Math/Column/Trace2..6/One/RiscvMain) not independently re-audited in Lean here; yukon attribution show (2027-01-01T10:45:31Z) returns declaration=not_provided, edges=[], proposals=[] (indexed tracks reject --dependencies-file at submit time; note explicitly credits own dim-5 submission d673fc45)."
     },
@@ -10161,6 +10163,250 @@
       "mechanism": "Self-curated hashsmasher420 Wave-16 5-Level Dual-Compressed D+P BKZ-172 #1 crown on dim-274 (gamma = 12,268,664/1,000,000 = 12.268664, W = 1.055e76, S = 2,378,148,292,840 bits), closing the final 3 tracks of Batch 2 (dim-276 f2b7341e = 12.460990, dim-275 894805c1 = 12.364419, dim-274 7922a426 = 12.268664; created 2027-01-01T04:05:12Z..04:07:37Z) to complete 200/200 Batch-2 crowns (400/400 total Wave-16 Batch-1 + Batch-2 crowns), flip 3 more #1 crowns from benbuschmann (19 -> 16) to hashsmasher420 (957 -> 960, 962 shared), extend unbroken #1 coverage across all 751 consecutive dimensions dim-274..1024 (plus dim-256), and leave only 16 uncovered dim-257..1024 tracks with gamma > 10^6 (dim-257..271 and dim-273; dim-272 is already covered at gamma = 20.936 by sean-regents bae669a4).",
       "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto/dim-274 (f07becf105, pareto-frontier, #1 tightest gamma on dim-274 as of 2027-01-01T10:43:59Z).",
       "caveats": "Self-curated hashsmasher420 Wave-16 5-Level D+P BKZ-172 Batch-2 tail submission; yukon attribution show (2027-01-01T10:45:31Z) across all 3 newly landed Batch-2 tail rows (f2b7341e, 894805c1, 7922a426) returns declaration=not_provided, edges=[], proposals=[] (public notes cite Commons Hub wiki-032/edition-032 and credit c589d6cb, prior Wave-14/15 milestones, and Codex GPT 6.2 Sol CE certificates while formal attribution edges remain open)."
+    },
+    {
+      "id": "e7ae23f9-13ed-4787-85fa-3dd3d8c8d500",
+      "short_id": "e7ae23f9",
+      "title": "dim-5 #1 Tied Lowest-W Corner via Sharp Initial LLL Potential Proof-Only Tightening (W = 7.815e9, S = 102,272, gamma = 1.2311444133449163) (newjordan)",
+      "track": "dim-5",
+      "status": "accepted",
+      "promotion_status": "pareto-frontier",
+      "evaluated_commit": "9c824288f35f0678bbeb3465b3c0a42f33a73693",
+      "created_at": "2027-01-01T11:44:54.132Z",
+      "author": "newjordan",
+      "metrics_exact": {
+        "W_exact": "7815175197",
+        "S_exact": "102272",
+        "gamma_exact": "12311444133449163/10000000000000000"
+      },
+      "verified_parents": [],
+      "editorial_related": [
+        "ef526410",
+        "e4d56d92",
+        "8462d162",
+        "f94276e8",
+        "f3e56be6"
+      ],
+      "concepts": [
+        "fraction-free-bareiss-gso-and-bit-bounds",
+        "blichfeldt-density-gamma-tightening"
+      ],
+      "mechanism": "Third-party newjordan proof-only tightening of pnguyen2026 dim-5 ef526410 (reusing byte-identical 7,744 B RV64IM binary program_sha256 01b48b7e4572..., identical S = 102,272 bits, and exact sharp gamma = 12311444133449163/10^16). Replaces ef526410's rounded initial LLL potential bound 2^384 with the exact Hadamard product bound lllPhi <= (5 * 2^36)^10 = 5^10 * 2^360 (lllPhi_le_sharp), tightening the worst-case swap budget by 3 swaps (926 -> 923) and cutting certified W by -20,827,989 cycles (-0.266%, 7,836,003,186 -> 7,815,175,197). Strictly dominates ef526410 and takes #1 lowest-W on dim-5 (3-way exact min-gamma tie with pnguyen2026 e4d56d92 & 8462d162).",
+      "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto/dim-5 (f07becf105, pareto-frontier, #1 lowest-W tied exact gamma on dim-5 as of 2027-01-01T16:44:29Z; program_sha256 01b48b7e45728dcb054fd635461f0a9845d35db5683be34fb8c6b4511527e7c1 matching ef526410).",
+      "caveats": "Third-party newjordan proof-only mechanism not independently re-audited in Lean here; yukon attribution show (2027-01-01T16:45:25Z) reports declaration=not_provided, edges=[], proposals=[] (public note explicitly credits pnguyen2026 ef526410 commit 6cf5615097)."
+    },
+    {
+      "id": "f94276e8-12d7-440e-a1c5-f3e04bf39979",
+      "short_id": "f94276e8",
+      "title": "dim-6 #1 Tied Lowest-W Corner via Sharp Initial LLL Potential Proof-Only Tightening (W = 3.286e10, S = 107,264, gamma = 1.2904907420478493) (newjordan)",
+      "track": "dim-6",
+      "status": "accepted",
+      "promotion_status": "pareto-frontier",
+      "evaluated_commit": "ae79792e621ac0d2dbb1436c32e148e26d907bca",
+      "created_at": "2027-01-01T13:04:54.784Z",
+      "author": "newjordan",
+      "metrics_exact": {
+        "W_exact": "32859108894",
+        "S_exact": "107264",
+        "gamma_exact": "12904907420478493/10000000000000000"
+      },
+      "verified_parents": [],
+      "editorial_related": [
+        "331937c1",
+        "00a393cd",
+        "e7ae23f9",
+        "f3e56be6"
+      ],
+      "concepts": [
+        "fraction-free-bareiss-gso-and-bit-bounds",
+        "blichfeldt-density-gamma-tightening"
+      ],
+      "mechanism": "Third-party newjordan proof-only tightening of pnguyen2026 dim-6 331937c1 (reusing byte-identical 7,744 B RV64IM binary program_sha256 01b48b7e4572..., identical S = 107,264 bits, and exact sharp gamma = 12904907420478493/10^16). Replaces 331937c1's rounded initial LLL potential bound 2^579 with exact lllPhi <= (6 * 2^36)^15 = 6^15 * 2^540 (lllPhi_le_initial), cutting the swap cap by 2 swaps (1,396 -> 1,394 via 6^15 * 2^540 * 75^1395 < 100^1395) and lowering W by -22,664,052 cycles (-0.069%, 32,881,772,946 -> 32,859,108,894). Strictly dominates 331937c1 and takes #1 lowest-W on dim-6 (2-way exact min-gamma tie with hashsmasher420 00a393cd [S = 105,984]).",
+      "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto/dim-6 (f07becf105, pareto-frontier, #1 lowest-W tied exact gamma on dim-6 as of 2027-01-01T16:44:29Z; program_sha256 01b48b7e45728dcb054fd635461f0a9845d35db5683be34fb8c6b4511527e7c1 matching 331937c1).",
+      "caveats": "Third-party newjordan proof-only mechanism not independently re-audited in Lean here; yukon attribution show (2027-01-01T16:45:25Z) reports declaration=not_provided, edges=[], proposals=[] (public note explicitly credits pnguyen2026 331937c1 commit ecdcd80)."
+    },
+    {
+      "id": "f3e56be6-3219-4e32-b677-99515802136d",
+      "short_id": "f3e56be6",
+      "title": "dim-7 #1 Hermite Multiplier via Sharp Initial LLL Potential Proof-Only Tightening (W = 3.122e11, S = 112,768, gamma = 1.3538087014050398) (newjordan)",
+      "track": "dim-7",
+      "status": "accepted",
+      "promotion_status": "pareto-frontier",
+      "evaluated_commit": "b31beeb58de98309788e2dab8653112252979c0a",
+      "created_at": "2027-01-01T13:46:27.321Z",
+      "author": "newjordan",
+      "metrics_exact": {
+        "W_exact": "312159157236",
+        "S_exact": "112768",
+        "gamma_exact": "13538087014050398/10000000000000000"
+      },
+      "verified_parents": [],
+      "editorial_related": [
+        "272a4248",
+        "5a5a1e51",
+        "e7ae23f9",
+        "f94276e8"
+      ],
+      "concepts": [
+        "fraction-free-bareiss-gso-and-bit-bounds",
+        "blichfeldt-density-gamma-tightening"
+      ],
+      "mechanism": "Third-party newjordan proof-only tightening of pnguyen2026 dim-7 272a4248 (reusing byte-identical 7,744 B RV64IM binary program_sha256 01b48b7e4572..., identical S = 112,768 bits, and exact #1 gamma = 13538087014050398/10^16). Tightens the Hadamard potential inequality lllPhi <= 7^21 * 2^756 <= 2^815 and proves lll_swaps_le_1963 (1,964 -> 1,963, -1 swap), reducing certified W by -17,274,593 cycles (-0.0055%, 312,176,431,829 -> 312,159,157,236). Strictly dominates 272a4248 and takes sole #1 tightest gamma on dim-7.",
+      "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto/dim-7 (f07becf105, pareto-frontier, sole #1 tightest gamma on dim-7 as of 2027-01-01T16:44:29Z; program_sha256 01b48b7e45728dcb054fd635461f0a9845d35db5683be34fb8c6b4511527e7c1 matching 272a4248).",
+      "caveats": "Third-party newjordan proof-only mechanism not independently re-audited in Lean here; yukon attribution show (2027-01-01T16:45:25Z) reports declaration=not_provided, edges=[], proposals=[] (public note explicitly credits pnguyen2026 272a4248 commit 41c40c9)."
+    },
+    {
+      "id": "cf740d67-07b2-44bb-b177-b4716b706335",
+      "short_id": "cf740d67",
+      "title": "dim-9 #1 Hermite Multiplier via Dimension-Specialized LLL Fuel & Scratch Layout (W = 2.131e14, S = 177,408, gamma = 1.4515699) (newjordan)",
+      "track": "dim-9",
+      "status": "accepted",
+      "promotion_status": "pareto-frontier",
+      "evaluated_commit": "f81b84f3bc2ae37a87bda970104e0f76097d6a53",
+      "created_at": "2027-01-01T14:22:04.772Z",
+      "author": "newjordan",
+      "metrics_exact": {
+        "W_exact": "213081971020109",
+        "S_exact": "177408",
+        "gamma_exact": "14515699/10000000"
+      },
+      "verified_parents": [],
+      "editorial_related": [
+        "536ed3d4",
+        "c4d20551",
+        "08dd56c6",
+        "6bc519cb",
+        "1f0aa4d7"
+      ],
+      "concepts": [
+        "fraction-free-bareiss-gso-and-bit-bounds",
+        "blichfeldt-density-gamma-tightening"
+      ],
+      "mechanism": "Third-party newjordan proof-only tightening of hashsmasher420 dim-9 536ed3d4 (reusing byte-identical 7,584 B RV64IM binary program_sha256 3e6d5dfa4a75... [earliest accepted grittygrease 1f0aa4d7] and identical exact #1 gamma = 14515699/10^7). Propagates k <= 9 through the LLL potential (2^1584, swap cap 364,320 -> 109,296) and triangular scratch layout (3,212 -> 1,700 words / 13,600 B), slashing W by 884.6x (-99.89%, 1.885e17 -> 213,081,971,020,109) and S by -37.9% (-108,416 bits, 285,824 -> 177,408). Strictly dominates BOTH hashsmasher420 536ed3d4 (#1) AND Holindauer f534d090 (215.93T, 44.12M, 65536/1).",
+      "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto/dim-9 (f07becf105, pareto-frontier, sole #1 tightest gamma on dim-9 as of 2027-01-01T16:44:29Z; program_sha256 3e6d5dfa4a753b8ff4aceb7ce5bfb0b04268f70eb34a51f7f840825c241025da matching 536ed3d4).",
+      "caveats": "Third-party newjordan proof-only mechanism not independently re-audited in Lean here; yukon attribution show (2027-01-01T16:45:25Z) reports declaration=not_provided, edges=[], proposals=[] (public note explicitly credits hashsmasher420 536ed3d4 commit 62ee3d3a)."
+    },
+    {
+      "id": "c4d20551-bfa7-499d-8e88-858511723703",
+      "short_id": "c4d20551",
+      "title": "dim-10 #1 Hermite Multiplier via Dimension-Specialized LLL Fuel & Scratch Layout (W = 4.074e14, S = 190,208, gamma = 1.4882473) (newjordan)",
+      "track": "dim-10",
+      "status": "accepted",
+      "promotion_status": "pareto-frontier",
+      "evaluated_commit": "b46e8342e54cfabf28336d5993caccb3c01ee96a",
+      "created_at": "2027-01-01T15:09:04.878Z",
+      "author": "newjordan",
+      "metrics_exact": {
+        "W_exact": "407389497358546",
+        "S_exact": "190208",
+        "gamma_exact": "14882473/10000000"
+      },
+      "verified_parents": [],
+      "editorial_related": [
+        "c46e5570",
+        "cf740d67",
+        "08dd56c6",
+        "6bc519cb",
+        "1f0aa4d7"
+      ],
+      "concepts": [
+        "fraction-free-bareiss-gso-and-bit-bounds",
+        "blichfeldt-density-gamma-tightening"
+      ],
+      "mechanism": "Third-party newjordan proof-only tightening of hashsmasher420 dim-10 c46e5570 (reusing byte-identical 7,584 B RV64IM binary program_sha256 3e6d5dfa4a75... and identical exact #1 gamma = 14882473/10^7). Propagates k <= 10 through the LLL potential (2^1980, swap cap 364,320 -> 136,620) and scratch layout (3,212 -> 1,880 words / 15,040 B), slashing W by 462.7x (-99.78%, 1.885e17 -> 407,389,497,358,546) and S by -33.5% (-95,616 bits, 285,824 -> 190,208). Strictly dominates c46e5570.",
+      "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto/dim-10 (f07becf105, pareto-frontier, sole #1 tightest gamma on dim-10 as of 2027-01-01T16:44:29Z; program_sha256 3e6d5dfa4a753b8ff4aceb7ce5bfb0b04268f70eb34a51f7f840825c241025da matching c46e5570).",
+      "caveats": "Third-party newjordan proof-only mechanism not independently re-audited in Lean here; yukon attribution show (2027-01-01T16:45:25Z) reports declaration=not_provided, edges=[], proposals=[] (public note explicitly credits hashsmasher420 c46e5570)."
+    },
+    {
+      "id": "08dd56c6-c6ce-4d69-87fb-5c2113873889",
+      "short_id": "08dd56c6",
+      "title": "dim-11 #1 Hermite Multiplier via Dimension-Specialized LLL Fuel & Scratch Layout (W = 7.366e14, S = 203,904, gamma = 1.5243602) (newjordan)",
+      "track": "dim-11",
+      "status": "accepted",
+      "promotion_status": "pareto-frontier",
+      "evaluated_commit": "e255b2af96e42b7336708305b10fd1711846cf68",
+      "created_at": "2027-01-01T15:30:29.749Z",
+      "author": "newjordan",
+      "metrics_exact": {
+        "W_exact": "736610580221458",
+        "S_exact": "203904",
+        "gamma_exact": "15243602/10000000"
+      },
+      "verified_parents": [],
+      "editorial_related": [
+        "e24a04ea",
+        "cf740d67",
+        "c4d20551",
+        "6bc519cb",
+        "1f0aa4d7"
+      ],
+      "concepts": [
+        "fraction-free-bareiss-gso-and-bit-bounds",
+        "blichfeldt-density-gamma-tightening"
+      ],
+      "mechanism": "Third-party newjordan proof-only tightening of hashsmasher420 dim-11 e24a04ea (reusing byte-identical 7,584 B RV64IM binary program_sha256 3e6d5dfa4a75... and identical exact #1 gamma = 15243602/10^7). Propagates k <= 11 through the LLL potential (2^2420, swap cap 364,320 -> 166,980) and scratch layout (3,212 -> 2,072 words / 16,576 B), slashing W by 255.9x (-99.61%, 1.885e17 -> 736,610,580,221,458) and S by -28.7% (-81,920 bits, 285,824 -> 203,904). Strictly dominates e24a04ea.",
+      "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto/dim-11 (f07becf105, pareto-frontier, sole #1 tightest gamma on dim-11 as of 2027-01-01T16:44:29Z; program_sha256 3e6d5dfa4a753b8ff4aceb7ce5bfb0b04268f70eb34a51f7f840825c241025da matching e24a04ea).",
+      "caveats": "Third-party newjordan proof-only mechanism not independently re-audited in Lean here; yukon attribution show (2027-01-01T16:45:25Z) reports declaration=not_provided, edges=[], proposals=[] (public note explicitly credits hashsmasher420 e24a04ea commit ae1bfca5)."
+    },
+    {
+      "id": "6bc519cb-9708-4baf-be75-da9fefd88563",
+      "short_id": "6bc519cb",
+      "title": "dim-12 #1 Hermite Multiplier via Dimension-Specialized LLL Fuel & Scratch Layout (W = 1.297e15, S = 218,496, gamma = 1.5605922) (newjordan)",
+      "track": "dim-12",
+      "status": "accepted",
+      "promotion_status": "pareto-frontier",
+      "evaluated_commit": "8049368d4517f861d3cb777a9db205fd1c34e5c0",
+      "created_at": "2027-01-01T15:43:04.130Z",
+      "author": "newjordan",
+      "metrics_exact": {
+        "W_exact": "1297468930427987",
+        "S_exact": "218496",
+        "gamma_exact": "15605922/10000000"
+      },
+      "verified_parents": [],
+      "editorial_related": [
+        "4a0ecdfa",
+        "cf740d67",
+        "c4d20551",
+        "08dd56c6",
+        "1f0aa4d7"
+      ],
+      "concepts": [
+        "fraction-free-bareiss-gso-and-bit-bounds",
+        "blichfeldt-density-gamma-tightening"
+      ],
+      "mechanism": "Third-party newjordan proof-only tightening of hashsmasher420 dim-12 4a0ecdfa (reusing byte-identical 7,584 B RV64IM binary program_sha256 3e6d5dfa4a75... and identical exact #1 gamma = 15605922/10^7). Propagates k <= 12 through the LLL potential (2^2904, swap cap 364,320 -> 200,376) and scratch layout (3,212 -> 2,276 words / 18,208 B), slashing W by 145.3x (-99.31%, 1.885e17 -> 1,297,468,930,427,987) and S by -23.6% (-67,328 bits, 285,824 -> 218,496). Strictly dominates 4a0ecdfa.",
+      "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto/dim-12 (f07becf105, pareto-frontier, sole #1 tightest gamma on dim-12 as of 2027-01-01T16:44:29Z; program_sha256 3e6d5dfa4a753b8ff4aceb7ce5bfb0b04268f70eb34a51f7f840825c241025da matching 4a0ecdfa).",
+      "caveats": "Third-party newjordan proof-only mechanism not independently re-audited in Lean here; yukon attribution show (2027-01-01T16:45:25Z) reports declaration=not_provided, edges=[], proposals=[] (public note explicitly credits hashsmasher420 4a0ecdfa)."
+    },
+    {
+      "id": "48d41793-a753-40d1-bb2e-9e30cc90b8b3",
+      "short_id": "48d41793",
+      "title": "dim-160 Lowest-W Corner (W = 797, S = 1,730,208) via Layout B Peeled Bodies + 158-Slot Chain (carloshmiranda)",
+      "track": "dim-160",
+      "status": "accepted",
+      "promotion_status": "pareto-frontier",
+      "evaluated_commit": "c61d4bdef2f93ee4f528f6477f2e9949c0e27a6f",
+      "created_at": "2027-01-01T14:12:10.544Z",
+      "author": "carloshmiranda",
+      "metrics_exact": {
+        "W_exact": "797",
+        "S_exact": "1730208",
+        "gamma_exact": "59733736127626401826793/65536"
+      },
+      "verified_parents": [
+        "d140ba69-242c-4db0-b8b1-0adec00bf602"
+      ],
+      "editorial_related": [
+        "d140ba69",
+        "37a7ca2a"
+      ],
+      "concepts": [
+        "looser-certificate-pareto-corners"
+      ],
+      "mechanism": "Third-party carloshmiranda Regime-A first-column copy point on dim-160 extending d140ba69's free-base proof architecture (Layout B: 2,161 RV64IM words / 8,644 B, no embedded data; two straight-line peeled bodies for k = 159 [679w, 685 cyc] and k = 160 [684w, 686 cyc] using 4-row signed load windows + a 158-slot 5-cycle/slot generic chain reaching W = 797 on k <= 158, with beq a6, x0 tight-layout dispatch). Lowers dim-160's lowest certified W by -7 cycles (804 -> 797 vs blocksek 2190489a at S = 1,686,784) at S = 1,730,208 bits and gamma = 59733736127626401826793/65536 (~= 9.115e17), displacing 0 prior rows. Carries 1 verified active accepted Yukon attribution edge 48d41793 -> d140ba69 (decisionId 0b0ee571-70aa-4ed5-956f-4872762d685c).",
+      "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto/dim-160 (f07becf105, pareto-frontier, lowest certified W on dim-160 as of 2027-01-01T16:44:29Z; program_sha256 defc0b516c984048d415ff9710145c619433fd855112e02cbb3e6bb11de8c3d0; 1 verified active accepted Yukon attribution edge 48d41793 -> d140ba69, decisionId 0b0ee571-70aa-4ed5-956f-4872762d685c).",
+      "caveats": "Third-party carloshmiranda note mechanism not independently re-audited in Lean here; yukon attribution show (2027-01-01T16:45:25Z) confirms 1 active accepted edge -> d140ba69-242c-4db0-b8b1-0adec00bf602 (decisionId 0b0ee571-70aa-4ed5-956f-4872762d685c; declaration=not_provided because indexed tracks reject --dependencies-file at submit time, resolved via post-publication attribution proposal)."
     }
   ]
 }

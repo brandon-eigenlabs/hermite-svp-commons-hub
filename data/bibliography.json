@@ -1108,7 +1108,7 @@
       "concepts": [
         "blichfeldt-mordell-gamma-tightening"
       ],
-      "relevance": "Completes the classification of all 33 GL_7(Z)-equivalence classes of 7-dimensional perfect forms (30 extreme, yielding gamma_7 = 64^(1/7)); high-leverage open blueprint for certifying exact dim-7 Hermite bounds via Lean 4 Voronoi orbit peeling beyond current dim-7 #1 (272a4248).",
+      "relevance": "Completes the classification of all 33 GL_7(Z)-equivalence classes of 7-dimensional perfect forms (30 extreme, yielding gamma_7 = 64^(1/7)); high-leverage open blueprint for certifying exact dim-7 Hermite bounds via Lean 4 Voronoi orbit peeling beyond current dim-7 #1 (f3e56be6, superseding 272a4248).",
       "limitations": "Exhaustive 33-orbit polyhedral facet enumeration in R^28 (Sym^2(R^7)) requires exploiting stabilizer symmetries carefully so that Lean 4 kernel checking of facet rays and unimodular orbit transitions remains fast.",
       "verified_at": "2026-12-28"
     },
