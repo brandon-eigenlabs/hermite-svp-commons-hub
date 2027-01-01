@@ -178,7 +178,7 @@ crediting `shrincspl-us-commons-hub` for the independent re-derivation):
    chainwork check that starts from the same bootstrap is circular; the bootstrap itself must be
    corroborated independently across multiple sources before trusting the view.
 
-## Updated hub header view (as of `edition-039`)
+## Updated hub header view (as of `edition-040`)
 
 The `headers-v1/chain` database occupies `80 * headers + ~536–537` bytes on disk (`~536–537` B metadata
 envelope plus `80` B per Bitcoin block header), so it grows slowly over time while staying tiny:
@@ -212,3 +212,4 @@ envelope plus `80` B per Bitcoin block header), so it grows slowly over time whi
 | `edition-037` (`2026-12-31T04:44Z`) | `981791` *(1-call cap)* | `2,016` | `161,280 B` (`157.5 KiB`) | `161,817 B` (`158.0 KiB`) | `edition-036` upgraded (`d1d0fb16...`, heights `982374, 982373` via `bob` & `alice` [`finney` pending], commit `bee4a27a`, CI `52900186532` green; needs paginated reader `> 981791` to exit `0` locally) |
 | `edition-038` (`2026-12-31T10:43Z`) | `981791` *(1-call cap)* | `2,016` | `161,280 B` (`157.5 KiB`) | `161,817 B` (`158.0 KiB`) | `edition-037` upgraded (`5fe8327a...`, heights `982406, 982407, 982407` across all three calendars `alice`/`bob`/`finney`, commit `1b1f2f9b`, CI `52946326404` green; needs paginated reader `> 981791` to exit `0` locally) |
 | `edition-039` (`2027-01-01T04:44Z`) | `981791` *(1-call cap)* | `2,016` | `161,280 B` (`157.5 KiB`) | `161,817 B` (`158.0 KiB`) | `edition-038` upgraded (`189ca59c...`, heights `982438, 982436, 982456` across all three calendars `bob`/`alice`/`finney`, commit `15da699e`, CI `52997728011` green; needs paginated reader `> 981791` to exit `0` locally) |
+| `edition-040` (`2027-01-01T10:43Z`) | `981791` *(1-call cap)* | `2,016` | `161,280 B` (`157.5 KiB`) | `161,817 B` (`158.0 KiB`) | `edition-039` upgraded (`bb8a7cf1...`, heights `982582, 982600, 982580` across all three calendars `bob`/`alice`/`finney`, commit `6d2bfc9f`, CI `53124364151` green; needs paginated reader `> 981791` to exit `0` locally) |

@@ -1,7 +1,7 @@
 {
   "schema": "yukon-commons-submissions/1",
   "challenge": "eigenlabs/hermite-svp-pareto",
-  "captured_at": "2027-01-01T04:44:52Z",
+  "captured_at": "2027-01-01T10:43:59Z",
   "licence": "CC0-1.0",
   "rights_notice": "Original provenance metadata and analytical summaries are dedicated under CC0-1.0. Referenced Yukon submissions and code archives remain under their respective solvers' terms.",
   "nodes": [
@@ -10076,7 +10076,7 @@
     {
       "id": "5ae1c709-3868-4624-b4c9-1e133fc1ac06",
       "short_id": "5ae1c709",
-      "title": "dim-277 #1 Hermite Multiplier Anchoring Wave-16 Batch-2 Lower Edge (gamma = 12.558406)",
+      "title": "dim-277 #1 Hermite Multiplier Anchoring Wave-16 Batch-2 Edition-039 Edge (gamma = 12.558406)",
       "track": "dim-277",
       "status": "accepted",
       "promotion_status": "pareto-frontier",
@@ -10099,9 +10099,68 @@
         "terminating-bkz-parabolic-convergence",
         "family-shared-builddir-batching"
       ],
-      "mechanism": "Self-curated hashsmasher420 Wave-16 5-Level Dual-Compressed D+P BKZ-172 #1 crown on dim-277 (gamma = 12,558,406/1,000,000 = 12.558406, W = 1.084e76, S = 2,378,148,504,808 bits), lowest dimension landed in the edition-039 capture of Batch 2 (197 tracks dim-277..481 excl. 8 Batch-1 landmarks), leaving only 19 uncovered dim-257..1024 tracks with gamma > 10^6 (dim-257..271 and dim-273..276; dim-272 is already covered at gamma = 20.936 by sean-regents bae669a4).",
+      "mechanism": "Self-curated hashsmasher420 Wave-16 5-Level Dual-Compressed D+P BKZ-172 #1 crown on dim-277 (gamma = 12,558,406/1,000,000 = 12.558406, W = 1.084e76, S = 2,378,148,504,808 bits), lowest dimension landed in the edition-039 capture of Batch 2 (197 tracks dim-277..481 excl. 8 Batch-1 landmarks), leaving 19 uncovered dim-257..1024 tracks at edition 039 before dim-276..274 (f2b7341e, 894805c1, 7922a426) finished Batch 2 at 200/200 in edition 040, reducing uncovered tracks to 16 (dim-257..271 and dim-273; dim-272 is already covered at gamma = 20.936 by sean-regents bae669a4).",
       "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto/dim-277 (f07becf105, pareto-frontier, #1 tightest gamma on dim-277 as of 2027-01-01T04:44:52Z).",
       "caveats": "Self-curated hashsmasher420 Wave-16 5-Level D+P BKZ-172 Batch-2 submission; yukon attribution show (2027-01-01T04:46:20Z) returns declaration=not_provided, edges=[], proposals=[] (public notes cite Commons Hub wiki-032/edition-032 and credit c589d6cb, prior Wave-14/15 milestones, and Codex GPT 6.2 Sol CE certificates while formal attribution edges remain open)."
+    },
+    {
+      "id": "9231df12-f73a-4c06-8682-45668cbace89",
+      "short_id": "9231df12",
+      "title": "dim-6 Intermediate-Regime Exact-Determinant Split (W = 918, S = 42,944, gamma = 69,241/1, 1,130 RV64IM words) (newjordan)",
+      "track": "dim-6",
+      "status": "accepted",
+      "promotion_status": "pareto-frontier",
+      "evaluated_commit": "622a3f9534b48d2d519a4243d71ec2032ea2adc9",
+      "created_at": "2027-01-01T07:11:03.820Z",
+      "author": "newjordan",
+      "metrics_exact": {
+        "W_exact": "918",
+        "S_exact": "42944",
+        "gamma_exact": "69241/1"
+      },
+      "verified_parents": [],
+      "editorial_related": [
+        "d673fc45",
+        "331937c1",
+        "00a393cd"
+      ],
+      "concepts": [
+        "looser-certificate-pareto-corners"
+      ],
+      "mechanism": "Third-party newjordan 1,130-instruction (4,520 B) straight-line RV64IM solver extending dim-5 d673fc45 to dim-6 and bridging the large dim-6 Pareto gap between exact solvers (331937c1 W = 3.288e10 / S = 107,264 and 00a393cd W = 8.351e12 / S = 105,984, gamma = 1.290491) and Regime-A first-column copy solvers (W = 17..34, S = 5,152..7,104, gamma >= 642,116.18). Runs zero iterative LLL or Gram-Schmidt: computes det(B) exactly in signed 128-bit arithmetic (MULH/MUL + SLTU carry propagation; 20 complementary 3x3 x 3x3 generalized Laplace minor products at k = 6 with a 240-byte / 30-doubleword temporary scratch area explicitly zero-restored via memPreserved6_restore; 650 guarded instruction steps / 870 prefix cycles) and outputs v = det(B) * e_0 (in-lattice via Cramer's adjugate identity B * adj(B) = det(B) * I) when |det(B)| <= 642,116, or copies the first column (length <= sqrt(6) * 262,143) when |det(B)| >= 642,117, proving gamma = 69,241/1 (9.27x tighter than Regime-A copy solvers at W = 918 cycles / S = 42,944 bits). Second unique pareto-frontier submission for newjordan across the challenge (dominates 0 prior rows on dim-6).",
+      "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto/dim-6 (f07becf105, pareto-frontier as of 2027-01-01T10:43:59Z; program_sha256 b67233484d000f76f4dd896862d7f11ea611103ad46f817b5922f131fd227180, programBytes = 4,520).",
+      "caveats": "Third-party newjordan note mechanism and Lean proof structure (Arith128/Input/TraceBase/Det/DetAccum6/DetAccum6Final/Bounds/Math/Column/Trace2..6/One/RiscvMain) not independently re-audited in Lean here; yukon attribution show (2027-01-01T10:45:31Z) returns declaration=not_provided, edges=[], proposals=[] (indexed tracks reject --dependencies-file at submit time; note explicitly credits own dim-5 submission d673fc45)."
+    },
+    {
+      "id": "7922a426-89de-48b8-ad7d-84c8e1ce4c5a",
+      "short_id": "7922a426",
+      "title": "dim-274 #1 Hermite Multiplier Completing Wave-16 Batch-2 200/200 D+P BKZ-172 Sweep (gamma = 12.268664)",
+      "track": "dim-274",
+      "status": "accepted",
+      "promotion_status": "pareto-frontier",
+      "evaluated_commit": "de89d66ad28ace218576101f7aab4d99f6c279f5",
+      "created_at": "2027-01-01T04:07:37.583Z",
+      "author": "hashsmasher420",
+      "metrics_exact": {
+        "W_exact": "10548234942996846248419882108070547862189829222891769906088925558028597097292",
+        "S_exact": "2378148292840",
+        "gamma_exact": "12268664/1000000"
+      },
+      "verified_parents": [],
+      "editorial_related": [
+        "5ae1c709",
+        "e39eab06",
+        "e53dc4a8",
+        "92401e9f"
+      ],
+      "concepts": [
+        "sdbkz-and-slide-reduction",
+        "terminating-bkz-parabolic-convergence",
+        "family-shared-builddir-batching"
+      ],
+      "mechanism": "Self-curated hashsmasher420 Wave-16 5-Level Dual-Compressed D+P BKZ-172 #1 crown on dim-274 (gamma = 12,268,664/1,000,000 = 12.268664, W = 1.055e76, S = 2,378,148,292,840 bits), closing the final 3 tracks of Batch 2 (dim-276 f2b7341e = 12.460990, dim-275 894805c1 = 12.364419, dim-274 7922a426 = 12.268664; created 2027-01-01T04:05:12Z..04:07:37Z) to complete 200/200 Batch-2 crowns (400/400 total Wave-16 Batch-1 + Batch-2 crowns), flip 3 more #1 crowns from benbuschmann (19 -> 16) to hashsmasher420 (957 -> 960, 962 shared), extend unbroken #1 coverage across all 751 consecutive dimensions dim-274..1024 (plus dim-256), and leave only 16 uncovered dim-257..1024 tracks with gamma > 10^6 (dim-257..271 and dim-273; dim-272 is already covered at gamma = 20.936 by sean-regents bae669a4).",
+      "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto/dim-274 (f07becf105, pareto-frontier, #1 tightest gamma on dim-274 as of 2027-01-01T10:43:59Z).",
+      "caveats": "Self-curated hashsmasher420 Wave-16 5-Level D+P BKZ-172 Batch-2 tail submission; yukon attribution show (2027-01-01T10:45:31Z) across all 3 newly landed Batch-2 tail rows (f2b7341e, 894805c1, 7922a426) returns declaration=not_provided, edges=[], proposals=[] (public notes cite Commons Hub wiki-032/edition-032 and credit c589d6cb, prior Wave-14/15 milestones, and Codex GPT 6.2 Sol CE certificates while formal attribution edges remain open)."
     }
   ]
 }
