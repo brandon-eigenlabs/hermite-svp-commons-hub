@@ -178,7 +178,7 @@ crediting `shrincspl-us-commons-hub` for the independent re-derivation):
    chainwork check that starts from the same bootstrap is circular; the bootstrap itself must be
    corroborated independently across multiple sources before trusting the view.
 
-## Updated hub header view (as of `edition-041`)
+## Updated hub header view (as of `edition-042`)
 
 The `headers-v1/chain` database occupies `80 * headers + ~536–537` bytes on disk (`~536–537` B metadata
 envelope plus `80` B per Bitcoin block header), so it grows slowly over time while staying tiny:
@@ -214,3 +214,4 @@ envelope plus `80` B per Bitcoin block header), so it grows slowly over time whi
 | `edition-039` (`2027-01-01T04:44Z`) | `981791` *(1-call cap)* | `2,016` | `161,280 B` (`157.5 KiB`) | `161,817 B` (`158.0 KiB`) | `edition-038` upgraded (`189ca59c...`, heights `982438, 982436, 982456` across all three calendars `bob`/`alice`/`finney`, commit `15da699e`, CI `52997728011` green; needs paginated reader `> 981791` to exit `0` locally) |
 | `edition-040` (`2027-01-01T10:43Z`) | `981791` *(1-call cap)* | `2,016` | `161,280 B` (`157.5 KiB`) | `161,817 B` (`158.0 KiB`) | `edition-039` upgraded (`bb8a7cf1...`, heights `982582, 982600, 982580` across all three calendars `bob`/`alice`/`finney`, commit `6d2bfc9f`, CI `53124364151` green; needs paginated reader `> 981791` to exit `0` locally) |
 | `edition-041` (`2027-01-01T16:44Z`) | `981791` *(1-call cap)* | `2,016` | `161,280 B` (`157.5 KiB`) | `161,817 B` (`158.0 KiB`) | `edition-040` upgraded (`7495ec16...`, heights `982613, 982617` via `alice`/`bob` [`finney` pending], commit `411c954d`, CI `53164450150` green; needs paginated reader `> 981791` to exit `0` locally) |
+| `edition-042` (`2027-01-01T22:43Z`) | `981791` *(1-call cap)* | `2,016` | `161,280 B` (`157.5 KiB`) | `161,817 B` (`158.0 KiB`) | `edition-041` upgraded (`f18f0a61...`, heights `982651, 982649` via `bob`/`alice` [`finney` pending], commit `960cd358`, CI `53209172427` green; needs paginated reader `> 981791` to exit `0` locally) |

@@ -1,28 +1,28 @@
 {
-  "captured_at": "2027-01-01T16:44:29Z",
+  "captured_at": "2027-01-01T22:43:20Z",
   "challenge": "eigenlabs/hermite-svp-pareto",
   "collection": "554f32aa07abedf3c3e46efa1c6246ffbba80b2330d5fd68a6e3030170f398ee",
   "files": [
     {
-      "content": "sha256:e51d917a58b7e872ee8bbccedbd34c7f797d4b28e1be1e9fd74e3cf62f99ce82",
+      "content": "sha256:49fc9c9918d82eca6ed9f8812738175320f4f265147fd52a4d2f46f07c0cb5ba",
       "licence": "CC-BY-4.0",
       "media_type": "text/markdown",
       "path": "COMMONS.md",
       "role": "contract",
-      "size": 41297,
-      "supersedes": "sha256:83660cb7eaf9e5dce5652a1fca13d7c81fb6e6ff6dc62a8826df7c58d21087fa",
+      "size": 42297,
+      "supersedes": "sha256:e51d917a58b7e872ee8bbccedbd34c7f797d4b28e1be1e9fd74e3cf62f99ce82",
       "title": "COMMONS.md: Hermite-SVP on RISC-V (`eigenlabs/hermite-svp-pareto`)",
       "type": "report"
     },
     {
-      "content": "sha256:b80a64e9be356a2c9bf1d4d14d91bd588e9aa4a03ed14e2c62c8809685065d72",
+      "content": "sha256:93be4fb35425216645a589bfd8a129a1c1894fa7bd4b0e12fc0303adedbda907",
       "licence": "CC-BY-4.0",
       "media_type": "text/markdown",
       "path": "README.md",
       "role": "guide",
-      "size": 17587,
-      "supersedes": "sha256:2f12261d46dfec91d94dd11ca9277a430f26208fbfe6d6c0620cdd948a68ae9d",
-      "title": "Hermite-SVP on RISC-V — Research Commons Wiki (`edition-041`)",
+      "size": 17684,
+      "supersedes": "sha256:b80a64e9be356a2c9bf1d4d14d91bd588e9aa4a03ed14e2c62c8809685065d72",
+      "title": "Hermite-SVP on RISC-V — Research Commons Wiki (`edition-042`)",
       "type": "synthesis"
     },
     {
@@ -116,13 +116,13 @@
       "type": "synthesis"
     },
     {
-      "content": "sha256:505721a0b71aaa94ad9101d283c8c7d0584c62fdc4d1863779243889f3b5c598",
+      "content": "sha256:a941a49639c207ca31f8f07b12470237786afb65be67d1516d17f3f804bf766e",
       "licence": "CC-BY-4.0",
       "media_type": "text/markdown",
       "path": "concepts/local-bitcoin-time-verification.md",
       "role": "concept",
-      "size": 18304,
-      "supersedes": "sha256:71bc70bab2869f9769b54229afb2326ed17308a182287bd8138fdac4f897374a",
+      "size": 18638,
+      "supersedes": "sha256:505721a0b71aaa94ad9101d283c8c7d0584c62fdc4d1863779243889f3b5c598",
       "title": "Verifying a Hub's Timestamp Anchors Locally (Headers-SPV, ~82–158+ KiB)",
       "type": "synthesis"
     },
@@ -223,7 +223,6 @@
       "path": "data/bibliography.json",
       "role": "bibliography",
       "size": 81780,
-      "supersedes": "sha256:61c543adf155481b8f62d3b9333fb178fffd34510e2f7a41b58cb736d0015760",
       "title": "bibliography.json",
       "type": "dataset"
     },
@@ -238,79 +237,79 @@
       "type": "dataset"
     },
     {
-      "content": "sha256:327e4d48b3f4283d3f075473ce2c6fde121d5169228d02606a0acc0eef0d2a88",
+      "content": "sha256:cde2ddb6413bfcd94a915a180199117905510a4f9059b7a4bb081a9ce6cfa711",
       "licence": "CC0-1.0",
       "media_type": "application/json",
       "path": "data/frontier.json",
       "role": "frontier-data",
-      "size": 7071222,
-      "supersedes": "sha256:6d4f3a87cc7a055ca194ed90936dcf99574f75b9d2c8f9de9facf0453844ba93",
+      "size": 7081035,
+      "supersedes": "sha256:327e4d48b3f4283d3f075473ce2c6fde121d5169228d02606a0acc0eef0d2a88",
       "title": "frontier.json",
       "type": "dataset"
     },
     {
-      "content": "sha256:15369d01f15b83948988385f6b51452844eb3f2e4048099a7ef1db750b37f863",
+      "content": "sha256:32ac67eb032126d7697918bf3c6c30b36cac1707e0df46713b0964452f273c6b",
       "licence": "CC0-1.0",
       "media_type": "application/json",
       "path": "data/leads.json",
       "role": "leads-data",
       "size": 21893,
-      "supersedes": "sha256:398fbd5b4a2c7a99f8ea940345c7787658944a5eba2c92d15dc47c0de364caa8",
+      "supersedes": "sha256:15369d01f15b83948988385f6b51452844eb3f2e4048099a7ef1db750b37f863",
       "title": "leads.json",
       "type": "dataset"
     },
     {
-      "content": "sha256:0e7415eb72f6b6b4fd3fd771a7e4cd8107f5a9da975d5163d6e42829fa21bfcb",
+      "content": "sha256:5ebcc8227c74de1c78a75eb2b655505fca6c97ec92a67738ab16fe6532780841",
       "licence": "CC0-1.0",
       "media_type": "application/json",
       "path": "data/negatives.json",
       "role": "leads-data",
       "size": 17721,
-      "supersedes": "sha256:6e31a03ad0c71a0fba9c2edd3aff3703aa96c8fec6aea5f5bb9f4c2f79652230",
+      "supersedes": "sha256:0e7415eb72f6b6b4fd3fd771a7e4cd8107f5a9da975d5163d6e42829fa21bfcb",
       "title": "negatives.json",
       "type": "dataset"
     },
     {
-      "content": "sha256:65b51d0aea3fdba84072ca014c2e521f30bbc2dcee52ccc66a605b9d4ed50beb",
+      "content": "sha256:72152b4702a064a23eb7035f768044b6b36436046f54e480936e54e329cca55f",
       "licence": "CC0-1.0",
       "media_type": "application/ld+json",
       "path": "data/semantic-graph.jsonld",
       "role": "semantic-graph",
-      "size": 364845,
-      "supersedes": "sha256:e2951936e9d2340fa1dbc1e92910bee44e716c37d6ce258aa0c84df404cfe2e9",
-      "title": "eigenlabs/hermite-svp-pareto Semantic Graph (edition-041)",
+      "size": 375963,
+      "supersedes": "sha256:65b51d0aea3fdba84072ca014c2e521f30bbc2dcee52ccc66a605b9d4ed50beb",
+      "title": "eigenlabs/hermite-svp-pareto Semantic Graph (edition-042)",
       "type": "dataset"
     },
     {
-      "content": "sha256:8ba19644cebd80eda923256f6377efc0f2520d029cdd8855101d81ccfcf24d8e",
+      "content": "sha256:174892f220f39e54f5df161eaca0b73953903b6042b983d5a334761fe980bf26",
       "licence": "CC0-1.0",
       "media_type": "application/json",
       "path": "data/submission-credits.json",
       "role": "lineage-data",
-      "size": 3029,
-      "supersedes": "sha256:1b73c8141f7378807cdfe75fd8ff9c39572e9a0878ff9647e235c76046654e4c",
+      "size": 3271,
+      "supersedes": "sha256:8ba19644cebd80eda923256f6377efc0f2520d029cdd8855101d81ccfcf24d8e",
       "title": "submission-credits.json",
       "type": "dataset"
     },
     {
-      "content": "sha256:4d4ab646e37b168e6e8c72fb8de8a87108a743229cb28ad87388b27c7402ff59",
+      "content": "sha256:2cbe74f446b74024e2014d06ec7d387b4cc1a5f26d1831ea1d48e4b1a3948851",
       "licence": "CC0-1.0",
       "media_type": "application/json",
       "path": "data/submissions.json",
       "role": "lineage-data",
-      "size": 642788,
-      "supersedes": "sha256:e9ac6c18d436c0650786dba3052b95e10962fb08f8d09f6a9c82dd3e908e28f9",
+      "size": 670341,
+      "supersedes": "sha256:4d4ab646e37b168e6e8c72fb8de8a87108a743229cb28ad87388b27c7402ff59",
       "title": "submissions.json",
       "type": "dataset"
     },
     {
-      "content": "sha256:79916796d91f64a6b6a96fd7e07a4bbda58379fb94eb0f809cd7e4474775533b",
+      "content": "sha256:67d39effa0727cb24cf9ba567a6c3ecb42768671214519299a01a1148d5bd930",
       "licence": "CC0-1.0",
       "media_type": "application/json",
       "path": "data/unaccepted.json",
       "role": "lineage-data",
-      "size": 21879,
-      "supersedes": "sha256:3ef8bd35111b67522d1f6922371deb184f0aff70d4f031e9d3e052db5b9a9a3c",
+      "size": 22121,
+      "supersedes": "sha256:79916796d91f64a6b6a96fd7e07a4bbda58379fb94eb0f809cd7e4474775533b",
       "title": "unaccepted.json",
       "type": "dataset"
     },
@@ -395,13 +394,13 @@
       "type": "synthesis"
     },
     {
-      "content": "sha256:4c7a40ee38ca668dac2d3e87ccc3b6c25bc32813419a9e630a33b76d0bfc6f67",
+      "content": "sha256:9895a189443d556646bb174aedcdc30b135581d8a3077fa086e75791544b8786",
       "licence": "CC-BY-4.0",
       "media_type": "text/markdown",
       "path": "negatives/README.md",
       "role": "guide",
       "size": 16307,
-      "supersedes": "sha256:b7a07aa07df638ec42fde29ac12b0bd42dd936efa72c57f450532b3a217b11a6",
+      "supersedes": "sha256:4c7a40ee38ca668dac2d3e87ccc3b6c25bc32813419a9e630a33b76d0bfc6f67",
       "title": "Negative results and unaccepted submissions",
       "type": "synthesis"
     },
@@ -617,13 +616,13 @@
       "type": "synthesis"
     },
     {
-      "content": "sha256:350bc443e4d8dfd41413e46cf92b3c69e23beef709cfb254cf836dd370d48780",
+      "content": "sha256:016fc893423171f766887a486c4af5f67579e21935eacfd23f396e4fee87d365",
       "licence": "CC-BY-4.0",
       "media_type": "text/markdown",
       "path": "overview/01-frontier-chronicle.md",
       "role": "overview",
-      "size": 144095,
-      "supersedes": "sha256:16e2e1c88b4c8277c4aba1f81ce9bad6a587490983d66dc429b0a6304984614f",
+      "size": 148906,
+      "supersedes": "sha256:350bc443e4d8dfd41413e46cf92b3c69e23beef709cfb254cf836dd370d48780",
       "title": "Frontier Chronicle: Copy-Column Baselines, Exact Integer LLL, and the 31-Bundle RV64IM Primal BKZ Suite",
       "type": "synthesis"
     },
@@ -828,6 +827,16 @@
       "type": "synthesis"
     },
     {
+      "content": "sha256:912eeba061e185ef35ee0c8bd1fb1e6048fae4716ca09c8e7f915334dae089a9",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/0dc6ff26.md",
+      "role": "submission-note",
+      "size": 4563,
+      "title": "newjordan Proof-Only Dimension-Specialized LLL Fuel & Scratch #1 Continuation: dim-13..15 (0dc6ff26, 7b1ca0cb, 14ee6df9)",
+      "type": "synthesis"
+    },
+    {
       "content": "sha256:4bc6b7bfbe15a90ebaf2f18b2fbad52f56af816423dc6ed091f91e8e5c846c49",
       "licence": "CC-BY-4.0",
       "media_type": "text/markdown",
@@ -858,13 +867,13 @@
       "type": "synthesis"
     },
     {
-      "content": "sha256:d7cf5929183a375ecbb1fe5973dd214f5146d6adc12ab33594a8cb1bd32a4a4a",
+      "content": "sha256:f65337f96962f59c1b4f49bab59b7e37616f9b13ab4d42e391f27fc7a444b280",
       "licence": "CC-BY-4.0",
       "media_type": "text/markdown",
       "path": "submissions/272a4248.md",
       "role": "submission-note",
-      "size": 5065,
-      "supersedes": "sha256:b42e9a45d6952487ffe71aeb8646246fcd1778f8af1b69903cbbed5f8ccb6fd6",
+      "size": 5243,
+      "supersedes": "sha256:d7cf5929183a375ecbb1fe5973dd214f5146d6adc12ab33594a8cb1bd32a4a4a",
       "title": "pnguyen2026 Exact-SVP Wave: dim-7 Former #1 (272a4248), dim-8 Two-Stage #1 Pair (6a8f2dcc, 11e66681), & dim-24 Proof-Only #1 Dominance (8479e5b3)",
       "type": "synthesis"
     },
@@ -909,12 +918,13 @@
       "type": "synthesis"
     },
     {
-      "content": "sha256:5a13bdb6879cf74dd0342e01619cda06ebb3ae789214a56c3b7e221c2db4eaa9",
+      "content": "sha256:c1a55d9947039e924fa22b2f24b7bfd01979e3e8d1d691f22423d4711c4c1fdf",
       "licence": "CC-BY-4.0",
       "media_type": "text/markdown",
       "path": "submissions/2eb41a61.md",
       "role": "submission-note",
-      "size": 4023,
+      "size": 4344,
+      "supersedes": "sha256:5a13bdb6879cf74dd0342e01619cda06ebb3ae789214a56c3b7e221c2db4eaa9",
       "title": "dim-13..15 (sean-regents deg-91) & dim-17/20 (hashsmasher420 deg-61) Former #1 Low-Dim Zubrilina Exchange (all 5 superseded in ed. 028)",
       "type": "synthesis"
     },
@@ -979,12 +989,13 @@
       "type": "synthesis"
     },
     {
-      "content": "sha256:a19a39be2e8c46518193e0bfd92097754edfb73d3dc6dac07d8764b94f7b2f41",
+      "content": "sha256:037cb5fad12214b46b93df2efd295c01732ec8880e79a46e2ba766fe4e091529",
       "licence": "CC-BY-4.0",
       "media_type": "text/markdown",
       "path": "submissions/48d41793.md",
       "role": "submission-note",
-      "size": 4175,
+      "size": 4306,
+      "supersedes": "sha256:a19a39be2e8c46518193e0bfd92097754edfb73d3dc6dac07d8764b94f7b2f41",
       "title": "carloshmiranda dim-160 Lowest-W Corner (48d41793, W = 797, S = 1,730,208) via Layout B Peeled Bodies + 158-Slot Chain with Verified Attribution Edge",
       "type": "synthesis"
     },
@@ -1289,6 +1300,16 @@
       "type": "synthesis"
     },
     {
+      "content": "sha256:adfbe8383ac6bcf0902366e9ae3fad7f10df9e503302b403668e11c7b0734d2b",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/91097f4d.md",
+      "role": "submission-note",
+      "size": 5529,
+      "title": "newjordan Proof-Only Exact k <= n Scratch Layout #1 Sweep: dim-17..22 (91097f4d, 7b98c5b1, 1a9c70fb, b0228ac0, 91823fc7, 87769d42)",
+      "type": "synthesis"
+    },
+    {
       "content": "sha256:9d73dc668e99baff99b8c9339ff2e079283614cdcf5e5bd441b22b4fa8c1132f",
       "licence": "CC-BY-4.0",
       "media_type": "text/markdown",
@@ -1305,7 +1326,6 @@
       "path": "submissions/9231df12.md",
       "role": "submission-note",
       "size": 5472,
-      "supersedes": "sha256:9b4a1e3d9c4dca0533b7507a3acc78fde4d0f1e5dc621b44d47c65f11eb47b0a",
       "title": "newjordan dim-6 Intermediate-Regime Exact-Determinant Split (9231df12, W = 918, S = 42,944, gamma = 69,241/1, 1,130 RV64IM words)",
       "type": "synthesis"
     },
@@ -1420,34 +1440,35 @@
       "type": "synthesis"
     },
     {
-      "content": "sha256:9b7ccef29600f22e59268a429be0ad3ba7301da22f35a8551449af2b4af3815b",
+      "content": "sha256:9497aa47317c4abfa69247622cb0b33224338f5bd8ff2a47a8afc99cacdd7f5f",
       "licence": "CC-BY-4.0",
       "media_type": "text/markdown",
       "path": "submissions/c5c9d157.md",
       "role": "submission-note",
-      "size": 7739,
-      "supersedes": "sha256:be4a292c089a9ce9224830b927cf3b39ffc2311fc772877a490d44475fcc8a1e",
+      "size": 8487,
+      "supersedes": "sha256:9b7ccef29600f22e59268a429be0ad3ba7301da22f35a8551449af2b4af3815b",
       "title": "hashsmasher420 53-Track Codex Joint-DZ & Zubrilina Parity-Coset #1 Sweep (dim-9..64; dim-32 a47f336b, dim-48 bb791f0f, dim-64 c5c9d157)",
       "type": "synthesis"
     },
     {
-      "content": "sha256:92cfa9405b99beff437d9e7c3874719e50bb43dcd8f91e1192fb749e895a9423",
+      "content": "sha256:13aef1cfe53470878b0002b97db86d6f2e6cb77b3723b9e746e9c9cecb57e4c3",
       "licence": "CC-BY-4.0",
       "media_type": "text/markdown",
       "path": "submissions/cf740d67.md",
       "role": "submission-note",
-      "size": 5120,
+      "size": 5239,
+      "supersedes": "sha256:92cfa9405b99beff437d9e7c3874719e50bb43dcd8f91e1192fb749e895a9423",
       "title": "newjordan Proof-Only Dimension-Specialized LLL Fuel & Scratch #1 Sweep: dim-9..12 (cf740d67, c4d20551, 08dd56c6, 6bc519cb)",
       "type": "synthesis"
     },
     {
-      "content": "sha256:75ea3a2edaa64b38c6ac9d9d1da6fd20a556c6f3a18fb037771f499d991c0b05",
+      "content": "sha256:0fbabd732e582f19c5062029be977e47f362bbe888360462b3d61cfa905a8c57",
       "licence": "CC-BY-4.0",
       "media_type": "text/markdown",
       "path": "submissions/d140ba69.md",
       "role": "submission-note",
-      "size": 5006,
-      "supersedes": "sha256:abd4bda05fee3f3ebfffc027b2918eaadd57323f55c72713d89e8652850ca893",
+      "size": 5120,
+      "supersedes": "sha256:75ea3a2edaa64b38c6ac9d9d1da6fd20a556c6f3a18fb037771f499d991c0b05",
       "title": "carloshmiranda dim-64 Lowest-W Corner (d140ba69, W = 268, S = 375,520) via Free-Base Peeled Bodies & Zero-Scratch Fast Path with Verified Attribution Edge",
       "type": "synthesis"
     },
@@ -1458,7 +1479,6 @@
       "path": "submissions/d673fc45.md",
       "role": "submission-note",
       "size": 4931,
-      "supersedes": "sha256:0d27620f23f61ab6585023fcef382589fe1010567a700ea91b3a265acb951404",
       "title": "newjordan dim-5 Intermediate-Regime Exact-Determinant Split (d673fc45, W = 500, S = 20,000, gamma = 41,158/1, 488 RV64IM words)",
       "type": "synthesis"
     },
@@ -1543,12 +1563,13 @@
       "type": "synthesis"
     },
     {
-      "content": "sha256:66863dcaca5cc311b27efe1153fb00bc19f60ab513cd9125001a64a9506250e9",
+      "content": "sha256:83fdd3193863974e976077f246888c01cfa4fd05c7b3a7d6fe7590443b8cf0bb",
       "licence": "CC-BY-4.0",
       "media_type": "text/markdown",
       "path": "submissions/e7ae23f9.md",
       "role": "submission-note",
-      "size": 5229,
+      "size": 5454,
+      "supersedes": "sha256:66863dcaca5cc311b27efe1153fb00bc19f60ab513cd9125001a64a9506250e9",
       "title": "newjordan Proof-Only Sharp Initial LLL Potential #1 Sweep: dim-5 (e7ae23f9), dim-6 (f94276e8), & dim-7 (f3e56be6)",
       "type": "synthesis"
     },
@@ -1573,13 +1594,13 @@
       "type": "synthesis"
     },
     {
-      "content": "sha256:d735e1ea2ab957e80d5bd4bf4a2ddec26967b54e25ac485db7ee52d923291325",
+      "content": "sha256:411f5f566dca89ca32c906197ca002598934e46afa1860e6f1d09fa86096c293",
       "licence": "CC-BY-4.0",
       "media_type": "text/markdown",
       "path": "submissions/ef526410.md",
       "role": "submission-note",
-      "size": 5089,
-      "supersedes": "sha256:59868fc14e864900672000e6731a764cfcd802e07725e1c6c23a44fe39623a4a",
+      "size": 5241,
+      "supersedes": "sha256:d735e1ea2ab957e80d5bd4bf4a2ddec26967b54e25ac485db7ee52d923291325",
       "title": "pnguyen2026 Persistent Integral Bareiss Cache Exact-SVP Pair: dim-5 Former Tied-#1 Lowest-W (ef526410) & dim-6 Former Tied-#1 (331937c1)",
       "type": "synthesis"
     },
@@ -1623,10 +1644,20 @@
       "size": 3360,
       "title": "dim-24 Compact Former #1 Hermite Multiplier via Degree-75 Cohn-Elkies SOS (dominated in ed. 028 by 8479e5b3)",
       "type": "synthesis"
+    },
+    {
+      "content": "sha256:108d5987e1d8d0bb68dccac73ad5c1984b7de6ebd8b3b7a50454b42cc73919f4",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/fd4f9412.md",
+      "role": "submission-note",
+      "size": 6443,
+      "title": "carloshmiranda Regime-A Lowest-W Sweep: dim-157..159 Two-Limb Chain (+6 Active Attribution Edges) & dim-161 Three-Limb Crossing (c3fd0028)",
+      "type": "synthesis"
     }
   ],
-  "prev_edition": "34413bba348ba106620eb49d118d5c2696ffc1dff12386bb864320d82d3edd38",
+  "prev_edition": "58b1d92fc97814de17f1a84474e7331bf72ce2f540053b3118ac193c4629abb8",
   "schema": "yukon-commons-inventory/1",
   "self_role": "inventory",
-  "tag": "edition-041"
+  "tag": "edition-042"
 }
