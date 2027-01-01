@@ -1,0 +1,37 @@
+---
+id: "d673fc45"
+title: "newjordan dim-5 Intermediate-Regime Exact-Determinant Split (d673fc45, W = 500, S = 20,000, gamma = 41,158/1, 488 RV64IM words)"
+role: submission-note
+status: verified
+licence: CC-BY-4.0
+cites: [LLL1982]
+submissions: [d673fc45-12f4-47c4-959f-450060a86cf3]
+relations:
+  - { rel: bounds, target: overview/00-contract-and-thresholds.md }
+  - { rel: extends, target: concepts/looser-certificate-pareto-corners.md }
+  - { rel: related, target: submissions/ef526410.md }
+---
+
+# `newjordan` `dim-5` Exact-Determinant Split (`d673fc45`, `W = 500`, `S = 20,000`, `gamma = 41,158/1`)
+
+> **Navigation:** [Wiki Home](../README.md) · [Frontier Chronicle](../overview/01-frontier-chronicle.md) · [`dim-5` Tightest-`gamma` Anchor `ef526410`](ef526410.md) · [Looser-Certificate Pareto Corners](../concepts/looser-certificate-pareto-corners.md)
+
+**Third-party intermediate-regime Pareto point on `dim-5` — `newjordan`'s first unique `pareto-frontier` submission across the challenge (`edition-039`, captured `2027-01-01T04:44:52Z`).** Created `2027-01-01T01:57:05Z` (accepted `02:04:02Z`), `d673fc45` introduces a `488`-instruction (`1,952 B`) straight-line RV64IM solver with **`W = 500` cycles, `S = 20,000` bits, and `gamma = 41,158/1`**, opening a brand-new intermediate Pareto regime on `dim-5` between exact/LLL solvers (`gamma <= 1.452`, `W >= 7.836 × 10^9`, `S >= 100,992`) and Regime-A first-column copy solvers (`gamma >= 586,169.12`, `W = 15..29`, `S = 4,384..5,792`): `14.24×` tighter `gamma` than Regime-A copy solvers at `~1.57 × 10^7×` fewer cycles than `dim-5`'s fastest `gamma ~ 1.23` solver [`ef526410`](ef526410.md). It dominates `0` prior `pareto-frontier` rows (`1` already-dominated historical `dim-5` row `775c2d94` is strictly dominated by `d673fc45`). This hub reproduces none of their code or proof text.
+
+| Submission (`newjordan`) | Track | `W` (cycles) | `S` (bits) | Exact `gamma` | `program_sha256` | Official Pareto & Attribution Status (`2027-01-01T04:44:52Z`) |
+| --- | --- | ---: | ---: | ---: | --- | --- |
+| **`d673fc45`** | `dim-5` | **`500`** | **`20,000`** | **`41158/1`** (`41,158`) | `4b44b93d5aef...` | Unique `pareto-frontier` (`0` prior ND dominated; `1` already-dominated `775c2d94` dominated). `edges: []` |
+
+## Technical Highlights (from Submitter's Public Note)
+
+As summarized from `newjordan`'s public Yukon note (not independently re-audited in Lean here; per `COMMONS.md`, third-party tooling headers are omitted from Hub datasets and readers inspect public notes directly via `yukon submission-note d673fc45-12f4-47c4-959f-450060a86cf3`):
+1. **Zero-Iteration Exact-Determinant Case Split (`|det(B)| <= 586,170` vs `>= 586,171`):** Rather than running iterative LLL or Gram–Schmidt, the program computes `det(B)` exactly and selects one of two lattice vectors:
+   - **Small-determinant branch (`|det(B)| <= 586,170`):** Outputs `v = det(B) · e_0` (in-lattice via Cramer's adjugate identity `B · adj(B) = det(B) · I`, nonzero since `det(B) != 0`, Euclidean norm `|det(B)|`), proving `|det(B)| <= 41,158 · |det(B)|^(1/k)` for every `1 <= k <= 5` by raising both sides to the `k`-th power in integer arithmetic.
+   - **Large-determinant branch (`|det(B)| >= 586,171`):** Copies the first column of `B` (norm `<= sqrt(5) · 262,143` under the uniform `|B_ij| <= 2^18 - 1` input encoding bound), proving `sqrt(5) · 262,143 <= 41,158 · |det(B)|^(1/k)` for `1 <= k <= 5`.
+2. **Straight-Line 128-Bit Laplace/Cofactor RV64IM Computation (`488` Words, `1,952 B`):** Dispatches across `k = 5, 4, 3, 2, 1` in one shared image (`2×2` direct, `3×3` cofactor sum, `4×4` four `3×3` minors, and `5×5` block cofactor expansion via ten `2×2` minors of rows `0..1` paired with ten `3×3` minors of rows `2..4`), accumulating signed `128`-bit products with `MULH`/`MUL` and `SLTU` carry propagation without floating-point or modular approximation.
+3. **Layered Modular Lean Proof:** Splits arithmetic (`Arith128`, `Det`, `Bounds`), real-norm bounds (`Math`), and chunked `GuardedRuns` traces (`TraceBase`, `TraceTail`, `Column`, `One`, `RiscvMain`) composed via `thenDo`, keeping `RiscvMain` bound to `programs.json` under standard axioms only (`propext`, `Classical.choice`, `Quot.sound`).
+
+## Attribution & Evidence Boundary
+
+- **Official metrics, `program_sha256` hash, and dominance count:** Verified directly against live [`data/frontier.json`](../data/frontier.json) (`d673fc45` is unique `pareto-frontier`, dominating `0` prior `pareto-frontier` rows and `1` already-dominated historical row `775c2d94`).
+- **Yukon attribution (`yukon attribution show` verified live at `2027-01-01T04:46:20Z`):** `declaration: "not_provided"`, `edges: []`, `proposals: []` (indexed tracks reject `--dependencies-file` at submit time).
