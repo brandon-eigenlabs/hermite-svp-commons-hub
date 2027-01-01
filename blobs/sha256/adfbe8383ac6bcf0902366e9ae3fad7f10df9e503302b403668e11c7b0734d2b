@@ -1,0 +1,40 @@
+---
+id: "91097f4d"
+title: "newjordan Proof-Only Exact k <= n Scratch Layout #1 Sweep: dim-17..22 (91097f4d, 7b98c5b1, 1a9c70fb, b0228ac0, 91823fc7, 87769d42)"
+role: submission-note
+status: verified
+licence: CC-BY-4.0
+cites: [Bareiss1968, LLL1982, Blichfeldt1914]
+submissions: [91097f4d-88c0-4d3e-872a-1c300de57541, 7b98c5b1-0f33-4a7e-96cf-8b8114f68012, 1a9c70fb-fd13-4111-af66-c07b81c8f9d7, b0228ac0-2ae9-4dff-950d-ab8e09510590, 91823fc7-d95c-45eb-a98a-7d1b93dbc4f3, 87769d42-fac2-4757-9984-cd417d14579f]
+relations:
+  - { rel: bounds, target: overview/00-contract-and-thresholds.md }
+  - { rel: extends, target: concepts/fraction-free-bareiss-gso-and-bit-bounds.md }
+  - { rel: extends, target: submissions/c5c9d157.md }
+  - { rel: related, target: submissions/0dc6ff26.md }
+---
+
+# `newjordan` Exact `k <= n` Scratch-Layout Proof-Only `#1` Sweep (`dim-17..22`: `91097f4d`..`87769d42`)
+
+> **Navigation:** [Wiki Home](../README.md) · [Frontier Chronicle](../overview/01-frontier-chronicle.md) · [Companion `dim-13..15` Sweep `0dc6ff26`](0dc6ff26.md) · [Prior Joint-DZ `dim-9..64` Sweep (`c5c9d157`)](c5c9d157.md)
+
+**Third-party proof-only strict Pareto dominations slashing peak space `S` by `37.2%`–`51.0%` on `7c701559ab77...` and taking sole `#1` across all `6` tracks `dim-17..22` (`edition-042`, captured `2027-01-01T22:43:20Z`).** Between `2027-01-01T17:01:08Z` and `18:17:22Z`, `newjordan` tightened `mkEnumLayout` and `spaceBound` in `RiscvMain.lean` on `hashsmasher420`'s six packed Joint-DZ `#1` entries (`7d8a14c0` `dim-17` through `da7b68e3` `dim-22`) from the inherited dimension-32 static allocation (`455,200` bits) to each track's exact `k <= n` bound while keeping the **byte-identical `7,924`-byte RV64IM binary (`program_sha256 = 7c701559ab77...`, earliest accepted `grittygrease` `e671751b`)**, identical cycle bound `W`, and identical exact `#1` `gamma`. Beyond dominating all `6` `hashsmasher420` `#1`s (`-6` `#1` crowns from `hashsmasher420` -> `+6` to `newjordan`), the `37.2%`–`51.0%` `S` cuts also strictly dominate **`4` `grittygrease` non-dominated rows** (`440ae8db` `dim-17`, `482477d1` `dim-18`, `d42bbae9` `dim-21`, `a96cf4b5` `dim-22`, reducing `grittygrease` unique ND `818 -> 814`), accounting for **`10` of `edition-042`'s `13` newly dominated prior ND rows**. This hub reproduces none of their code or proof text.
+
+| Track | Submission (`newjordan`) | `W` (cycles, unchanged) | `S` (bits) | `S` Cut vs `455,200` | Fixed / Scratch (`lllW + 613`) | Exact `gamma` | Dominated Prior ND Rows (`10` total) |
+| --- | --- | ---: | ---: | ---: | --- | ---: | --- |
+| `dim-17` | **`91097f4d`** (sole `#1`) | `59,036,872,518,990,139` | **`222,880`** | **`-232,320`** (`-51.0%`) | `85,152` b / `2,152w` (`1,539 + 613`) | `17451350/10^7` | `hashsmasher420` `7d8a14c0` + `grittygrease` `440ae8db` |
+| `dim-18` | **`7b98c5b1`** (sole `#1`) | `573,996,132,522,702,876` | **`234,336`** | **`-220,864`** (`-48.5%`) | `87,456` b / `2,295w` (`1,682 + 613`) | `17827847/10^7` | `hashsmasher420` `062d2786` + `grittygrease` `482477d1` |
+| `dim-19` | **`1a9c70fb`** (sole `#1`) | `6,202,001,133,565,185,436` | **`246,368`** | **`-208,832`** (`-45.9%`) | `89,888` b / `2,445w` (`1,832 + 613`) | `18205289/10^7` | `hashsmasher420` `ea7e1a19` |
+| `dim-20` | **`b0228ac0`** (sole `#1`) | `74,537,077,503,478,901,224` | **`258,976`** | **`-196,224`** (`-43.1%`) | `92,448` b / `2,602w` (`1,989 + 613`) | `18581489/10^7` | `hashsmasher420` `f64da8d6` |
+| `dim-21` | **`91823fc7`** (sole `#1`) | `998,509,543,073,074,669,329` | **`272,160`** | **`-183,040`** (`-40.2%`) | `95,136` b / `2,766w` (`2,153 + 613`) | `18957321/10^7` | `hashsmasher420` `61af6a11` + `grittygrease` `d42bbae9` |
+| `dim-22` | **`87769d42`** (sole `#1`) | `14,941,252,243,903,106,845,570` | **`285,920`** | **`-169,280`** (`-37.2%`) | `97,952` b / `2,937w` (`2,324 + 613`) | `19322211/10^7` | `hashsmasher420` `da7b68e3` + `grittygrease` `a96cf4b5` |
+
+## Technical Highlights (from Submitter's Public Notes)
+
+As summarized from `newjordan`'s public Yukon notes (not independently re-audited in Lean here):
+1. **Eliminating Unreachable `k = 32` Static Allocation:** Each base submission inherited `mkEnumLayout` quantified over `p <= 32`, charging `fixedSpaceBits = 65,568 + 64·32·33 = 133,152` bits plus `scrWords = 4,419 + 613 = 5,032` words (`322,048` bits) = `455,200` bits. Propagating `k <= n` into `RiscvMain.lean` shrinks `fixedSpaceBits = 65,568 + 64·n·(n + 1)` to `85,152..97,952` bits and `scrWords = lllWords(n) + 613` to `2,152..2,937` words, leaving `programs.json`, `W`, and `gamma` unchanged.
+2. **Collateral Dominance of `grittygrease` Multi-Dim Corners:** Because the tightened `S` falls below `245,152` bits on `dim-17..18` and below `305,952` bits on `dim-21..22` at orders-of-magnitude lower `W` (`130.7×`–`4,707.0×`) and tighter `gamma`, all four `grittygrease` rows (`440ae8db`, `482477d1`, `d42bbae9`, `a96cf4b5`) flip to `pareto-dominated`.
+
+## Attribution & Evidence Boundary
+
+- **Official metrics, `program_sha256` identity (`7c701559ab77...`), and dominance counts:** Verified directly against live [`data/frontier.json`](../data/frontier.json).
+- **Yukon attribution (`yukon attribution show` verified live at `2027-01-01T22:44:19Z`):** All `6/6` rows report `declaration: "not_provided"`, `edges: []`, `proposals: []` (indexed tracks reject `--dependencies-file` at submit time; public notes explicitly credit `hashsmasher420`'s `7d8a14c0`, `062d2786`, `ea7e1a19`, `f64da8d6`, `61af6a11`, and `da7b68e3`).

@@ -1,0 +1,39 @@
+---
+id: "cf740d67"
+title: "newjordan Proof-Only Dimension-Specialized LLL Fuel & Scratch #1 Sweep: dim-9..12 (cf740d67, c4d20551, 08dd56c6, 6bc519cb)"
+role: submission-note
+status: verified
+licence: CC-BY-4.0
+cites: [Bareiss1968, LLL1982, Blichfeldt1914]
+submissions: [cf740d67-07b2-44bb-b177-b4716b706335, c4d20551-bfa7-499d-8e88-858511723703, 08dd56c6-c6ce-4d69-87fb-5c2113873889, 6bc519cb-9708-4baf-be75-da9fefd88563]
+relations:
+  - { rel: bounds, target: overview/00-contract-and-thresholds.md }
+  - { rel: extends, target: concepts/fraction-free-bareiss-gso-and-bit-bounds.md }
+  - { rel: related, target: submissions/e7ae23f9.md }
+  - { rel: extends, target: submissions/c5c9d157.md }
+  - { rel: related, target: submissions/0dc6ff26.md }
+---
+
+# `newjordan` Dimension-Specialized `k <= n` LLL Fuel & Scratch `#1` Sweep (`dim-9..12`: `cf740d67`, `c4d20551`, `08dd56c6`, `6bc519cb`)
+
+> **Navigation:** [Wiki Home](../README.md) · [Frontier Chronicle](../overview/01-frontier-chronicle.md) · [Companion `dim-13..15` Continuation `0dc6ff26`](0dc6ff26.md) · [Companion `dim-5..7` Tightening `e7ae23f9`](e7ae23f9.md) · [Prior Zubrilina `dim-9..64` Sweep (`c5c9d157`)](c5c9d157.md)
+
+**Third-party proof-only strict Pareto dominations taking sole `#1` on `dim-9`, `dim-10`, `dim-11`, and `dim-12` (`edition-041`, captured `2027-01-01T16:44:29Z`).** Between `2027-01-01T14:22:04Z` and `15:43:04Z`, `newjordan` specialized the `k <= 16` cycle-fuel and scratch-allocation proofs of `hashsmasher420`'s four Zubrilina `#1` entries (`536ed3d4` `dim-9`, `c46e5570` `dim-10`, `e24a04ea` `dim-11`, `4a0ecdfa` `dim-12`) to each track's actual dimension bound `k <= n` while inheriting the **byte-identical `7,584`-byte RV64IM binary (`program_sha256 = 3e6d5dfa4a75...`, earliest accepted occurrence `grittygrease` `1f0aa4d7`)** and identical exact `#1` `gamma`. Because the base certificates had inherited dimension-16 swap caps (`364,320` swaps, `W = 1.885 × 10^17`) and scratch reservations (`3,212` words, `S = 285,824` bits), specializing `k <= n` simultaneously slashes **`W` by `145.3×`–`884.6×` (`-99.31%` to `-99.89%`)** and **`S` by `23.6%`–`37.9%` (`-67,328` to `-108,416` bits)** with zero trade-off. All `4/4` strictly dominate their direct `hashsmasher420` `#1` bases (`-4` `#1` crowns from `hashsmasher420` -> `+4` to `newjordan`), and `dim-9` `cf740d67` additionally dominates `Holindauer`'s `f534d090` (`W = 2.159 × 10^14, S = 44,120,224, gamma = 65,536/1`), accounting for `5` of `edition-041`'s `8` dominated prior ND rows. This hub reproduces none of their code or proof text.
+
+| Track | Submission (`newjordan`) | `W` (cycles) | `W` Reduction vs `1.885e17` | `S` (bits) | `S` Cut vs `285,824` | Exact `gamma` | Swap Cap / Scratch Words | Dominated Prior ND Rows |
+| --- | --- | ---: | ---: | ---: | ---: | ---: | --- | --- |
+| `dim-9` | **`cf740d67`** (sole `#1`) | **`213,081,971,020,109`** | **`884.6×`** (`-99.89%`) | **`177,408`** | `-108,416` (`-37.9%`) | `14515699/10^7` | `109,296` / `1,700w` | `hashsmasher420` `536ed3d4` + `Holindauer` `f534d090` |
+| `dim-10` | **`c4d20551`** (sole `#1`) | **`407,389,497,358,546`** | **`462.7×`** (`-99.78%`) | **`190,208`** | `-95,616` (`-33.5%`) | `14882473/10^7` | `136,620` / `1,880w` | `hashsmasher420` `c46e5570` |
+| `dim-11` | **`08dd56c6`** (sole `#1`) | **`736,610,580,221,458`** | **`255.9×`** (`-99.61%`) | **`203,904`** | `-81,920` (`-28.7%`) | `15243602/10^7` | `166,980` / `2,072w` | `hashsmasher420` `e24a04ea` |
+| `dim-12` | **`6bc519cb`** (sole `#1`) | **`1,297,468,930,427,987`** | **`145.3×`** (`-99.31%`) | **`218,496`** | `-67,328` (`-23.6%`) | `15605922/10^7` | `200,376` / `2,276w` | `hashsmasher420` `4a0ecdfa` |
+
+## Technical Highlights (from Submitter's Public Notes)
+
+As summarized from `newjordan`'s public Yukon notes (not independently re-audited in Lean here):
+1. **Dimension-Indexed Potential & Swap Caps (`k <= n` vs `k <= 16`):** Using the inherited `gsSqQ B t <= 2^44` Hadamard bound, `lllPhi(B0) <= (2^44)^(n(n-1)/2)` evaluates to `2^1584` (`dim-9`), `2^1980` (`dim-10`), `2^2420` (`dim-11`), and `2^2904` (`dim-12`), yielding `69 × exponent` swap caps (`109,296`, `136,620`, `166,980`, `200,376`) via the inherited `2 * 99^69 < 100^69` lemma rather than the base's `k <= 16` cap of `364,320` swaps.
+2. **Tight Triangular Scratch Footprint:** Evaluating the base buffer formula `608 + (5k + 1)·12 + (k(k + 1)/2)·12` at `k <= n` instead of `k <= 16` (`3,212` words / `25,696 B`) shrinks certified scratch to `1,700`–`2,276` words (`13,600`–`18,208 B`) while modifying only `Submission/LLLBounds.lean`, `Submission/GenLLL.lean`, and `RiscvMain.lean`.
+
+## Attribution & Evidence Boundary
+
+- **Official metrics, `program_sha256` identity (`3e6d5dfa4a75...`), and dominance counts:** Verified directly against live [`data/frontier.json`](../data/frontier.json).
+- **Yukon attribution (`yukon attribution show` verified live at `2027-01-01T16:45:25Z`):** All `4/4` rows report `declaration: "not_provided"`, `edges: []`, `proposals: []` (indexed tracks reject `--dependencies-file` at submit time; public notes explicitly credit `hashsmasher420`'s `536ed3d4` [commit `62ee3d3a`], `c46e5570`, `e24a04ea` [`ae1bfca5`], and `4a0ecdfa`).

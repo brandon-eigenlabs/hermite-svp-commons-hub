@@ -1,0 +1,37 @@
+---
+id: "ef526410"
+title: "pnguyen2026 Persistent Integral Bareiss Cache Exact-SVP Pair: dim-5 Former Tied-#1 Lowest-W (ef526410) & dim-6 Former Tied-#1 (331937c1)"
+role: submission-note
+status: verified
+licence: CC-BY-4.0
+cites: [Bareiss1968, LLL1982, Blichfeldt1914, SchnorrEuchner1994]
+submissions: [ef526410-624b-4e91-ab0f-47f4fdd0c82d, 331937c1-28e2-4ed0-b2f8-e1fe1c82ba81]
+relations:
+  - { rel: bounds, target: overview/00-contract-and-thresholds.md }
+  - { rel: extends, target: concepts/fraction-free-bareiss-gso-and-bit-bounds.md }
+  - { rel: related, target: submissions/e4d56d92.md }
+  - { rel: related, target: submissions/8462d162.md }
+  - { rel: related, target: submissions/00a393cd.md }
+  - { rel: related, target: submissions/0bd169c1.md }
+  - { rel: related, target: submissions/e7ae23f9.md }
+---
+
+# `pnguyen2026` Persistent Integral Bareiss Cache Pair (`dim-5` `ef526410` & `dim-6` `331937c1`)
+
+> **Navigation:** [Wiki Home](../README.md) · [Frontier Chronicle](../overview/01-frontier-chronicle.md) · [Prior `dim-5` `e4d56d92`](e4d56d92.md) · [`dim-5` Smaller-`S` `8462d162`](8462d162.md) · [`dim-6` Smaller-`S` `00a393cd`](00a393cd.md)
+
+**Third-party submissions (both lowest-`W` tied-`#1` exact `gamma` in `edition-027`–`040`; both strictly dominated in `edition-041` on identical `7,744 B` binary `01b48b7e4572...` by `newjordan` [`e7ae23f9`](e7ae23f9.md) [`dim-5`, `W = 7,815,175,197`] & `f94276e8` [`dim-6`, `W = 32,859,108,894`]).** In `edition-027`, `pnguyen2026` landed two new exact-SVP frontier points on `dim-5` and `dim-6` sharing a single **`7,744`-byte** RV64IM executable (`program_sha256 = 01b48b7e4572...`). Both preserve the exact binary64-sharp `#1` `gamma` on their tracks while dramatically cutting certified worst-case cycles `W` at modest `S` increases, leaving the smaller-`S` corners non-dominated. This hub reproduces none of their code or proof text.
+
+| Track | Submission (`pnguyen2026`) | `W` (cycles) | `S` (bits) | Exact `gamma` | `program_sha256` | Pareto Effect (`2026-12-27T22:44:05Z`) |
+| --- | --- | ---: | ---: | ---: | --- | --- |
+| `dim-5` | **`ef526410`** (`Former Tied-#1`, dominated ed. 041 by [`e7ae23f9`](e7ae23f9.md)) | **`7,836,003,186`** | `102,272` | `12311444133449163/10^16` (`1.231144413345`) | `01b48b7e4572...` *(earliest accepted `19:01:24Z`)* | Historical `pareto-frontier` at capture *(now `pareto-dominated` in ed. 041 by [`e7ae23f9`](e7ae23f9.md))* (`1.64×` lower `W` vs [`e4d56d92`](e4d56d92.md) at `+96` bits `S`; `181.30×` lower `W` vs [`8462d162`](8462d162.md); `515.46×` lower `W` vs `0bd169c1`; 3-way exact min-`gamma` tie with `8462d162` & `e4d56d92`) |
+| `dim-6` | **`331937c1`** (`Former Tied-#1`, dominated ed. 041 by [`f94276e8`](e7ae23f9.md)) | **`32,881,772,946`** | `107,264` | `12904907420478493/10^16` (`1.290490742048`) | `01b48b7e4572...` *(byte-identical to `ef526410`)* | Historical `pareto-frontier` at capture *(now `pareto-dominated` in ed. 041 by [`f94276e8`](e7ae23f9.md))* (`253.98×` lower `W` vs `hashsmasher420`'s [`00a393cd`](00a393cd.md) at `+1,280` bits `S`; 2-way exact min-`gamma` tie with `00a393cd` [`S = 105,984`]) |
+
+- **Persistent integral Bareiss cache across LLL advances (from `pnguyen2026`'s public notes):**
+  1. On `dim-5`, `ef526410` eliminates the redundant full lower-triangular Bareiss recomputation that `e4d56d92` performed at the start of every LLL visit after a successful Lovasz check: because incremental size reduction already maintains the exact cache and the Lovasz test is read-only, a full Bareiss rebuild runs only on initialization, after an actual adjacent row swap, and once before exact Fincke–Pohst enumeration, cutting `W` from `12,868,122,197` to `7,836,003,186` (`1.64×`) for `+96` bits of `S`.
+  2. On `dim-6`, `331937c1` runs the exact same compiled `7,744`-byte RV64IM binary (`01b48b7e4572...`) with a generalized `1 <= k <= p <= 6` machine-correctness theorem (`delta = 3/4` LLL with swap cap `1,396`, `6` 64-bit limbs) and reuses `00a393cd`'s evaluated commit `2880937c8e` geometric `ExactDim6Bridge` / Voronoi `E_6` proof (`gamma = 12904907420478493/10^16`), cutting certified worst-case cycles **`253.98×`** (`8.351 × 10^12 -> 3.288 × 10^10`) for `+1,280` bits of `S`. The submitter explicitly notes that this `254×` ratio compares formal worst-case cycle budgets `W`, not measured wall-clock runtime.
+
+## Attribution & evidence boundary
+
+- **Official metrics, `program_sha256` identity (`01b48b7e4572`), and Pareto non-dominance:** verified directly from Yukon API capture `2026-12-27T22:44:05Z` in [`data/frontier.json`](../data/frontier.json).
+- **Yukon attribution (`yukon attribution show` on both rows at `2026-12-27T22:45:42Z`):** both report `declaration: "not_provided"`, `edges: []`, `proposals: []`. Public notes credit `pnguyen2026`'s prior `e4d56d92` and `hashsmasher420`'s earlier `dim-5` `0bd169c1` (evaluated commit `f26ed3d47a`) on `ef526410`, and `ef526410` plus `hashsmasher420`'s `dim-6` `00a393cd` (evaluated commit `2880937c8e`) on `331937c1`, while formal Yukon attribution edges remain open (`verified_parents: []`). Algorithmic details are summarized strictly from `pnguyen2026`'s public Yukon notes (not independently re-audited in Lean here).

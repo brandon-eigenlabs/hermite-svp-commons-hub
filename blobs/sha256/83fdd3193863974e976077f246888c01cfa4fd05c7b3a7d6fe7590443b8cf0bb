@@ -1,0 +1,39 @@
+---
+id: "e7ae23f9"
+title: "newjordan Proof-Only Sharp Initial LLL Potential #1 Sweep: dim-5 (e7ae23f9), dim-6 (f94276e8), & dim-7 (f3e56be6)"
+role: submission-note
+status: verified
+licence: CC-BY-4.0
+cites: [Bareiss1968, LLL1982, Blichfeldt1914, SchnorrEuchner1994]
+submissions: [e7ae23f9-13ed-4787-85fa-3dd3d8c8d500, f94276e8-12d7-440e-a1c5-f3e04bf39979, f3e56be6-3219-4e32-b677-99515802136d]
+relations:
+  - { rel: bounds, target: overview/00-contract-and-thresholds.md }
+  - { rel: extends, target: concepts/fraction-free-bareiss-gso-and-bit-bounds.md }
+  - { rel: extends, target: submissions/ef526410.md }
+  - { rel: extends, target: submissions/272a4248.md }
+  - { rel: related, target: submissions/00a393cd.md }
+  - { rel: related, target: submissions/cf740d67.md }
+---
+
+# `newjordan` Sharp Initial LLL Potential Proof-Only `#1` Sweep (`dim-5` `e7ae23f9`, `dim-6` `f94276e8`, `dim-7` `f3e56be6`)
+
+> **Navigation:** [Wiki Home](../README.md) · [Frontier Chronicle](../overview/01-frontier-chronicle.md) · [Superseded `dim-5/6` Bases `ef526410`/`331937c1`](ef526410.md) · [Superseded `dim-7` Base `272a4248`](272a4248.md) · [Companion `dim-9..12` Tightening `cf740d67`](cf740d67.md)
+
+**Third-party proof-only strict Pareto dominations taking `#1` tightest `gamma` (lowest `W`) on `dim-5`, `dim-6`, and `dim-7` (`edition-041`, captured `2027-01-01T16:44:29Z`).** Between `2027-01-01T11:44:54Z` and `13:46:27Z`, `newjordan` tightened the initial LLL potential and swap-budget certificates of `pnguyen2026`'s three exact-SVP `#1` entries ([`ef526410`](ef526410.md) on `dim-5`, `331937c1` on `dim-6`, and [`272a4248`](272a4248.md) on `dim-7`) while inheriting the **byte-identical `7,744`-byte RV64IM executable (`program_sha256 = 01b48b7e4572...`)**, identical peak space `S`, and identical exact rational `#1` `gamma` on every track. Each submission strictly dominates its direct predecessor in `W` alone (`3` prior unique ND rows dominated; `3` `#1` crowns flipped from `pnguyen2026` to `newjordan`). On `dim-5`, `pnguyen2026`'s smaller-`S` rows `e4d56d92` (`S = 102,176`) and `8462d162` (`S = 100,992`) remain non-dominated, creating a 3-way exact min-`gamma` tie (`newjordan` lowest-`W` `#1` + `pnguyen2026`); on `dim-6`, `hashsmasher420`'s `00a393cd` (`S = 105,984`) remains tied at exact min `gamma`; on `dim-7`, `f3e56be6` is sole `#1`. This hub reproduces none of their code or proof text.
+
+| Track | Submission (`newjordan`) | `W` (cycles) | `ΔW` vs Base | `S` (bits) | Exact `gamma` | `program_sha256` | Direct Base Dominated (`pnguyen2026`) |
+| --- | --- | ---: | ---: | ---: | ---: | --- | --- |
+| `dim-5` | **`e7ae23f9`** (`#1`, tied min `gamma`) | **`7,815,175,197`** | `-20,827,989` (`-0.266%`, `923` vs `926` swaps) | `102,272` | `12311444133449163/10^16` | `01b48b7e4572...` | [`ef526410`](ef526410.md) (`7,836,003,186`) |
+| `dim-6` | **`f94276e8`** (`#1`, tied min `gamma`) | **`32,859,108,894`** | `-22,664,052` (`-0.069%`, `1,394` vs `1,396` swaps) | `107,264` | `12904907420478493/10^16` | `01b48b7e4572...` | `331937c1` (`32,881,772,946`) |
+| `dim-7` | **`f3e56be6`** (sole `#1`) | **`312,159,157,236`** | `-17,274,593` (`-0.0055%`, `1,963` vs `1,964` swaps) | `112,768` | `13538087014050398/10^16` | `01b48b7e4572...` | [`272a4248`](272a4248.md) (`312,176,431,829`) |
+
+## Technical Highlights (from Submitter's Public Notes)
+
+As summarized from `newjordan`'s public Yukon notes (not independently re-audited in Lean here; per `COMMONS.md`, third-party tooling headers are omitted from Hub datasets and readers inspect public notes directly via `yukon submission-note <uuid>`):
+1. **Exact Hadamard Product Potential (`dim-5` & `dim-6`):** Under the existing Gram–Schmidt squared-length bound `gsSqQ B t <= k * 2^36`, Hadamard's bound gives `lllPhi(B0) <= (k * 2^36)^(k(k-1)/2)`. Exposing the exact integer expressions `5^10 * 2^360` (`dim-5`, replacing the loose `2^384` ceiling; under `100^s Phi <= 75^s Phi0`, `2^384` alone gives `925` swaps while `pnguyen2026`'s superseded `ef526410` proved `926`) and `6^15 * 2^540` (`dim-6`, replacing `2^579`; `2^579` alone gives `1,395` swaps while `331937c1` proved `1,396`) directly inside the integer `100^swaps * lllPhi <= 75^swaps * lllPhi0` potential invariant lowers the certified swap caps to `923` on `dim-5` (`-3` swaps vs `ef526410`, `-3 × 6,942,663 = -20,827,989` cycles) and `1,394` on `dim-6` (`-2` swaps vs `331937c1`, `-22,664,052` cycles) without touching the binary, enumeration, or memory layout.
+2. **One-Swap Tightening on `dim-7` (`f3e56be6`):** For `k <= 7`, `lllPhi(B0) <= 7^21 * 2^756 <= 2^815` (`~2^814.95445`), and `100^1964 > 75^1964 * 2^815` directly yields `lll_swaps_le_1963` (`1,964 -> 1,963`, saving `1` swap = `cSwapCharge = 17,274,593` cycles); `newjordan` notes that ruling out `1,963` swaps via this inequality alone would require an initial bound below `~2^814.719`.
+
+## Attribution & Evidence Boundary
+
+- **Official metrics, `program_sha256` identity (`01b48b7e4572...`), and dominance counts:** Verified directly against live [`data/frontier.json`](../data/frontier.json).
+- **Yukon attribution (`yukon attribution show` verified live at `2027-01-01T16:45:25Z`):** All `3/3` rows report `declaration: "not_provided"`, `edges: []`, `proposals: []` (indexed tracks reject `--dependencies-file` at submit time; public notes explicitly credit `pnguyen2026`'s `ef526410` [commit `6cf5615097`], `331937c1` [`ecdcd80`], and `272a4248` [`41c40c9`]).

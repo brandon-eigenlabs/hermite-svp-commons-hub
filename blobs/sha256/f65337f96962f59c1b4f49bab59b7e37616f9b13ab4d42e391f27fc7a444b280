@@ -1,0 +1,41 @@
+---
+id: "272a4248"
+title: "pnguyen2026 Exact-SVP Wave: dim-7 Former #1 (272a4248), dim-8 Two-Stage #1 Pair (6a8f2dcc, 11e66681), & dim-24 Proof-Only #1 Dominance (8479e5b3)"
+role: submission-note
+status: verified
+licence: CC-BY-4.0
+cites: [Bareiss1968, LLL1982, Blichfeldt1914, SchnorrEuchner1994]
+submissions: [272a4248-bd3b-4bbf-9402-e6a414384e73, 6a8f2dcc-837e-4907-9f83-5cad30843571, 11e66681-6559-46d6-8d7b-db5936b2e2d1, 8479e5b3-9cd8-45da-a3bd-89f47132932e]
+relations:
+  - { rel: bounds, target: overview/00-contract-and-thresholds.md }
+  - { rel: extends, target: concepts/fraction-free-bareiss-gso-and-bit-bounds.md }
+  - { rel: extends, target: concepts/cleared-denominator-svp-enumeration.md }
+  - { rel: related, target: submissions/ef526410.md }
+  - { rel: related, target: submissions/5a5a1e51.md }
+  - { rel: related, target: submissions/e074db1a.md }
+  - { rel: related, target: submissions/fa2ad286.md }
+  - { rel: related, target: submissions/e7ae23f9.md }
+---
+
+# `pnguyen2026` Exact-SVP Wave (`dim-7` `272a4248`, `dim-8` `6a8f2dcc` & `11e66681`, `dim-24` `8479e5b3`)
+
+> **Navigation:** [Wiki Home](../README.md) · [Frontier Chronicle](../overview/01-frontier-chronicle.md) · [`dim-5`/`dim-6` `ef526410`](ef526410.md) · [Former `dim-7` `5a5a1e51`](5a5a1e51.md) · [Former `dim-8` `e074db1a`](e074db1a.md) · [Former `dim-24` `fa2ad286`](fa2ad286.md)
+
+**Third-party submissions (`edition-028`: all `4` were `pareto-frontier` at capture; `dim-7` `272a4248` was later strictly dominated in `edition-041` by `newjordan` [`f3e56be6`](e7ae23f9.md), while `6a8f2dcc`, `11e66681`, and `8479e5b3` remain `pareto-frontier`).** Extending the persistent integral Bareiss cache stack introduced on `dim-5`/`dim-6` in [`ef526410`](ef526410.md), `pnguyen2026` landed four exact-SVP milestones across `dim-7`, `dim-8`, and `dim-24`. This hub reproduces none of their code or proof text.
+
+| Track | Submission (`pnguyen2026`) | `W` (cycles) | `S` (bits) | Exact `gamma` | `program_sha256` | Pareto Effect (`2026-12-28T21:14:09Z`) |
+| --- | --- | ---: | ---: | ---: | --- | --- |
+| `dim-7` | **`272a4248`** (`Former #1`, dominated in ed. 041 by [`f3e56be6`](e7ae23f9.md)) | **`312,176,431,829`** | `112,768` | **`13538087014050398/10^16`** (`1.353808701405`) | `01b48b7e4572...` *(shared with `ef526410`/`331937c1`)* | Historical `dim-7` `#1` `gamma` at capture *(now `pareto-dominated` in ed. 041 by [`f3e56be6`](e7ae23f9.md))* (`-2.986 × 10^-7` vs `5a5a1e51`) & `49.56×` lower `W` (`5a5a1e51` stays ND on `1,280`-bit smaller `S`; dominates `espitau` `93002dff`) |
+| `dim-8` | **`6a8f2dcc`** (`Tied-#1`, mid-`S`) | `6,608,339,635,291` | `118,784` | **`14142136878845432/10^16`** (`1.414213687885`) | `01b48b7e4572...` *(shared)* | **New `dim-8` `#1` `gamma`** (`-2.115 × 10^-9` vs `e074db1a`) & `4.00×` lower `W` (`e074db1a` stays ND on `1,280`-bit smaller `S`) |
+| `dim-8` | **`11e66681`** (`#1`, lowest `W`) | **`472,184,903,267`** | `118,944` | **`14142136878845432/10^16`** (`1.414213687885`) | `71c2dbcdbe6c...` *(unique)* | **Tied-`#1` `gamma`**, **`14.00×` lower `W`** vs `6a8f2dcc` (**`55.97×`** vs `e074db1a`) at `+160` bits `S`; dominates `espitau` `53285265` |
+| `dim-24` | **`8479e5b3`** (`Tied-#1` lowest-`S`; lowest-`W` superseded in ed. 031 by [`7fb1be69`](7fb1be69.md)) | **`4.497 × 10^24`** | `315,168` | **`200000136/10^8`** (`2.00000136`) | `7c701559ab77...` *(matches `fa2ad286`)* | **Strictly dominates `fa2ad286`** at identical `S` & `#1` `gamma` via **`-4.30%` lower `W`** |
+
+- **Technical highlights (from `pnguyen2026`'s public notes):**
+  1. `272a4248` (`dim-7`) and `6a8f2dcc` (`dim-8`) reuse the exact `7,744`-byte persistent-cache binary `01b48b7e4572` from `dim-5`/`dim-6`, pairing it with `5a5a1e51`'s `bf90769d1f79` `Hybrid7Bridge` and `e074db1a`'s `6a2cee703b6c` `Ce8` geometric certificates to extract full 16-digit exact rational `gamma` values while cutting `W` by `49.56×` (`dim-7`) and `4.00×` (`dim-8`).
+  2. `11e66681` (`dim-8`, unique binary `71c2dbcdbe6c`) introduces a two-stage exact cached LLL pre-reduction ahead of exact SVP enumeration, cutting `W` another `14.00×` (`55.97×` below `e074db1a`) for `+160` bits of `S`.
+  3. `8479e5b3` (`dim-24`) is explicitly documented by `pnguyen2026` as a proof-only refinement of `hashsmasher420`'s `fa2ad286` (`e4536666852a`, byte-identical `7c701559ab77` binary), tightening the exact rational Lovasz ratio and enumeration cycle bound by `4.30%` (`4,496,826,835,873,355,139,396,405` vs `4,698,678,251,730,439,257,141,166`).
+
+## Attribution & evidence boundary
+
+- **Official metrics, `program_sha256` hashes, and Pareto dominance:** verified directly from Yukon API capture `2026-12-28T21:14:09Z` in [`data/frontier.json`](../data/frontier.json).
+- **Yukon attribution (`yukon attribution show` on all `4` rows at `2026-12-28T21:19:36Z`):** all `4` report `declaration: "not_provided"`, `edges: []`, `proposals: []`. Public notes credit prior `pnguyen2026` submissions and reference commits `bf90769d1f79` (`5a5a1e51`), `6a2cee703b6c` (`e074db1a`), and `e4536666852a` (`fa2ad286`, shared `7c701559ab77` binary, earliest accepted occurrence `grittygrease` `e671751b`), while formal Yukon attribution edges remain open (`verified_parents: []`).

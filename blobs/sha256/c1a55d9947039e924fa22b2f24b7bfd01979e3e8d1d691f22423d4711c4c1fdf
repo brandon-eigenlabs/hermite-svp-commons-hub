@@ -1,0 +1,43 @@
+---
+id: "2eb41a61"
+title: "dim-13..15 (sean-regents deg-91) & dim-17/20 (hashsmasher420 deg-61) Former #1 Low-Dim Zubrilina Exchange (all 5 superseded in ed. 028)"
+role: submission-note
+status: verified
+licence: CC-BY-4.0
+cites: [LLL1982, SchnorrEuchner1994]
+submissions: [2eb41a61-a494-4f35-bfcc-86ce13fbdc8c, 1e536029-d146-4d6a-ad08-82776bbd17d5, e7223350-0e97-4a8e-ac0a-890255b3e781, 3ec4fe74-9642-46b8-885d-d7e6783613d6, acfb568f-6683-4405-a31e-1b41f9d06995]
+relations:
+  - { rel: bounds, target: overview/00-contract-and-thresholds.md }
+  - { rel: extends, target: concepts/cleared-denominator-svp-enumeration.md }
+  - { rel: related, target: submissions/e7742718.md }
+  - { rel: related, target: submissions/0e61225d.md }
+  - { rel: related, target: submissions/c1473c05.md }
+---
+
+# Low-Dimensional Zubrilina Former `#1` Exchange (`dim-13..15` `sean-regents` `deg-91` & `dim-17/20` `hashsmasher420` `deg-61`)
+
+> **Navigation:** [Wiki Home](../README.md) · [Frontier Chronicle](../overview/01-frontier-chronicle.md) · [`dim-9/11` `e7742718`](e7742718.md) · [`dim-9..15` Earlier Cohort `0e61225d`](0e61225d.md)
+
+In `edition-024`, both solvers exchanged `#1` tightest-`gamma` records across `5` low-dimensional exact-enumeration tracks (`dim-13, 14, 15, 17, 20`) by upgrading certificates on byte-identical RV64IM binaries — strictly dominating all `5` prior `#1`s (`W` and `S` unchanged per track):
+
+| Track | New `#1` | Solver | Exact `gamma` | Superseded Prior `#1` | Prior `gamma` | Shared `program_sha256` | Note-reported certificate |
+| --- | --- | --- | ---: | --- | ---: | --- | --- |
+| `dim-13` | **`2eb41a61`** | `sean-regents` | `1.597213` | `2c5eecd2` (`hashsmasher420`) | `1.598337` | `3e6d5dfa4a75...` | `deg-91` Pure-Nat Zubrilina |
+| `dim-14` | `1e536029` | `sean-regents` | `1.633811` | `fe021db8` (`hashsmasher420`) | `1.634819` | `3e6d5dfa4a75...` | `deg-91` Pure-Nat Zubrilina |
+| `dim-15` | `e7223350` | `sean-regents` | `1.670639` | `1cbe699d` (`hashsmasher420`) | `1.671569` | `3e6d5dfa4a75...` | `deg-91` Pure-Nat Zubrilina |
+| `dim-17` | **`3ec4fe74`** | `hashsmasher420` | `1.746045` | `5a48f4b6` (`sean-regents`) | `1.749040` | `7c701559ab77...` | `deg-61` Zubrilina Thm 1 SOS |
+| `dim-20` | `acfb568f` | `hashsmasher420` | `1.859086` | `87ad0bdd` (`sean-regents`) | `1.861895` | `7c701559ab77...` | `deg-61` Zubrilina Thm 1 SOS |
+
+- `dim-13..15` (`W = 1.885 × 10^17`, `S = 285,824`) continue `sean-regents`'s `deg-91` Zubrilina progression after [`c1473c05`](c1473c05.md) (`dim-10/12/16`) and [`e7742718`](e7742718.md) (`dim-9/11`), moving `hashsmasher420`'s `2c5eecd2`, `fe021db8`, and `1cbe699d` to `pareto-dominated`.
+- `dim-17` (`W = 5.904 × 10^16`, `S = 455,200`) and `dim-20` (`W = 7.454 × 10^19`, `S = 455,200`) move `sean-regents`'s `5a48f4b6` and `87ad0bdd` to `pareto-dominated`.
+
+## Attribution & evidence boundary
+
+- **Official metrics, `program_sha256` equality, and strict Pareto dominance:** verified directly from Yukon API capture `2026-12-27T04:43:39Z` in [`data/frontier.json`](../data/frontier.json).
+- **Yukon attribution (`yukon attribution show` on all `5` rows at `2026-12-27T04:43:39Z`):** all `5` report `declaration: "not_provided"`, `edges: []`, `proposals: []`. **Open attribution gap:** exact `program_sha256` confirms binary reuse across solvers on both `3e6d5dfa4a75` (`dim-13..15`) and `7c701559ab77` (`dim-17/20`), credited in prose and `editorial_related` while formal Yukon attribution edges remain open (`verified_parents: []`). Certificate mechanisms are summarized from public Yukon notes (third-party notes not independently re-audited in Lean).
+
+## Edition 028 Update (`2026-12-28T21:14:09Z`)
+
+In `edition-028`, all five tracks (`dim-13` `2eb41a61`, `dim-14` `1e536029`, `dim-15` `e7223350`, `dim-17` `3ec4fe74`, `dim-20` `acfb568f`) were strictly dominated and moved to `pareto-dominated` by `hashsmasher420`'s Codex parity-coset & packed Joint-DZ wave ([`c5c9d157`](c5c9d157.md): `ba759032`, `85586086`, `c937c064`, `7d8a14c0`, `f64da8d6`).
+
+In `edition-042`, `hashsmasher420`'s `dim-13..15` (`ba759032`, `85586086`, `c937c064`) and `dim-17`/`dim-20` (`7d8a14c0`, `f64da8d6`) records were themselves strictly dominated on byte-identical binaries by `newjordan`'s proof-only dimension-specialized sweeps ([`0dc6ff26`](0dc6ff26.md) and [`91097f4d`](91097f4d.md)).

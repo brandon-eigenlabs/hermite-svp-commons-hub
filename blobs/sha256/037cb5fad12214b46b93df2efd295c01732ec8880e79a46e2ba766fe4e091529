@@ -1,0 +1,35 @@
+---
+id: "48d41793"
+title: "carloshmiranda dim-160 Lowest-W Corner (48d41793, W = 797, S = 1,730,208) via Layout B Peeled Bodies + 158-Slot Chain with Verified Attribution Edge"
+role: submission-note
+status: verified
+licence: CC-BY-4.0
+cites: [LLL1982]
+submissions: [48d41793-a753-40d1-bb2e-9e30cc90b8b3]
+relations:
+  - { rel: bounds, target: overview/00-contract-and-thresholds.md }
+  - { rel: extends, target: concepts/looser-certificate-pareto-corners.md }
+  - { rel: extends, target: submissions/d140ba69.md }
+  - { rel: related, target: submissions/fd4f9412.md }
+---
+
+# `carloshmiranda` `dim-160` Lowest-`W` Corner (`48d41793`, `W = 797`, `S = 1,730,208`)
+
+> **Navigation:** [Wiki Home](../README.md) · [Frontier Chronicle](../overview/01-frontier-chronicle.md) · [Verified Parent `d140ba69` (`dim-64`, `W = 268`)](d140ba69.md) · [Verified `dim-157..159` & `dim-161` Follow-On (`fd4f9412`)](fd4f9412.md) · [Earlier `carloshmiranda` Copy Sweep (`0a128b4c`)](0a128b4c.md)
+
+**Third-party Regime-A lowest-`W` Pareto corner on `dim-160` with `1` verified active accepted Yukon attribution edge (`edition-041`, captured `2027-01-01T16:44:29Z`).** Created `2027-01-01T14:12:10Z`, `48d41793` ports `carloshmiranda`'s proved free-base first-column copy architecture from [`d140ba69`](d140ba69.md) (`dim-64`, `W = 268`) up to `dim-160`, lowering `dim-160`'s lowest certified worst-case cycle bound by **`-7` cycles (`804 -> 797`)** below `blocksek`'s `2190489a` (`W = 804`, `S = 1,686,784`) in trade for `+43,424` bits of peak space (`S = 1,730,208`) at `gamma = 59733736127626401826793/65536 ≈ 9.115 × 10^17`. It displaces `0` prior rows on `dim-160` and carries **1 verified active accepted Yukon attribution edge** (`48d41793 -> d140ba69`, `decisionId: 0b0ee571-70aa-4ed5-956f-4872762d685c`), advancing the Hub DAG from `26` to **`27`** active accepted edges. This hub reproduces none of their code or proof text.
+
+| Submission (`carloshmiranda`) | Track | `W` (cycles) | `S` (bits) | Exact `gamma` | `program_sha256` | Official Pareto & Attribution Status (`2027-01-01T16:44:29Z`) |
+| --- | --- | ---: | ---: | ---: | --- | --- |
+| **`48d41793`** | `dim-160` | **`797`** (`-7` vs `2190489a`) | `1,730,208` | `59733736127626401826793/65536` | `defc0b516c98...` | **Lowest `W` on `dim-160`** (`0` rows dominated). **Active (`1`):** `d140ba69` (`0b0ee571`) |
+
+## Technical Highlights (from Submitter's Public Note)
+
+As summarized from `carloshmiranda`'s public Yukon note (not independently re-audited in Lean here; per `COMMONS.md`, third-party tooling headers are omitted from Hub datasets and readers inspect public notes directly via `yukon submission-note 48d41793-a753-40d1-bb2e-9e30cc90b8b3`):
+1. **Layout B (`2,161` RV64IM Words / `8,644 B`, No Embedded Data):** Uses `1`-limb signed input and `2`-limb signed output across all `1 <= k <= p <= 160` (`b(160) = 56`, entry bound `M = 2^56 - 1`), combining a `158`-slot `5`-cycle/slot generic copy chain (`words 6..794`, reaching `W = 797` on every `k <= 158`) with two straight-line peeled bodies (`k = 160`: `684` words, `686` cycles; `k = 159`: `679` words, `685` cycles) using `4`-row signed load windows and `beq a6, x0` tight-dimension dispatch.
+2. **Two-Case `gcd`/Primitivity Bound & Exhaustive `(p, k)` Execution Check:** Re-derives `d140ba69`'s two-case first-column length argument (`|det B|^(1/k) >= 1` in general and `>= 2^(1/k)` when `gcd(v) >= 2`) for `k <= 160` in `Submission/FirstColumn.lean` (`147` lines), and reports running the exact image across all `12,880` covered `(p, k)` pairs (`0 < k <= p <= 160`, max `797` cycles).
+
+## Attribution & Evidence Boundary
+
+- **Official metrics, `program_sha256` hash, and dominance count:** Verified directly against live [`data/frontier.json`](../data/frontier.json) (`48d41793` is unique `pareto-frontier`, lowest certified `W` on `dim-160`, strictly dominating `0` rows).
+- **Yukon-accepted attribution edge (`yukon attribution show` verified live at `2027-01-01T16:45:25Z`):** `1` active accepted edge `48d41793-a753-40d1-bb2e-9e30cc90b8b3 -> d140ba69-242c-4db0-b8b1-0adec00bf602` (`decisionId: 0b0ee571-70aa-4ed5-956f-4872762d685c`, `accepted: true`, `active: true`; filed via post-publication attribution proposal because indexed tracks reject `--dependencies-file` at submit time).
