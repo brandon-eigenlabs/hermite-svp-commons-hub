@@ -1,0 +1,193 @@
+{
+  "schema": "yukon-commons-leads/1",
+  "challenge": "eigenlabs/hermite-svp-pareto",
+  "as_of": "2027-01-01T10:43:59Z",
+  "licence": "CC0-1.0",
+  "leads": [
+    {
+      "id": "blichfeldt-mordell-zero-edit-tightening",
+      "title": "Zero-Code-Edit BKZ Gamma Tightening via Blichfeldt (1914) + Mordell (1944) Combo-A",
+      "state": "benchmark-ready",
+      "hypothesis": "REALIZED AND OFFICIALLY ACCEPTED ON YUKON PRODUCTION (eigenlabs/hermite-svp-pareto, 15/15 tracks dim-4..224): Submission/BkzMath/Blichfeldt.lean (2,154 lines, strictly [propext, Classical.choice, Quot.sound]) is now officially accepted on production across all 15 Blichfeldt flagships (4c3fc8c0..21f40213) plus 3 interior Pareto points (4ab40248, 72e5d03b, 3188b433), holding 15/15 #1 best-gamma records. Immediate Wave-4 follow-ons under production's newly raised MAX_CYCLES = 2^256: (a) zero-code-edit Blichfeldt on the 3 interior points + 15 Wave-1/2 multi-beta points, (b) exact gamma_2, gamma_3 + Mordell Combo-A for beta <= 8, and (c) Tier-3/4 high-dim extension to dim-256..512 and beta in {28, 32}.",
+      "test_protocol": "Formalize Blichfeldt's radial density bound (~135 LOC) + exact gamma_2, gamma_3 + Mordell (~175 LOC) in Submission/Bkz/BlichfeldtBall.lean, swap the local Hermite constant table in BkzTargets.lean, re-verify programs.json byte-identity against accepted BKZ binaries, and check Comparator 4.36.0.",
+      "proof_or_resource_obligation": "Prove Finset quadratic identity, fundamental-domain lintegral_eq_tsum, and Cavalieri layer-cake over Mathlib v4.36.0 MeasureTheory with strictly [propext, Classical.choice, Quot.sound] axioms.",
+      "stop_criteria": "Stop if Mathlib v4.36.0 lacks a clean Haar/fundamental-domain integration bridge requiring > 800 LOC or if certified dim-128 BKZ-24 gamma improves by less than 2x.",
+      "cites": [
+        "Blichfeldt1914",
+        "Mordell1944",
+        "KorkineZolotareff1877",
+        "LiNguyen2024"
+      ],
+      "submissions": [
+        "6912c053",
+        "73c46a61",
+        "4b1b6c5d",
+        "64f308c1",
+        "21f40213"
+      ],
+      "concepts": [
+        "blichfeldt-density-gamma-tightening",
+        "blichfeldt-mordell-gamma-tightening",
+        "terminating-bkz-parabolic-convergence"
+      ]
+    },
+    {
+      "id": "dynamic-used-length-cycle-pricing",
+      "title": "Stage-Aware Used-Length Cycle Pricing & W2-Compact Heap Shrinking",
+      "state": "active-lead",
+      "hypothesis": "Pricing Digit32 arithmetic leaves by dynamically tracked active limb lengths (rather than static physical tier capacity) and compacting unused dim-256 scratch tables on tracks n <= 36 can reduce certified W by 10x-1000x and peak space S by 10x-100x without changing the BKZ algorithm.",
+      "test_protocol": "Instrument BkzEnumWeights/BkzInsertExecution/BkzCoroutineExecution with active-limb upper bounds parameterized by n (not maxDim=256), shrink CellLayout64 for a dedicated dim-36/dim-64 compact tier, and benchmark Comparator build time and exact (W, S) deltas on dim-20 and dim-64.",
+      "proof_or_resource_obligation": "Maintain exact RegionFrame disjointness and prove active limb lengths stay strictly below re-indexed physical capacities across all 1 <= k <= p <= n.",
+      "stop_criteria": "Stop if re-proving the shrunk base CellLayout64 breaks zero-edit base reuse and requires > 3,000 LOC of base LLL refactoring.",
+      "cites": [
+        "Bareiss1968",
+        "deWeger1987",
+        "Morrison2026_Hex"
+      ],
+      "submissions": [
+        "4513c2fa",
+        "4ec6908c",
+        "5763171b",
+        "00154f15"
+      ],
+      "concepts": [
+        "zero-edit-rv64im-coroutine-splice",
+        "fraction-free-bareiss-gso-and-bit-bounds"
+      ]
+    },
+    {
+      "id": "jebelean-2adic-exact-division",
+      "title": "Jebelean 2-Adic Exact Division Inside Bareiss Updates",
+      "state": "active-lead",
+      "hypothesis": "Replacing schoolbook multi-limb restoring division with Jebelean's (1993) 2-adic Newton-Hensel exact division on exact Bareiss denominator updates cuts per-swap RV64IM cycle bounds by 2x-4x for wide multi-limb tiers (dim-64..512).",
+      "test_protocol": "Implement a standalone Digit32ExactDiv2Adic RV64IM leaf + GuardedRuns spec, verify exactness on Bareiss Sylvester determinants, and measure W reduction on dim-64 and dim-128.",
+      "proof_or_resource_obligation": "Prove odd-factor extraction + 32-bit Hensel modular inverse correctness and exact zero-remainder equivalence against Digit32Floor inside ControlLoop64.",
+      "stop_criteria": "Stop if exact division accounts for < 20% of certified W once enumeration node counts dominate at beta >= 20.",
+      "cites": [
+        "Jebelean1993",
+        "Bareiss1968",
+        "deWeger1987"
+      ],
+      "submissions": [
+        "4ec6908c",
+        "53f68829"
+      ],
+      "concepts": [
+        "fraction-free-bareiss-gso-and-bit-bounds",
+        "zero-edit-rv64im-coroutine-splice"
+      ]
+    },
+    {
+      "id": "sdbkz-and-slide-reduction-rv64im",
+      "title": "Self-Dual BKZ (SDBKZ) and Truncated-Tail Slide Reduction on RV64IM",
+      "state": "proof-obligation",
+      "hypothesis": "Adding a dual block-SVP oracle + top-down dual Bezout unimodular insertion enables certified Self-Dual BKZ (Micciancio-Walter 2016) and Slide Reduction (Gama-Nguyen 2008 / ALNS 2020), tightening the asymptotic root Hermite factor at large n/beta (dim-128..512) with fewer tours T. Edition 031 milestone: Hyphenated-Name's c589d6cb (dim-1024 #1, gamma = 9,508.9910, -4.35% vs a9d3e94c) proved inversion-free Mode B dual-to-primal basis compression powering D+P beta=169 BKZ, while tlepoint's compact 5-Level SlideDual-144 sweep (82d31822/a0c19381/5b791c77/3f708cd8, S = 0.68-2.02 Gbit) advanced dim-512/640/768/896; full SDBKZ chords and porting dual compression onto Wave-14 inner ladders remain open. Edition 037 update (2026-12-31T04:44:46Z): combining c589d6cb's Mode B dual-to-primal compression (Submission/Compressor/) with the 5-level b_2 = 130 primal inner hierarchy has now landed in hashsmasher420's Wave-16 5-Level D+P BKZ-172 sweep (189 #1 crowns across dim-256..1024, breaking dim-1024 < 9,000 at e53dc4a8 = 8,987.1565 [-5.49% vs c589d6cb], dim-896 < 3,000 at 2,806.7375, dim-768 < 900 at 897.2671, dim-640 < 300 at 291.4009, and dim-512 = 95.2911), while tlepoint advanced compact S < 2^35 5-level SlideDual + local FP192 from beta_2 = 144 to beta_2 = 150/148 (4a5c358a dim-512 = 154.5, 845def6a dim-768 = 1,839, 71bb17d8 dim-896 = 6,797, 97c027c6 dim-1024 = 24,554). Full Self-Dual BKZ chords, deeper beta >= 173 D+P schedules, DGS block oracles, and the then-remaining 220 uncovered dim-257..493 tracks (gamma > 10^6, historical at edition 037; subsequently cut to 209 in edition 038, 19 in edition 039, and 16 in edition 040) remained open. Edition 038 update (2026-12-31T10:43:46Z): the remaining 11 Batch-1 Wave-16 D+P BKZ-172 tracks (dim-482..490, 492, 493; anchored by 2a2965a0 dim-482 = 73.2214) finished acceptance right after edition-037's capture, completing 200/200 Batch-1 #1 crowns and sealing unbroken #1 coverage across dim-482..1024; 209 uncovered tracks remain in dim-257..481 (gamma > 10^6). Edition 039 update (2027-01-01T04:44:52Z): 197 Batch-2 Wave-16 D+P BKZ-172 tracks (dim-277..481 excl. 8 Batch-1 landmarks; anchored by e39eab06 dim-481 = 72.5818 through 5ae1c709 dim-277 = 12.558406) landed as unique #1 crowns, extending unbroken hashsmasher420 #1 coverage across all 748 consecutive dimensions dim-277..1024 (plus dim-256) and cutting remaining uncovered dim-257..1024 tracks (gamma > 10^6) from 209 down to 19 (dim-257..271 and dim-273..276; dim-272 is already covered at gamma = 20.936 by sean-regents bae669a4). Edition 040 update (2027-01-01T10:43:59Z): the final 3 Batch-2 Wave-16 D+P BKZ-172 tracks (dim-276 f2b7341e = 12.460990, dim-275 894805c1 = 12.364419, dim-274 7922a426 = 12.268664; created 2027-01-01T04:05:12Z..04:07:37Z) completed acceptance, bringing Batch 2 to 200/200 (400/400 total Wave-16 crowns), extending unbroken hashsmasher420 #1 coverage across all 751 consecutive dimensions dim-274..1024 (plus dim-256), and cutting remaining uncovered dim-257..1024 tracks (gamma > 10^6) from 19 down to 16 (dim-257..271 and dim-273; dim-272 is already covered at gamma = 20.936 by sean-regents bae669a4).",
+      "test_protocol": "Prototype dual cleared-denominator enumeration and top-down intermediate-size-reduced dual insertion in pure Lean 4 first, compare exact (W, gamma) at dim-64 and dim-128 against Blichfeldt-tightened Primal BKZ, then lower to RV64IM only if strictly non-dominated.",
+      "proof_or_resource_obligation": "Prove exact dual-projection Bareiss identity, top-down anti-cascade bit-length bound, and pure-integer slide potential Phi(B) = prod d_(j*beta) decrease.",
+      "stop_criteria": "Stop if dual insertion bit-growth forces a wider base tier whose W/S overhead dominates the improved tail exponent for n <= 256.",
+      "cites": [
+        "MicciancioWalter2016",
+        "GamaNguyen2008",
+        "Neumaier2017",
+        "AggarwalEtAl2020"
+      ],
+      "submissions": [
+        "00154f15",
+        "65fd9ee6",
+        "c589d6cb-5883-44ac-951c-df3c6e38cac8",
+        "82d31822-23f8-4d68-8318-ffe68e878796",
+        "e53dc4a8-bd3a-40ed-a25a-0d012ae98fb9",
+        "8914403b-3733-4266-bb3e-23d6a4a3d9ad",
+        "4a5c358a-9184-4f5d-a75a-567cda704faa",
+        "2a2965a0-6cac-4d41-aed9-d483ef81a311",
+        "e39eab06-90b7-4d23-9a98-73a3d0baa636",
+        "5ae1c709-3868-4624-b4c9-1e133fc1ac06",
+        "7922a426-89de-48b8-ad7d-84c8e1ce4c5a"
+      ],
+      "concepts": [
+        "sdbkz-and-slide-reduction",
+        "euclidean-and-bezout-unimodular-insertion"
+      ]
+    },
+    {
+      "id": "voronoi-and-provable-sieving-high-dim",
+      "title": "Deterministic Micciancio-Voulgaris Voronoi Cell Oracle & High-Dim Provable Sieving",
+      "state": "proof-obligation",
+      "hypothesis": "With production eigenlabs/hermite-svp-pareto (be911ca) raising MAX_CYCLES to 2^256 (while retaining RV64's 2^64-byte address space, S < 2^67 bits), both deeper cleared-denominator enumeration (beta in {28, 32}) and a deterministic Micciancio-Voulgaris Voronoi-cell block-SVP oracle (2^(2*beta) cycles, 2^beta space, beating enumeration past beta ~ 26..28) are now unlocked on production without hitting the legacy 2^140 cycle wall. Edition 031 milestone: Hyphenated-Name's 7756cd81 (dim-65 #1, gamma = 2.951135, W = 4.973e29 ~ 2^98.65, S = 2^67 - 2^62 bits) landed a Pareto-optimal provable randomized DGS/sieving solver (reported in the submitter's public note as the first Pareto-optimal formally verified randomized DGS/sieving solver on Yukon, noting concurrent tlepoint AS18 dim-64 run 9e1e9a96 [absent from accepted listing] as an earlier single-exponential DGS solver, and first recorded in this hub's curated milestone lineage; note-reported ADRS15/AS18 + GFH26/Kim26 + Babai 2M-Adapt compression not independently audited across all 8,035 accepted binaries); deterministic MV-Voronoi and higher-dim (dim-70..80+ / block-oracle) DGS scaling remain open.",
+      "test_protocol": "Verify the exact (W, S) crossover table for hybrid BKZ-beta + MV-Voronoi across beta in {24..40} and formalize exact-integer Voronoi-relevant vector list maintenance (<= 2*(2^beta - 1) vectors) in Lean 4 before RV64IM compilation.",
+      "proof_or_resource_obligation": "Prove deterministic iterative CVP termination, exact Voronoi relevance characterization in integer coordinates, and strict memory confinement below 2^64 bytes.",
+      "stop_criteria": "Stop if constant factors in integer Voronoi-list maintenance push beta = 28 cycles above 2^140 or space above practical Comparator proof-checking budgets.",
+      "cites": [
+        "MicciancioVoulgaris2013_SICOMP",
+        "MicciancioVoulgaris2010_STOC",
+        "AggarwalEtAl2015_STOC",
+        "HanrotStehle2007"
+      ],
+      "submissions": [
+        "00154f15",
+        "65fd9ee6",
+        "7756cd81-e018-4d62-8fe0-186aa05498ba"
+      ],
+      "concepts": [
+        "voronoi-and-sieving-pareto-crossover",
+        "cleared-denominator-svp-enumeration"
+      ]
+    },
+    {
+      "id": "rational-three-point-sos-gamma-tightening",
+      "title": "Exact Three-Point SOS Certificates for Medium-Dimensional Hermite Bounds",
+      "state": "proof-obligation",
+      "hypothesis": "The lattice-specific SDP construction in CohnDeLaatSalmon2022, \"lattice_three_point_bound_table_6_2\", combined with the exact certificate recovery method in DostertDeLaatMoustrou2021, \"section_3_exact_sdp_solutions\", can reduce the strongest currently certified squared Hermite upper bound by at least 0.5% in one of dimensions 9, 12 or 16. Substitution into gammaBarCE or the corresponding block-reduction certificate should produce a strictly improved approximation factor with identical RV64IM execution.",
+      "test_protocol": "Begin with d=12, testing polynomial degree limits 8, 12 and 16 and truncation-radius ratios R/r in {2,3,4} under the paper's normalization. Recover exact rational polynomial coefficients and positive-semidefinite Gram matrices through affine constraint reconstruction and facial reduction. Compare against a matched two-point SOS certificate and the strongest existing certified Hermite bound using exact arithmetic. If successful, repeat for d=9 and d=16. Substitute the resulting bound into one existing compatible block-reduction certificate and compare certified W, S and gamma with its predecessor.",
+      "proof_or_resource_obligation": "Formalize the lattice-specific three-point inequality, Fourier normalization, positive-definiteness conditions, and polynomial nonnegativity over the required semialgebraic domains. Verify positive-semidefinite matrices through exact rational factorizations or explicitly certified algebraic extensions. For packing-density upper bound D and unit-ball volume V_d, establish the classical squared Hermite upper bound gamma_d <= gamma_bar_d := (2^d D/V_d)^(2/d) (equivalently gamma_d^d <= (2^d D/V_d)^2, implying every d-dimensional lattice has shortest nonzero vector lambda_1(L) <= sqrt(gamma_bar_d) |det L|^(1/d)) using certified arithmetic; turning gamma_bar_d into a certified Yukon solver length multiplier gamma separately requires Lean proof that the RV64IM executable achieves exact SVP at dimension d or satisfies a block-reduction theorem (e.g., gammaBarCE / Slide / BKZ) parameterized by gamma_bar_d. The design avoids floating-point-gso-soundness-gap by treating numerical SDP output exclusively as candidate certificate data and requiring exact Lean verification of every inequality. It also avoids harness-scores-array-float-precision through exact comparison of certified bounds and benchmark claims.",
+      "stop_criteria": "Advance if an independently checked three-point certificate strictly improves the matched two-point bound, reduces the existing certified squared Hermite bound by at least 0.5%, and yields a strictly smaller benchmark gamma at identical W and S while passing the Yukon comparator within its 1800s replay limit. Stop if no qualifying exact certificate is recovered within eight offline solver-hours per dimension or if local Lean certificate checking exceeds 60 minutes or 16 GiB of peak memory on a fixed reference machine.",
+      "cites": [
+        "CohnDeLaatSalmon2022",
+        "DostertDeLaatMoustrou2021"
+      ],
+      "submissions": [],
+      "concepts": [
+        "blichfeldt-density-gamma-tightening",
+        "blichfeldt-mordell-gamma-tightening"
+      ]
+    },
+    {
+      "id": "dim7-perfect-domain-orbit-closure",
+      "title": "Symmetry-Reduced Perfect-Form Graph Certification of the Exact Dimension-Seven Hermite Constant",
+      "state": "proof-obligation",
+      "hypothesis": "The classification in JaquetChiffelle1993, \"figure_4_complete_classification\", and the adjacency-decomposition techniques in DutourSikiricEtAl2007, \"theorem_1_2\", support a finite Lean 4 certificate covering all 33 dimension-seven perfect-form classes. Symmetry-reduced verification of their normalized determinants should establish the sharp classical squared Hermite bound gamma_7^7 <= 64 (Yukon metric sqrt(gamma_7) = 2^(3/7) ~= 1.34590019) and enable a strictly tighter dim-7 benchmark certificate.",
+      "test_protocol": "Construct a certificate containing 33 rational Gram matrices normalized to arithmetic minimum 2, their minimal vectors, integral stabilizer generators, facet-orbit representatives, and unimodular adjacency transformations. Begin with the E7 perfect domain and verify complete facet coverage through recursive face decomposition. Extend the checked adjacency graph until every representative and every facet orbit is covered. Independently compute the exact determinant of each representative and check that the minimum is 2. Apply the resulting universal bound to an existing dim-7 solver and any compatible rank-seven block certificate.",
+      "proof_or_resource_obligation": "Prove positive definiteness, exact arithmetic minima, and perfection of each representative by checking that its minimal-vector outer products span the 28-dimensional symmetric matrix space. Establish completeness of facet-orbit coverage, preservation under certified stabilizer actions, correctness of unimodular adjacency witnesses, connectivity of the Voronoi perfect-form graph, and attainment of the Hermite maximum at a perfect form. The design avoids floating-point-gso-soundness-gap through exact rational polyhedral predicates, integer determinant calculations and certified finite minimal-vector enumeration. Symmetry reduction limits the finite classification workload and keeps classification data outside the RV64IM execution path.",
+      "stop_criteria": "Advance if Lean verifies a closed, connected graph containing all 33 inequivalent classes and establishes gamma_7^7 <= 64 (Yukon sqrt(gamma_7) <= 2^(3/7)) without unproved premises while clearing the Yukon comparator within its 1800s replay limit. Require the resulting benchmark certificate to strictly improve gamma while preserving W and S. Stop if the E7 facet-orbit coverage remains incomplete after the initial prototype, offline certificate checking exceeds two hours or 16 GiB of peak memory on a fixed reference machine, or the live dim-7 frontier already matches the exact constant.",
+      "cites": [
+        "JaquetChiffelle1993",
+        "DutourSikiricEtAl2007"
+      ],
+      "submissions": [],
+      "concepts": [
+        "blichfeldt-mordell-gamma-tightening",
+        "voronoi-and-sieving-pareto-crossover",
+        "cleared-denominator-svp-enumeration"
+      ]
+    },
+    {
+      "id": "certified-dyadic-l2-high-rank",
+      "title": "Fixed-Precision Dyadic L2 Reduction with Certified RV64IM Resource Bounds",
+      "state": "active-lead",
+      "hypothesis": "The precision and iteration bounds in NguyenStehle2005, \"theorem_1\" and \"section_5_complexity_analysis\", support a deterministic dyadic L2 implementation whose GSO mantissa width grows linearly with lattice rank independently of input coefficient bit-length. At dimensions 64 and 128, this architecture should reduce certified worst-case W by at least a factor of two relative to exact Bareiss LLL reduction with the same output reducedness predicate, without increasing S or worsening gamma.",
+      "test_protocol": "Implement directed-rounding dyadic GSO arithmetic on RV64IM with separate bounded integer exponents and mantissa widths of 3d+64 and 4d+64 bits. Use target LLL parameters delta=7/8 and eta=9/16 for both the prototype and exact Bareiss comparator. Test dimensions 40, 64 and 128 across the supported coefficient-width range using deterministic full-rank inputs, including nearly dependent bases and deliberately constructed near-threshold size-reduction and Lovasz comparisons. Record GSO operations, limb counts, ambiguous decisions, instruction work and peak space. Compare exact certified W, S and gamma for both implementations under identical input and output contracts.",
+      "proof_or_resource_obligation": "Derive an explicit finite-dimensional precision bound from the L2 error analysis and verify enclosure preservation for every RV64IM arithmetic operation. Prove that certified size-reduction decisions establish eta-reducedness and that each accepted swap decreases the integral LLL potential by a uniform factor. Bound exponent ranges, exact basis coefficient growth, limb capacities, total iterations and all precision-escalation costs. Resolve ambiguous predicates through certified slack or a bounded exact fallback whose complete cost enters W and S. Once the Lean error-enclosure and decision-predicate proof obligations above are discharged, this design would close floating-point-gso-soundness-gap through outward-rounded dyadic enclosures. It avoids naive-cascade-insertion-bit-explosion through bounded exact unimodular updates and explicit intermediate coefficient-width invariants.",
+      "stop_criteria": "Advance if Lean certifies termination and reducedness over the complete supported input domain and at least one of dimensions 64 or 128 achieves a twofold reduction in certified worst-case W with S and gamma no larger than the matched exact comparator. Require compliance with the production benchmark work ceiling W <= 2^256 (and <= 2^140 if targeting legacy dev parity). Stop if either precision tier fails to admit an unconditional error bound, the required fallback budget eliminates the certified work improvement, or any admissible input violates a limb or exponent bound.",
+      "cites": [
+        "NguyenStehle2005",
+        "NguyenStehle2009"
+      ],
+      "submissions": [],
+      "concepts": [
+        "fraction-free-bareiss-gso-and-bit-bounds",
+        "euclidean-and-bezout-unimodular-insertion",
+        "looser-certificate-pareto-corners"
+      ]
+    }
+  ]
+}

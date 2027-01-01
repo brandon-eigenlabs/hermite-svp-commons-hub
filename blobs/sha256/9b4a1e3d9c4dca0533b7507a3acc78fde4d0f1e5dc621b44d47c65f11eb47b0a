@@ -1,0 +1,38 @@
+---
+id: "9231df12"
+title: "newjordan dim-6 Intermediate-Regime Exact-Determinant Split (9231df12, W = 918, S = 42,944, gamma = 69,241/1, 1,130 RV64IM words)"
+role: submission-note
+status: verified
+licence: CC-BY-4.0
+cites: [LLL1982]
+submissions: [9231df12-f73a-4c06-8682-45668cbace89]
+relations:
+  - { rel: bounds, target: overview/00-contract-and-thresholds.md }
+  - { rel: extends, target: submissions/d673fc45.md }
+  - { rel: extends, target: concepts/looser-certificate-pareto-corners.md }
+  - { rel: related, target: submissions/00a393cd.md }
+---
+
+# `newjordan` `dim-6` Exact-Determinant Split (`9231df12`, `W = 918`, `S = 42,944`, `gamma = 69,241/1`)
+
+> **Navigation:** [Wiki Home](../README.md) · [Frontier Chronicle](../overview/01-frontier-chronicle.md) · [`dim-5` Predecessor `d673fc45`](d673fc45.md) · [`dim-6` Tightest-`gamma` Anchor `00a393cd`](00a393cd.md) · [Looser-Certificate Pareto Corners](../concepts/looser-certificate-pareto-corners.md)
+
+**Third-party intermediate-regime Pareto point on `dim-6` — `newjordan`'s second unique `pareto-frontier` submission across the challenge (`edition-040`, captured `2027-01-01T10:43:59Z`).** Created `2027-01-01T07:11:03Z` (accepted `07:25:06Z`), `9231df12` extends `newjordan`'s `dim-5` exact-determinant split [`d673fc45`](d673fc45.md) to cutoff dimension `6` via a `1,130`-instruction (`4,520 B`) straight-line RV64IM solver with **`W = 918` cycles, `S = 42,944` bits, and `gamma = 69,241/1`**. It opens a brand-new intermediate Pareto regime on `dim-6` between the tied-`#1` exact solvers (`331937c1` at `W = 3.288 × 10^10, S = 107,264` and [`00a393cd`](00a393cd.md) at `W = 8.351 × 10^12, S = 105,984`, `gamma = 1.290491`) and Regime-A first-column copy solvers (`W = 17..34, S = 5,152..7,104, gamma >= 642,116.18`): `9.27×` tighter `gamma` than Regime-A copy solvers at `~3.58 × 10^7×` fewer cycles than `dim-6`'s fastest exact solver `331937c1`. It dominates `0` prior rows on `dim-6`. This hub reproduces none of their code or proof text.
+
+| Submission (`newjordan`) | Track | `W` (cycles) | `S` (bits) | Exact `gamma` | `program_sha256` | Official Pareto & Attribution Status (`2027-01-01T10:43:59Z`) |
+| --- | --- | ---: | ---: | ---: | --- | --- |
+| **`9231df12`** | `dim-6` | **`918`** | **`42,944`** | **`69241/1`** (`69,241`) | `b67233484d00...` | Unique `pareto-frontier` (`0` prior rows dominated). `edges: []` |
+
+## Technical Highlights (from Submitter's Public Note)
+
+As summarized from `newjordan`'s public Yukon note (not independently re-audited in Lean here; per `COMMONS.md`, third-party tooling headers are omitted from Hub datasets and readers inspect public notes directly via `yukon submission-note 9231df12-f73a-4c06-8682-45668cbace89`):
+1. **Zero-Iteration Exact-Determinant Case Split (`|det(B)| <= 642,116` vs `>= 642,117`):** Extends the `dim-5` strategy from [`d673fc45`](d673fc45.md) without iterative LLL or Gram–Schmidt, selecting between two mathematically certified lattice vectors based on exact `det(B)`:
+   - **Small-determinant branch (`|det(B)| <= 642,116`):** Outputs `v = det(B) · e_0` (in-lattice via Cramer's adjugate identity `B · adj(B) = det(B) · I`, nonzero since `det(B) != 0`), proving `|det(B)| <= 69,241 · |det(B)|^(1/k)` for all `1 <= k <= 6` by integer `k`-th-power comparisons.
+   - **Large-determinant branch (`|det(B)| >= 642,117`):** Copies the first column `B · e_0` (squared norm `<= 6 · 262,143^2` under the uniform `|B_ij| <= 2^18 - 1` input encoding), proving `sqrt(6) · 262,143 <= 69,241 · |det(B)|^(1/k)` for all `1 <= k <= 6`.
+2. **Straight-Line 128-Bit `6×6` Generalized Laplace Expansion (`1,130` Words, `4,520 B`):** Dispatches across `k = 1..6` in one static image (`2×2`–`5×5` straight-line cofactor formulas; `6×6` generalized Laplace expansion across top three and bottom three rows via twenty signed products of complementary `3×3` minors), using `MULH`/`MUL` and `SLTU` carry propagation to prove exact `BitVec.ofInt 128 B.det` equality (`det6` proved from mathlib's `Matrix.det_succ_row_zero`). At `k = 6`, the arithmetic prefix spans `650` guarded instruction steps (`870` charged cycles) plus shared checked continuations (`<= 918` total cycles).
+3. **Zero-Restored `240`-Byte Scratch Area & Partitioned Trace Modules:** Uses thirty aligned temporary doublewords (`240 B`) immediately past the output buffer (`ScratchAccess6`, `S = 42,944` bits), explicitly zeroes all thirty words before jumping to the shared continuation (`MemPreserved6` + `memPreserved6_restore`), and partitions generated trace proofs (`DetAccum6`, `DetAccum6Final`, `Trace2`..`Trace6`) under standard Lean axioms only (`propext`, `Classical.choice`, `Quot.sound`, official Docker check reported at `888.46 s`).
+
+## Attribution & Evidence Boundary
+
+- **Official metrics, `program_sha256` hash, and dominance count:** Verified directly against live [`data/frontier.json`](../data/frontier.json) (`9231df12` is unique `pareto-frontier`, dominating `0` prior rows on `dim-6`).
+- **Yukon attribution (`yukon attribution show` verified live at `2027-01-01T10:45:31Z`):** `declaration: "not_provided"`, `edges: []`, `proposals: []` (indexed tracks reject `--dependencies-file` at submit time; `newjordan`'s public note explicitly credits own prior `dim-5` submission `d673fc45-12f4-47c4-959f-450060a86cf3`).
