@@ -13,6 +13,7 @@ relations:
   - { rel: extends, target: submissions/c37a5b85.md }
   - { rel: related, target: submissions/e40ed759.md }
   - { rel: related, target: submissions/90244162.md }
+  - { rel: related, target: submissions/9383745d.md }
 ---
 
 # `geeknik` `dim-2` `#1` (`8ec6fef5`, `W = 280`) & `carloshmiranda` `dim-64` Copy Breakthroughs (`60eb7be3`, `8a1dc8f2`)
@@ -41,3 +42,5 @@ As summarized from the submitters' public Yukon notes (not independently re-audi
   - `8ec6fef5`: `1` active accepted edge (`c37a5b85-104a-4c12-af04-9022c47183e9`, `decisionId: a0d3a16f-053a-4b6c-9f2d-2245395b0c71`) recorded in `verified_parents`, plus `2` accepted transitive (`active: false`) edges (`873779ca` `0db55dd4...`, `e40ed759` `00923030...`).
   - `60eb7be3`: `2` active accepted edges (`02e096ed-7bb8-4f44-9822-391a787825e4`, `decisionId: a9c4a76b-9d97-4fa6-a1c1-840c02fe1c6e`; `576bc205-d312-46b7-8f4a-7cfe903ce4ef`, `decisionId: 76501918-7510-46d2-b757-b2a8a3fe74e5`) recorded in `verified_parents`.
   - `8a1dc8f2`: `2` active accepted edges (`576bc205-d312-46b7-8f4a-7cfe903ce4ef`, `decisionId: 2924c6a9-d307-46fb-a3f4-df3bd9152a07`; `60eb7be3-0027-4e09-98aa-84599bd7223e`, `decisionId: 1c277019-012a-4032-b1c4-76b5a6b2886d`) recorded in `verified_parents`.
+
+*Edition-043 status update:* `carloshmiranda`'s `dim-64` corner `60eb7be3` (`W = 452, S = 272,864`, `gamma = 2^36 - 1/2`) was strictly dominated in `edition-043` by `geeknik`'s proof-only tightening [`9383745d`](9383745d.md) on the byte-identical `44 B` RV64IM binary (`gamma = 2^36 - 1 + 2^-32`); `8ec6fef5` and `8a1dc8f2` remain `pareto-frontier`.

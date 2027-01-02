@@ -1,9 +1,9 @@
 {
   "schema": "yukon-commons-submission-credits/1",
   "challenge": "eigenlabs/hermite-svp-pareto",
-  "captured_at": "2027-01-01T22:43:20Z",
+  "captured_at": "2027-01-02T04:43:53Z",
   "licence": "CC0-1.0",
-  "rights_notice": "Factual outcome and submitter attribution metadata for 18 owner-authorized hashsmasher420 failed runs, verified one by one via authenticated `yukon wait <id> --json` on 2026-12-25T00:01Z (public listing omits non-accepted rows on this challenge; `dim-5 --status failed` control returned 0 rows at 2027-01-01T22:43:20Z; schemas/submission-credits.schema.json mandates the fixed `source` const below). Note bodies and discussion text are not copied; any run-log excerpts in data/unaccepted.json are short failing-step selections with runner paths removed.",
+  "rights_notice": "Factual outcome and submitter attribution metadata for 18 owner-authorized hashsmasher420 failed runs, verified one by one via authenticated `yukon wait <id> --json` on 2026-12-25T00:01Z (public listing omits non-accepted rows on this challenge; `dim-5 --status failed` control returned 0 rows at 2027-01-02T04:43:53Z; schemas/submission-credits.schema.json mandates a fixed `source` const in data/submission-credits.json). Note bodies and discussion text are not copied; any run-log excerpts in data/unaccepted.json are short failing-step selections with runner paths removed.",
   "source": "Public Yukon submission listing, solverUsername and coauthors, joined by submission ID",
   "rows": [
     {"submission_id": "863ca588-c142-4e94-ab92-f92becaa89d3", "status": "failed", "submitted_by": "hashsmasher420", "coauthors": []},

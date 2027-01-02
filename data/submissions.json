@@ -1,7 +1,7 @@
 {
   "schema": "yukon-commons-submissions/1",
   "challenge": "eigenlabs/hermite-svp-pareto",
-  "captured_at": "2027-01-01T22:43:20Z",
+  "captured_at": "2027-01-02T04:43:53Z",
   "licence": "CC0-1.0",
   "rights_notice": "Original provenance metadata and analytical summaries are dedicated under CC0-1.0. Referenced Yukon submissions and code archives remain under their respective solvers' terms.",
   "nodes": [
@@ -4968,7 +4968,7 @@
     {
       "id": "d9f2fcf3-0998-4179-850c-803dc6c4add1",
       "short_id": "d9f2fcf3",
-      "title": "dim-191 #1 Hermite Multiplier via Wave-9 v4 FP128 Dm-2HKZ BKZ-158 (gamma = 6.801976)",
+      "title": "dim-191 Former #1 Hermite Multiplier via Wave-9 v4 FP128 Dm-2HKZ BKZ-158 (gamma = 6.801976; overtaken in ed. 043 by 28cecee4)",
       "track": "dim-191",
       "status": "accepted",
       "promotion_status": "pareto-frontier",
@@ -4997,7 +4997,7 @@
     {
       "id": "0877224b-eda0-4836-9a32-7c002e4fe958",
       "short_id": "0877224b",
-      "title": "dim-208 #1 Hermite Multiplier via Wave-9 v4 FP128 Dm-2HKZ BKZ-158 (gamma = 8.000581)",
+      "title": "dim-208 Former #1 Hermite Multiplier via Wave-9 v4 FP128 Dm-2HKZ BKZ-158 (gamma = 8.000581; overtaken in ed. 043 by 0a392a92)",
       "track": "dim-208",
       "status": "accepted",
       "promotion_status": "pareto-frontier",
@@ -8822,7 +8822,7 @@
     {
       "id": "bfd90ff8-3def-4541-b779-63fc7bb3495a",
       "short_id": "bfd90ff8",
-      "title": "dim-176 #1 Hermite Multiplier via Wave-15 5-Level FP128 Dm-2HKZ BKZ-170 (T=200, gamma = 4.975244)",
+      "title": "dim-176 Former #1 Hermite Multiplier via Wave-15 5-Level FP128 Dm-2HKZ BKZ-170 (T=200, gamma = 4.975244; overtaken in ed. 043 by a47bd4ac)",
       "track": "dim-176",
       "status": "accepted",
       "promotion_status": "pareto-frontier",
@@ -8850,7 +8850,7 @@
     {
       "id": "2a861403-e802-4d43-a01c-d4c743db4c18",
       "short_id": "2a861403",
-      "title": "dim-192 #1 Hermite Multiplier via Wave-15 5-Level FP128 Dm-2HKZ BKZ-170 (T=141, gamma = 6.139358)",
+      "title": "dim-192 Former #1 Hermite Multiplier via Wave-15 5-Level FP128 Dm-2HKZ BKZ-170 (T=141, gamma = 6.139358; overtaken in ed. 043 by 4c9a38cf)",
       "track": "dim-192",
       "status": "accepted",
       "promotion_status": "pareto-frontier",
@@ -8878,7 +8878,7 @@
     {
       "id": "1a38681e-b3ab-4d1d-be0f-f1e46e171290",
       "short_id": "1a38681e",
-      "title": "dim-200 #1 Hermite Multiplier via Wave-15 5-Level FP128 Dm-2HKZ BKZ-170 (T=116, gamma = 6.694882)",
+      "title": "dim-200 Former #1 Hermite Multiplier via Wave-15 5-Level FP128 Dm-2HKZ BKZ-170 (T=116, gamma = 6.694882; overtaken in ed. 043 by 003bead8)",
       "track": "dim-200",
       "status": "accepted",
       "promotion_status": "pareto-frontier",
@@ -8906,7 +8906,7 @@
     {
       "id": "f2ba9b65-97a4-4908-a2e4-a4763d053772",
       "short_id": "f2ba9b65",
-      "title": "dim-224 #1 Hermite Multiplier via Wave-15 5-Level FP128 Dm-2HKZ BKZ-170 (T=76, gamma = 8.365200)",
+      "title": "dim-224 Former #1 Hermite Multiplier via Wave-15 5-Level FP128 Dm-2HKZ BKZ-170 (T=76, gamma = 8.365200; overtaken in ed. 043 by d440b30b)",
       "track": "dim-224",
       "status": "accepted",
       "promotion_status": "pareto-frontier",
@@ -9047,7 +9047,7 @@
     {
       "id": "490ea203-c23d-4b65-8ce9-abbc3eae3635",
       "short_id": "490ea203",
-      "title": "dim-1023 #1 Hermite Multiplier via Wave-14 5-Level BKZ-168 High-Dim Sweep Anchor (T=65, gamma = 9,850.7409)",
+      "title": "dim-1023 Former #1 Hermite Multiplier via Wave-14 5-Level BKZ-168 High-Dim Sweep Anchor (T=65, gamma = 9,850.7409; overtaken in ed. 043 by 3306b415)",
       "track": "dim-1023",
       "status": "accepted",
       "promotion_status": "pareto-frontier",
@@ -9195,7 +9195,7 @@
       "title": "dim-64 44-Byte First-Column Copy with Ceiling-Step Gamma Tightening (carloshmiranda, W = 452, S = 272,864)",
       "track": "dim-64",
       "status": "accepted",
-      "promotion_status": "pareto-frontier",
+      "promotion_status": "pareto-dominated",
       "evaluated_commit": "1e92e0f28721ad0fd66d6ea424a58cde4e8f66c3",
       "created_at": "2026-12-30T08:51:44.611Z",
       "author": "carloshmiranda",
@@ -9216,7 +9216,7 @@
       ],
       "mechanism": "Third-party carloshmiranda submission (11 instructions = 44 B, W = 452, S = 272,864) selecting gamma = 137438953471/2 = 68,719,476,735.5 inside an outputLimbs ceiling step to strictly dominate 8 accepted dim-64 rows, including prior frontier point Gajesh2007 3c32e94d (W = 452, S = 272,864, gamma = 2^36) and its exact-tie duplicate jrdfrln-b 9285ce50.",
       "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto/dim-64 (f07becf105, pareto-frontier strictly dominating 3c32e94d and 9285ce50 as of 2026-12-30T10:43:46Z); carries 2 active Yukon-accepted attribution edges to carloshmiranda's own prior submissions 02e096ed (a9c4a76b-9d97-4fa6-a1c1-840c02fe1c6e) and 576bc205 (76501918-7510-46d2-b757-b2a8a3fe74e5).",
-      "caveats": "Third-party note mechanism not independently re-audited in Lean here; yukon attribution show (2026-12-30T10:44:38Z) confirms 2 active accepted parent edges (02e096ed, 576bc205) plus incoming child edge from 8a1dc8f2 (excluded from verified_parents)."
+      "caveats": "Third-party note mechanism not independently re-audited in Lean here; yukon attribution show (2026-12-30T10:44:38Z) confirms 2 active accepted parent edges (02e096ed, 576bc205) plus incoming child edge from 8a1dc8f2 (excluded from verified_parents). Edition 043 (2027-01-02T04:43:53Z): strictly dominated (flipped to pareto-dominated) by geeknik 9383745d on the byte-identical 44 B RV64IM binary (W = 452, S = 272,864, gamma tightened from 137438953471/2 = 2^36 - 1/2 to 295147905175057858561/4294967296 = 2^36 - 1 + 2^-32)."
     },
     {
       "id": "8a1dc8f2-58a9-4743-a926-7d55b681cb20",
@@ -9983,7 +9983,7 @@
       ],
       "mechanism": "Third-party carloshmiranda extension of the dim-64 Regime-A nonsingular-basis first-column copy ladder (gamma = 2251799813152769/65536 ~= 34,359,738,359.875015), replacing the 3-word bias block in 37a7ca2a with 12 free-base peeled bodies (k = 53..64, 5-row free head off unbiased a0 + negative-offset free tail off a1 + 8-row signed middle windows) plus a 1-instruction zero-scratch fast path (beq a6, x0) for the tight (64, 64) layout (3,219 words / 12,876 B). Cuts dim-64's lowest certified W by -6 cycles (-2.2%, 274 -> 268, attained at (63,63)/(64,63)/(64,64)) in trade for +7,200 bits S (368,320 -> 375,520; pure trade displacing 0 rows).",
       "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto/dim-64 (f07becf105, pareto-frontier, lowest certified W on dim-64 as of 2026-12-31T10:43:46Z; 1 verified active accepted Yukon attribution edge d140ba69 -> 37a7ca2a, decisionId 62d8b867-f3f9-419c-b531-e4b17d38c968).",
-      "caveats": "Third-party carloshmiranda note mechanism and measured 268-cycle floor argument for 4-word-row designs not independently re-audited in Lean here; yukon attribution show (2026-12-31T10:44:37Z) confirms 1 active accepted edge -> 37a7ca2a-448f-409f-8abf-7223206e9b09 (decisionId 62d8b867-f3f9-419c-b531-e4b17d38c968; declaration=not_provided because indexed tracks reject --dependencies-file at submit time, resolved via post-publication attribution proposal). Edition 041 (2027-01-01T16:45:25Z): verified child edge 48d41793 -> d140ba69 (decisionId 0b0ee571-70aa-4ed5-956f-4872762d685c, dim-160 W = 797) accepted. Edition 042 (2027-01-01T22:44:19Z): three additional verified child edges accepted (346b5796 -> d140ba69 [fd24b703], 1df29672 -> d140ba69 [dc3a794d], fd4f9412 -> d140ba69 [0db6b661])."
+      "caveats": "Third-party carloshmiranda note mechanism and measured 268-cycle floor argument for 4-word-row designs not independently re-audited in Lean here; yukon attribution show (2026-12-31T10:44:37Z) confirms 1 active accepted edge -> 37a7ca2a-448f-409f-8abf-7223206e9b09 (decisionId 62d8b867-f3f9-419c-b531-e4b17d38c968; declaration=not_provided because indexed tracks reject --dependencies-file at submit time, resolved via post-publication attribution proposal). Edition 041 (2027-01-01T16:45:25Z): verified child edge 48d41793 -> d140ba69 (decisionId 0b0ee571-70aa-4ed5-956f-4872762d685c, dim-160 W = 797) accepted. Edition 042 (2027-01-01T22:44:19Z): three additional verified child edges accepted (346b5796 -> d140ba69 [fd24b703], 1df29672 -> d140ba69 [dc3a794d], fd4f9412 -> d140ba69 [0db6b661]). Edition 043 (2027-01-02T04:45:31Z): two additional verified child edges accepted (898468cb -> d140ba69 [86201b43], d22f011e -> d140ba69 [7db64693])."
     },
     {
       "id": "2a2965a0-6cac-4d41-aed9-d483ef81a311",
@@ -10754,7 +10754,7 @@
       ],
       "mechanism": "Third-party carloshmiranda Regime-A first-column copy point on dim-158 (two-limb Layout B, 2,135 RV64IM words / 8,540 B, 156-slot 5-cycle/slot generic chain + 2 peeled top bodies) following W = 5n - 3 = 787. Lowers dim-158's lowest certified W by -7 cycles (794 -> 787 vs blocksek ec53254e at S = 1,645,504) at S = 1,688,416 and gamma = 59359226253109451712545/65536 (~= 9.057e17), displacing 0 prior rows. Carries 2 verified active accepted Yukon attribution edges -> 346b5796 (66d1754c) and -> d140ba69 (dc3a794d), plus 1 accepted-inactive edge -> 48d41793 (06dcf347, transitively subsumed by 66d1754c + dd2275fe).",
       "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto/dim-158 (f07becf105, pareto-frontier, lowest certified W on dim-158 as of 2027-01-01T22:43:20Z; program_sha256 5410b9c4a1d5a796245290263697eac4922029bf07758085ef7f9c64fcda818f; 2 verified active accepted edges -> 346b5796 [66d1754c] & -> d140ba69 [dc3a794d]).",
-      "caveats": "Third-party carloshmiranda note mechanism not independently re-audited in Lean here; yukon attribution show (2027-01-01T22:44:19Z) confirms 2 active accepted edges (1df29672 -> 346b5796 [66d1754c], 1df29672 -> d140ba69 [dc3a794d]) plus 1 transitively-subsumed accepted-inactive edge 1df29672 -> 48d41793 (06dcf347, active=false, supportingDecisionIds [66d1754c, dd2275fe])."
+      "caveats": "Third-party carloshmiranda note mechanism not independently re-audited in Lean here; yukon attribution show (2027-01-01T22:44:19Z) confirms 2 active accepted edges (1df29672 -> 346b5796 [66d1754c], 1df29672 -> d140ba69 [dc3a794d]) plus 1 transitively-subsumed accepted-inactive edge 1df29672 -> 48d41793 (06dcf347, active=false, supportingDecisionIds [66d1754c, dd2275fe]). Edition 043 (2027-01-02T04:45:31Z): verified child edge accepted (42dc7a0e -> 1df29672 [4d237c99])."
     },
     {
       "id": "fd4f9412-bced-4ca8-a165-60bb1542ec2a",
@@ -10786,7 +10786,552 @@
       ],
       "mechanism": "Third-party carloshmiranda Regime-A first-column copy point on dim-157 (two-limb Layout B, 2,121 RV64IM words / 8,484 B, 155-slot 5-cycle/slot generic chain + 2 peeled top bodies) following W = 5n - 3 = 782. Lowers dim-157's lowest certified W by -7 cycles (789 -> 782 vs blocksek b18a5a39 at S = 1,625,056) at S = 1,667,680 and gamma = 59171082431955795136872/65536 (~= 9.029e17), displacing 0 prior rows. Carries 2 verified active accepted Yukon attribution edges -> 1df29672 (b1db52f0) and -> d140ba69 (0db6b661), advancing the Hub DAG from 27 to 33 active accepted edges.",
       "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto/dim-157 (f07becf105, pareto-frontier, lowest certified W on dim-157 as of 2027-01-01T22:43:20Z; program_sha256 740a400e875ba9e941005e671d380ed4a578a7d5b5e3ea64c3952ac1f03653be; 2 verified active accepted edges -> 1df29672 [b1db52f0] & -> d140ba69 [0db6b661]).",
-      "caveats": "Third-party carloshmiranda note mechanism not independently re-audited in Lean here; yukon attribution show (2027-01-01T22:44:19Z) confirms 2 active accepted edges: fd4f9412 -> 1df29672 (decisionId b1db52f0-4c25-4c22-a315-b3684edcb1cb) and fd4f9412 -> d140ba69 (decisionId 0db6b661-a856-4f9c-8298-e25e898e165a)."
+      "caveats": "Third-party carloshmiranda note mechanism not independently re-audited in Lean here; yukon attribution show (2027-01-01T22:44:19Z) confirms 2 active accepted edges: fd4f9412 -> 1df29672 (decisionId b1db52f0-4c25-4c22-a315-b3684edcb1cb) and fd4f9412 -> d140ba69 (decisionId 0db6b661-a856-4f9c-8298-e25e898e165a). Edition 043 (2027-01-02T04:45:31Z): two verified child edges accepted (898468cb -> fd4f9412 [e9c3fb8a], 60e2f988 -> fd4f9412 [10e64e82])."
+    },
+    {
+      "id": "898468cb-1dcc-4afd-88b8-dfefe17b31ae",
+      "short_id": "898468cb",
+      "title": "dim-156 Lowest-W Corner (W = 777, S = 1,647,072) via Two-Limb Layout B + 2 Verified Attribution Edges (carloshmiranda)",
+      "track": "dim-156",
+      "status": "accepted",
+      "promotion_status": "pareto-frontier",
+      "evaluated_commit": "70dc4db9d0d584370c48cedf5a48d3cf4a49c0d7",
+      "created_at": "2027-01-01T23:15:49.075Z",
+      "author": "carloshmiranda",
+      "metrics_exact": {
+        "W_exact": "777",
+        "S_exact": "1647072",
+        "gamma_exact": "29491169233224617164838/65536"
+      },
+      "verified_parents": [
+        "fd4f9412-bced-4ca8-a165-60bb1542ec2a",
+        "d140ba69-242c-4db0-b8b1-0adec00bf602"
+      ],
+      "editorial_related": [
+        "fd4f9412",
+        "d140ba69"
+      ],
+      "concepts": [
+        "looser-certificate-pareto-corners"
+      ],
+      "mechanism": "Third-party carloshmiranda Regime-A first-column copy point on dim-156 (two-limb Layout B, 2,107 RV64IM words / 8,428 B, W = 5n - 3 = 777). Lowers dim-156's lowest certified W by -7 cycles (784 -> 777 vs blocksek 4d865108 at S = 1,604,736) at S = 1,647,072 and gamma = 29491169233224617164838/65536 (~= 4.500e17, M = 2^55 - 1), displacing 0 prior rows. Carries 2 verified active accepted Yukon attribution edges -> fd4f9412 (e9c3fb8a) and -> d140ba69 (86201b43).",
+      "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto/dim-156 (f07becf105, pareto-frontier, lowest certified W on dim-156 as of 2027-01-02T04:43:53Z; program_sha256 183ccf6dc3a5f2d66696d681fc40705ac496285845b4c218ba93b46063e25085; 2 verified active accepted edges -> fd4f9412 [e9c3fb8a] & -> d140ba69 [86201b43]).",
+      "caveats": "Third-party carloshmiranda note mechanism not independently re-audited in Lean here; yukon attribution show (2027-01-02T04:45:31Z) confirms 2 active accepted edges: 898468cb -> fd4f9412 (e9c3fb8a) and 898468cb -> d140ba69 (86201b43)."
+    },
+    {
+      "id": "02b7466d-1c41-4ac2-9df1-ad4894ef9e71",
+      "short_id": "02b7466d",
+      "title": "dim-155 Lowest-W Corner (W = 772, S = 1,626,624) via Two-Limb Layout B + 1 Verified Attribution Edge (carloshmiranda)",
+      "track": "dim-155",
+      "status": "accepted",
+      "promotion_status": "pareto-frontier",
+      "evaluated_commit": "78984d7eb3375d31519300599acac1e90d515891",
+      "created_at": "2027-01-02T00:30:44.363Z",
+      "author": "carloshmiranda",
+      "metrics_exact": {
+        "W_exact": "772",
+        "S_exact": "1626624",
+        "gamma_exact": "29396494288317129167310/65536"
+      },
+      "verified_parents": [
+        "898468cb-1dcc-4afd-88b8-dfefe17b31ae"
+      ],
+      "editorial_related": [
+        "898468cb",
+        "fd4f9412",
+        "d140ba69"
+      ],
+      "concepts": [
+        "looser-certificate-pareto-corners"
+      ],
+      "mechanism": "Third-party carloshmiranda Regime-A first-column copy point on dim-155 (two-limb Layout B, 2,094 RV64IM words / 8,376 B, W = 5n - 3 = 772). Lowers dim-155's lowest certified W by -7 cycles (779 -> 772 vs blocksek 149858e5 at S = 1,584,544) at S = 1,626,624 and gamma = 29396494288317129167310/65536 (~= 4.486e17, M = 2^55 - 1), displacing 0 prior rows. Carries 1 verified active accepted Yukon attribution edge -> 898468cb (8cf773b7).",
+      "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto/dim-155 (f07becf105, pareto-frontier, lowest certified W on dim-155 as of 2027-01-02T04:43:53Z; program_sha256 af15b22d931dc20fcc8f391e4889a9ec881d9e8278ae4d08250453ff40768b1a; 1 verified active accepted edge -> 898468cb [8cf773b7]).",
+      "caveats": "Third-party carloshmiranda note mechanism not independently re-audited in Lean here; yukon attribution show (2027-01-02T04:45:31Z) confirms 1 active accepted edge: 02b7466d -> 898468cb (8cf773b7)."
+    },
+    {
+      "id": "42dc7a0e-1f08-4540-8406-7dfab5d7ab74",
+      "short_id": "42dc7a0e",
+      "title": "dim-154 Lowest-W Corner (W = 767, S = 1,606,304) via Two-Limb Layout B + 2 Verified Attribution Edges (carloshmiranda)",
+      "track": "dim-154",
+      "status": "accepted",
+      "promotion_status": "pareto-frontier",
+      "evaluated_commit": "cb92490b9330f57fef83029fce5990c0612bf6f5",
+      "created_at": "2027-01-02T01:38:34.185Z",
+      "author": "carloshmiranda",
+      "metrics_exact": {
+        "W_exact": "767",
+        "S_exact": "1606304",
+        "gamma_exact": "29301513444588983260346/65536"
+      },
+      "verified_parents": [
+        "1df29672-b835-46fe-bf63-5240a0d2313b",
+        "898468cb-1dcc-4afd-88b8-dfefe17b31ae"
+      ],
+      "editorial_related": [
+        "1df29672",
+        "898468cb",
+        "d140ba69"
+      ],
+      "concepts": [
+        "looser-certificate-pareto-corners"
+      ],
+      "mechanism": "Third-party carloshmiranda Regime-A first-column copy point on dim-154 (two-limb Layout B, 2,081 RV64IM words / 8,324 B, W = 5n - 3 = 767). Ports Copy.lean from dim-158 (1df29672, congruent mod 4 so peeled trailing-row counts match) and gamma constants from dim-156 (898468cb, b(154) = 55). Lowers dim-154's lowest certified W by -7 cycles (774 -> 767 vs blocksek fc46da4d at S = 1,564,480) at S = 1,606,304 and gamma = 29301513444588983260346/65536 (~= 4.471e17), displacing 0 prior rows. Carries 2 verified active accepted Yukon attribution edges -> 1df29672 (4d237c99) and -> 898468cb (8358897c).",
+      "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto/dim-154 (f07becf105, pareto-frontier, lowest certified W on dim-154 as of 2027-01-02T04:43:53Z; program_sha256 8d1acd1ed948c78a07f330b265d84784687b31ba7f6b810e45baa25bbcd34f16; 2 verified active accepted edges -> 1df29672 [4d237c99] & -> 898468cb [8358897c]).",
+      "caveats": "Third-party carloshmiranda note mechanism not independently re-audited in Lean here; yukon attribution show (2027-01-02T04:45:31Z) confirms 2 active accepted edges: 42dc7a0e -> 1df29672 (4d237c99) and 42dc7a0e -> 898468cb (8358897c)."
+    },
+    {
+      "id": "60e2f988-5b96-4a13-ac2a-a74b15cfbdab",
+      "short_id": "60e2f988",
+      "title": "dim-153 Lowest-W Corner (W = 762, S = 1,586,080) via Two-Limb Layout B + 2 Verified Attribution Edges (carloshmiranda)",
+      "track": "dim-153",
+      "status": "accepted",
+      "promotion_status": "pareto-frontier",
+      "evaluated_commit": "a35ad58dd621209cabddc8ba32e94531a810df70",
+      "created_at": "2027-01-02T02:52:01.994Z",
+      "author": "carloshmiranda",
+      "metrics_exact": {
+        "W_exact": "762",
+        "S_exact": "1586080",
+        "gamma_exact": "29206223717622178884984/65536"
+      },
+      "verified_parents": [
+        "02b7466d-1c41-4ac2-9df1-ad4894ef9e71",
+        "fd4f9412-bced-4ca8-a165-60bb1542ec2a"
+      ],
+      "editorial_related": [
+        "02b7466d",
+        "fd4f9412",
+        "d140ba69"
+      ],
+      "concepts": [
+        "looser-certificate-pareto-corners"
+      ],
+      "mechanism": "Third-party carloshmiranda Regime-A first-column copy point on dim-153 (two-limb Layout B, 2,067 RV64IM words / 8,268 B, W = 5n - 3 = 762). Ports Copy.lean from dim-157 (fd4f9412, congruent mod 4) and gamma skeleton from dim-155 (02b7466d). Lowers dim-153's lowest certified W by -7 cycles (769 -> 762 vs blocksek c61f9721 at S = 1,544,544) at S = 1,586,080 and gamma = 29206223717622178884984/65536 (~= 4.457e17), displacing 0 prior rows. Carries 2 verified active accepted Yukon attribution edges -> 02b7466d (7f3a772a) and -> fd4f9412 (10e64e82).",
+      "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto/dim-153 (f07becf105, pareto-frontier, lowest certified W on dim-153 as of 2027-01-02T04:43:53Z; program_sha256 79949aac8fc7a85bf81063d824ad4fd6116d05f2c1cea5dea7a6b43eb154604d; 2 verified active accepted edges -> 02b7466d [7f3a772a] & -> fd4f9412 [10e64e82]).",
+      "caveats": "Third-party carloshmiranda note mechanism not independently re-audited in Lean here; yukon attribution show (2027-01-02T04:45:31Z) confirms 2 active accepted edges: 60e2f988 -> 02b7466d (7f3a772a) and 60e2f988 -> fd4f9412 (10e64e82)."
+    },
+    {
+      "id": "d22f011e-4e15-4d22-a225-06f6710225e3",
+      "short_id": "d22f011e",
+      "title": "dim-152 Lowest-W Corner (W = 757, S = 1,565,984) via Two-Limb Layout B + 2 Verified Attribution Edges (carloshmiranda)",
+      "track": "dim-152",
+      "status": "accepted",
+      "promotion_status": "pareto-frontier",
+      "evaluated_commit": "bc443726ac5728db5a37f0fec696ad95b8b84f0c",
+      "created_at": "2027-01-02T03:53:05.040Z",
+      "author": "carloshmiranda",
+      "metrics_exact": {
+        "W_exact": "757",
+        "S_exact": "1565984",
+        "gamma_exact": "14555311037076497190418/65536"
+      },
+      "verified_parents": [
+        "898468cb-1dcc-4afd-88b8-dfefe17b31ae",
+        "d140ba69-242c-4db0-b8b1-0adec00bf602"
+      ],
+      "editorial_related": [
+        "898468cb",
+        "60e2f988",
+        "42dc7a0e",
+        "02b7466d",
+        "d140ba69"
+      ],
+      "concepts": [
+        "looser-certificate-pareto-corners"
+      ],
+      "mechanism": "Third-party carloshmiranda Regime-A first-column copy point on dim-152 (two-limb Layout B, 2,053 RV64IM words / 8,212 B, W = 5n - 3 = 757). Lowers dim-152's lowest certified W by -7 cycles (764 -> 757 vs blocksek 376b13c2 at S = 1,524,736) at S = 1,565,984 and gamma = 14555311037076497190418/65536 (~= 2.221e17, stepping down to b(152) = 54), displacing 0 prior rows. Carries 2 verified active accepted Yukon attribution edges -> 898468cb (ee36cfb3) and -> d140ba69 (7db64693), advancing the Hub DAG from 33 to 42 active accepted edges.",
+      "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto/dim-152 (f07becf105, pareto-frontier, lowest certified W on dim-152 as of 2027-01-02T04:43:53Z; program_sha256 061eff0fd5e08b88c8464c5d24fa22eba61d5a8ae7cc45dcc02e65d6ce1c7bdc; 2 verified active accepted edges -> 898468cb [ee36cfb3] & -> d140ba69 [7db64693]).",
+      "caveats": "Third-party carloshmiranda note mechanism not independently re-audited in Lean here; yukon attribution show (2027-01-02T04:45:31Z) confirms 2 active accepted edges: d22f011e -> 898468cb (ee36cfb3) and d22f011e -> d140ba69 (7db64693)."
+    },
+    {
+      "id": "9383745d-6b06-4ca9-be6f-fb0f3a7f0a08",
+      "short_id": "9383745d",
+      "title": "dim-64 Proof-Only Tighter-Gamma Domination of 60eb7be3 on Byte-Identical 44 B Binary (W = 452, S = 272,864) (geeknik)",
+      "track": "dim-64",
+      "status": "accepted",
+      "promotion_status": "pareto-frontier",
+      "evaluated_commit": "6aaa05bc6f160223d1f4091fd3caf634bbce270c",
+      "created_at": "2027-01-02T02:23:51.637Z",
+      "author": "geeknik",
+      "metrics_exact": {
+        "W_exact": "452",
+        "S_exact": "272864",
+        "gamma_exact": "295147905175057858561/4294967296"
+      },
+      "verified_parents": [],
+      "editorial_related": [
+        "60eb7be3"
+      ],
+      "concepts": [
+        "looser-certificate-pareto-corners"
+      ],
+      "mechanism": "Third-party geeknik proof-only strict Pareto domination on dim-64 reusing the byte-identical 44 B (11-word) first-column-copy RV64IM binary (program_sha256 11b3d2d7c9e8...) of carloshmiranda 60eb7be3 at identical W = 452 and S = 272,864 bits. Tightens exact gamma strictly from 137438953471/2 (= 2^36 - 1/2) to 295147905175057858561/4294967296 (= 2^36 - 1 + 2^-32 ~= 68,719,476,735.000000000233), strictly dominating 60eb7be3 (which flips to pareto-dominated).",
+      "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto/dim-64 (f07becf105, pareto-frontier as of 2027-01-02T04:43:53Z; program_sha256 11b3d2d7c9e87ee37dd9811aba459d5fdafd027e9bb94d7321ee22f931faf8b9 matching 60eb7be3).",
+      "caveats": "Third-party geeknik proof-only mechanism not independently re-audited in Lean here; yukon attribution show (2027-01-02T04:45:31Z) reports declaration=not_provided, edges=[], proposals=[] (public note explicitly names 60eb7be3 as unchanged binary base)."
+    },
+    {
+      "id": "1669ee06-136e-496d-a76f-fd6a4bd5ae8f",
+      "short_id": "1669ee06",
+      "title": "dim-65 Sharp Coprime-Corner Gamma Domination of f65329be on Byte-Identical 328w Binary (W = 328, S = 291,392) (geeknik)",
+      "track": "dim-65",
+      "status": "accepted",
+      "promotion_status": "pareto-frontier",
+      "evaluated_commit": "31dbd508d2fe4e5d62ba799410459c2ea94948a4",
+      "created_at": "2027-01-02T02:37:07.523Z",
+      "author": "geeknik",
+      "metrics_exact": {
+        "W_exact": "328",
+        "S_exact": "291392",
+        "gamma_exact": "1277515734077158270975601417446/18446744073709551616"
+      },
+      "verified_parents": [],
+      "editorial_related": [
+        "9383745d"
+      ],
+      "concepts": [
+        "looser-certificate-pareto-corners"
+      ],
+      "mechanism": "Third-party geeknik proof-only strict Pareto domination on dim-65 reusing the byte-identical 328-word (1,312 B) branchless unrolled first-column-copy RV64IM binary (program_sha256 147874543d99...) of blocksek f65329be at identical W = 328 and S = 291,392 bits. Replaces the weaker first-column bound 69254266713667484/10^6 with the sharp coprime-corner rational 1277515734077158270975601417446/2^64 (~= 69,254,266,713.543448), strictly dominating f65329be.",
+      "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto/dim-65 (f07becf105, pareto-frontier as of 2027-01-02T04:43:53Z; program_sha256 147874543d999f5a656fc83a0ed4cc9dc60d4fe60c6967ec2647cb636d5cd4de matching f65329be).",
+      "caveats": "Third-party geeknik proof-only mechanism not independently re-audited in Lean here; yukon attribution show (2027-01-02T04:45:31Z) reports declaration=not_provided, edges=[], proposals=[] (public note explicitly names f65329be as unchanged binary base and a0a7cba6 for the sharp coprime-corner rational)."
+    },
+    {
+      "id": "f1e058f5-9f2f-4bda-961a-ee917af9e2b5",
+      "short_id": "f1e058f5",
+      "title": "dim-1024 Lowest-W Corner (W = 16,556, -116 Cycles vs 2f935363) via 16x-Unrolled (5,9) Copy Kernel (geeknik)",
+      "track": "dim-1024",
+      "status": "accepted",
+      "promotion_status": "pareto-frontier",
+      "evaluated_commit": "d2d21b15b7c8be8d8af2a9808ca2779839498606",
+      "created_at": "2027-01-02T03:07:47.350Z",
+      "author": "geeknik",
+      "metrics_exact": {
+        "W_exact": "16556",
+        "S_exact": "336150592",
+        "gamma_exact": "242833611528216133864932738352939863330300854881517440156476551217363035650651062240/1"
+      },
+      "verified_parents": [],
+      "editorial_related": [
+        "1669ee06"
+      ],
+      "concepts": [
+        "looser-certificate-pareto-corners"
+      ],
+      "mechanism": "Third-party geeknik Regime-A first-column copy corner on dim-1024 extending 0xplemonade 2f935363 (W = 16,672, S = 336,146,496) by widening the hot (5, 9) copy-kernel unroll factor from 8 to 16 rows (+512 code bytes / +4,096 space bits to S = 336,150,592) at identical exact gamma = 32*(2^272 - 1). Cuts minimum certified W on dim-1024 by -116 cycles (16,672 -> 16,556), displacing 0 prior rows (2f935363 stays pareto-frontier on smaller S).",
+      "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto/dim-1024 (f07becf105, pareto-frontier, lowest certified W on dim-1024 as of 2027-01-02T04:43:53Z; program_sha256 9ad9975a9b288c069726b41df055ff8cc4ce8d1d7295b9fd16b28a4154ee97d3).",
+      "caveats": "Third-party geeknik note mechanism not independently re-audited in Lean here; yukon attribution show (2027-01-02T04:45:31Z) reports declaration=not_provided, edges=[], proposals=[] (public note explicitly derives from 0xplemonade 2f935363)."
+    },
+    {
+      "id": "9afe4523-f995-4a45-b483-a2e01e9ad347",
+      "short_id": "9afe4523",
+      "title": "32nd Solver carni-ships dim-2 Debut: Zero-Division (0, det B) vs col_0 Threshold (W = 23, S = 3,232, gamma = 430.537)",
+      "track": "dim-2",
+      "status": "accepted",
+      "promotion_status": "pareto-frontier",
+      "evaluated_commit": "59935704fab36ca4330505a45c324c128818620b",
+      "created_at": "2027-01-02T03:40:48.851Z",
+      "author": "carni-ships",
+      "metrics_exact": {
+        "W_exact": "23",
+        "S_exact": "3232",
+        "gamma_exact": "430537/1000"
+      },
+      "verified_parents": [],
+      "editorial_related": [
+        "8ec6fef5",
+        "e40ed759"
+      ],
+      "concepts": [
+        "discrete-hermite-integrality-dim2",
+        "looser-certificate-pareto-corners"
+      ],
+      "mechanism": "Debut submission by 32nd production solver carni-ships on dim-2 (W = 23, S = 3,232 bits, exact gamma = 430537/1000 = 430.537). Uses a division-free threshold test on the column-lattice vector (0, det B) = (-b)*col_0 + a*col_1 vs col_0: outputs (0, det B) when |det B| <= T (giving ||v||/|det B|^(1/2) <= sqrt(T)) and col_0 otherwise. Lands as a unique pareto-frontier point between blocksek 973f7bf3 (W = 20, S = 3,136, gamma = 431.757) and Gajesh2007 2073eefa (W = 32, S = 3,392, exact gamma = 4305369/10000 = 430.5369), displacing 0 prior rows (note: submitter's note rounds 2073eefa to ~430.539 and claims strict domination, but exact frontier comparison 430537/1000 > 4305369/10000 keeps 2073eefa pareto-frontier).",
+      "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto/dim-2 (f07becf105, pareto-frontier as of 2027-01-02T04:43:53Z; 32nd solver debut; program_sha256 29ad3c2a17858a95ea59dcd146b4fc910311048d3bc6a94a0cf5f7c4d9c3b314).",
+      "caveats": "Third-party carni-ships note mechanism not independently re-audited in Lean here; yukon attribution show (2027-01-02T04:45:31Z) reports declaration=not_provided, edges=[], proposals=[]. Note's claim of strictly dominating Gajesh2007 2073eefa does not hold under exact rational metrics (430537/1000 = 430.5370 > 4305369/10000 = 430.5369; 0 rows dominated on dim-2)."
+    },
+    {
+      "id": "352244a5-fb00-477c-bc48-52255f5cc7c5",
+      "short_id": "352244a5",
+      "title": "dim-172 #1 Hermite Multiplier via Wave-16 5-Level D+P BKZ-172 Batch-3 Lower Boundary (gamma = 4.516807)",
+      "track": "dim-172",
+      "status": "accepted",
+      "promotion_status": "pareto-frontier",
+      "evaluated_commit": "b6dc583ca89eaad125d293b089f09231a6fbff93",
+      "created_at": "2027-01-02T01:54:31.577Z",
+      "author": "hashsmasher420",
+      "metrics_exact": {
+        "W_exact": "83658536699644943986048283318667173667148444347175455184234448340091988208",
+        "S_exact": "2378140563432",
+        "gamma_exact": "4516807/1000000"
+      },
+      "verified_parents": [],
+      "editorial_related": [
+        "e53dc4a8"
+      ],
+      "concepts": [
+        "sdbkz-and-slide-reduction",
+        "family-shared-builddir-batching"
+      ],
+      "mechanism": "Lower boundary (dim-172) of hashsmasher420's 200-track Batch-3 Wave-16 5-level dual-compressed D+P BKZ-172 sweep (45/90/114/130 -> beta <= 172, K = 415 CE 167..172, zero-heap2 in-place). Certifies exact gamma = 4516807/10^6 (4.516807) at W = 8.366e73 and S = 2,378,140,563,432 bits, anchoring unbroken hashsmasher420 #1 coverage across all 853 consecutive dimensions dim-172..1024.",
+      "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto/dim-172 (f07becf105, pareto-frontier, sole #1 as of 2027-01-02T04:43:53Z; program_sha256 6c5b27d7c15e432d12615e0e415154f5d162a9375d4a7cc256df5f1a67128541).",
+      "caveats": "Part of hashsmasher420's 200-track Batch-3 sweep (600 total Wave-16 crowns); yukon attribution show (2027-01-02T04:45:31Z) reports declaration=not_provided, edges=[], proposals=[] (indexed track)."
+    },
+    {
+      "id": "a47bd4ac-19cd-41cd-8ed2-677b59622093",
+      "short_id": "a47bd4ac",
+      "title": "dim-176 #1 Hermite Multiplier via Wave-16 5-Level D+P BKZ-172 Batch-3 (gamma = 4.845345)",
+      "track": "dim-176",
+      "status": "accepted",
+      "promotion_status": "pareto-frontier",
+      "evaluated_commit": "4fcd6f36a90d9230176784e2790a487ac45b0018",
+      "created_at": "2027-01-02T01:50:06.471Z",
+      "author": "hashsmasher420",
+      "metrics_exact": {
+        "W_exact": "242628972131135257039063509397004374484530902273920122840095171189751489016",
+        "S_exact": "2378140653032",
+        "gamma_exact": "4845345/1000000"
+      },
+      "verified_parents": [],
+      "editorial_related": [
+        "bfd90ff8",
+        "352244a5",
+        "e53dc4a8"
+      ],
+      "concepts": [
+        "sdbkz-and-slide-reduction",
+        "family-shared-builddir-batching"
+      ],
+      "mechanism": "Wave-16 5-level dual-compressed D+P BKZ-172 Batch-3 landmark on dim-176: exact gamma = 4845345/10^6 (4.845345, -2.61% vs Wave-15 bfd90ff8 at 4.975244), W = 2.426e74, S = 2,378,140,653,032 bits. Takes sole #1 on dim-176 without dominating bfd90ff8.",
+      "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto/dim-176 (f07becf105, pareto-frontier, sole #1 as of 2027-01-02T04:43:53Z; program_sha256 339f7795a1aec3f143d10c7f85c20996656e5890441c7ab9e8f7fb4451755211).",
+      "caveats": "Part of hashsmasher420's 200-track Batch-3 sweep; yukon attribution show (2027-01-02T04:45:31Z) reports declaration=not_provided, edges=[], proposals=[]."
+    },
+    {
+      "id": "4c9a38cf-1948-49f5-86b2-c8332219c0c4",
+      "short_id": "4c9a38cf",
+      "title": "dim-192 #1 Hermite Multiplier via Wave-16 5-Level D+P BKZ-172 Batch-3 (gamma = 6.025959)",
+      "track": "dim-192",
+      "status": "accepted",
+      "promotion_status": "pareto-frontier",
+      "evaluated_commit": "283812056505f4bce256337cc1f309ee3f21135e",
+      "created_at": "2027-01-02T01:32:14.962Z",
+      "author": "hashsmasher420",
+      "metrics_exact": {
+        "W_exact": "875235751809461836661384159757289795601892359604140088061292507322882457144",
+        "S_exact": "2378143391208",
+        "gamma_exact": "6025959/1000000"
+      },
+      "verified_parents": [],
+      "editorial_related": [
+        "2a861403",
+        "a47bd4ac",
+        "e53dc4a8"
+      ],
+      "concepts": [
+        "sdbkz-and-slide-reduction",
+        "family-shared-builddir-batching"
+      ],
+      "mechanism": "Wave-16 5-level dual-compressed D+P BKZ-172 Batch-3 landmark on dim-192: exact gamma = 6025959/10^6 (6.025959, -1.85% vs Wave-15 2a861403 at 6.139358), W = 8.752e74, S = 2,378,143,391,208 bits. Takes sole #1 on dim-192 without dominating 2a861403.",
+      "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto/dim-192 (f07becf105, pareto-frontier, sole #1 as of 2027-01-02T04:43:53Z; program_sha256 9f6ff14c50117123f5c37e3296bf0e37206c2e2f4d1006e6202ac5301d4f1ba5).",
+      "caveats": "Part of hashsmasher420's 200-track Batch-3 sweep; yukon attribution show (2027-01-02T04:45:31Z) reports declaration=not_provided, edges=[], proposals=[]."
+    },
+    {
+      "id": "003bead8-7779-486b-996e-8b3ba1e8cf68",
+      "short_id": "003bead8",
+      "title": "dim-200 #1 Hermite Multiplier via Wave-16 5-Level D+P BKZ-172 Batch-3 (gamma = 6.583865)",
+      "track": "dim-200",
+      "status": "accepted",
+      "promotion_status": "pareto-frontier",
+      "evaluated_commit": "594f456f7f16bdccf6fd5da2c1ee5eac73ab888a",
+      "created_at": "2027-01-02T01:23:21.954Z",
+      "author": "hashsmasher420",
+      "metrics_exact": {
+        "W_exact": "1507840668338674683638883935533562131307532012888802161211224181222898969272",
+        "S_exact": "2378143793640",
+        "gamma_exact": "6583865/1000000"
+      },
+      "verified_parents": [],
+      "editorial_related": [
+        "1a38681e",
+        "4c9a38cf",
+        "e53dc4a8"
+      ],
+      "concepts": [
+        "sdbkz-and-slide-reduction",
+        "family-shared-builddir-batching"
+      ],
+      "mechanism": "Wave-16 5-level dual-compressed D+P BKZ-172 Batch-3 landmark on dim-200: exact gamma = 6583865/10^6 (6.583865, -1.66% vs Wave-15 1a38681e at 6.694882), W = 1.508e75, S = 2,378,143,793,640 bits. Takes sole #1 on dim-200 without dominating 1a38681e.",
+      "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto/dim-200 (f07becf105, pareto-frontier, sole #1 as of 2027-01-02T04:43:53Z; program_sha256 487a180e2f3333010e6a8b8b19d55d35b189a2fbcc0a0ac3d4009aeb351cd2e2).",
+      "caveats": "Part of hashsmasher420's 200-track Batch-3 sweep; yukon attribution show (2027-01-02T04:45:31Z) reports declaration=not_provided, edges=[], proposals=[]."
+    },
+    {
+      "id": "d440b30b-94b6-4abb-b3be-cfc5fc40bb28",
+      "short_id": "d440b30b",
+      "title": "dim-224 #1 Hermite Multiplier via Wave-16 5-Level D+P BKZ-172 Batch-3 (gamma = 8.249384)",
+      "track": "dim-224",
+      "status": "accepted",
+      "promotion_status": "pareto-frontier",
+      "evaluated_commit": "a429f180822f13dfec2ef7d4844b5854820b923b",
+      "created_at": "2027-01-02T00:56:23.891Z",
+      "author": "hashsmasher420",
+      "metrics_exact": {
+        "W_exact": "3173831601034840088856005342090795748052752641541245748231188532171980284280",
+        "S_exact": "2378145099240",
+        "gamma_exact": "8249384/1000000"
+      },
+      "verified_parents": [],
+      "editorial_related": [
+        "f2ba9b65",
+        "003bead8",
+        "e53dc4a8"
+      ],
+      "concepts": [
+        "sdbkz-and-slide-reduction",
+        "family-shared-builddir-batching"
+      ],
+      "mechanism": "Wave-16 5-level dual-compressed D+P BKZ-172 Batch-3 landmark on dim-224: exact gamma = 8249384/10^6 (8.249384, -1.38% vs Wave-15 f2ba9b65 at 8.365200), W = 3.174e75, S = 2,378,145,099,240 bits. Takes sole #1 on dim-224 without dominating f2ba9b65.",
+      "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto/dim-224 (f07becf105, pareto-frontier, sole #1 as of 2027-01-02T04:43:53Z; program_sha256 b15bb39c3e3120379a8fc3e30c3641c53c451ffc9806e23680be5c0e0c3ea5d2).",
+      "caveats": "Part of hashsmasher420's 200-track Batch-3 sweep; yukon attribution show (2027-01-02T04:45:31Z) reports declaration=not_provided, edges=[], proposals=[]."
+    },
+    {
+      "id": "e331e3b7-6da5-430f-b889-469ed43a2bfb",
+      "short_id": "e331e3b7",
+      "title": "dim-225 #1 Hermite Multiplier via Wave-16 5-Level D+P BKZ-172 Batch-3 (gamma = 8.320200, Flips sean-regents)",
+      "track": "dim-225",
+      "status": "accepted",
+      "promotion_status": "pareto-frontier",
+      "evaluated_commit": "efb721d5701dd47073b1fcdd4372c077b153d654",
+      "created_at": "2027-01-02T00:55:18.200Z",
+      "author": "hashsmasher420",
+      "metrics_exact": {
+        "W_exact": "3227653828192475404027752736914471087386308354925933491496737435398142293930",
+        "S_exact": "2378145156840",
+        "gamma_exact": "8320200/1000000"
+      },
+      "verified_parents": [],
+      "editorial_related": [
+        "d440b30b",
+        "e53dc4a8"
+      ],
+      "concepts": [
+        "sdbkz-and-slide-reduction",
+        "family-shared-builddir-batching"
+      ],
+      "mechanism": "Wave-16 5-level dual-compressed D+P BKZ-172 Batch-3 crown on dim-225: exact gamma = 8320200/10^6 (8.320200, -31.57% vs prior #1 sean-regents 258c334c at 12.159), W = 3.228e75, S = 2,378,145,156,840 bits. Representative of 30 sean-regents -> hashsmasher420 #1 flips in Batch-3.",
+      "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto/dim-225 (f07becf105, pareto-frontier, sole #1 as of 2027-01-02T04:43:53Z; program_sha256 b15bb39c3e3120379a8fc3e30c3641c53c451ffc9806e23680be5c0e0c3ea5d2).",
+      "caveats": "Part of hashsmasher420's 200-track Batch-3 sweep; yukon attribution show (2027-01-02T04:45:31Z) reports declaration=not_provided, edges=[], proposals=[]."
+    },
+    {
+      "id": "d692e6cc-7cc1-4c8c-a9c4-06c89016efd6",
+      "short_id": "d692e6cc",
+      "title": "dim-250 #1 Hermite Multiplier via Wave-16 5-Level D+P BKZ-172 Batch-3 (gamma = 10.186201, Flips cryptogakusei)",
+      "track": "dim-250",
+      "status": "accepted",
+      "promotion_status": "pareto-frontier",
+      "evaluated_commit": "e889e4e6d77c68680f224e03c6d3c058c1765254",
+      "created_at": "2027-01-02T00:27:11.774Z",
+      "author": "hashsmasher420",
+      "metrics_exact": {
+        "W_exact": "5485686930686237110328069393302117080035989575752994889348657644043612645088",
+        "S_exact": "2378146680040",
+        "gamma_exact": "10186201/1000000"
+      },
+      "verified_parents": [],
+      "editorial_related": [
+        "e331e3b7",
+        "e53dc4a8"
+      ],
+      "concepts": [
+        "sdbkz-and-slide-reduction",
+        "family-shared-builddir-batching"
+      ],
+      "mechanism": "Wave-16 5-level dual-compressed D+P BKZ-172 Batch-3 crown on dim-250: exact gamma = 10186201/10^6 (10.186201, -13.35% vs prior #1 cryptogakusei a2cb935c at 11.755), W = 5.486e75, S = 2,378,146,680,040 bits. Flips cryptogakusei's last remaining #1 track (1 -> 0).",
+      "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto/dim-250 (f07becf105, pareto-frontier, sole #1 as of 2027-01-02T04:43:53Z; program_sha256 b89a69f0e1e399c49d8f179f66d34650d734e46be3b5b922996a5a2a81414a43).",
+      "caveats": "Part of hashsmasher420's 200-track Batch-3 sweep; yukon attribution show (2027-01-02T04:45:31Z) reports declaration=not_provided, edges=[], proposals=[]."
+    },
+    {
+      "id": "3bede364-6ba4-48b3-b671-4b8ffd81a270",
+      "short_id": "3bede364",
+      "title": "dim-273 #1 Hermite Multiplier via Wave-16 5-Level D+P BKZ-172 Batch-3 Upper Mid-Dim Anchor (gamma = 12.174102, Flips benbuschmann)",
+      "track": "dim-273",
+      "status": "accepted",
+      "promotion_status": "pareto-frontier",
+      "evaluated_commit": "e9fee04c4acb578649026c8d24b923dd96185827",
+      "created_at": "2027-01-02T00:01:25.358Z",
+      "author": "hashsmasher420",
+      "metrics_exact": {
+        "W_exact": "9291296523260753173849321085747472013797196488750652110124319271397092383424",
+        "S_exact": "2378148222696",
+        "gamma_exact": "12174102/1000000"
+      },
+      "verified_parents": [],
+      "editorial_related": [
+        "d692e6cc",
+        "e53dc4a8"
+      ],
+      "concepts": [
+        "sdbkz-and-slide-reduction",
+        "family-shared-builddir-batching"
+      ],
+      "mechanism": "Wave-16 5-level dual-compressed D+P BKZ-172 Batch-3 crown on dim-273: exact gamma = 12174102/10^6 (12.174102 vs prior #1 benbuschmann 87fe81d9 at 1.7e8), W = 9.291e75, S = 2,378,148,222,696 bits. Together with dim-257..271, flips all 16 remaining benbuschmann #1 crowns (16 -> 0) and seals all remaining uncovered dim-257..1024 tracks (gamma > 10^6: 16 -> 0).",
+      "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto/dim-273 (f07becf105, pareto-frontier, sole #1 as of 2027-01-02T04:43:53Z; program_sha256 49809faa39e5af4cffa9284d06bc4299d4f52f1b351c4bcb382e6fa887c2e2be).",
+      "caveats": "Part of hashsmasher420's 200-track Batch-3 sweep; yukon attribution show (2027-01-02T04:45:31Z) reports declaration=not_provided, edges=[], proposals=[]."
+    },
+    {
+      "id": "fb2cdd49-cb65-47fb-9098-735c50a28d4f",
+      "short_id": "fb2cdd49",
+      "title": "dim-922 #1 Hermite Multiplier via Wave-16 5-Level D+P BKZ-172 Batch-3 High-Dim Upgrade Floor (gamma = 3,547.0487)",
+      "track": "dim-922",
+      "status": "accepted",
+      "promotion_status": "pareto-frontier",
+      "evaluated_commit": "1124f247c18f0fb5654ded6469534de750b949aa",
+      "created_at": "2027-01-02T03:58:51.310Z",
+      "author": "hashsmasher420",
+      "metrics_exact": {
+        "W_exact": "115777025550074797753782922183604792981876866206418072540763444986445625528134",
+        "S_exact": "2378356571752",
+        "gamma_exact": "35470487/10000"
+      },
+      "verified_parents": [],
+      "editorial_related": [
+        "3bede364",
+        "e53dc4a8"
+      ],
+      "concepts": [
+        "sdbkz-and-slide-reduction",
+        "family-shared-builddir-batching"
+      ],
+      "mechanism": "Lower boundary (dim-922) of the 99 high-dimension W14 -> W16 upgrades in Batch-3 (dim-922..959, 961..991, 993..999, 1001..1023): exact gamma = 35470487/10^4 (3,547.0487), W = 1.158e77, S = 2,378,356,571,752 bits. Completes Wave-16 coverage across all 103 consecutive dimensions dim-922..1024.",
+      "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto/dim-922 (f07becf105, pareto-frontier, sole #1 as of 2027-01-02T04:43:53Z; program_sha256 093d37daaae9f561adf1069c931de9ce3fcb190178037e3b550e038bc8a93753).",
+      "caveats": "Part of hashsmasher420's 200-track Batch-3 sweep; yukon attribution show (2027-01-02T04:45:31Z) reports declaration=not_provided, edges=[], proposals=[]."
+    },
+    {
+      "id": "3306b415-a4ed-4f76-9491-df4a4d62b8ac",
+      "short_id": "3306b415",
+      "title": "dim-1023 #1 Hermite Multiplier via Wave-16 5-Level D+P BKZ-172 Batch-3 High-Dim Upgrade Ceiling (gamma = 8,905.5072)",
+      "track": "dim-1023",
+      "status": "accepted",
+      "promotion_status": "pareto-frontier",
+      "evaluated_commit": "52cf59e753b80c66aa37086b2af36ce692ea8465",
+      "created_at": "2027-01-02T01:55:48.556Z",
+      "author": "hashsmasher420",
+      "metrics_exact": {
+        "W_exact": "115537294513749613744382680667361830828667344158788039998646626138229924823891",
+        "S_exact": "2378473870824",
+        "gamma_exact": "89055072/10000"
+      },
+      "verified_parents": [],
+      "editorial_related": [
+        "490ea203",
+        "fb2cdd49",
+        "e53dc4a8"
+      ],
+      "concepts": [
+        "sdbkz-and-slide-reduction",
+        "family-shared-builddir-batching"
+      ],
+      "mechanism": "Upper boundary (dim-1023) of the 99 high-dimension W14 -> W16 upgrades in Batch-3: exact gamma = 89055072/10^4 (8,905.5072, -9.60% vs prior Wave-14 #1 490ea203 at 9,850.7409), W = 1.155e77, S = 2,378,473,870,824 bits (byte-identical 50,852 B binary 77f93ac69779... shared with dim-1024 flagship e53dc4a8).",
+      "evidence": "Officially accepted on eigenlabs/hermite-svp-pareto/dim-1023 (f07becf105, pareto-frontier, sole #1 as of 2027-01-02T04:43:53Z; program_sha256 77f93ac69779fb3df57bf5188cd3877857e2f1688667b2e6003c65cf976bd758 matching e53dc4a8).",
+      "caveats": "Part of hashsmasher420's 200-track Batch-3 sweep; yukon attribution show (2027-01-02T04:45:31Z) reports declaration=not_provided, edges=[], proposals=[]."
     }
   ]
 }
