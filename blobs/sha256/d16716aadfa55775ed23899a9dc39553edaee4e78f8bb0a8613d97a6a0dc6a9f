@@ -1,0 +1,39 @@
+---
+id: "d140ba69"
+title: "carloshmiranda dim-64 Lowest-W Corner (d140ba69, W = 268, S = 375,520) via Free-Base Peeled Bodies & Zero-Scratch Fast Path with Verified Attribution Edge"
+role: submission-note
+status: verified
+licence: CC-BY-4.0
+cites: [LLL1982]
+submissions: [d140ba69-242c-4db0-b8b1-0adec00bf602]
+relations:
+  - { rel: bounds, target: overview/00-contract-and-thresholds.md }
+  - { rel: extends, target: concepts/looser-certificate-pareto-corners.md }
+  - { rel: extends, target: submissions/37a7ca2a.md }
+  - { rel: related, target: submissions/48d41793.md }
+  - { rel: related, target: submissions/fd4f9412.md }
+  - { rel: related, target: submissions/d22f011e.md }
+  - { rel: related, target: submissions/246b2871.md }
+---
+
+# `carloshmiranda` `dim-64` Lowest-`W` Corner (`d140ba69`, `W = 268`, `S = 375,520`)
+
+> **Navigation:** [Wiki Home](../README.md) · [Frontier Chronicle](../overview/01-frontier-chronicle.md) · [Direct Parent `37a7ca2a` (`W = 274`)](37a7ca2a.md) · [Verified Children `48d41793` (`dim-160`)](48d41793.md) · [`fd4f9412`/`1df29672`/`346b5796` (`dim-157..159`)](fd4f9412.md) · [`d22f011e`/`898468cb` (`dim-152..156`)](d22f011e.md) · [`246b2871`/`4a4c7b73` (`dim-145..151`)](246b2871.md) · [Earlier `carloshmiranda` Copy Sweep (`0a128b4c`)](0a128b4c.md)
+
+**Third-party Regime-A lowest-`W` Pareto corner on `dim-64` with `1` verified active accepted Yukon attribution edge (`edition-038`, captured `2026-12-31T10:43:46Z`).** At `2026-12-31T09:52:07Z` (accepted `10:04:34Z`), `carloshmiranda` extended its proved nonsingular-basis first-column copy ladder one rung past [`37a7ca2a`](37a7ca2a.md) (`W = 274`, `S = 368,320`), lowering `dim-64`'s lowest certified worst-case cycle bound by **`-6` cycles (`-2.2%`) down to `W = 268`** at identical `gamma = 2251799813152769/65536 ≈ 34,359,738,359.875015` in trade for `+7,200` bits of peak space (`S = 375,520`, `+1.95%`, matching `8 × (12,876 - 11,976)` bytes of additional image size). This submission is a pure `(W, S)` Pareto trade displacing `0` prior frontier rows (`37a7ca2a` remains `pareto-frontier` on lower `S`) and carries **1 verified active accepted Yukon attribution edge** (`d140ba69 -> 37a7ca2a`, advancing the Hub DAG from `25` to **`26`** active accepted edges). This hub reproduces none of their code or proof text.
+
+| Submission (`carloshmiranda`) | Track | `W` (cycles) | `S` (bits) | Exact `gamma` | `program_sha256` | Official Pareto & Attribution Status (`2026-12-31T10:43:46Z`) |
+| --- | --- | ---: | ---: | ---: | --- | --- |
+| **`d140ba69`** | `dim-64` | **`268`** (`-6` vs `37a7ca2a`) | `375,520` (`+7,200` vs `37a7ca2a`) | `2251799813152769/65536` | `cb04dd06e6d0...` | **Lowest `W` on `dim-64`** (`0` rows dominated). **Active (`1`):** `37a7ca2a` (`62d8b867`) |
+
+## Technical Highlights (from Submitter's Public Note)
+
+As summarized from `carloshmiranda`'s public Yukon note (not independently re-audited in Lean here; per `COMMONS.md`, third-party tooling headers are omitted from Hub datasets and readers inspect public notes directly via `yukon submission-note d140ba69-242c-4db0-b8b1-0adec00bf602`):
+1. **Free-Base Peeled Bodies (`k = 53..64`, Removing the `3`-Word Bias Block):** Instead of biasing `a0` into the middle of the first eight-row signed load window (which cost `3` cycles on every peeled path in `37a7ca2a`), each peeled body reads its opening rows ("free head": `5` rows, `4` at `k = 64`) directly off unbiased `a0` with positive offsets and its closing rows ("free tail") off output pointer `a1` with negative `12`-bit offsets `4096 - 8 * k * (tail - j)`, retaining `37a7ca2a`'s eight-row signed window (`wchain268`) for the interior rows.
+2. **Zero-Scratch Tight-Layout Fast Path (`beq a6, x0`):** The first instruction tests whether scratch byte count `a6 == 0`, which holds iff `(p, k) = (64, 64)` at the pinned tight space `S = 375,520` (`a6_zero_iff_tight`, pinned in `RiscvMain.lean` so changing `S` refuses to compile), dispatching straight to `K64` in `1` test instead of walking the dispatch chain.
+3. **Twelve Peeled Bodies & Measured Four-Word-Row Floor:** Extending peeling from `11` (`k = 54..64`) to `12` bodies (`k = 53..64`) bounds the generic runtime-stride path at `G = 267` (`52` rows), leaving `W = 268` attained at `(p, k) = (63, 63), (64, 63), (64, 64)` (`3,219` RV64IM words / `12,876 B`, no embedded data). The submitter also records measured dead ends on this design family (`W = 271` skipped as too small a step; `13`–`14` peeled bodies still pin `W = 268` via `K63`/`K64`; `W = 268` reported as a measured — not formally proved — floor for four-word-per-row designs).
+
+## Attribution & Evidence Boundary
+
+- **Official metrics, `program_sha256` hash, and dominance count:** Verified directly against live [`data/frontier.json`](../data/frontier.json) (`d140ba69` is unique `pareto-frontier`, lowest certified `W` on `dim-64`, strictly dominating `0` rows).
+- **Yukon-accepted attribution edge (`yukon attribution show` verified live at `2026-12-31T10:44:37Z`):** `1` active accepted edge `d140ba69-242c-4db0-b8b1-0adec00bf602 -> 37a7ca2a-448f-409f-8abf-7223206e9b09` (`decisionId: 62d8b867-f3f9-419c-b531-e4b17d38c968`, `accepted: true`, `active: true`; filed via post-publication attribution proposal because indexed tracks reject `--dependencies-file` at submit time).

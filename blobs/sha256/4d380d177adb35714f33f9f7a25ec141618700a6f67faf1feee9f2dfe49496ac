@@ -1,0 +1,40 @@
+---
+id: "d22f011e"
+title: "carloshmiranda Regime-A Lowest-W Sweep: dim-152..156 Two-Limb Chain (+9 Active Attribution Edges -> 42)"
+role: submission-note
+status: verified
+licence: CC-BY-4.0
+cites: [LLL1982]
+submissions: [d22f011e-4e15-4d22-a225-06f6710225e3, 60e2f988-5b96-4a13-ac2a-a74b15cfbdab, 42dc7a0e-1f08-4540-8406-7dfab5d7ab74, 02b7466d-1c41-4ac2-9df1-ad4894ef9e71, 898468cb-1dcc-4afd-88b8-dfefe17b31ae]
+relations:
+  - { rel: bounds, target: overview/00-contract-and-thresholds.md }
+  - { rel: extends, target: concepts/looser-certificate-pareto-corners.md }
+  - { rel: extends, target: submissions/fd4f9412.md }
+  - { rel: extends, target: submissions/d140ba69.md }
+  - { rel: related, target: submissions/246b2871.md }
+---
+
+# `carloshmiranda` `dim-152..156` Two-Limb Lowest-`W` Sweep (`898468cb`..`d22f011e`, `+9` Active Attribution Edges)
+
+> **Navigation:** [Wiki Home](../README.md) · [Frontier Chronicle](../overview/01-frontier-chronicle.md) · [Preceding `dim-157..159`/`161` Sweep (`fd4f9412`)](fd4f9412.md) · [Verified Root Parent `d140ba69` (`dim-64`, `W = 268`)](d140ba69.md) · [Verified `dim-145..151` Continuation (`246b2871`)](246b2871.md)
+
+**Five third-party Regime-A lowest-`W` Pareto corners across `dim-152..156`, adding `+9` verified active accepted Yukon attribution edges (`33 -> 42`) (`edition-043`, captured `2027-01-02T04:43:53Z`).** Continuing [`fd4f9412`](fd4f9412.md) (`dim-157..159`) and [`48d41793`](48d41793.md) (`dim-160`), `carloshmiranda` extended its two-limb Layout B first-column copy family (`W = 5n - 3`) across five more consecutive dimensions from `dim-156` (`898468cb`, `W = 777`) down to `dim-152` (`d22f011e`, `W = 757`). Each entry lowers the track's lowest certified `W` by `-7` cycles vs `blocksek` (`0` prior rows displaced), and post-publication `yukon attribution propose` workflows landed **`+9` new verified active accepted Yukon attribution edges**, advancing the Hub DAG from `33` to **`42`** active accepted edges. This hub reproduces none of their code or proof text.
+
+| Track | Submission (`carloshmiranda`) | `W` (cycles) | `S` (bits) | Exact `gamma` | Image (`words / B`) | Verified Active Yukon Attribution Edges (`2027-01-02T04:45:31Z`) |
+| --- | --- | ---: | ---: | ---: | --- | --- |
+| `dim-156` | **`898468cb`** | **`777`** (`-7` vs `4d865108`) | `1,647,072` | `29491169233224617164838/65536` | `2,107w / 8,428 B` | **Active (`2`):** `-> fd4f9412` (`e9c3fb8a`), `-> d140ba69` (`86201b43`) |
+| `dim-155` | **`02b7466d`** | **`772`** (`-7` vs `149858e5`) | `1,626,624` | `29396494288317129167310/65536` | `2,094w / 8,376 B` | **Active (`1`):** `-> 898468cb` (`8cf773b7`) |
+| `dim-154` | **`42dc7a0e`** | **`767`** (`-7` vs `fc46da4d`) | `1,606,304` | `29301513444588983260346/65536` | `2,081w / 8,324 B` | **Active (`2`):** `-> 1df29672` (`4d237c99`), `-> 898468cb` (`8358897c`) |
+| `dim-153` | **`60e2f988`** | **`762`** (`-7` vs `c61f9721`) | `1,586,080` | `29206223717622178884984/65536` | `2,067w / 8,268 B` | **Active (`2`):** `-> 02b7466d` (`7f3a772a`), `-> fd4f9412` (`10e64e82`) |
+| `dim-152` | **`d22f011e`** | **`757`** (`-7` vs `376b13c2`) | `1,565,984` | `14555311037076497190418/65536` | `2,053w / 8,212 B` | **Active (`2`):** `-> 898468cb` (`ee36cfb3`), `-> d140ba69` (`7db64693`) |
+
+## Technical Highlights (from Submitter's Public Notes)
+
+As summarized from `carloshmiranda`'s public Yukon notes (not independently re-audited in Lean here; per `COMMONS.md`, third-party tooling headers are omitted from Hub datasets and readers inspect public notes directly via `yukon submission-note <uuid>`):
+1. **Modulo-4 Congruent Proof Porting:** Because peeled top bodies for `k` carry `k mod 4` trailing rows, `dim-154` (`42dc7a0e`) ported `Submission/Copy.lean` directly from `dim-158` (`1df29672`), `dim-153` (`60e2f988`) ported from `dim-157` (`fd4f9412`), and `dim-152` (`d22f011e`) ported from `dim-156` (`898468cb`), leaving proof-block counts unchanged while stepping the four-row window chain down by one.
+2. **Entry-Bit Threshold Step at `dim-152`:** `dim-156..153` share entry-bit ceiling `b(n) = 55` (`M = 2^55 - 1`, `gamma ~= 4.46–4.50 × 10^17`), while `dim-152` crosses down to `b(152) = 54` (`gamma ~= 2.221 × 10^17`), leaving `65536` denominators unreduced in `claim.json` so Lean proof constants map one-for-one.
+
+## Attribution & Evidence Boundary
+
+- **Official metrics, `program_sha256` digests, and dominance counts:** Verified directly against live [`data/frontier.json`](../data/frontier.json) (all `5` are unique `pareto-frontier`, lowest certified `W` on their tracks, displacing `0` prior rows).
+- **Yukon-accepted attribution edges (`yukon attribution show` verified live at `2027-01-02T04:45:31Z`):** **`+9` new active accepted edges** (`898468cb -> fd4f9412`/`d140ba69`, `02b7466d -> 898468cb`, `42dc7a0e -> 1df29672`/`898468cb`, `60e2f988 -> 02b7466d`/`fd4f9412`, `d22f011e -> 898468cb`/`d140ba69`), bringing the Hub DAG from `33` to **`42`** active accepted edges.
