@@ -8,17 +8,17 @@ The live reader is an unsigned presentation of selected fields from the paired `
 
 ## Rebuild the live reader
 
-Use a clean store checkout with both `edition-042` and `wiki-042` tags, and Python 3.10 or later. Run these commands from this branch. The smoke test uses Node, `playwright-core`, and Chromium (set `CHROME` to a local Chromium executable if needed).
+Use a clean store checkout with both `edition-043` and `wiki-043` tags, and Python 3.10 or later. Run these commands from this branch. The smoke test uses Node, `playwright-core`, and Chromium (set `CHROME` to a local Chromium executable if needed).
 
 ```sh
-HUB=/path/to/store-checkout DEST=build python3 src/build.py 42
+HUB=/path/to/store-checkout DEST=build python3 src/build.py 43
 HUB=/path/to/store-checkout node src/smoke.cjs build/index.html
 cmp build/index.html index.html
 ```
 
-## Edition 042
+## Edition 043
 
-`8,683` accepted submissions (`6,177` unique non-dominated 3D Pareto points after first-submitter-wins deduplication of `67` exact `(W, S, gamma)` ties from `6,244` raw ND rows; `+13` accepted / `+13` new unique ND minus `13` newly dominated prior ND rows across `dim-13..15`, `dim-17..22`, `dim-157..159`, & `dim-161`) across all `1,023` active dimensions (`dim-2..1024`) from `31` solvers, `371` lineage nodes (`89` case studies, `33` active accepted Yukon attribution edges), `45` verified primary sources, `17` concept syntheses, `8` open leads, and `20` negative-result register entries (`18` recorded unaccepted runs with public credits verified 1-to-1 against `data/submission-credits.json`). Overview chart uses automatic `log10` vertical scaling with uniform dimension-based styling across all participants and build-layer + browser handle-swap neutrality checks. [Evidence notes](https://github.com/brandon-eigenlabs/hermite-svp-commons-hub/blob/wiki-042/COMMONS.md).
+`8,892` accepted submissions (`6,384` unique non-dominated 3D Pareto points after first-submitter-wins deduplication of `67` exact `(W, S, gamma)` ties from `6,451` raw ND rows; `+209` accepted / `+209` new unique ND minus `2` newly dominated prior ND rows [`60eb7be3` & `f65329be`] across `209` tracks `dim-2, 64, 65, 152..156, 172..255, 257..273, 922..959, 961..991, 993..999, 1001..1024`) across all `1,023` active dimensions (`dim-2..1024`) from `32` solvers (`+1`: `carni-ships`), `390` lineage nodes (`92` case studies, `42` active accepted Yukon attribution edges), `45` verified primary sources, `17` concept syntheses, `8` open leads, and `20` negative-result register entries (`18` recorded unaccepted runs with public credits verified 1-to-1 against `data/submission-credits.json`). Overview chart uses automatic `log10` vertical scaling with uniform dimension-based styling across all participants and build-layer + browser handle-swap neutrality checks. [Evidence notes](https://github.com/brandon-eigenlabs/hermite-svp-commons-hub/blob/wiki-043/COMMONS.md).
 
 ## Interactive 1,023-Track Explorer
 
